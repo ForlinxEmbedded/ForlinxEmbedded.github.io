@@ -60,11 +60,12 @@ SOFTWARE
    :caption: SOFTWARE
    :maxdepth: 2
 
-   FCU1501_User_Manual_Linux6_1_99
-   FCU1501_User_Compilation_Manual_Linux6_1_99
+   fcu1501_user_manual_linux6_1_99.md
    fcu1501-web-manual-linux-6.1.99
-   FCU1501_User_Manual_FlBase22_04
-   FCU1501_User_Compilation_Manual_FlBase22_04
+   fcu1501_user_compilation_manual_linux6_1_99.md
+   fcu1501_user_manual_flbase22_04.md
+   fcu1501_user_compilation_manual_flbase22_04.md
+   
 
 
 
