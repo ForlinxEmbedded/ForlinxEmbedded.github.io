@@ -62,6 +62,7 @@ SOFTWARE
 
    FCU1501_User_Manual_Linux6_1_99
    FCU1501_User_Compilation_Manual_Linux6_1_99
+   fcu1501-web-manual-linux-6.1.99
    FCU1501_User_Manual_FlBase22_04
    FCU1501_User_Compilation_Manual_FlBase22_04
 
