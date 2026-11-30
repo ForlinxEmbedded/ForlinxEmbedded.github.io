@@ -60,7 +60,7 @@ SOFTWARE
    :caption: SOFTWARE
    :maxdepth: 2
 
-   fcu1501_user_manual_linux6_1_99.md
+   fcu1501_user_manual_linux6.1.99.md
    fcu1501_web_manual_linux6.1.99
    fcu1501_user_compilation_manual_linux6.1.99
    fcu1501_user_manual_flbase22.04.md
