@@ -8,7 +8,7 @@ This chapter mainly introduces the installation of the VMware virtual machine, u
 
 Visit the VMware official website at https://www.vmware.com/cn.html to download Workstation Pro and obtain the product key. VMware is paid software that requires individual purchase, or you can choose to use a trial version.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414452367_ba3f1362_5262_4a29_bd49_89e338c764df.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414452367_ba3f1362_5262_4a29_bd49_89e338c764df.png)
 
 After the download is complete, double-click the setup file to launch the installer.
 
@@ -16,35 +16,35 @@ After the download is complete, double-click the setup file to launch the instal
 
 Double-click the programme to launch the installation wizard, then click “Next”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169299518_51ef1955_87b5_4d9c_ab23_6722043e1d57.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169299518_51ef1955_87b5_4d9c_ab23_6722043e1d57.png)
 
 Check “I accept the terms in the license agreement” and click “Next.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169299827_654af716_3d46_4609_97ff_054e119673bb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169299827_654af716_3d46_4609_97ff_054e119673bb.png)
 
 Modify the installation location to the partition on your computer where software is typically installed, then click “Next.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169300116_b1714f26_bb47_4caf_9cc4_1eee167c5d18.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169300116_b1714f26_bb47_4caf_9cc4_1eee167c5d18.png)
 
 Check, then click “Next.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169300391_9f8d9ab4_de5b_47d0_ad38_1174177cefb9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169300391_9f8d9ab4_de5b_47d0_ad38_1174177cefb9.png)
 
 Check “Add shortcuts” and click “Next.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169300593_5bb0cd62_818b_4c31_90a9_c9dfffd00ea9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169300593_5bb0cd62_818b_4c31_90a9_c9dfffd00ea9.png)
 
 Click “Install.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169300791_4ae43a4d_510b_4f3e_b97a_b2bc70ee5a04.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169300791_4ae43a4d_510b_4f3e_b97a_b2bc70ee5a04.png)
 
 Wait for the installation to complete.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169301003_be55046d_f49a_43ec_ba8a_b5374c82dfb6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169301003_be55046d_f49a_43ec_ba8a_b5374c82dfb6.png)
 
 After clicking “Finish,” you can start the trial. For long-term use, please purchase from the official website and enter the license key.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720169301226_f10b8e88_6191_4ecf_ba68_8d4b33278162.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720169301226_f10b8e88_6191_4ecf_ba68_8d4b33278162.png)
 
 
 
@@ -60,11 +60,11 @@ There are two ways to use the virtual machine environment in VMware: one is to d
 
 First, download the development environment provided by Forlinx. The development environment package includes an MD5 checksum file. After downloading the package, you should verify the integrity of the compressed file by performing an MD5 checksum check. You can either use an online MD5 verification tool or download a dedicated MD5 verification tool, depending on your preference. Compare the checksum that you generate with the one listed in the checksum file. If they match, the downloaded file is intact. If they do not match, the file may be corrupted, and you will need to download it again.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414455462_c87f746f_0b1c_41b4_887a_b8c540995e38.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414455462_c87f746f_0b1c_41b4_887a_b8c540995e38.png)
 
 Select all the compressed packages and right click to extract them to the current folder or your own directory:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414455747_4965331d_3dbf_4132_98b2_2a444242ee2b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414455747_4965331d_3dbf_4132_98b2_2a444242ee2b.png)
 
 Once the extraction is complete, you will obtain a folder named “ELF-RK3506\_Ubuntu22.04”.
 
@@ -74,15 +74,15 @@ The file "3506.vmx" in the "3506 Development Environment" folder is the virtual 
 
 Open the installed virtual machine software.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1720168594803_02ccb0b5_49ce_405e_a982_05e8e19f6759.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1720168594803_02ccb0b5_49ce_405e_a982_05e8e19f6759.png)
 
 The file "3506.vmx" in the "3506 Development Environment" folder is the virtual machine file that needs to be opened.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414456336_11272b6a_2f5a_41b5_981f_9a687d5e231e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414456336_11272b6a_2f5a_41b5_981f_9a687d5e231e.png)
 
 Once it has finished loading, click to start the virtual machine, and you will be able to run it and enter the system interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730770392113_46f60b0b_8a73_4880_bb2c_316b0b3f8e49.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730770392113_46f60b0b_8a73_4880_bb2c_316b0b3f8e49.png)
 
 The default account for auto-login upon system boot in the development environment is: “forlinx”, with the password: “forlinx”.
 
@@ -96,69 +96,69 @@ The default account for auto-login upon system boot in the development environme
 
 The installed Ubuntu version is 22.04.5 LTS, and all the introductions and development in this manual were carried out on it. Download the “ubuntu-22.04.5-desktop-amd64.iso” version from [https://releases.ubuntu.com/22.04/](https://releases.ubuntu.com/22.04/)(the specific version to download can be based on your own needs; here we use version Ubuntu22.04.5 LTS as an example).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414456996_cd5d2646_003d_44e8_91cf_e5ed4574dba8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414456996_cd5d2646_003d_44e8_91cf_e5ed4574dba8.png)
 
 #### 3.1.1 Creating an Ubuntu Virtual Machine
 
 Step 1: Open the VMware software and click “Create a New Virtual Machine”. On the following screen, check “Custom (advanced)” and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771838296_01415610_068d_4ba7_9267_09ed32dae4b8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771838296_01415610_068d_4ba7_9267_09ed32dae4b8.png)
 
 Step 2: Choose the compatibility for the corresponding VMware version. The version can be found under Help ->About VMware Workstation. Click ''Next.''
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771870249_10b484a8_ba3a_40fa_95f6_2c02a0fd3d3e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771870249_10b484a8_ba3a_40fa_95f6_2c02a0fd3d3e.png)
 
 Choose “Installer disc image file (iso)” and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771137989_9e9d0e8c_e015_469c_8a26_8317cb9b1097.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771137989_9e9d0e8c_e015_469c_8a26_8317cb9b1097.png)
 
 Enter the full name, username, and password, then click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771173023_0cf7d4a4_8d05_413b_a619_ec4a22d1c7a2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771173023_0cf7d4a4_8d05_413b_a619_ec4a22d1c7a2.png)
 
 Enter the virtual machine name and configure the installation location, then click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771243922_1e572b96_3307_4ecd_9195_6a43af7510ff.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771243922_1e572b96_3307_4ecd_9195_6a43af7510ff.png)
 
 Set the number of processors according to your needs.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771288477_46b84221_b5ba_47d9_8290_44ea8d9b24d9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771288477_46b84221_b5ba_47d9_8290_44ea8d9b24d9.png)
 
 Configure at least 8GB of memory and select “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771323581_06a409ed_9b7e_4556_b756_13ec10650f37.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771323581_06a409ed_9b7e_4556_b756_13ec10650f37.png)
 
 Similarly, set the memory size according to your needs. It is recommended to use 16GB.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771350370_a2b56a01_a884_4708_9a99_cfaa88269611.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771350370_a2b56a01_a884_4708_9a99_cfaa88269611.png)
 
 Set the network type, the default is NAT mode, and click "Next." Subsequent steps remain at their default values until the disk capacity step is specified.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771380620_e67fd0b6_0d04_4311_abdf_3950d7457943.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771380620_e67fd0b6_0d04_4311_abdf_3950d7457943.png)
 
 Choose the default LSI for the IO controller type.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771409290_939fac95_52fb_4b3b_928f_190a882b601a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771409290_939fac95_52fb_4b3b_928f_190a882b601a.png)
 
 Similarly, select SCSI as the default here.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771437575_1e6469fa_2570_4cf5_9c1d_cf248ece01e2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771437575_1e6469fa_2570_4cf5_9c1d_cf248ece01e2.png)
 
 Choose to create a new virtual disk:.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771537119_3de308b8_38d8_4371_959f_9b41d9bc9c92.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771537119_3de308b8_38d8_4371_959f_9b41d9bc9c92.png)
 
 Set the disk size to 200GB and select the disk's format, then click 'Next' to complete.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771561349_40a86987_5983_4b89_83f4_a244e936e55e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771561349_40a86987_5983_4b89_83f4_a244e936e55e.png)
 
 Specify the disk file, the default setting is fine here.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771580713_c82bd0e0_f186_4d03_b6cb_10fb405bec2d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771580713_c82bd0e0_f186_4d03_b6cb_10fb405bec2d.png)
 
 Click ''Finish'' by default to complete.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771631305_f669a381_7597_4f46_bba4_bedddb71a310.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771631305_f669a381_7597_4f46_bba4_bedddb71a310.png)
 
 At this point, the virtual machine creation is complete.
 
@@ -166,53 +166,53 @@ Once the virtual machine is created, wait for the installation interface to appe
 
 The default language of Ubuntu is English, but others can also be selected.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414462161_b971cb29_fa98_4b6e_a331_1ca8e2c61e26.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414462161_b971cb29_fa98_4b6e_a331_1ca8e2c61e26.png)
 
 The default language can be changed later. After making your selection, click “Continue”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414462478_cf866540_7b45_4c4a_8a6e_50a81b5522e7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414462478_cf866540_7b45_4c4a_8a6e_50a81b5522e7.png)
 
 Next, choose the default option, click Continue to proceed with the installation. The process will take some time. Then click “Continue” again.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414462826_abec62d8_df23_4f74_8705_67e1a2ed4d6b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414462826_abec62d8_df23_4f74_8705_67e1a2ed4d6b.png)
 
 Click Install Now by default, and a prompt will appear. Click “Continue”. In any subsequent pop-up windows, simply click “Continue”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414463220_7c7cb959_7503_439e_9ff7_1b429055249b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414463220_7c7cb959_7503_439e_9ff7_1b429055249b.png)
 
 Choose your timezone. Here, you can click Shanghai or type Shanghai to select the timezone (choose a different timezone based on your location if needed), and click Continue.
 
 Finally, set your username and password, choose between automatic login and logging in with your username and password, and click “Continue” to start the installation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414463561_6afffd42_5c43_42ee_a78a_7b5a36542547.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414463561_6afffd42_5c43_42ee_a78a_7b5a36542547.png)
 
 If your internet connection is poor, you can click “Skip”—this won’t affect the installation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414463831_1105b728_3f1f_4329_aa17_83da9f3f3598.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414463831_1105b728_3f1f_4329_aa17_83da9f3f3598.png)
 
 Click “Restart Now” to restart the system.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414464259_610e7194_0b1e_4e2f_b2d9_66199bfb2172.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414464259_610e7194_0b1e_4e2f_b2d9_66199bfb2172.png)
 
 Once Ubuntu starts up, click “Skip” when this pop-up appears.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414464566_47b1638e_8bf6_4fd2_81e1_c0f008f6c898.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414464566_47b1638e_8bf6_4fd2_81e1_c0f008f6c898.png)
 
 Click “Next”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414464949_703505ee_358b_492d_a56f_92731d18a96f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414464949_703505ee_358b_492d_a56f_92731d18a96f.png)
 
 Click “Next”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414465300_e3c72a7d_57a4_40a8_9a08_45d204d9474e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414465300_e3c72a7d_57a4_40a8_9a08_45d204d9474e.png)
 
 Click “Next”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414465681_6b57b26d_5c57_4eed_9cc2_4b29b1fcb4b8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414465681_6b57b26d_5c57_4eed_9cc2_4b29b1fcb4b8.png)
 
 Click “done”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414466087_2419e29b_533b_4fac_b858_150ebc8028a1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414466087_2419e29b_533b_4fac_b858_150ebc8028a1.png)
 
 Ubuntu is successfully installed.
 
@@ -228,7 +228,7 @@ Ubuntu 22.04 uses Wayland by default, but the copy-and-paste functionality of VM
 
 From the menu that appears when Ubuntu starts, select “Ubuntu on Xorg” or “Xorg”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414466398_d6da769c_fdba_42c3_a34f_fa3d9730b2c5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414466398_d6da769c_fdba_42c3_a34f_fa3d9730b2c5.png)
 
 to enable copying and pasting files between Windows and Ubuntu.
 
@@ -236,17 +236,17 @@ Full-screen display for the virtual machine:
 
 If the virtual machine cannot display in full screen, you can click on “View”, select “Auto-Adjust Size”, and then click “Autofit Guest” to resolve the full-screen issue.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730771929996_f0425a36_2ebd_4581_9e35_d1b39be33837.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730771929996_f0425a36_2ebd_4581_9e35_d1b39be33837.png)
 
 Most system settings can be configured in the location shown in the figure. Many settings requirements on Ubuntu can be completed here.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414467069_1cbd3c28_5b0e_4333_b763_adca75059e4b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414467069_1cbd3c28_5b0e_4333_b763_adca75059e4b.png)
 
 Virtual Machine Sleep Settings：
 
 Additionally, the default sleep setting is 5 minutes. If you do not want the system to go to sleep, go to Settings -> Power -> Blank Screen and set it to “Never”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414467521_52bea689_ee5d_4b8a_80db_9b673f251a37.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414467521_52bea689_ee5d_4b8a_80db_9b673f251a37.png)
 
 #### 3.1.3 Virtual Machine Network Configuration
 
@@ -256,13 +256,13 @@ By default, after the virtual machine installation is complete, the network conn
 
 In the virtual machine, when the VMware virtual network adapter is set to NAT mode, the network in the Ubuntu environment should be set to dynamic IP. In this mode, the virtual NAT device connects and communicates with the host’s network card for internet access. This is the most commonly used method for the virtual machine to access the external network.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730772087100_ab80fe3b_3415_4524_9f09_a94042347a41.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730772087100_ab80fe3b_3415_4524_9f09_a94042347a41.png)
 
 **3.1.3.2 Bridged Connection Mode**
 
 When the VMware virtual network adapter device is in bridged mode, the host network card and the virtual machine network card communicate through a virtual network bridge. In the Ubuntu environment, you need to set a network IP in the same subnet as the host. To access the external network, you need to set the DNS to be consistent with the host network card. If using servers like TFTP or SFTP, you need to set the virtual machine's network connection to Bridged Mode.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1730772113434_77bab373_f8a3_4f12_9d58_4a721f1be151.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1730772113434_77bab373_f8a3_4f12_9d58_4a721f1be151.png)
 
 ## 4\. Compilation of Related Code
 
@@ -331,11 +331,11 @@ forlinx@ubuntu: ~/work/fcu1501-linux-source$./build.sh chip
 
 After executing, there will be options to input, as shown in the picture. After entering "1", press Enter to continue.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414468312_f9575b71_e643_44e3_8172_7cea12616166.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414468312_f9575b71_e643_44e3_8172_7cea12616166.png)
 
 After executing, there will be options to input, as shown in the picture. After entering "1", press Enter to continue.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99/1788414468652_fab81bc4_0e87_4871_b202_a662827979f6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_compilation_manual_linux6.1.99-en/1788414468652_fab81bc4_0e87_4871_b202_a662827979f6.png)
 
 Enter the corresponding number for the relevant board, then press Enter to continue.
 

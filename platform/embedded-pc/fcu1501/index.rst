@@ -64,6 +64,7 @@ SOFTWARE
    fcu1501_web_manual_linux6.1.99
    fcu1501_user_compilation_manual_linux6.1.99
    fcu1501_user_manual_flbase22.04.md
+   fcu1501-web-manual-flbase-22.04-en
    fcu1501_user_compilation_manual_flbase22.04.md
    
 
