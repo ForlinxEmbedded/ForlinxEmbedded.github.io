@@ -109,7 +109,7 @@ In addition to the above basic functions, the extended version of FCU1501 embedd
 
 The figure below shows the enclosure dimension drawing of FCU1501.
 
-![Image](images_en/1796091032808-0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_0.png)
 
 **Note: The overall dimensions are 187mm × 151.84mm × 45mm (Length × Width × Height), including the thickness of the antenna base and snap fits.**
 
@@ -119,15 +119,15 @@ Forlinx provides three optional installation methods for you: DIN rail mounting,
 
 DIN Rail Mounting: Use two M3×6 countersunk screws to secure the DIN rail.
 
-![Image](images_en/1796091032808-1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_1.png)
 
 Mounting Ear Installation: Use four M3×4 countersunk screws to secure the two mounting ears.
 
-![Image](images_en/1796091032808-2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_2.png)
 
 Front Mounting Ear Installation: Use four M3×4 countersunk screws to secure the two mounting ears.
 
-![Image](images_en/1796091032808-3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_3.png)
 
 **Note: After the terminal blocks are inserted, they may interfere with fixing the mounting ears. Therefore, install the mounting ears first, and then connect the terminal blocks.**
 
@@ -139,7 +139,7 @@ The interface schematic of the FCU1501 embedded control unit is shown as follows
 
 Top Interface Diagram
 
-![Image](images_en/1796091032808-4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_4.png)
 
 FCU1501 Top Interface Diagram
 
@@ -147,13 +147,13 @@ FCU1501 Top Interface Diagram
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_5.png)
 
 9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V；
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_6.png)
 
 Bluetooth antenna position;
 
@@ -169,21 +169,21 @@ RESET button: Used for one-click reset of network parameters (customizable).
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_7.png)
 
 2 x D1, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_8.png)
 
 Front Interface Diagram
 
-![Image](images_en/1796091032808-9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_9.png)
 
 FCU1501 Front Interface Diagram (Basic Version)
 
-![Image](images_en/1796091032808-10.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_10.png)
 
 FCU1501 Front Interface Diagram（Extended Version）
 
@@ -193,65 +193,65 @@ FCU1501 Front Interface Diagram（Extended Version）
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-11.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_11.png)
 
 3 x DO, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-12.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_12.png)
 
 3 x DO, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-13.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_13.png)
 
 1 x CAN, 3.81mm pitch;
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-14.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_14.png)
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-15.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_15.png)
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-16.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_16.png)
 
 LED indicator:
 
-![Image](images_en/1796091032808-17.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_17.png)
 
 1 x CAN, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-18.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_18.png)
 
 1 x multiplexed RS485/RS232, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-19.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_19.png)
 
 1 x multiplexed RS485/RS232, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-20.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_20.png)
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](images_en/1796091032808-21.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_21.png)
 
 Type-C interface for DEBUG.
 
@@ -265,11 +265,11 @@ The factory default IP address is ETH0: 192.168.0.232; ETH1: 192.168.1.232;
 
 This product supports rated DC 12V input and features 9-36V wide-voltage input, with built-in reverse polarity protection. After the whole device is powered on, the power indicator light marked “POW” will be on.
 
-![Image](images_en/1796091032808-22.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_22.png)
 
 The external power supply provides 9~36V wide-voltage output, whose voltage remains consistent with the input voltage, with a default output of DC 12V. As shown in the figure below:
 
-![Image](images_en/1796091032808-23.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_23.png)
 
 ### 2.3 User Login
 
@@ -283,11 +283,11 @@ Default username: root; Password: no password.
 
 Open a terminal tool (taking MobaXterm as an example), configure it as follows and click Open:
 
-![Image](images_en/1796091032808-24.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_24.png)
 
 Click “OK”. When logging in, enter the username (root) — there is no default password.
 
-![Image](images_en/1796091032808-25.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_25.png)
 
 #### 2.3.2 Debug Serial Port Login
 
@@ -295,7 +295,7 @@ To use this serial port for debugging, it is necessary to connect the TYPE-C int
 
 The location of the DEBUG debug serial port is shown in the figure below:
 
-![Image](images_en/1796091032808-26.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_26.png)
 
 #### 2.3.3 View System Logs
 
@@ -556,7 +556,7 @@ Mon Dec 12 17:24:39 UTC 2022
 
 The FCU1501 is equipped with 8 system indicator lights, which are the 4G network light, power (PWR) light, system error (ERR) light, system operation (RUN) light, and two user-defined indicator lights (D1 and D2), as shown in the figure below:
 
-![Image](images_en/1796091032808-27.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_27.png)
 
 The PWR (Power) indicator light serves as the power supply indicator for the system. It automatically turns on when power is supplied and turns off when power is cut.
 
@@ -593,7 +593,7 @@ root@FCU1501:/# echo 0 > /sys/class/leds/D1/brightness  # Turn off, the LED ligh
 
 RESET button: Used for one-click reset of network parameters, as shown in the red box in the figure below:
 
-![Image](images_en/1796091032808-28.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_28.png)
 
 The reset button can directly reset the connection parameters of the network node. Using the evtest tool, you can get detailed information on various event types, including those triggered by keyboard presses, generated by mouse movements, and caused by touch-screen interactions, all of which can be accurately captured and displayed. You can also trigger custom events according to their application requirements.
 
@@ -669,7 +669,7 @@ root@FCU1501:/#
 
 The serial port connection structure is shown in the red box in the diagram.
 
-![Image](images_en/1796091032808-29.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_29.png)
 
 #### 2.11.2 Correspondence Between Software and Hardware
 
@@ -690,7 +690,7 @@ This test method uses communication with a computer as an example. If you have a
 
 Connect the RS232 to RS485 module to the RS485\_2 interface of the FCU1501. The connection method is as follows:
 
-![Image](images_en/1796091032808-30.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_30.png)
 
 RS485\_2 will send a randomly generated test character stream to the PC at a baud rate of 115200. At the same time, manually send “Forlinx ok” from the PC terminal serial port assistant software to the FCU1501. Debug information is as follows:
 
@@ -702,7 +702,7 @@ root@FCU1501:~# rx_0: forlinxforlinxforlinxforlinxforl
 
 Serial port assistant software on the PC side: The data sent and received are as follows:
 
-![Image](images_en/1796091032808-31.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_31.png)
 
 In the FCU1501 serial port, enter the following command to perform the UART transmission test:
 
@@ -715,7 +715,7 @@ tx_0: KaLKchczYFbc21YbhV5xYf2SotoVobK8
 
 Check the received information on the PC side:
 
-![Image](images_en/1796091032808-32.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_32.png)
 
 ### 2.12 Ethernet Usage
 
@@ -736,7 +736,7 @@ Type "ping 192.168.1.232" in the Windows Command Prompt window.
 
 **Note: For Windows 10, right-click the Start icon and select “Command Prompt” from the pop-up menu to access the command window.**
 
-![Image](images_en/1796091032808-33.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_33.png)
 
 A successful ping connection between the PC and FCU1501, followed by a valid SSH login, verifies the normal operation of the network adapter.
 
@@ -907,7 +907,7 @@ The FCU1501 natively supports the Nginx web server. Nginx is a high-efficiency w
 
 The Nginx service is set to start automatically upon system boot. Enter the IP address of the FCU1501 in the IE browser to access the web pages hosted on the control unit’s web server. The figure below is a screenshot of the page displayed in the Edge browser.
 
-![Image](images_en/1796091032808-34.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_34.png)
 
 #### 2.12.5 Reverse Proxy Function
 
@@ -963,7 +963,7 @@ The system automatically starts the vsftpd service at boot, with its version bei
 
 Use the FileZilla software on your PC to connect to the FTP service of the FCU1501. Enter the FTP login credentials in the red box shown below (the default password for the root user is root). The connection uses the ETH2 interface by default.
 
-![Image](images_en/1796091032808-35.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_35.png)
 
 Click “OK” on any pop-up prompt that appears during the process.
 
@@ -1099,7 +1099,7 @@ STA-AP Test
 
 This example describes the process of connecting the wireless network interface wlan1 to a router. After configuring the Ethernet, you need to test whether wlan1 can access the external network. If it can connect to the external network (refer to the previous section “STA Test” for the testing method), please continue to follow the operation steps. If it cannot connect, please check whether the Ethernet or the router connection is working properly. Note: Close and restart the web application before running this test.
 
-![Image](images_en/1796091032808-38.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_38.png)
 
 When operating in AP mode, devices such as mobile phones can connect directly to the module.
 
@@ -1130,7 +1130,7 @@ Mobile terminals such as smartphones can connect to the FCU1501’s AP hotspot v
 
 Prior to the Bluetooth test, connect the dedicated Bluetooth antenna as shown in the red-boxed wiring diagram.
 
-![Image](images_en/1796091032808-39.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_39.png)
 
 The carrier board WIFI/BL module integrates the Bluetooth function. This section demonstrates the data transmission between the mobile phone and FCU1501 via Bluetooth.
 
@@ -1241,9 +1241,9 @@ Your mobile phone will receive a request to receive a file; tap “Accept” to 
 
 The FCU1501 system supports 4G cellular networks. Actual 4G availability is subject to your specific purchase configuration. After power-on, the 4G module is powered on by default and its driver is preloaded. The positions of the external antenna interface and SIM card slot on the FCU1501 are shown in the following figure:
 
-![Image](images_en/1796091032808-43.png)  
-![Image](images_en/1796091032808-44.png)  
-![Image](images_en/1796091032808-45.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_43.png)  
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_44.png)  
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_45.png)
 
 #### 2.15.1 4G Communication Test
 
@@ -1377,9 +1377,9 @@ It can be seen from the above that database creation, reading and writing work n
 
 #### 2.17.1 Interface Description
 
-![Image](images_en/1796091032808-46.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_46.png)
 
-![Image](images_en/1796091032808-47.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_47.png)
 
 #### 2.17.2 Correspondence Between Software and Hardware
 
@@ -1448,7 +1448,7 @@ FCU1501 provides two CAN FD interfaces, taking CAN2 as an example as shown below
 
 | Schematic Diagram| Description|
 |----------|----------|
-| ![Image](images_en/1796091032808-48.png)| |
+| ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_48.png)| |
 
 #### 2.18.2 Correspondence Between Software and Hardware
 
@@ -1590,7 +1590,7 @@ root@FCU1501:/# vi /etc/network/interfaces
 
 Delete the content within the red box in the image below:
 
-![Image](images_en/1796091032808-49.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_49.png)
 
 To configure DNS, add the following to /etc/resolv.conf:
 
@@ -1792,9 +1792,9 @@ root@FCU1501:/tmp# ls
 cron  cron.cnlByD  cron_test.log  dbus  dhcpd.leases  dhcpd.leases~  dnsmasq.leases  md5.txt  nginx
 ```
 
-![Image](images_en/1796091032808-50.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_50.png)
 
-![Image](images_en/1796091032808-51.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_51.png)
 
 ### 2.32 Ntpdate
 
@@ -1871,35 +1871,35 @@ Software Materials\\3-Usage Tools\\System Update Tools\\SDDiskTool\_cn\_v1.74.ra
 
 Step 1: Unzip SDDiskTool\_cn\_v1.74.rar to any path without Chinese characters
 
-![Image](images_en/1796091032808-52.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_52.png)
 
 Step 2: Insert the USB drive or TF card via USB card reader into the computer’s USB port.
 
 Note: The maximum capacity of the test U disk card is 32G. If the capacity is more than 32G, the burning may fail. It is recommended to use 16G.
 
-![Image](images_en/1796091032808-53.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_53.png)
 
 Step 3: Select the removable device to recognize the specified USB drive or card reader.
 
-![Image](images_en/1796091032808-54.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_54.png)
 
 Select your target device and check the “Firmware Update” option.
 
-![Image](images_en/1796091032808-55.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_55.png)
 
 Step 4: Select the firmware image.
 
-![Image](images_en/1796091032808-56.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_56.png)
 
 Select the path of the firmware image to be flashed.
 
 Step 5: Start creation.
 
-![Image](images_en/1796091032808-57.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_57.png)
 
 Select “Yes” and wait for the creation to complete.
 
-![Image](images_en/1796091032808-58.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_58.png)
 
 Click “OK”.
 
@@ -1970,11 +1970,11 @@ Extract the file above to any directory and run it with administrator privileges
 
 Open the DriverInstall.exe program.
 
-![Image](images_en/1796091032808-59.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_59.png)
 
 Click Install Driver.
 
-![Image](images_en/1796091032808-60.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_60.png)
 
 #### 3.2.2 Complete OTG Flashing
 
@@ -1988,15 +1988,15 @@ This is a development tool provided by Rockchip. Before use, extract it to a ful
 
 Open the Rockchip development tool:
 
-![Image](images_en/1796091032808-61.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_61.png)
 
 Select the path where the specified flashing firmware image is stored.
 
-![Image](images_en/1796091032808-62.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_62.png)
 
 Press and hold the BOOT button while powering on the device, release the button once the MASKROM device is detected, then select the Upgrade option to start flashing, and wait for the firmware download to complete successfully.
 
-![Image](images_en/1796091032808-63.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99/1796091032808_63.png)
 
 **Note:**
 
