@@ -9,7 +9,7 @@ The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co.,
 Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.  
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
-## 1\. FCU1501 Product Overview
+## 1\. Product Overview
 
 ### 1.1 Product Description
 
@@ -134,7 +134,7 @@ Front Mounting Ear Installation: Use four M3×4 countersunk screws to secure the
 
 **Note: After the terminal blocks are inserted, they may interfere with fixing the mounting ears. Therefore, install the mounting ears first, and then connect the terminal blocks.**
 
-## 2. FCU1501 Function Description
+## 2. Function Description
 
 ### 2.1 Interface Diagram
 
