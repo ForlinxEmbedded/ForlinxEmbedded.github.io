@@ -42,7 +42,7 @@ status.sh checks the Web service status.
 ### 2.1 User Login
 Before logging in, you need to set an accessible IP address for the FCU1501 embedded control unit. Once you have confirmed that the IP is accessible (for example, you can ping the IP), open a browser and enter the URL `http://IP:8081` and press Enter to access the web interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img01.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img01.png)
 
 The account and password prompt boxes on the login page show the initial account and initial password. Enter the username and password as prompted, then click the Login button.
 
@@ -58,46 +58,46 @@ By default, logging in takes you to the Home page. You can also click the Home m
 
 The Home page displays the system operating status by section, including system information, resource consumption, wired network, wireless network, and CPU usage monitoring.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img02.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img02.png)
 
 CPU usage is monitored in real time and displayed as a line graph.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img03.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img03.png)
 
 The CPU usage and memory usage shown on the Home page are updated through periodic requests to the backend. To view the latest information for the remaining data, click the refresh icon in the upper-right corner of the corresponding section, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img04.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img04.png)
 
 Click a tab to switch between open pages:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img05.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img05.png)
 
 If there are too many tabs and they interfere with operation, click the three-dot button at the far right of the tab bar, and then click "Close All Tabs" in the drop-down menu. After closing them, you will return to the Home page.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img06.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img06.png)
 
 ### 2.4 User Permissions
 #### 2.4.1 User Management
 On the User Management page, you can add, edit, and delete users.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img07.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img07.png)
 
 You can edit the username, password, name, and role.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img08.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img08.png)
 
 The built-in accounts are at the bottom. They cannot be deleted, and their roles cannot be modified, so as to prevent accidental operations from leaving no manageable account on the web interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img09.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img09.png)
 
 **Note:** **The contents of the role drop-down list come from the Role Permissions page. If you do not need to classify users in detail,  use the built-in account admin**.
 
 #### 2.4.2 Role Permissions
 If you need to divide users by permissions, go to the Role Permissions page, add several roles, and configure different page and button operation permissions for each role, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img10.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img10.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img11.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img11.png)
 
 The first and second levels correspond to the names of the first-level and second-level menus on the left, and the third level corresponds to the individual operation buttons within a page. Among them, "View" represents the access permission for a page; only when it is checked can the page be accessed, otherwise accessing the page will automatically redirect to a no-permission page.
 
@@ -107,49 +107,49 @@ The first and second levels correspond to the names of the first-level and secon
 #### 2.5.1 Wired Network
 The Wired Network page displays information such as the MAC address and IP of the network card. DNS is shared by all network cards (including Wi-Fi and cellular networks); setting the DNS of any network card will affect all network cards (it is saved in the /etc/resolv.conf file).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img12.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img12.png)
 
 Click the Settings button to configure the network:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img13.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img13.png)
 
 There is no specified limit on DNS entries; one or two are recommended.
 
 #### 2.5.2 Wireless Network
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img14.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img14.png)
 
 Click the "Show Settings" button to configure the Wi-Fi connection.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img15.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img15.png)
 
 **Note:** **Once the Auto Connect button is lit (in color), the backend program will maintain the automatic Wi-Fi connection function. When using Wi-Fi as the device's operating network, it is strongly recommended to enable Auto Connect.**
 
 After setting, click the Connect button to test whether the settings are correct. If Auto Connect is enabled, the backend will make a Wi-Fi connection after about 10 seconds. Therefore, after enabling Auto Connect and saving, you can also see the connection status by clicking the Refresh button about 10 seconds later.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img16.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img16.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img17.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img17.png)
 
 #### 2.5.3 Cellular Network
 Configure the cellular network in the same way as the wireless network.
 
 For a standard IoT SIM card, there is no need to set a username or authentication method; just keep the APN at its default value cmnet and the authentication method at its default value 1. Likewise, setting Auto Connect and saving lets the backend program maintain the cellular network connection.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img18.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img18.png)
 
 Status after connection:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img19.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img19.png)
 
 ### 2.6 System Settings
 #### 2.6.1 Application Monitoring
 The Application Monitoring page shows whether the applications required by the Web service are running normally, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img20.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img20.png)
 
 The processes involved in the figure above are briefly introduced in the description column. Move the mouse over the description text to see detailed information.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img21.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img21.png)
 
 #### 2.6.2 Application Upgrade
 On the Application Upgrade page,  upload a zip archive that meets the requirements. The root directory of the archive must contain an update.sh shell script, and the script only needs to perform the operations required for the upgrade. The Application Upgrade function is fairly general-purpose: in addition to allowing users to upgrade the Web management program, it can also upgrade all other applications. Note: It cannot be used for system image updates.
@@ -162,19 +162,19 @@ echo "OK" > /tmp/test_upgrade.txt
 
 Then compress update.sh into a zip file:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img22.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img22.png)
 
 On the page, click Select File:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img23.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img23.png)
 
 Select update.zip and click the Open button:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img24.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img24.png)
 
 Click the Start Upgrade button and you will see an upgrade success message:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img25.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img25.png)
 
 Running the cat command in the device's shell terminal will display the file content:
 
@@ -191,11 +191,11 @@ On the web interface, you can conveniently set the system time, or configure the
 
 To synchronize the time manually, click "Sync Local Time to System", as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img26.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img26.png)
 
 If the device can access the Internet, or a standard NTP time server is deployed on the LAN, you can configure the NTP time synchronization function, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img27.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img27.png)
 
 **Note:** **Turn on the Enable Service option; otherwise, this configuration can only be used to manually click Sync Now, and the backend webservice process will not perform time synchronization periodically according to the execution frequency (hours).**
 
@@ -204,35 +204,35 @@ System Settings allows you to configure the platform name, device model, company
 
 After changing a setting, click the Save button that appears next to the input field.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img28.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img28.png)
 
 #### 2.6.5 Watchdog
 The watchdog can be set to application feeding or kernel feeding. When application feeding is lit, the appwatching process will feed the watchdog periodically. When appwatching exits abnormally, the system will automatically restart after the timeout period (seconds) is reached.
 
 If you need another application to feed the watchdog, you can disable application feeding here and manage it in the other application.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img29.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img29.png)
 
 #### 2.6.6 SSH Terminal
 Using the SSH terminal is similar to connecting to Linux with an SSH client. After clicking SSH Terminal, set the login method, username, and password in the pop-up window, or select a key, and then click the Connect button to log in to the Linux shell environment.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img30.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img30.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img31.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img31.png)
 
 Running `top` produces the same output as in an SSH client:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img32.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img32.png)
 
 #### 2.6.7 Application Logs
 Application Logs lets you view all files in the /web/bin/log directory, which by default stores the logs of appwatching, applogging, and Wi-Fi connections.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img33.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img33.png)
 
 #### 2.6.8 Operation Logs
 Operation Logs record the key operations performed by users through the Web interface. At present, operation logs are recorded only for login, user management, role permissions, and application monitoring.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501_web_manual_linux6.1.99-en/img34.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_manual_linux6.1.99-en/img34.png)
 
 
 
