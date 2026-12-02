@@ -178,7 +178,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-![1787715236013-a1e62f34-0948-413c-9f42-f797062a7e58](1787715236013-a1e62f34-0948-413c-9f42-f797062a7e58.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_8.png" alt="Image" width="440" height="156">
 
 Front Interface Diagram
 
@@ -214,7 +214,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_1.png)
+![translated_table_1](translated_table_1.png)
 
 2 x RS485, 3.81 mm pitch
 
