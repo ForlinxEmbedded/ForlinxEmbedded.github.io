@@ -142,7 +142,7 @@ The interface schematic of the FCU1501 embedded control unit is shown as follows
 
 Top Interface Diagram
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187701233.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187701233.png" alt="Image" style="max-width: 600px; height: auto;">
 
 FCU1501 Top Interface Diagram
 
@@ -172,21 +172,21 @@ RESET button: Used for one-click reset of network parameters (customizable).
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_7.png" alt="Image" width="400" height="151">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_7.png" alt="Image" width="400" height="156">
 
 2 x D1, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_8.png" alt="Image" width="440" height="156">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_8.png" alt="Image" width="400" height="156">
 
 Front Interface Diagram
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187726401.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187726401.png" alt="Image" style="max-width: 600px; height: auto;">
 
 FCU1501 Front Interface Diagram (Basic Version)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187742820.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187742820.png" alt="Image" style="max-width: 600px; height: auto;">
 
 FCU1501 Front Interface Diagram（Extended Version）
 
@@ -214,7 +214,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-![Image](1.png)
+<img src="1.png" alt="Image" style="max-width: 600px; height: auto;">
 
 2 x RS485, 3.81 mm pitch
 
@@ -242,19 +242,19 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_2_1796188979066.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_2_1796188979066.png" alt="Image" style="max-width: 600px; height: auto;">
 
 1 x multiplexed RS485/RS232, 3.81 mm pitch；
 
 The terminal definitions are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_3.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_3.png" alt="Image" style="max-width: 600px; height: auto;">
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_4.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_4.png" alt="Image" style="max-width: 600px; height: auto;">
 
 Type-C interface for DEBUG.
 
@@ -268,11 +268,11 @@ The factory default IP address is ETH0: 192.168.0.232; ETH1: 192.168.1.232;
 
 This product supports rated DC 12V input and features 9-36V wide-voltage input, with built-in reverse polarity protection. After the whole device is powered on, the power indicator light marked “POW” will be on.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_1.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_1.png" alt="Image" style="max-width: 600px; height: auto;">
 
 The external power supply provides 9~36V wide-voltage output, whose voltage remains consistent with the input voltage, with a default output of DC 12V. As shown in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_2.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_2.png" alt="Image" style="max-width: 600px; height: auto;">
 
 ### 2.3 User Login
 
@@ -298,7 +298,7 @@ To use this serial port for debugging, it is necessary to connect the TYPE-C int
 
 The location of the DEBUG debug serial port is shown in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189032140.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189032140.png" alt="Image" style="max-width: 600px; height: auto;">
 
 #### 2.3.3 View System Logs
 
@@ -531,7 +531,7 @@ Mon Dec 12 17:24:39 UTC 2026
 
 The FCU1501 is equipped with 8 system indicator lights, which are the 4G network light, power (PWR) light, system error (ERR) light, system operation (RUN) light, and two user-defined indicator lights (D1 and D2), as shown in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189049701.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189049701.png" alt="Image" style="max-width: 600px; height: auto;">
 
 The PWR (Power) indicator light serves as the power supply indicator for the system. It automatically turns on when power is supplied and turns off when power is cut.
 
@@ -576,7 +576,7 @@ root@FCU1501:/# systemctl unmask emergency.target      # Enable emergency mode
 
 RESET button: Used for one-click reset of network parameters, as shown in the red box in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189058855.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189058855.png" alt="Image" style="max-width: 600px; height: auto;">
 
 The reset button can directly reset the connection parameters of the network node. Using the evtest tool, you can get detailed information on various event types, including those triggered by keyboard presses, generated by mouse movements, and caused by touch-screen interactions, all of which can be accurately captured and displayed. You can also trigger custom events according to their application requirements.
 
@@ -642,7 +642,7 @@ exit 0
 
 The serial port connection structure is shown in the red box in the diagram.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189070449.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189070449.png" alt="Image" style="max-width: 600px; height: auto;">
 
 #### 2.12.2 Correspondence Between Software and Hardware
 
@@ -663,7 +663,7 @@ This test method uses communication with a computer as an example. If you have a
 
 Connect the RS232 to RS485 module to the RS485\_2 interface of the FCU1501. The connection method is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_031.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_031.png" alt="Image" style="max-width: 600px; height: auto;">
 
 RS485\_2 will send a randomly generated test character stream to the PC at a baud rate of 115200. At the same time, manually send “Forlinx ok” from the PC terminal serial port assistant software to the FCU1501. Debug information is as follows:
 
@@ -1085,7 +1085,7 @@ Mobile terminals such as smartphones can connect to the FCU1501’s AP hotspot v
 
 Prior to the Bluetooth test, connect the dedicated Bluetooth antenna as shown in the red-boxed wiring diagram.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189109570.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189109570.png" alt="Image" style="max-width: 600px; height: auto;">
 
 The carrier board Wi-Fi/Bluetooth combo module integrates full Bluetooth functionality. This section demonstrates point-to-point data transmission between a smartphone and the FCU1501 over Bluetooth.
 
@@ -1110,7 +1110,7 @@ Changing discoverable on succeeded
 
 Enable Bluetooth on your smartphone and start a nearby device scan. A device named “FCU1501” (or “BlueZ 5.64”) will appear in the scan list, select it to start pairing.
 
-![Image](5.png)
+<img src="5.png" alt="Image" style="max-width: 600px; height: auto;">
 
 The terminal will output the following prompt message, enter yes to confirm.
 
@@ -1163,7 +1163,7 @@ Request confirmation
 
 After successful pairing, you can use the Bluetooth function on the smartphone to send files to the FCU1501.
 
-![Image](7.png)
+<img src="7.png" alt="Image" style="max-width: 600px; height: auto;">
 
 All received files are saved in the /tmp directory.
 
@@ -1190,7 +1190,7 @@ Your mobile phone will receive a request to receive a file; tap “Accept” to 
 
 The FCU1501 system supports 4G cellular networks. Actual 4G availability is subject to your specific purchase configuration. After power-on, the 4G module is powered on by default and its driver is preloaded. The positions of the external antenna interface and SIM card slot on the FCU1501 are shown in the following figure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189225134.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796189225134.png" alt="Image" style="max-width: 600px; height: auto;">
 
 #### 2.16.1 4G Communication Test
 
@@ -1349,9 +1349,9 @@ It can be seen from the above that database creation, reading and writing work n
 
 #### 2.18.1 Interface Description
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image.png" alt="Image" style="max-width: 600px; height: auto;">
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796183533293.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796183533293.png" alt="Image" style="max-width: 600px; height: auto;">
 
 #### 2.18.2 Correspondence Between Software and Hardware
 
@@ -1407,7 +1407,7 @@ root@FCU1501:/#
 
 FCU1501 provides two CAN interfaces, taking CAN2 as an example as shown below.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796183576488.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796183576488.png" alt="Image" style="max-width: 600px; height: auto;">
 
 #### 2.19.2 Correspondence Between Software and Hardware
 
