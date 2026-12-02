@@ -122,15 +122,15 @@ The specific operations are as follows:
 
 DIN Rail Mounting: Use two M3×6 countersunk screws to secure the DIN rail.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_1.png" alt="Image" width="600" height="366">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_1.png" alt="Image" width="600" height="400">
 
 Mounting Ear Installation: Use four M3×4 countersunk screws to secure the two mounting ears.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_2.png" alt="Image" width="600" height="388">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_2.png" alt="Image" width="600" height="389">
 
 Front Mounting Ear Installation: Use four M3×4 countersunk screws to secure the two mounting ears.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_3.png" alt="Image" width="600" height="388">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_3.png" alt="Image" width="600" height="340">
 
 **Note: After the terminal blocks are inserted, they may interfere with fixing the mounting ears. Therefore, install the mounting ears first, and then connect the terminal blocks.**
 
