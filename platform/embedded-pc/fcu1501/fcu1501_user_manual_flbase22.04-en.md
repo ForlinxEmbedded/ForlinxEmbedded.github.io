@@ -172,13 +172,13 @@ RESET button: Used for one-click reset of network parameters (customizable).
 
 The terminal definitions are as follows:
 
-![Image](1787715235929-596ff88e-2d86-4b54-a415-22dc2d1be585.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715235929_596ff88e_2d86_4b54_a415_22dc2d1be585.png)
 
 2 x D1, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-![Image](1787715236013-a1e62f34-0948-413c-9f42-f797062a7e58.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715236013_a1e62f34_0948_413c_9f42_f797062a7e58.png)
 
 Front Interface Diagram
 
@@ -272,7 +272,7 @@ This product supports rated DC 12V input and features 9-36V wide-voltage input, 
 
 The external power supply provides 9~36V wide-voltage output, whose voltage remains consistent with the input voltage, with a default output of DC 12V. As shown in the figure below:
 
-![Image](1787715237615-4fffd8da-f234-4410-ba66-8b91b32b5785.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715237615_4fffd8da_f234_4410_ba66_8b91b32b5785.png)
 
 ### 2.3 User Login
 
@@ -1165,7 +1165,7 @@ Request confirmation
 
 After successful pairing, you can use the Bluetooth function on the smartphone to send files to the FCU1501.
 
-![1796091032808-41](1796091032808-41-1796116515296.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_41_1796116515296.png)
 
 All received files are saved in the /tmp directory.
 
@@ -1890,7 +1890,7 @@ Select the path of the firmware image to be flashed.
 
 Step 5: Start creation.
 
-![1796091032808-57](1796091032808-57-1796180567508.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_57_1796180567508.png)
 
 Select “Yes” and wait for the creation to complete.
 
