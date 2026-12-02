@@ -122,15 +122,15 @@ The specific operations are as follows:
 
 DIN Rail Mounting: Use two M3×6 countersunk screws to secure the DIN rail.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_002.png" alt="Image" width="700" height="466">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_002.png" alt="Image" width="600" height="366">
 
 Mounting Ear Installation: Use four M3×4 countersunk screws to secure the two mounting ears.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_003.png" alt="Image" width="700" height="454">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_003.png" alt="Image" width="600" height="554">
 
 Front Mounting Ear Installation: Use four M3×4 countersunk screws to secure the two mounting ears.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_004.png" alt="Image" width="700" height="396">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_004.png" alt="Image" width="600" height="396">
 
 **Note: After the terminal blocks are inserted, they may interfere with fixing the mounting ears. Therefore, install the mounting ears first, and then connect the terminal blocks.**
 
@@ -142,7 +142,7 @@ The interface schematic of the FCU1501 embedded control unit is shown as follows
 
 Top Interface Diagram
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_005.png" alt="Image" width="700" height="332">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/img_005.png" alt="Image" width="600" height="332">
 
 FCU1501 Top Interface Diagram
 
@@ -150,7 +150,7 @@ FCU1501 Top Interface Diagram
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715235752_8b1fd0cb_bb5f_4eff_8aac_c5ff15bfa757_1796173283879.png" alt="Image" width="700" height="298">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715235752_8b1fd0cb_bb5f_4eff_8aac_c5ff15bfa757_1796173283879.png" alt="Image" width="500" height="198">
 
 9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V；
 
@@ -172,7 +172,7 @@ RESET button: Used for one-click reset of network parameters (customizable).
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715235929_596ff88e_2d86_4b54_a415_22dc2d1be585.png" alt="Image" width="700" height="220">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1787715235929_596ff88e_2d86_4b54_a415_22dc2d1be585.png" alt="Image" width="600" height="220">
 
 2 x D1, 3.81 mm pitch
 
@@ -182,11 +182,11 @@ The terminal definitions are as follows:
 
 Front Interface Diagram
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_9.png" alt="Image" width="700" height="226">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_9.png" alt="Image" width="600" height="226">
 
 FCU1501 Front Interface Diagram (Basic Version)
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_10_1796175636234.png" alt="Image" width="700" height="256">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_10_1796175636234.png" alt="Image" width="600" height="256">
 
 FCU1501 Front Interface Diagram（Extended Version）
 
@@ -196,47 +196,47 @@ FCU1501 Front Interface Diagram（Extended Version）
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_11.png" alt="Image" width="700" height="160">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_11.png" alt="Image" width="600" height="160">
 
 3 x DO, 3.81 mm pitch 
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_12.png" alt="Image" width="700" height="175">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_12.png" alt="Image" width="600" height="175">
 
 3 x DO, 3.81 mm pitch 
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_13.png" alt="Image" width="700" height="167">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_13.png" alt="Image" width="600" height="167">
 
 1 x CAN, 3.81mm pitch;
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_14.png" alt="Image" width="576" height="256">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_14.png" alt="Image" width="476" height="156">
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_15.png" alt="Image" width="700" height="175">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_15.png" alt="Image" width="600" height="175">
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_16.png" alt="Image" width="700" height="178">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_16.png" alt="Image" width="600" height="178">
 
 LED indicator:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_17.png" alt="Image" width="700" height="361">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_17.png" alt="Image" width="600" height="361">
 
 1 x CAN, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_18.png" alt="Image" width="576" height="256">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_18.png" alt="Image" width="376" height="156">
 
 1 x multiplexed RS485/RS232, 3.81 mm pitch；
 
@@ -248,13 +248,13 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_20.png" alt="Image" width="700" height="200">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_20.png" alt="Image" width="600" height="200">
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_21.png" alt="Image" width="700" height="212">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_21.png" alt="Image" width="600" height="212">
 
 Type-C interface for DEBUG.
 
@@ -665,7 +665,7 @@ This test method uses communication with a computer as an example. If you have a
 
 Connect the RS232 to RS485 module to the RS485\_2 interface of the FCU1501. The connection method is as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_30.png" alt="Image" width="597" height="454">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_30.png" alt="Image" width="597" height="354">
 
 RS485\_2 will send a randomly generated test character stream to the PC at a baud rate of 115200. At the same time, manually send “Forlinx ok” from the PC terminal serial port assistant software to the FCU1501. Debug information is as follows:
 
@@ -1184,7 +1184,7 @@ Connection successful
 [14:99:3E:03:1B:E4]# send /tmp/1773477298236.png	        //Send files
 ```
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_42_1796177861208.png" alt="Image" width="594" height="296">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_42_1796177861208.png" alt="Image" width="394" height="596">
 
 Your mobile phone will receive a request to receive a file; tap “Accept” to transfer the file.
 
@@ -1633,7 +1633,7 @@ Usage: mosquitto [-c config_file] [-d] [-h] [-p port]
       any logging options given in the config file.
 
 See https://mosquitto.org/ for more information.
-root@FCU1501:/# ls /usr/bin/ | grep mosquitto   #所支持MQTT客户端工具
+root@FCU1501:/# ls /usr/bin/ | grep mosquitto   #The supported MQTT client tools
 mosquitto_ctrl
 mosquitto_passwd
 mosquitto_pub
@@ -1876,25 +1876,25 @@ Step 2: Insert the USB drive or TF card via USB card reader into the computer’
 
 Step 3: Select the removable device to recognize the specified USB drive or card reader.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_54_1796178204559.png" alt="Image" width="700" height="585">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_54_1796178204559.png" alt="Image" width="600" height="585">
 
 Select your target device and check the “Firmware Update” option.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_55_1796178221785.png" alt="Image" width="692" height="600">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_55_1796178221785.png" alt="Image" width="600" height="600">
 
 Step 4: Select the firmware image.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_56.png" alt="Image" width="692" height="600">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_56.png" alt="Image" width="600" height="600">
 
 Select the path of the firmware image to be flashed.
 
 Step 5: Start creation.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_57_1796180567508.png" alt="Image" width="667" height="600">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_57_1796180567508.png" alt="Image" width="600" height="600">
 
 Select “Yes” and wait for the creation to complete.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_58.png" alt="Image" width="700" height="595">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_58.png" alt="Image" width="600" height="595">
 
 Click “OK”.
 
@@ -1963,9 +1963,9 @@ Extract the file above to any directory and run it with administrator privileges
 
 Open the DriverInstall.exe program.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_59_1796178793827.png" alt="Image" width="700" height="329">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_59_1796178793827.png" alt="Image" width="600" height="329">
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_60_1796178791616.png" alt="Image" width="700" height="343">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_60_1796178791616.png" alt="Image" width="600" height="343">
 
 Click Install Driver.
 
