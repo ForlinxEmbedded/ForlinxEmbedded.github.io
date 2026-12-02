@@ -214,7 +214,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-![translated_table_1](translated_table_1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_1.png)
 
 2 x RS485, 3.81 mm pitch
 
