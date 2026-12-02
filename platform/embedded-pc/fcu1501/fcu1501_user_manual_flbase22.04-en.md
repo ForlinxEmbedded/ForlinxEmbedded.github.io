@@ -214,7 +214,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1.png" alt="Image" width="500" height="150">
 
 2 x RS485, 3.81 mm pitch
 
@@ -242,19 +242,19 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_2_1796188979066.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_2_1796188979066.png" alt="Image" width="500" height="150">
 
 1 x multiplexed RS485/RS232, 3.81 mm pitch；
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_3.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_3.png" alt="Image" width="500" height="150">
 
 2 x RS485, 3.81 mm pitch
 
 The terminal definitions are as follows:
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_4.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_4.png" alt="Image" width="500" height="150">
 
 Type-C interface for DEBUG.
 
