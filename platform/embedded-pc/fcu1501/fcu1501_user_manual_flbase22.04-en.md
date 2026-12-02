@@ -152,7 +152,7 @@ The terminal definitions are as follows:
 
 <img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_5.png" alt="Image" width="400" height="141">
 
-9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V；
+9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V.
 
 The terminal definitions are as follows:
 
@@ -214,7 +214,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_1.png)
+![Image](1.png)
 
 2 x RS485, 3.81 mm pitch
 
@@ -1110,7 +1110,7 @@ Changing discoverable on succeeded
 
 Enable Bluetooth on your smartphone and start a nearby device scan. A device named “FCU1501” (or “BlueZ 5.64”) will appear in the scan list, select it to start pairing.
 
-![1796091032808-40](1796091032808-40.png)
+![Image](5.png)
 
 The terminal will output the following prompt message, enter yes to confirm.
 
@@ -1135,7 +1135,7 @@ Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
 Device has been removed
 ```
 
-### 2.15.3 Active Pairing
+#### 2.15.3 Active Pairing
 
 As well as passive pairing, you can also send a request for active pairing from the terminal.
 
@@ -1163,7 +1163,7 @@ Request confirmation
 
 After successful pairing, you can use the Bluetooth function on the smartphone to send files to the FCU1501.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1796091032808_41_1796116515296.png" alt="Image" width="4" height="8">
+![Image](7.png)
 
 All received files are saved in the /tmp directory.
 
