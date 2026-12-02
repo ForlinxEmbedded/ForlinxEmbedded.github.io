@@ -214,7 +214,7 @@ The terminal definitions are as follows:
 
 The terminal definitions are as follows:
 
-<img src="1.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/1.png" alt="Image" style="max-width: 600px; height: auto;">
 
 2 x RS485, 3.81 mm pitch
 
@@ -1110,7 +1110,7 @@ Changing discoverable on succeeded
 
 Enable Bluetooth on your smartphone and start a nearby device scan. A device named “FCU1501” (or “BlueZ 5.64”) will appear in the scan list, select it to start pairing.
 
-<img src="5.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/5.png" alt="Image" style="max-width: 600px; height: auto;">
 
 The terminal will output the following prompt message, enter yes to confirm.
 
@@ -1163,7 +1163,7 @@ Request confirmation
 
 After successful pairing, you can use the Bluetooth function on the smartphone to send files to the FCU1501.
 
-<img src="7.png" alt="Image" style="max-width: 600px; height: auto;">
+<img src="https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/7.png" alt="Image" style="max-width: 600px; height: auto;">
 
 All received files are saved in the /tmp directory.
 
