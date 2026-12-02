@@ -102,7 +102,7 @@ In addition to the above basic functions, the extended version of FCU1501 embedd
 | Watchdog| Supports reset time setting|
 | Buzzer| With test examples|
 | Python| With test examples|
-| QT| What We Provide:|
+| QT| With libraries |
 
 ### 1.5 Enclosure Dimensions
 
