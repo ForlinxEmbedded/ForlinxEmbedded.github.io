@@ -13,7 +13,7 @@ The drivers and utilities used for the components are subject to the copyrights 
 
 ## Node-RED Overview
 
-![Node-RED overview](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716477632-87b8fb3b-f76f-4192-a31a-556198d6964c.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_node-red_one-click_deployment_guide-en/1787716477632_87b8fb3b_f76f_4192_a31a_556198d6964c.png)
 
 Node-RED is an open-source, browser-based flow programming tool built on Node.js. It allows users to create applications by dragging nodes and connecting them in a visual editor. Data is passed between nodes in `msg` objects. Node-RED is widely used for IoT data acquisition, protocol integration, and automation and combines low-code development with JavaScript extensibility.
 
@@ -49,7 +49,7 @@ Use the package name corresponding to the installed system.
 
 After a successful deployment, the debug console displays a confirmation message:
 
-![Successful Node-RED deployment](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716477706-a6f199fe-7038-4f75-a9fc-1c626f8ee4af.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_node-red_one-click_deployment_guide-en/1787716477706_a6f199fe_7038_4f75_a9fc_1c626f8ee4af.png)
 
 Deployment takes approximately one minute. The Node-RED service is also added to startup.
 
@@ -63,7 +63,7 @@ Open the following URL in a browser on the computer:
 http://<FCU1501_IP_Address>:1880
 ```
 
-![Node-RED web interface](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716477779-0863101f-8204-420a-812b-048f6d43bd88.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_node-red_one-click_deployment_guide-en/1787716477779_0863101f_8204_420a_812b_048f6d43bd88.png)
 
 # Attachments
 
