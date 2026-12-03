@@ -49,6 +49,8 @@ HARDWARE
    :caption: HARDWARE
    :maxdepth: 2
 
+   fcu1501_installation_and_user_manual-en
+
 
 
 
@@ -69,6 +71,16 @@ SOFTWARE
    fcu1501-application-update-manual-flbase-22.04-en
    fcu1501_user_compilation_manual_flbase22.04-en
    
+
+
+
+
+Application Notes
+---------
+.. toctree::
+   :caption: Application Notes
+   :maxdepth: 2
+
 
 
 
