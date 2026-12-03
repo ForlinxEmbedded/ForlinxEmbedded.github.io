@@ -26,41 +26,41 @@ This section uses VMware Workstation 15 Pro (version 15.1.0) to demonstrate how 
 
 Visit the [VMware website](https://www.vmware.com/cn.html) to download Workstation Pro. For the version described in this manual, purchase a license to obtain a product key or use the available trial version.
 
-![Procedure screenshot](1720169299281_de348f8a_1c6b_48b0_8f4c_925f8e300cd0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169299281_de348f8a_1c6b_48b0_8f4c_925f8e300cd0.png)
 
 #### 1.2.2 Installing VMware Software
 
 1. Double-click the installer to open the installation wizard.
 
-   ![Procedure screenshot](1720169299518_51ef1955_87b5_4d9c_ab23_6722043e1d57.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169299518_51ef1955_87b5_4d9c_ab23_6722043e1d57.png)
 
 2. Click **Next**.
 
-   ![Procedure screenshot](1720169299827_654af716_3d46_4609_97ff_054e119673bb.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169299827_654af716_3d46_4609_97ff_054e119673bb.png)
 
 3. Select **I accept the terms in the license agreement** and click **Next**.
 
-   ![Procedure screenshot](1720169300116_b1714f26_bb47_4caf_9cc4_1eee167c5d18.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169300116_b1714f26_bb47_4caf_9cc4_1eee167c5d18.png)
 
 4. Select the desired installation location, then click **Next**.
 
-   ![Procedure screenshot](1720169300391_9f8d9ab4_de5b_47d0_ad38_1174177cefb9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169300391_9f8d9ab4_de5b_47d0_ad38_1174177cefb9.png)
 
 5. Select the checkbox and click **Next**.
 
-   ![Procedure screenshot](1720169300593_5bb0cd62_818b_4c31_90a9_c9dfffd00ea9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169300593_5bb0cd62_818b_4c31_90a9_c9dfffd00ea9.png)
 
 6. Select **Add shortcuts** and click **Next**.
 
-   ![Procedure screenshot](1720169300791_4ae43a4d_510b_4f3e_b97a_b2bc70ee5a04.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169300791_4ae43a4d_510b_4f3e_b97a_b2bc70ee5a04.png)
 
 7. Click **Install**.
 
-   ![Procedure screenshot](1720169301003_be55046d_f49a_43ec_ba8a_b5374c82dfb6.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169301003_be55046d_f49a_43ec_ba8a_b5374c82dfb6.png)
 
 8. Wait for the installation to complete.
 
-   ![Procedure screenshot](1720169301226_f10b8e88_6191_4ecf_ba68_8d4b33278162.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720169301226_f10b8e88_6191_4ecf_ba68_8d4b33278162.png)
 
 9. Click **Finish** to complete the installation. You can then use the trial version. For continued use of the version described here, purchase a license from VMware and enter the license key.
 
@@ -80,27 +80,27 @@ VMware allows you to open an existing virtual machine or create a new one. This 
 
 2. Select all archive parts and extract them together.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716465362-c001397d-0f62-450d-abae-0b47cbfaa682.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716465362_c001397d_0f62_450d_abae_0b47cbfaa682.png)
 
 3. The extracted `3568 standard environment` folder contains the `.vmx` configuration file used to open the virtual machine.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716465450-07eff17f-b94d-4f3c-8900-a8b7a2e62e1c.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716465450_07eff17f_b94d_4f3c_8900_a8b7a2e62e1c.png)
 
 4. In VMware Workstation, open the extracted `3568.vmx` file.
 
-   ![Procedure screenshot](1720168594803_02ccb0b5_49ce_405e_a982_05e8e19f6759.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1720168594803_02ccb0b5_49ce_405e_a982_05e8e19f6759.png)
 
 5. After loading the virtual machine, click **Start this virtual machine** to start Ubuntu.
 
-   ![Procedure screenshot](1730770392113_46f60b0b_8a73_4880_bb2c_316b0b3f8e49.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1730770392113_46f60b0b_8a73_4880_bb2c_316b0b3f8e49.png)
 
 6. Log in using the default credentials listed above, then click **Sign in**.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716465811-4c1ab07f-2e98-4610-9cdb-ddd63cab470a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716465811_4c1ab07f_2e98_4610_9cdb_ddd63cab470a.png)
 
 7. After you sign in, the Ubuntu desktop appears as shown below.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716465895-ad81b3f0-9e5b-406d-93c1-8b6afc2ab700.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716465895_ad81b3f0_9e5b_406d_93c1_8b6afc2ab700.png)
 
 ## 2. Compiling Linux Applications
 
@@ -134,7 +134,7 @@ The test programs supplied with the software package are built using Buildroot b
 
 The cross-compilation environment variables are now set in the current terminal. Run `env` to inspect them.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466010-de544dbc-f0ac-4538-9e54-35bf6b1a5680.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466010_de544dbc_f0ac_4538_9e54_35bf6b1a5680.png)
 
 > **Important:** Do not build the full source tree in a terminal where these cross-compilation environment variables have been set. Open a new terminal for the full build to avoid errors.
 
@@ -240,15 +240,15 @@ Image unpacking tool location:
 
 Extract `Image_pack_tools.rar` as shown below.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466132-25b34460-46ae-488c-9b87-d73e0739519e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466132_25b34460_46ae_488c_9b87_d73e0739519e.png)
 
 Copy these files to the working directory in the virtual machine.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466214-f54f4cce-2f78-48d5-a9fb-c406c5705e9e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466214_f54f4cce_2f78_48d5_a9fb_c406c5705e9e.png)
 
 Copy the `update.img` image to this directory or another location.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466312-cb81b0e5-c3b5-494b-bbec-220800eb58f4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466312_cb81b0e5_c3b5_494b_bbec_220800eb58f4.png)
 
 Run the following command:
 
@@ -256,7 +256,7 @@ Run the following command:
 ./myunpack.sh ./update.img
 ```
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466472-26da74f1-f2f9-4662-8e8b-8c0bbd11bb75.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466472_26da74f1_f2f9_4662_8e8b_8c0bbd11bb75.png)
 
 The message `Unpack completed successfully. Files are in: Image` confirms that the image was unpacked successfully.
 
@@ -264,25 +264,25 @@ The message `Unpack completed successfully. Files are in: Image` confirms that t
 
 The unpacking process creates an `Image` directory containing the extracted image components.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466605-ab34da22-bc68-4468-ac62-5a27369e80ae.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466605_ab34da22_bc68_4468_ac62_5a27369e80ae.png)
 
 ### 3.2 Mounting the Root Filesystem
 
 Create a `rootfs` mount point in the working directory.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466700-e1945103-ed1b-40ff-b7ce-2d1b11d94cd8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466700_e1945103_ed1b_40ff_b7ce_2d1b11d94cd8.png)
 
 Mount the filesystem using `sudo`, as shown below. If you are using the Forlinx virtual machine, the default password is `forlinx`.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466781-d1463609-6773-474c-8583-cf99b82d786c.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466781_d1463609_6773_474c_8583_cf99b82d786c.png)
 
 After mounting, the volume appears on the desktop. You can also list its contents using `ls`.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466855-24784692-543a-4578-b2b1-5c6b315d611d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466855_24784692_543a_4578_b2b1_5c6b315d611d.png)
 
 Open `rootfs` to inspect the root filesystem and update or replace applications as needed.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716466949-8651f15f-d8d2-4b5c-8f49-30cce4195878.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716466949_8651f15f_d8d2_4b5c_8f49_30cce4195878.png)
 
 ### 3.3 Example of Adding an Application
 
@@ -290,11 +290,11 @@ This example demonstrates how to write an application, cross-compile it, and add
 
 Create a sample application named `hello.c`, as shown below.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467027-ad4c97e7-8a0e-4506-aadb-2c9adedb2401.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467027_ad4c97e7_8a0e_4506_aadb_2c9adedb2401.png)
 
 Configure the cross-compilation environment in the current terminal as described in Section 2.1.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467116-d2109672-526f-4d6c-ae5f-4c5241d327a7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467116_d2109672_526f_4d6c_ae5f_4c5241d327a7.png)
 
 Compile the application using the following command. By default, the compiler generates an executable named `a.out`.
 
@@ -302,11 +302,11 @@ Compile the application using the following command. By default, the compiler ge
 $CC hello.c
 ```
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467210-3b11efd7-d533-4af2-985b-dd152c9e4df3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467210_3b11efd7_d533_4af2_985b_dd152c9e4df3.png)
 
 Copy `a.out` to the mounted filesystem. In this example, the executable is placed in the root directory of the target filesystem. You can select another destination as needed.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467409-5896d6b4-4609-4aeb-93b8-9060ee5f719b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467409_5896d6b4_4609_4aeb_93b8_9060ee5f719b.png)
 
 ### 3.4 Unmounting the Root Filesystem
 
@@ -318,7 +318,7 @@ Run the following command:
 sudo umount ./rootfs
 ```
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467519-89495076-a67a-4cc0-8eda-2b8875d69dc5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467519_89495076_a67a_4cc0_8eda_2b8875d69dc5.png)
 
 ### 3.5 Repackaging the Image
 
@@ -330,7 +330,7 @@ Run the following command. The `-o` option specifies the output image filename.
 ./mymkupdate.sh -o ./undate-v2.img
 ```
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467617-678d6b51-ca65-4312-90b1-81d74621ab7d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467617_678d6b51_ca65_4312_90b1_81d74621ab7d.png)
 
 The message `Successfully generated: ./undate-v2.img` confirms that the image was created successfully.
 
@@ -338,7 +338,7 @@ The new image is ready to be flashed. For flashing instructions, refer to the sy
 
 After flashing, restart the system. Verify that `a.out` is present in the root directory and run it to confirm that it produces the expected output.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716467744-5d0ef376-90dd-402f-9d91-29f3084b9ae2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716467744_5d0ef376_90dd_402f_9d91_29f3084b9ae2.png)
 
 This completes the verification of the application update.
 
@@ -353,11 +353,11 @@ Qt is a cross-platform graphical application development framework that supports
 2. Enter `GCC` in the **Name** field.
 3. Under **Compiler Path**, click **Browse** and select the appropriate cross-compiler. Select `arm-buildroot-linux-gnueabihf-gc` for C and `arm-buildroot-linux-gnueabihf-g++` for C++.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716468023-e03ccef9-a70e-43a2-b5e7-b5269cb06d8e.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716468023_e03ccef9_a70e_43a2_b5e7_b5269cb06d8e.png)
 
 4. Add the C++ compiler in the same way by selecting **Add > GCC > C++**, as shown below.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716468161-aae38e2b-4f61-4e28-9eac-685fd0d595b4.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716468161_aae38e2b_4f61_4e28_9eac_685fd0d595b4.png)
 
 ### 4.2 Configuring Qt Versions
 
@@ -365,7 +365,7 @@ Qt is a cross-platform graphical application development framework that supports
 2. Click **Add** and select `host/bin/qmake` in the file dialog.
 3. Click **Open** to add the Qt version.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716468301-dc871610-1e79-4ba2-88d6-3606781267c9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716468301_dc871610_1e79_4ba2_88d6_3606781267c9.png)
 
 4. Back in the Qt version settings, edit the **Version name** if needed.
 5. Click **Apply**, then **OK**.
@@ -379,7 +379,7 @@ A kit defines the tools and Qt version used to build a project. Combine the cros
 3. Select the configured GCC cross-compiler under **Compiler**.
 4. Under **Qt version**, select the Qt version configured in Section 4.2.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716468467-0ffe1462-0b44-4008-87bd-30c642b31f72.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-linux-6.1.99-en/1787716468467_0ffe1462_0b44_4008_87bd_30c642b31f72.png)
 
 5. Click **Apply**, then **OK**.
 
