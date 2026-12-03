@@ -25,41 +25,41 @@ This section uses VMware Workstation 15 Pro (version 15.1.0) to demonstrate how 
 
 Visit the [VMware website](https://www.vmware.com/cn.html) to download Workstation Pro. For the version described in this manual, purchase a license to obtain a product key or use the available trial version.
 
-![Procedure screenshot](1720169299281_de348f8a_1c6b_48b0_8f4c_925f8e300cd0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169299281_de348f8a_1c6b_48b0_8f4c_925f8e300cd0.png)
 
 #### 1.2.2 Installing VMware Software
 
 1. Double-click the installer to open the installation wizard.
 
-   ![Procedure screenshot](1720169299518_51ef1955_87b5_4d9c_ab23_6722043e1d57.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169299518_51ef1955_87b5_4d9c_ab23_6722043e1d57.png)
 
 2. Click **Next**.
 
-   ![Procedure screenshot](1720169299827_654af716_3d46_4609_97ff_054e119673bb.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169299827_654af716_3d46_4609_97ff_054e119673bb.png)
 
 3. Select **I accept the terms in the license agreement** and click **Next**.
 
-   ![Procedure screenshot](1720169300116_b1714f26_bb47_4caf_9cc4_1eee167c5d18.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169300116_b1714f26_bb47_4caf_9cc4_1eee167c5d18.png)
 
 4. Select the desired installation location, then click **Next**.
 
-   ![Procedure screenshot](1720169300391_9f8d9ab4_de5b_47d0_ad38_1174177cefb9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169300391_9f8d9ab4_de5b_47d0_ad38_1174177cefb9.png)
 
 5. Select the checkbox and click **Next**.
 
-   ![Procedure screenshot](1720169300593_5bb0cd62_818b_4c31_90a9_c9dfffd00ea9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169300593_5bb0cd62_818b_4c31_90a9_c9dfffd00ea9.png)
 
 6. Select **Add shortcuts** and click **Next**.
 
-   ![Procedure screenshot](1720169300791_4ae43a4d_510b_4f3e_b97a_b2bc70ee5a04.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169300791_4ae43a4d_510b_4f3e_b97a_b2bc70ee5a04.png)
 
 7. Click **Install**.
 
-   ![Procedure screenshot](1720169301003_be55046d_f49a_43ec_ba8a_b5374c82dfb6.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169301003_be55046d_f49a_43ec_ba8a_b5374c82dfb6.png)
 
 8. Wait for the installation to complete.
 
-   ![Procedure screenshot](1720169301226_f10b8e88_6191_4ecf_ba68_8d4b33278162.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1720169301226_f10b8e88_6191_4ecf_ba68_8d4b33278162.png)
 
 9. Click **Finish** to complete the installation. You can then use the trial version. For continued use of the version described here, purchase a license from VMware and enter the license key.
 
@@ -79,29 +79,29 @@ VMware allows you to open an existing virtual machine or create a new one. This 
 
 2. Select all archive parts and extract them together.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715202804-5b58bce4-e959-45e9-8926-9ed6c7ae4f75.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715202804_5b58bce4_e959_45e9_8926_9ed6c7ae4f75.png)
 
 3. The extracted `3568 standard environment` folder contains the `.vmx` configuration file used to open the virtual machine.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715202912-bee62e55-61a1-4e08-86bc-574d2141abcc.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715202912_bee62e55_61a1_4e08_86bc_574d2141abcc.png)
 
 4. In VMware Workstation, open the extracted `3568.vmx` file.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203007-59a2a95d-56f9-44c5-bb83-7136a17a9bb3.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203007_59a2a95d_56f9_44c5_bb83_7136a17a9bb3.png)
 
 5. After loading the virtual machine, click **Turn on this virtual machine** to start Ubuntu.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203090-c2b85e05-9e9e-4ee5-8f99-8975e35bb11c.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203090_c2b85e05_9e9e_4ee5_8f99_8975e35bb11c.png)
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203197-9b1c6ece-2edb-4578-a9d6-6c89505bc19a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203197_9b1c6ece_2edb_4578_a9d6_6c89505bc19a.png)
 
 6. Log in using the default credentials listed above, then click **Sign in**.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203286-ceeb7c6c-caa1-46f7-8d86-1fc78071d792.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203286_ceeb7c6c_caa1_46f7_8d86_1fc78071d792.png)
 
 7. After you sign in, the Ubuntu desktop appears as shown below.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203436-29eb2858-7f0a-4bc1-9305-29630e263692.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203436_29eb2858_7f0a_4bc1_9305_29630e263692.png)
 
 ## 2. Compiling Applications for FCU1501
 
@@ -217,15 +217,15 @@ Use the supplied tools to extract the individual image components. You can then 
 
 1. Extract `Image_pack_tools.rar` as shown below.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203636-4b06fea2-4ce2-4307-a145-54fc01de8b76.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203636_4b06fea2_4ce2_4307_a145_54fc01de8b76.png)
 
 2. Copy the extracted files to the working directory in the virtual machine.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203731-c1091448-535f-4659-886c-6b204dddcafd.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203731_c1091448_535f_4659_886c_6b204dddcafd.png)
 
 3. Copy `update.img` to this directory or another location.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203815-01602ca2-40d8-4ad4-8d6d-c62382c25920.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203815_01602ca2_40d8_4ad4_8d6d_c62382c25920.png)
 
 4. Run the following command:
 
@@ -233,7 +233,7 @@ Use the supplied tools to extract the individual image components. You can then 
    ./myunpack.sh ./update.img
    ```
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715203897-8f148613-6d36-42a2-8046-2d170ac0e23b.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715203897_8f148613_6d36_42a2_8046_2d170ac0e23b.png)
 
    The message `Unpack completed successfully. Files are in: Image` confirms that unpacking succeeded.
 
@@ -241,13 +241,13 @@ Use the supplied tools to extract the individual image components. You can then 
 
    The unpacking process creates an `Image` directory containing the extracted image components.
 
-   ![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204040-1b9f8d08-d0b6-45e4-971d-95aba64258f8.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204040_1b9f8d08_d0b6_45e4_971d_95aba64258f8.png)
 
 ### 3.2 Mounting the Root Filesystem
 
 Create a `rootfs` mount point in the working directory.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204118-5546eca6-79b8-464a-9840-f761a854c51d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204118_5546eca6_79b8_464a_9840_f761a854c51d.png)
 
 Mount the root filesystem using `sudo`. If you are using the virtual machine provided by Forlinx, enter `forlinx` when prompted for the password.
 
@@ -255,27 +255,27 @@ Mount the root filesystem using `sudo`. If you are using the virtual machine pro
 forlinx@ubuntu:~/work/fcu1501-demo/Image_pack_tools$ sudo mount ./Image/rootfs.img ./rootfs/
 ```
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204283-01a10c6a-f5bf-4778-90d0-7238bddecbbb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204283_01a10c6a_f5bf_4778_90d0_7238bddecbbb.png)
 
 After mounting, the volume appears on the desktop. You can also inspect its contents using `ls`.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204382-a4237ce8-496e-4a88-98b4-3421a097c323.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204382_a4237ce8_496e_4a88_98b4_3421a097c323.png)
 
 Open `rootfs` to inspect the root filesystem and update or replace applications as needed.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204465-0f9a4d7d-d630-41ea-8893-b6dfe759eb20.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204465_0f9a4d7d_d630_41ea_8893_b6dfe759eb20.png)
 
 ### 3.3 Adding an Application
 
 After compiling and testing the application on the target device as described in Section 2, copy it to the desired location in the mounted root filesystem.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204582-3b386875-8ddd-4511-97c1-7907557071b6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204582_3b386875_8ddd_4511_97c1_7907557071b6.png)
 
 ### 3.4 Unmounting the Root Filesystem
 
 Unmount the root filesystem after making the required application changes.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204682-f2c9f1d9-8e00-4717-aabe-2813ce6557cb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204682_f2c9f1d9_8e00_4717_aabe_2813ce6557cb.png)
 
 ### 3.5 Repackaging the Image
 
@@ -287,7 +287,7 @@ Run the following command. The `-o` option specifies the output image filename.
 ./mymkupdate.sh -o ./undate-v2.img
 ```
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204821-7e886bc8-6045-4bf3-9dc0-c202198d6fa9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204821_7e886bc8_6045_4bf3_9dc0_c202198d6fa9.png)
 
 The message `Successfully generated: ./undate-v2.img` confirms that the image was generated successfully.
 
@@ -295,7 +295,7 @@ The new image is ready to flash. For flashing instructions, refer to the system 
 
 After flashing, restart the system and verify that the application runs correctly. In the example below, the `a.out` executable appears in the root directory and produces the expected output.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715204907-7c093763-549b-4403-9396-7f11f1065744.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715204907_7c093763_549b_4403_9396_7f11f1065744.png)
 
 This completes verification of the filesystem update.
 
@@ -311,11 +311,11 @@ This section demonstrates how to resize the `userdata` partition from its defaul
 
 Obtain the partition table file (`parameter.txt`) by following the procedure in Section 3.1, Unpacking the Image.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715205024-f3e081cc-76e3-43ff-9d09-47ab024123d5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715205024_f3e081cc_76e3_43ff_9d09_47ab024123d5.png)
 
 Partition sizes must be calculated correctly. Values in the partition table are expressed in sectors, not bytes. Each sector is 512 bytes. Forlinx recommends using `ParameterTool_v1.2` to modify partition sizes, as shown below.
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715205118-cced293f-ee97-420c-b673-4631f8d4f454.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715205118_cced293f_ee97_420c_b673_4631f8d4f454.png)
 
 In the screenshot above, select the partition to modify in Step 2 and specify the desired size in Step 3. For example, to resize the `userdata` partition to 1 GB, enter `1024` in the size field.
 
@@ -362,10 +362,10 @@ The following screenshots show the disk space before and after the partition adj
 
 **Before the partition adjustment:**
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715205283-348b9f41-c68c-4bc3-bd0b-35a97f0f1323.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715205283_348b9f41_c68c_4bc3_bd0b_35a97f0f1323.png)
 
 **After the partition adjustment:**
 
-![Procedure screenshot](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787715205377-5cce30f7-5672-492a-96d4-4c1814d456b4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501-application-update-manual-flbase-22.04-en/1787715205377_5cce30f7_5672_492a_96d4_4c1814d456b4.png)
 
 The `userdata` partition has now been resized from 4 GB to 1 GB. Because the root filesystem partition automatically occupies all remaining space, reducing the size of `userdata` increases the space available to the root filesystem. Follow the same procedure to adjust the `userdata` partition size as needed.
