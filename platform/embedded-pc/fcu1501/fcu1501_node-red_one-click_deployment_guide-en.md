@@ -21,7 +21,7 @@ Official website: <https://nodered.org/>
 
 Forlinx provides an offline, one-click deployment package to meet customer Node-RED requirements.
 
-# 1. Copy the Deployment Package
+## 1. Copy the Deployment Package
 
 Copy the package for the FCU1501 system to `/userdata` and reserve at least 500 MB of free space.
 
@@ -32,7 +32,7 @@ Copy the package for the FCU1501 system to `/userdata` and reserve at least 500 
 
 The packages are provided as attachments.
 
-# 2. Deploy Node-RED
+## 2. Deploy Node-RED
 
 The following example uses Forlinx Base 22.04. Log in as `root`, then run:
 
@@ -45,7 +45,7 @@ chmod +x install.sh uninstall.sh
 
 Use the package name corresponding to the installed system.
 
-# 3. Verify Deployment
+## 3. Verify Deployment
 
 After a successful deployment, the debug console displays a confirmation message:
 
@@ -53,7 +53,7 @@ After a successful deployment, the debug console displays a confirmation message
 
 Deployment takes approximately one minute. The Node-RED service is also added to startup.
 
-# 4. Access Node-RED
+## 4. Access Node-RED
 
 Connect the computer to the FCU1501 Ethernet interface. Ensure that the computer and board are on the same subnet.
 
@@ -65,7 +65,7 @@ http://<FCU1501_IP_Address>:1880
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_node-red_one-click_deployment_guide-en/1787716477779_0863101f_8204_420a_812b_048f6d43bd88.png)
 
-# Attachments
+## Attachments
 
 - [node_red_buildroot.tar.gz](https://forlinx-book.yuque.com/attachments/yuque/0/2026/gz/45205328/1788317625108-4fa4f234-1e5c-48a2-b137-49cf3e3177bd.gz)
 - [node_red_forlinxbase.tar.gz](https://forlinx-book.yuque.com/attachments/yuque/0/2026/gz/45205328/1788317624049-f6e18921-5016-4d85-aad3-0bf45d295a0e.gz)

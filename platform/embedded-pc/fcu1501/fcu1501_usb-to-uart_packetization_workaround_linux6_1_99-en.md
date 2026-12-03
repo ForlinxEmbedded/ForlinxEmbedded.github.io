@@ -8,7 +8,7 @@ The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co.,
 Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.  
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
-# Overview
+## Overview
 
 The extended FCU1501 board provides four USB-to-UART ports. When more than 64 bytes are transferred, received data may be split into multiple packets.
 
@@ -16,19 +16,19 @@ This document describes a driver-level workaround.
 
 > Enabling this workaround introduces additional UART receive latency. Use it only if the added delay is acceptable.
 
-# Revision History
+## Revision History
 
 | Date | Version | Changes |
 |---|---|---|
 | 16/10/2026 | V1.0 | Initial release |
 
-# 1. Root Cause
+## 1. Root Cause
 
 The USB-to-UART interface has no UART receive idle hardware mechanism. USB URBs are submitted and reported to the TTY layer as soon as they arrive, so internal device-buffer boundaries can appear as separate reads.
 
 The workaround changes the receive path so that data is reported after the line has been idle for a configurable period, emulating UART DMA receive timeout behavior.
 
-# 2. Driver Modification
+## 2. Driver Modification
 
 The following changes configure a coalescing window for CH343 receive URBs:
 
@@ -85,11 +85,11 @@ diff --git a/kernel/drivers/usb/serial/ch343.h b/kernel/drivers/usb/serial/ch343
 +       struct timer_list rx_timer;
 ```
 
-## 2.1 Coalesce by Receive Timeout
+### 2.1 Coalesce by Receive Timeout
 
 `ch343_process_read_urb()` no longer pushes every URB to the TTY layer immediately. Data remains in the TTY flip buffer, and the receive timer is rearmed for each new chunk. The data is delivered after the line remains idle for `ch343_rx_coalesce_ms`.
 
-## 2.2 Runtime Parameter
+### 2.2 Runtime Parameter
 
 The default coalescing window is 10 ms:
 
@@ -100,11 +100,11 @@ The default coalescing window is 10 ms:
 - `0` disables coalescing and restores the original behavior.
 - The parameter is writable with a permission of `0644`.
 
-## 2.3 Preventing Data Loss
+### 2.3 Preventing Data Loss
 
 Before inserting data, the driver checks `tty_buffer_space_avail()`. If the flip buffer has insufficient space, it flushes the buffered data before inserting the next URB.
 
-## 2.4 Timer Cleanup
+### 2.4 Timer Cleanup
 
 Timer cleanup is performed during:
 
@@ -112,7 +112,7 @@ Timer cleanup is performed during:
 - USB device disconnect
 - URB traffic shutdown
 
-# 3. Validation
+## 3. Validation
 
 The receive window must be longer than the interval between packet fragments. The fragment interval depends on the baud rate and the internal USB-UART buffer.
 
