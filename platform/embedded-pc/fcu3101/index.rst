@@ -77,7 +77,10 @@ APPLICATION NOTES
    :caption: APPLICATION NOTES
    :maxdepth: 2
 
+   fcu3101_4g_daemon_application_guide_en
+   fcu3101_application_examples_manual_linux6.1.141_en
    fcu3101_application_update_manual_linux6.1.141_en
+   fcu3101_process_keepalive_linux6.1.141_en
 
 
 
