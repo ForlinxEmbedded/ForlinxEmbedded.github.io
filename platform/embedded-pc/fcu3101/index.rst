@@ -49,6 +49,8 @@ HARDWARE
    :caption: HARDWARE
    :maxdepth: 2
 
+   fcu3101_installation_and_user_manual_en
+
 
 
 
