@@ -15,6 +15,7 @@ extensions = [
     'myst_parser',         # 支持 Markdown
     'sphinx_sitemap',      # 添加 sitemap 扩展
 ]
+myst_enable_extensions = ['attrs_inline']
 html_baseurl = "https://docs.forlinx.net/embedded-pc/fcu3101/"
 
 

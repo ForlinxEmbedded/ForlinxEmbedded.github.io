@@ -58,11 +58,11 @@ Debug terminal output:
 
 Transmitting side:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465391_531da414_4d8c_4ef6_a862_57ac95a75160.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465391_531da414_4d8c_4ef6_a862_57ac95a75160.png){width=800px}
 
 Receiving side:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465775_4eb570d1_de67_46bd_bc1d_f270ea2b941f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465775_4eb570d1_de67_46bd_bc1d_f270ea2b941f.png){width=800px}
 
 ## 2. Ethernet Port Test
 
@@ -115,7 +115,7 @@ Usage: `./net_demo [options]...`
 
 + Output on the board:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728466957_b293bfdf_9ddb_4629_8752_aee4fb01be8a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728466957_b293bfdf_9ddb_4629_8752_aee4fb01be8a.png){width=800px}
 
 #### 2.2.2 Board as a TCP Server
 
@@ -130,7 +130,7 @@ Usage: `./net_demo [options]...`
 
 + Output on the board:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728467802_185803aa_b187_4f41_bebb_54b2aba61e37.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728467802_185803aa_b187_4f41_bebb_54b2aba61e37.png){width=800px}
 
 ## 3. Bluetooth Communication Test
 
@@ -177,7 +177,7 @@ Output from device 1:
 
 Output from device 2:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470245_ad779003_719b_4c3c_b9b5_c3edadbd2237.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470245_ad779003_719b_4c3c_b9b5_c3edadbd2237.png){width=800px}
 
 #### 3.2.2 Bluetooth Data Exchange Between Two Devices over RFCOMM
 
@@ -190,7 +190,7 @@ Output from device 1:
 
 Output from device 2:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470914_6bcc474e_22b8_4421_ae72_2e15fe2a2bde.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470914_6bcc474e_22b8_4421_ae72_2e15fe2a2bde.png){width=800px}
 
 ## 4. Watchdog
 

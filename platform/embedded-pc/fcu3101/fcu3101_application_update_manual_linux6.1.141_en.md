@@ -92,6 +92,8 @@ Power on the virtual machine to enter the system.
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_update_manual_linux6.1.141_en/1719278549304_2128d94e_45fa_4091_83c8_678157602b7b.png)
 
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_update_manual_linux6.1.141_en/update_14.png)
+
 Log in with user `forlinx`, password `forlinx`, and click **Sign in**.
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_update_manual_linux6.1.141_en/update_15.png)
