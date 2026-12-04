@@ -1,4 +1,4 @@
-# AI Algorithm User Manual V1.0
+# AI Algorithm User's Manual_V1.0
 
 Document classification: □ Top secret □ Secret □ Internal information ■ Open
 
