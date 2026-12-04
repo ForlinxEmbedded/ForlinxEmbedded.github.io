@@ -14,11 +14,11 @@ Applications: security and surveillance, in-vehicle vision and intelligent trans
 
 **Product Appearance**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787728387005-0df025cb-a363-4729-8f97-38f85be3c5af.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_installation_and_user_manual_en/1787728387005_0df025cb_a363_4729_8f97_38f85be3c5af.png)
 
 **Interface Layout**
 
-![](fcu3101_interface_layout_en.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_installation_and_user_manual_en/fcu3101_interface_layout_en.png)
 
 HDMI OUT: Video output port
 
@@ -83,11 +83,11 @@ LED: Status indicators
 
 Set the DIP switch shown below to ON to select the 120 Ohm RS485 termination resistor.
 
-![](https://cdn.nlark.com/yuque/0/2026/jpeg/45205328/1787728388246-09c539a9-0ed2-4fe0-a500-fcca8bb328fe.jpeg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_installation_and_user_manual_en/1787728388246_09c539a9_0ed2_4fe0_a500_fcca8bb328fe.jpeg)
 
 **Mechanical Dimensions**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787728388688-9854aae8-6a99-4db9-97b5-444ecdb91d27.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_installation_and_user_manual_en/1787728388688_9854aae8_6a99_4db9_97b5_444ecdb91d27.png)
 
 L: 202 mm   W: 123 mm   H: 42 mm
 
