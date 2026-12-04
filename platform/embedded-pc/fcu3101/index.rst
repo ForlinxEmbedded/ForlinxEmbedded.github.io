@@ -62,8 +62,8 @@ SOFTWARE
    :caption: SOFTWARE
    :maxdepth: 2
 
-   fcu3101-software-user-manual-en
-   fcu3101-ai-algorithm-user-manual-en
+   fcu3101_software_user_manual_en
+   fcu3101_ai_algorithm_user_manual_en
 
 
 
