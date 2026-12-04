@@ -1,4 +1,4 @@
-# Application Update Manual (Linux 6.1.141)
+# Linux 6.1.141_Application Update User's Manual_V1.0
 
 Document classification: □ Top secret □ Secret □ Internal information ■ Open
 
