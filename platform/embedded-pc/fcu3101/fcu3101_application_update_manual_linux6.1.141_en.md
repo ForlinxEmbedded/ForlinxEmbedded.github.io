@@ -318,7 +318,7 @@ Add the C++ compiler `arm-buildroot-linux-gnueabihf-g++` the same way, using **A
 - Click **Add** and select `host/bin/qmake`;
 - Click **Open**.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/FCU3101_Application_Update_Manual_Linux6.1.141_EN/update_35.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_update_manual_linux6.1.141_en/update_35.png)
 
 - Back in the Qt Versions dialog, you can change **Version name**;
 - Click **Apply** and **OK**.
