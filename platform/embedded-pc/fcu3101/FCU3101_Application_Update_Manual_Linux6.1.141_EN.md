@@ -25,7 +25,7 @@ This section uses VMware Workstation 15 Pro v15.1.0 to illustrate how to install
 
 Download Workstation Pro from the [VMware website](https://www.vmware.com/cn.html) and obtain a product key. VMware is commercial software; purchase a license or use the evaluation version.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/FCU3101_Application_Update_Manual_Linux6.1.141_EN/1719278513268_e1e3d73c_ea58_4db6_86b2_2bcb430bf195.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/FCU3101_Application_Update_Manual_Linux6.1.141_EN/1719278513268_e1e3d73c_ea58_4db6_86b2_2bcb430bf19-5.png)
 
 Once the download completes, double-click the installer.
 
