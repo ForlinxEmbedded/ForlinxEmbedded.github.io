@@ -307,7 +307,7 @@ This key is not known by any other names.
 Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
 Warning: Permanently added '192.168.1.202' (ED25519) to the list of known hosts.
 root@192.168.1.202's password: 
-Image                                                                                                                                                                                                                         100%   31MB  87.8MB/s   00:00    
+Image                                                                                                                                                                                                                 100%   31MB  87.8MB/s   00:00    
 root@okmx8mm:~# 
 ```
 
@@ -2163,7 +2163,7 @@ The OK-MX8MM-C provides the `imxvideoconvert_g2d` element with the following fun
 - Scaling
 - Rotation
 
-⁉️ **Note:** For color space conversion, `imxvideoconvert_g2d` supports conversion to RGB only.
+**Note: For color space conversion, `imxvideoconvert_g2d` supports conversion to RGB only.**
 
 #### Color Space Conversion
 
@@ -2233,7 +2233,7 @@ root@okmx8mm:~# gst-launch-1.0 imxcompositor_g2d name=comp sink_0::width=640 sin
 
 ### 5.6 Camera Test
 
-⁉️ **Note:** Video device node numbers may vary depending on the connected cameras. Select the appropriate `/dev/videoX` node.
+**Note: Video device node numbers may vary depending on the connected cameras. Select the appropriate `/dev/videoX` node.**
 
 #### 5.6.1 USB Camera Test
 
