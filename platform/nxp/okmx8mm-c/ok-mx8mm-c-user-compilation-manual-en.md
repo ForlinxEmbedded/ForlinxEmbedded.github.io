@@ -71,7 +71,7 @@ This chapter uses VMware Workstation 17.5.2 to demonstrate virtual machine insta
 
 Visit the [VMware website](https://www.vmware.com/cn.html) to download Workstation Pro and obtain a product key. The original licensing procedure requires a purchased license or a trial version.
 
-<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK_MX8MPQ-C_Linux6_1_36_User_Compilation_Manual/1745908647042_b60e46a1_289e_46e1_9c8d_d4138dc0a9ec.png" width="600" height="500" alt="Image">
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK_MX8MPQ-C_Linux6_1_36_User_Compilation_Manual/1745908647042_b60e46a1_289e_46e1_9c8d_d4138dc0a9ec.png" width="600" height="327" alt="Image">
 
 After downloading the installer, double-click it to launch the installation wizard.
 
@@ -109,7 +109,7 @@ Alternatively, use `VMware-workstation-full-17.5.2-23775571.exe` in `Software Ma
 
 8. Wait for the installation to complete.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649110_27d0fbbd_e8b8_4059_8c4f_2973eecc3b98.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649110_27d0fbbd_e8b8_4059_8c4f_2973eecc3b98.png" width="800" height="502" alt="Image">
 
 9. Click **Finish** to start the trial. For long-term use, obtain a license from the official website and enter the product key.
 
@@ -127,7 +127,7 @@ VMware supports importing an existing VM or creating a new one. This section des
 
 Download the Forlinx development environment archive and verify its MD5 checksum against the supplied checksum file using an MD5 utility. If the checksums differ, download the archive again.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649184_11c577be_bb04_4bb9_8ced_451882b9484a.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649184_11c577be_bb04_4bb9_8ced_451882b9484a.png" width="800" height="575" alt="Image">
 
 Right-click `OK-MX8MM-C-VM17.5.2-ubuntu20.04.part01.rar` and extract it to the desired directory. The extracted folder is named `OK-MX8MM-C-VM17.5.2-ubuntu20.04`.
 
@@ -135,11 +135,11 @@ The VM configuration file is `forlinx.vmx` in the extracted folder.
 
 1. Launch VMware Workstation.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649254_dc996e40_3873_44e9_a8a2_3c4bbaa5b4cf.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649254_dc996e40_3873_44e9_a8a2_3c4bbaa5b4cf.png" width="800" height="180" alt="Image">
 
 2. Open the extracted `OK-MX8MM-C-VM17.5.2-ubuntu20.04` directory and double-click the VM configuration file.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649467_d893a4e8_530c_46c5_af3e_240510624164.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908649467_d893a4e8_530c_46c5_af3e_240510624164.png" width="800" height="584" alt="Image">
 
 3. Click **Power On This Virtual Machine** to start Ubuntu.
 
@@ -147,7 +147,7 @@ The VM configuration file is `forlinx.vmx` in the extracted folder.
 
 4. After boot, use the `forlinx` account.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908651020_84722bb6_07c4_4a04_a3ca_e539121e7584.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908651020_84722bb6_07c4_4a04_a3ca_e539121e7584.png" width="800" height="289" alt="Image">
 
 ---
 
@@ -165,7 +165,7 @@ The procedures in this manual use Ubuntu 20.04. Download the 64-bit image from t
 
 This example uses `ubuntu-20.04.6-desktop-amd64.iso`. Select the version appropriate for your requirements.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872414606_9bc8e8f0_3cfa_40e5_85c8_377b2f3cdc4c.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872414606_9bc8e8f0_3cfa_40e5_85c8_377b2f3cdc4c.png" width="800" height="289" alt="Image">
 
 #### 3.1.1 Ubuntu Virtual Machine Creation
 
@@ -211,7 +211,7 @@ This example uses `ubuntu-20.04.6-desktop-amd64.iso`. Select the version appropr
 
 11. Select the default option to create a new virtual disk, then click **Next**.
 
-    ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652129_3d0b79ab_82de_413c_b24f_dd28484ed470.png)
+    <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652129_3d0b79ab_82de_413c_b24f_dd28484ed470.png" width="800" height="568" alt="Image">
 
 12. Allocate a disk size of 150 GB, split the virtual disk into multiple files, and click **Next**.
 
@@ -223,11 +223,11 @@ This example uses `ubuntu-20.04.6-desktop-amd64.iso`. Select the version appropr
 
 14. Click **Finish**.
 
-    ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652338_baeac982_16bf_477a_bda3_c46162c58d27.png)
+    <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652338_baeac982_16bf_477a_bda3_c46162c58d27.png" width="800" height="440" alt="Image">
 
 The VM is now created.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652447_df74001b_ff34_4f41_8069_6f882e3f020f.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652447_df74001b_ff34_4f41_8069_6f882e3f020f.png" width="800" height="95" alt="Image">
 
 Click **Power On This Virtual Machine** to begin Ubuntu installation. Wait for the installation to complete.
 
@@ -249,7 +249,7 @@ VMware Tools is installed automatically when the VM is created. If installation 
 
 3. Copy `VMwareTools-10.3.10-12406962.tar.gz` to `/home/<user>`. The archive name may vary by VMware version.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416466_f76f7d1b_93ea_4bec_8428_bd0509baea89.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416466_f76f7d1b_93ea_4bec_8428_bd0509baea89.png" width="800" height="440" alt="Image">
 
 4. Press **Ctrl+Alt+T** to open a terminal and enter the following command:
 
@@ -257,7 +257,7 @@ VMware Tools is installed automatically when the VM is created. If installation 
    forlinx@ubuntu:~$ sudo tar xvf VMwareTools-10.3.10-12406962.tar.gz
    ```
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416541_76d72c13_4ba1_4e53_be6a_02a8a7437e1d.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416541_76d72c13_4ba1_4e53_be6a_02a8a7437e1d.png" width="800" height="95" alt="Image">
 
    Extraction creates the `vmware-tools-distrib` directory.
 
@@ -285,7 +285,7 @@ By default, the screen blanks after 5 minutes. To disable screen blanking, selec
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416847_2c778a42_25ad_4f0d_8ebc_7dc22ed31bc3.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416915_d1a67e52_3d9e_44c2_a25d_5c10b833cd5f.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872416915_d1a67e52_3d9e_44c2_a25d_5c10b833cd5f.png" width="800" height="669" alt="Image">
 
 #### 3.1.3 Virtual Machine Network Settings
 
@@ -301,7 +301,7 @@ With the VMware network adapter in NAT mode, Ubuntu can obtain an IP address dyn
 
 In bridged mode, the host and VM network adapters communicate through a virtual bridge. Configure the Ubuntu IP address on the same subnet as the host and use the same DNS settings for external network access. Use bridged mode for TFTP, SFTP, and other server services.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652731_d4212ee3_83e6_4ad0_bb1c_e00d90053a3a.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652731_d4212ee3_83e6_4ad0_bb1c_e00d90053a3a.png" width="800" height="599" alt="Image">
 
 ### 3.2 Tool Package Installation
 
@@ -334,31 +334,31 @@ forlinx@ubuntu:~$ ./qt-creator-opensource-linux-x86_64-11.0.3.run
 
    **Note:** Disconnect from the network to install Qt Creator without signing in to a Qt account.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417141_9029eee9_8e31_49b2_b499_6fe5dc49737c.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417141_9029eee9_8e31_49b2_b499_6fe5dc49737c.png" width="800" height="582" alt="Image">
 
 2. Click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417222_1802e50b_0530_4ed6_9428_bbdbb922dfea.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417222_1802e50b_0530_4ed6_9428_bbdbb922dfea.png" width="800" height="582" alt="Image">
 
 3. Click **Browse...**, select the Qt Creator installation directory, and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417298_36ffa1b3_b63f_4219_8d32_5a83ef6aaed0.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417298_36ffa1b3_b63f_4219_8d32_5a83ef6aaed0.png" width="800" height="586" alt="Image">
 
 4. Select the components and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417372_eb654acc_f128_482e_8f52_c45e290f8d80.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417372_eb654acc_f128_482e_8f52_c45e290f8d80.png" width="800" height="583" alt="Image">
 
 5. Accept the license agreement and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417439_ac11559c_1650_4a52_b3b6_49bd80e13801.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417439_ac11559c_1650_4a52_b3b6_49bd80e13801.png" width="800" height="584" alt="Image">
 
 6. Click **Install**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417518_77da0e30_b7ac_4df4_a121_01e6695d30bc.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417518_77da0e30_b7ac_4df4_a121_01e6695d30bc.png" width="800" height="584" alt="Image">
 
 7. Clear **Launch Qt Creator** and click **Finish**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417600_89079c35_18da_4baf_9da9_943da526f5ac.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417600_89079c35_18da_4baf_9da9_943da526f5ac.png" width="800" height="586" alt="Image">
 
 Navigate to the Qt Creator installation directory, `/home/forlinx/qtcreator-11.0.3/bin`, and launch the application:
 
@@ -370,7 +370,7 @@ QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417670_fb1ecd83_8e51_49f2_a7b9_a41014dfea01.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417670_fb1ecd83_8e51_49f2_a7b9_a41014dfea01.png" width="800" height="468" alt="Image">
 
 The Qt Creator interface appears, confirming installation.
 
@@ -391,29 +391,29 @@ QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 
 1. In Qt Creator, select **Edit > Preferences**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417748_43a2e360_3df5_4b72_b481_5be7b2a4e6a2.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417748_43a2e360_3df5_4b72_b481_5be7b2a4e6a2.png" width="800" height="468" alt="Image">
 
 2. Select **Kits > Compilers > Add > GCC > C++**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417840_a91c538d_366a_46e8_a50b_ec50a31f0aef.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417840_a91c538d_366a_46e8_a50b_ec50a31f0aef.png" width="800" height="492" alt="Image">
 
 Click **Browse**, select `aarch64-poky-linux-g++` under `/opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/`, and click **Open**. Set **Name** to `G++` and click **Apply**.
 
 3. Add the C compiler using **Add > GCC > C**. Set the compiler path to `/opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gcc`.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417919_4e5f68ba_1477_42c5_99d4_3812a44f0b2a.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417919_4e5f68ba_1477_42c5_99d4_3812a44f0b2a.png" width="800" height="489" alt="Image">
 
 4. Add the debugger using the same procedure. Set the debugger path to `/opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86_64-pokysdk-linux/usr/bin/aarch64-poky-linux/aarch64-poky-linux-gdb`.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417993_94d4b2cf_fda7_43f9_8f84_6c8d1e81e626.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872417993_94d4b2cf_fda7_43f9_8f84_6c8d1e81e626.png" width="800" height="490" alt="Image">
 
 5. On the **Qt Versions** tab, click **Add**. Select `qmake` under `/opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86_64-pokysdk-linux/usr/bin/`, click **Open**, and click **Apply**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872418075_9fa8eefe_4dc5_4c2a_a8e6_e92bf3073016.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872418075_9fa8eefe_4dc5_4c2a_a8e6_e92bf3073016.png" width="800" height="492" alt="Image">
 
 6. On the **Kits** tab, click **Add**, name the kit `8mm`, configure the settings shown below, and click **Apply**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872418148_93c89223_2d56_41c5_9df6_e2f33af464d4.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872418148_93c89223_2d56_41c5_9df6_e2f33af464d4.png" width="800" height="492" alt="Image">
 
 ### 3.5 VMware Troubleshooting
 
@@ -421,7 +421,7 @@ Click **Browse**, select `aarch64-poky-linux-g++` under `/opt/fsl-imx-xwayland/6
 
 Unable to connect to MKS: too many socket connection attempts; giving up.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652838_e817ff45_b12e_4ff3_afb1_350648931e81.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908652838_e817ff45_b12e_4ff3_afb1_350648931e81.png" width="800" height="512" alt="Image">
 
 Solution: Right-click **My Computer**, select **Manage > Services and Applications > Services**, and enable all VMware services.
 
@@ -449,15 +449,15 @@ Press `Win+R`.
 
 Enter `services.msc`.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653134_2db7bdb6_84de_4c62_a774_3d80769e210e.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653134_2db7bdb6_84de_4c62_a774_3d80769e210e.png" width="800" height="586" alt="Image">
 
 Locate and start the service. It provides authorization and authentication for starting and accessing VMs.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653206_30cf0ec1_ad79_44c7_a61c_3f393b04378a.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653206_30cf0ec1_ad79_44c7_a61c_3f393b04378a.png" width="800" height="583" alt="Image">
 
 The WMI service must also be started first.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653276_9e3f087f_2623_4ad7_b7b1_e854ff91fab8.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653276_9e3f087f_2623_4ad7_b7b1_e854ff91fab8.png" width="800" height="584" alt="Image">
 
 #### Error 4: hcmon Driver Installation Failure
 
@@ -471,7 +471,7 @@ Solution: Delete `C:\\Windows\\System32\\drivers\\hcmon.sys`, then reinstall.
 
 Intel VT-x is disabled.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653340_295a02c4_37d5_4beb_ad8b_9ab7192834b3.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653340_295a02c4_37d5_4beb_ad8b_9ab7192834b3.png" width="800" height="584" alt="Image">
 
 Solution:
 
@@ -485,7 +485,7 @@ If the issue persists, disable the firewall and restart the VM. The procedure ma
 
 This virtual machine appears to be in use... Take Ownership (T).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653407_d105a010_6c8e_4483_a3b7_6119ad6c15f9.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653407_d105a010_6c8e_4483_a3b7_6119ad6c15f9.png" width="800" height="586" alt="Image">
 
 Solution:
 
@@ -493,7 +493,7 @@ Solution:
 2. Open the VM storage directory and delete the `*.lck` lock files.
 3. Open Windows Task Manager and terminate the VMware processes.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653476_de9616d4_a8b7_442d_a9e0_56031c7c2e97.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653476_de9616d4_a8b7_442d_a9e0_56031c7c2e97.png" width="800" height="468" alt="Image">
 
 4. Restart the virtual machine.
 
@@ -501,7 +501,7 @@ Solution:
 
 Failed to lock file.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653546_00bc34fb_4d0a_4c70_ab7d_2772bad587e3.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653546_00bc34fb_4d0a_4c70_ab7d_2772bad587e3.png" width="800" height="582" alt="Image">
 
 Solution:
 
@@ -515,7 +515,7 @@ The virtual machine could not be started because there was not enough memory ava
 
 Solution: Increase the memory allocated to the VM and restart it.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653611_afe15eb1_569c_43ac_afb9_50be0e93c0ba.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653611_afe15eb1_569c_43ac_afb9_50be0e93c0ba.png" width="800" height="582" alt="Image">
 
 ---
 
@@ -555,7 +555,7 @@ In VMware, select **Virtual Machine > Settings**.
 
 On the **Options** tab, enable **Shared Folders**, select the Windows host directory, and click **OK**.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653673_1ef201b5_9d67_483a_a4e8_4e30b4ed1427.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653673_1ef201b5_9d67_483a_a4e8_4e30b4ed1427.png" width="800" height="468" alt="Image">
 
 Copy `OK-MX8MM-linux-sdk.tar.bz2.*` to the shared folder on the Windows host. This example uses the folder name `share`.
 
@@ -583,7 +583,7 @@ forlinx@ubuntu:~/work$ sudo tar vxf OK-MX8MM-linux-sdk.tar.bz2
 
 The extracted source directory is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421191_13ca2bb3_c047_44cb_b3bf_d3e127ef4928.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421191_13ca2bb3_c047_44cb_b3bf_d3e127ef4928.png" width="800" height="237" alt="Image">
 
 #### 4.1.3 Common Source File Paths
 
@@ -742,35 +742,35 @@ forlinx@ubuntu:~/qtcreator-11.0.3/bin$ sudo ./qtcreator
 
 1. In Qt Creator, select **File > New Project > Application (Qt) > Qt Widgets Application**, then click **Choose** in the lower-right corner.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421278_4c741d1d_dc4a_4b91_9645_c0b99632dcfb.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421278_4c741d1d_dc4a_4b91_9645_c0b99632dcfb.png" width="800" height="470" alt="Image">
 
 2. Name the project `helloworld`, select `/home/forlinx` as the project location, and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421343_2342e380_15c0_45db_ad73_1c70bb06e66c.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421343_2342e380_15c0_45db_ad73_1c70bb06e66c.png" width="800" height="470" alt="Image">
 
 3. Select `qmake` and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421420_bebecffd_2ef3_4680_9c0f_197a2be2ace4.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421420_bebecffd_2ef3_4680_9c0f_197a2be2ace4.png" width="800" height="469" alt="Image">
 
 4. Configure the class name and base class as required. This example uses the defaults. Click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421487_6c14df2c_fc85_4c32_9204_c4ac10524175.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421487_6c14df2c_fc85_4c32_9204_c4ac10524175.png" width="800" height="470" alt="Image">
 
 5. Select a translation language if multilingual support is required. This example uses the default. Click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421587_4bfc8905_d0a0_42e7_b432_c17c5bcb2bfd.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421587_4bfc8905_d0a0_42e7_b432_c17c5bcb2bfd.png" width="800" height="471" alt="Image">
 
 6. Select the previously configured `8mm` kit and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421662_bc355b98_a193_4fcd_945b_4ce0a5bab1d5.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421662_bc355b98_a193_4fcd_945b_4ce0a5bab1d5.png" width="800" height="470" alt="Image">
 
 7. Click **Finish** to create the project.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421785_663ec054_1462_4721_b3de_db1b8395c5d2.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421785_663ec054_1462_4721_b3de_db1b8395c5d2.png" width="800" height="471" alt="Image">
 
    The project window appears:
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421871_ac14da8a_ae70_4c72_bd4e_38d5739de770.png)
+   <img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421871_ac14da8a_ae70_4c72_bd4e_38d5739de770.png" width="800" height="472" alt="Image">
 
 8. Click the hammer icon in the lower-left corner to cross-compile the application. The build creates `build-helloworld-8mm-Debug` alongside the `helloworld` project directory. Copy the `helloworld` executable from the build directory to the development board for testing.
 
@@ -778,13 +778,13 @@ forlinx@ubuntu:~/qtcreator-11.0.3/bin$ sudo ./qtcreator
 
 Launch Qt Creator from the command line or a shortcut. The following interface appears:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421940_d7c356dd_b980_46bc_b6bb_e05a8c1db7de.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872421940_d7c356dd_b980_46bc_b6bb_e05a8c1db7de.png" width="800" height="472" alt="Image">
 
 The locator and output panes at the bottom of Qt Creator support code development, execution, and debugging. The seven output panes are Issues (build issues), Search Results (project file searches), Application Output (execution and debugging), Compile Output (compiler and linker commands and output), QML/JS Console (QML commands), Summary Information (project summary), and Test Results.
 
 The Design and Projects buttons and the build/debug controls become available after a project is opened or created.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653742_2f3b4f2b_1ba7_4c1f_bc3d_28d6a200922d.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1745908653742_2f3b4f2b_1ba7_4c1f_bc3d_28d6a200922d.png" width="800" height="319" alt="Image">
 
 ##### Build Output Not Displayed
 The default output pane is **1 Issues**. If no build information appears after clicking the hammer icon, select **4 Compile Output**.
@@ -793,7 +793,7 @@ The default output pane is **1 Issues**. If no build information appears after c
 
 If the run/debug controls are disabled, verify the C and C++ compiler and Qt version settings in the kit. Incorrect paths or a missing cross-compilation toolchain may cause this issue. Correct the compiler path.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872422106_d9853f54_ae6f_49c1_b2a2_dc02669762ca.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-compilation-manual-en/1735872422106_d9853f54_ae6f_49c1_b2a2_dc02669762ca.png" width="800" height="491" alt="Image">
 
 Verify the cross-compiler path shown above. Refer to Section 3.4 for configuration instructions.
 
