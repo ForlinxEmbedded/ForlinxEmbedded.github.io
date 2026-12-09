@@ -10,6 +10,12 @@ Forlinx respects the copyrights of graphics and text used in its publications, w
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable operating system and application licensing fees must be calculated or declared separately by the responsible party or its representatives.
 
+## Revision History
+
+|  **Date**  | **Manual version** | **SoM version** | **Carrier board version** | Revision History |
+| :--------: | :----------------: | :-------------: | :-----------------------: | ---------------- |
+| 03/01/2025 |        V1.0        |      V1.0       |           V3.1            | Initial release  |
+
 ## Overview
 
 This manual describes how to set up the development environment and build software for Forlinx Embedded development boards. Cross-compile applications on an Ubuntu host before running them on the development board.
@@ -54,14 +60,6 @@ OK-MX8MM-linux-sdk.tar.bz2.00
 ## Application Scope
 
 This manual applies to the OK-MX8MM-C running Linux 6.1.36. Other platforms may use it as a reference, but platform-specific adaptations are required.
-
-## Revision History
-
-| **Date** | **Manual version** | **SoM version** | **Carrier board version** | Revision History |
-| :---: | :---: | :---: | :---: | --- |
-| 03/01/2025 | V1.0 | V1.0 | V3.1 | Initial release |
-
----
 
 ## 1. VMware Workstation Installation
 
