@@ -71,7 +71,7 @@ This chapter uses VMware Workstation 17.5.2 to demonstrate virtual machine insta
 
 Visit the [VMware website](https://www.vmware.com/cn.html) to download Workstation Pro and obtain a product key. The original licensing procedure requires a purchased license or a trial version.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK_MX8MPQ-C_Linux6_1_36_User_Compilation_Manual/1745908647042_b60e46a1_289e_46e1_9c8d_d4138dc0a9ec.png)
+<img src="https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK_MX8MPQ-C_Linux6_1_36_User_Compilation_Manual/1745908647042_b60e46a1_289e_46e1_9c8d_d4138dc0a9ec.png" width="600" height="500" alt="Image">
 
 After downloading the installer, double-click it to launch the installation wizard.
 
