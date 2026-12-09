@@ -134,7 +134,7 @@ The OK-MX8MM-C supports system programming via USB OTG or TF card and supports b
 
 DIP switch location:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872395181-3b7f88b8-04a7-4e36-b849-533b68918ef7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872395181_3b7f88b8_04a7_4e36_b849_533b68918ef7.png)
 
 Boot DIP switch settings:
 
@@ -187,9 +187,9 @@ PuTTY is used here as an example.
 
 2. Open PuTTY, select the assigned COM port, and set the baud rate to 115200.
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872396953-89cb3c31-c7e9-43a0-84bc-f59c71ea3a79.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872396953_89cb3c31_c7e9_43a0_84bc_f59c71ea3a79.png)
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872397033-1cb75da7-9e49-4fbb-a3b2-ddd6da0b5da4.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872397033_1cb75da7_9e49_4fbb_a3b2_ddd6da0b5da4.png)
 
 3. Power on the board. Boot is complete when `Welcome to forlinx OK-MX8MM-C` appears. No login credentials are required.
 
@@ -280,11 +280,11 @@ To access the board from a Windows PC, use PuTTY.
 
 
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872397249-44d22c1c-59fb-42f6-8c35-cb6cff935a2e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872397249_44d22c1c_59fb_42f6_8c35_cb6cff935a2e.png)
 
 Click **Open**, then click **Accept** in the dialog shown below to access the login prompt.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872397314-3521d04e-f949-4f3c-80d7-7ab7ecc14b18.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872397314_3521d04e_f949_4f3c_80d7_7ab7ecc14b18.png)
 
 ```plain
 login as: root
@@ -375,9 +375,9 @@ To restart the system, run `reboot`, press RESET, or cycle the power.
 
 **Note: The U-Boot menu lists displays supported by Forlinx. Other displays require hardware and software adaptation. The OK-MX8MM-C provides a MIPI interface. HDMI and LVDS displays require a Forlinx MIPI-to-LVDS/HDMI adapter. Contact sales for availability.**
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1766557607445-345ef492-3110-4e8c-b7f3-94b753e70e0a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1766557607445_345ef492_3110_4e8c_b7f3_94b753e70e0a.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1766557553121-e15c71d2-fd32-4fca-978e-87c426b66801.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1766557553121_e15c71d2_fd32_4fca_978e_87c426b66801.png)
 
 **MIPI-to-LVDS/HDMI Module**
 
@@ -436,9 +436,9 @@ This chapter describes how to test the board’s expansion interfaces using the 
 
 The desktop after boot is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399004-07fec51d-b252-49f7-9d65-dd9456e13b49.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399004_07fec51d_b252_49f7_9d65_dd9456e13b49.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399095-003e6b95-c261-43f3-b4e2-a521993a7ba4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399095_003e6b95_c261_43f3_b4e2_a521993a7ba4.png)
 
 📚 **Note:** **Icon order may vary.**
 
@@ -449,7 +449,7 @@ The desktop after boot is shown below:
 - **Only `eth0` is configured in STATIC mode at the factory.**
 - **Settings are saved in the corresponding configuration files under `/etc/systemd/network/`, so they persist across reboots.**
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399171-d0b312f9-0d6b-43b5-8040-cc692a63e664.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399171_d0b312f9_0d6b_43b5_8040_cc692a63e664.png)
 
 Open the network configuration application. It supports STATIC and DHCP modes.
 
@@ -464,7 +464,7 @@ Select STATIC, configure the IP address, subnet mask, gateway, and DNS as shown 
 | netmask | Subnet mask |
 | gateway | Default gateway |
 | dns | DNS server |
-| ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399254-d686e9b6-a3ca-48cf-8efc-bf97b08650dc.png) | |
+| ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399254_d686e9b6_a3ca_48cf_8efc_bf97b08650dc.png) | |
 
 #### DHCP Mode
 
@@ -472,41 +472,41 @@ Select STATIC, configure the IP address, subnet mask, gateway, and DNS as shown 
 
 Select DHCP and the network interface, then click **Apply and Restart Network**. The interface restarts and obtains an IP address automatically.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399334-b344128f-539e-4c5a-a17e-034b2abd92cd.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399334_b344128f_539e_4c5a_a17e_034b2abd92cd.png)
 
 Reboot the board to confirm that the network settings have taken effect.
 
 ### 3.3 OpenGL Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399408-69a72aca-624e-41c8-bb41-45ef4251f3c0.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399408_69a72aca_624e_41c8_bb41_45ef4251f3c0.png)
 
 The OK-MX8MM-C supports OpenGL ES 2.0.
 
 Click the icon to open the OpenGL test interface.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399480-26113ed7-5cc8-4a70-86e0-0683b8475096.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399480_26113ed7_5cc8_4a70_86e0_0683b8475096.png)
 
 ### 3.4 4G Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399555-87856d3d-6d20-44a6-9154-4d59c55aad24.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399555_87856d3d_6d20_44a6_9154_4d59c55aad24.png)
 
 This test uses the external EM20 4G module. With the board powered off, install the module and insert a SIM card in the correct orientation. Power on the board and launch the test application.
 
 1. Click **connect**. Wait a few seconds for the application to establish the connection, obtain an IP address, and configure DNS.
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399635-a351ba67-b664-4fd9-aa42-3abb017c8a03.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399635_a351ba67_b664_4fd9_aa42_3abb017c8a03.png)
 
 2. Click **ping** to run the test.
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399697-bf1e557d-9a3d-4b45-b958-ad02c415b316.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399697_bf1e557d_9a3d_4b45_b958_ad02c415b316.png)
 
 ### 3.5 UART Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399768-2a297986-94e0-4498-9a91-caee22312bfe.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399768_2a297986_94e0_4498_9a91_caee22312bfe.png)
 
 This test uses UART3 (`ttymxc2`) on the carrier board. Refer to the schematic and connect the TX and RX pins (PIN3 and PIN8) to perform a loopback test.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399828-21e36371-4e6a-4cfd-9671-5eb15aabbb0f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399828_21e36371_4e6a_4cfd_9671_5eb15aabbb0f.png)
 
 1. Click the UART test icon to open the application, then click the gear icon in the upper-left corner and configure the serial port as shown below.
 
@@ -518,12 +518,12 @@ This test uses UART3 (`ttymxc2`) on the carrier board. Refer to the schematic an
    | Parity | Parity (none) |
    | Stop bits | Stop bits (1) |
    | Flow control | Flow control (none) |
-   | ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399907-710bbdc2-cca7-434b-b971-d146d805218e.png) | |
+   | ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399907_710bbdc2_cca7_434b_b971_d146d805218e.png) | |
 
 2. Configure the serial parameters, then click the connect button in the upper-left corner to enable data transmission and reception.
 3. Click the black terminal area to open the virtual keyboard. Enter data and press Enter. The two identical lines represent the transmitted and received data, confirming loopback operation.
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872399987-9f736f6f-90cc-4ae8-8c92-68fccdb7c6a2.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872399987_9f736f6f_90cc_4ae8_8c92_68fccdb7c6a2.png)
 
 **Note: Data entered using the virtual keyboard appears in the test window only after Enter is pressed.**
 
@@ -533,35 +533,35 @@ This test uses UART3 (`ttymxc2`) on the carrier board. Refer to the schematic an
 
 The **WIFI** utility tests Wi-Fi station (STA) mode.
 
-1. Click the icon ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400066-ad8e011b-7a99-4204-b702-9d859b500dc4.png) to open the test interface. Select the module from the drop-down list, enter the router SSID in the SSID field, enter the router password in the PAWD field, and click **connect** to join the Wi-Fi network.
+1. Click the icon ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400066_ad8e011b_7a99_4204_b702_9d859b500dc4.png) to open the test interface. Select the module from the drop-down list, enter the router SSID in the SSID field, enter the router password in the PAWD field, and click **connect** to join the Wi-Fi network.
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400156-8ff2ca93-05bf-4580-a4d5-299a4fe5dd58.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400156_8ff2ca93_05bf_4580_a4d5_299a4fe5dd58.png)
 
 2. After connecting, set the IP address and click **ping** for a network test.
 
-   ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400245-d5eb5fe0-9aa2-4ceb-aca7-b2baa25abf51.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400245_d5eb5fe0_9aa2_4ceb_aca7_b2baa25abf51.png)
 
 ### 3.7 RTC Test
 
 **Note: Verify that the coin-cell battery is installed and its voltage is within the normal range.**
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400322-16ecb0f4-681a-4cfb-ae35-6e54a1ad04c2.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400322_16ecb0f4_681a_4cfb_ae35_6e54a1ad04c2.png)
 
 This test verifies that the RTC retains the time after a power cycle.
 
 Run the RTC application to view or set the system time:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400382-7a39f64b-b515-496f-9058-fa0f1ea2e795.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400382_7a39f64b_b515_496f_9058_fa0f1ea2e795.png)
 
 Click **set** to adjust the time and **save** to store it. Power off the board, wait, then power it on and reopen the RTC application. Verify that the retained time is correct.
 
 ### 3.8 Watchdog Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400460-e64bb003-d3fd-4430-bf73-f699a6786b30.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400460_e64bb003_d3fd_4430_bf73_f699a6786b30.png)
 
 Use the watchdog test application to verify watchdog operation.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400527-c9516f43-fb41-4a5b-8b32-a533afacacdc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400527_c9516f43_fb41_4a5b_8b32_a533afacacdc.png)
 
 Select **feed dog** and click **open watchdog**. The application periodically services the watchdog, preventing a system reset.
 
@@ -569,21 +569,21 @@ Clear **feed dog** and click **open watchdog**. The application stops servicing 
 
 ### 3.9 Ping Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400609-fa32af81-5830-4b67-afa0-d6e400ef9d56.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400609_fa32af81_5830_4b67_afa0_d6e400ef9d56.png)
 
 The **Ping** application provides a graphical interface for the `ping` command.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400689-ae839e08-abb0-4dc9-a7c8-f7bb1b811e85.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400689_ae839e08_abb0_4dc9_a7c8_f7bb1b811e85.png)
 
 Enter the target IP address in the **hostname** field. Configure `eth0` for external network access first. Click **ping** to display the result, **stop** to end the test, and **clear** to empty the result window.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400769-b2aec285-ee21-4770-b6a3-25421c1d63df.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400769_b2aec285_ee21_4770_b6a3_25421c1d63df.png)
 
 The output confirms network connectivity.
 
 ### 3.10 Camera Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400854-e5e32526-870b-4722-af91-327111805974.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400854_e5e32526_870b_4722_af91_327111805974.png)
 
 Click the icon to open the camera test application and connect a USB camera.
 
@@ -592,29 +592,29 @@ Click the icon to open the camera test application and connect a USB camera.
 - **The Qt application supports USB UVC cameras only. Testing an OV5640 MIPI camera requires modifying the Qt application source code; no example is provided.**
 - **To test the OV5640 MIPI camera, use the command-line procedure in Section 5.6.**
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872400919-9d86ad4e-fe8d-48c1-ab3c-351d4fabe14b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872400919_9d86ad4e_fe8d_48c1_ab3c_351d4fabe14b.png)
 
 Select the device node under **camera video** and the resolution under **camera resolution**, then click **start** to begin capture, **stop** to end capture, and **picture** to take a photo.
 
 The following example uses a LVB UVC camera.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401002-1f92356e-a246-4076-a350-8187f1a04ddb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401002_1f92356e_a246_4076_a350_8187f1a04ddb.png)
 
 During capture, click **picture** to take a snapshot. JPEG files are saved in `/home/root/` and can be opened using a compatible Windows application.
 
 ### 3.11 Backlight Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401091-91ef5c81-b13f-44a4-80a4-bfe75852bae9.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401091_91ef5c81_b13f_44a4_80a4_bfe75852bae9.png)
 
 The **BackLight** application adjusts LCD backlight brightness.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401164-3c7e388a-a454-4fb7-b053-be3aac535fcd.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401164_3c7e388a_a454_4fb7_b053_be3aac535fcd.png)
 
 Adjust the slider for the corresponding display. The supported range is 1 (minimum) to 255 (maximum). The Qt application cannot turn off the backlight completely. To do so, use a command-line utility or modify the Qt test application.
 
 ### 3.12 Recording Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401246-d8636e38-a4b4-44f5-acdf-5f178906cff5.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401246_d8636e38_a4b4_44f5_acdf_5f178906cff5.png)
 
 **Note: The microphone interface uses a three-contact connector.**
 
@@ -622,7 +622,7 @@ Connect a microphone to the microphone port, then launch the recording test appl
 
 Choose a location for the recording file. **Start** begins recording and **Stop** ends it. Set **Audio Codec** to Wave, **FILE Container** to Wave File, and **Channels** to 2.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401314-c335b5b9-3f32-4ac7-b64f-7a5361e560e1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401314_c335b5b9_3f32_4ac7_b64f_7a5361e560e1.png)
 
 Click **Record** to start the test. When recording ends, the file is saved under `/tmp/` as `record_*.wav`.
 
@@ -630,41 +630,41 @@ Click **Record** to start the test. When recording ends, the file is saved under
 
 ### 3.13 Music Playback Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401397-86b0edab-b9d6-4401-8659-4660b7a5fa70.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401397_86b0edab_b9d6_4401_8659_4660b7a5fa70.png)
 
 The **Musicplayer** application provides basic audio playback for testing.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401482-2d0578ed-4da4-460c-a1bb-fd71e072aa4f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401482_2d0578ed_4da4_460c_a1bb_fd71e072aa4f.png)
 
 Click **Open** in the lower-left corner and select the test audio file `/home/forlinx/audio/30s.mp3`.
 
 ### 3.14 QML Video Playback Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401551-f5424caa-eee9-438d-ab30-5ad35fffa292.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401551_f5424caa_eee9_438d_ab30_5ad35fffa292.png)
 
 `qmlvideo` plays H.264 and H.265 video up to 1080p at 60 fps.
 
 Click the application icon to open the QML video player.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401616-79d0c93f-fe8c-4733-a566-c6b0e2a2b64a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401616_79d0c93f_fe8c_4733_a566_c6b0e2a2b64a.png)
 
 Click **Select file 1** and select a video file. The example file path is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401694-2c43bd73-0b56-4ae6-b487-efaf3c4f32f8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401694_2c43bd73_0b56_4ae6_b487_efaf3c4f32f8.png)
 
 Click **Fullscreen-inverted** to start full-screen playback.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401758-60095bab-8c00-4126-996e-c7c9e2a72c45.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401758_60095bab_8c00_4126_996e_c7c9e2a72c45.png)
 
 ### 3.15 Browser Test
 
-Icon: ![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401842-06274844-3189-49cd-8348-d7d8f938a71b.png)
+Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401842_06274844_3189_49cd_8348_d7d8f938a71b.png)
 
 **Note: Verify the system time before testing; an incorrect time may cause certificate errors. Ensure that `eth0` has external network access.**
 
 Click the icon to open the browser; it loads the Forlinx website by default.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872401901-42c1e6aa-111d-4a19-84a0-59f53cdc5cbb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872401901_42c1e6aa_111d_4a19_84a0_59f53cdc5cbb.png)
 
 ## 4. Command-Line Function Tests
 
@@ -912,7 +912,7 @@ The carrier board exposes three UARTs: UART1, UART2, and UART3, mapped by defaul
 
 Connect UART3 PIN3 and PIN8 using a jumper wire, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872403623-20b78c55-9511-4b64-bb11-7f4e511dff84.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872403623_20b78c55_9511_4b64_bb11_7f4e511dff84.png)
 
 Run the following commands in the terminal. Identical transmitted and received data indicates a normal result.
 
@@ -1241,7 +1241,7 @@ Run iperf3 in server mode in a Windows Command Prompt:
 D:\tools\iperf\iperf-3.0.11-win64>iperf.exe -s
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872403876-554c38c2-eb19-4ad1-9db1-69a7f06bf117.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872403876_554c38c2_eb19_4ad1_9db1_69a7f06bf117.png)
 
 Connect the network cable to `eth0`, obtain an IP with `udhcpc` after boot, and run the following in the board's serial terminal:
 
@@ -1301,7 +1301,7 @@ The measured `eth0` throughput is approximately 897 Mbps for transmission and 92
 
 The OK-MX8MM-C ships with lighttpd, started automatically at boot. Enter the board's IP address in a browser to view the web pages served by the board:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872403959-20d5b9df-5886-415e-9cd2-b7600b0c219f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872403959_20d5b9df_5886_415e_9cd2_b7600b0c219f.png)
 
 #### 4.13.2 SFTP
 
@@ -1404,7 +1404,7 @@ After completing the configuration above, enable Bluetooth on the phone and scan
 
 Select `okmx8mm` to pair. If it does not appear, run **discoverable on** again.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872404045-ec7843b4-b1ca-4e23-8477-02cdfb7117b4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872404045_ec7843b4_b1ca_4e23_8477_02cdfb7117b4.png)
 
 The board prints the following; enter `yes`:
 
@@ -1798,11 +1798,11 @@ The OK-MX8MM-C carrier board exposes two SPI interfaces. SPI1 is configured as `
 
 SPI1 schematic:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872404207-bb97b9b7-29f9-423d-ad7f-1fff9616c798.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872404207_bb97b9b7_29f9_423d_ad7f_1fff9616c798.png)
 
 Short PIN8 and PIN10 with a jumper wire as shown:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872404274-1336b16c-1778-436b-90f1-7a3a82ed38c6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872404274_1336b16c_1778_436b_90f1_7a3a82ed38c6.png)
 
 Run the following command to verify SPI loopback operation:
 
@@ -1825,7 +1825,7 @@ F0 0D
 
 The carrier board exposes one GPIO pin, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872404348-ee162bb6-7d7c-422f-81f4-a519f6e12126.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872404348_ee162bb6_7d7c_422f_81f4_a519f6e12126.png)
 
 The command sets the GPIO output level. Its arguments specify the GPIO bank, pin number within the bank, and output level, respectively.
 
@@ -1840,7 +1840,7 @@ root@okmx8mm:~# fltest_gpio.sh GPIO_1 0 0                       // drive GPIO1_0
 
 Use `fltest_keytest` to test the three carrier board keys K1, K2, and K3, whose key codes are 115, 102, and 114 respectively.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872404419-064527f5-d66e-4cc8-ae46-05199b850c8a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872404419_064527f5_d66e_4cc8_ae46_05199b850c8a.png)
 
 Run `fltest_keytest`, then press and release each key in turn. The terminal prints:
 
@@ -2485,7 +2485,7 @@ root@okmx8mm:~# fltest_opencv
 
 The display shows:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872406112-88acff4a-ea6d-4509-8e65-d5ff2a46f208.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872406112_88acff4a_ea6d_4509_8e65_d5ff2a46f208.png)
 
 Press Ctrl+C when the test is complete.
 
@@ -2626,7 +2626,7 @@ D:\uuu>uuu.exe -b emmc flash.bin
 
 Example programming output:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872409020-166581c9-66e9-4452-9912-fa83a27993c2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872409020_166581c9_66e9_4452_9912_fa83a27993c2.png)
 
 U-Boot is written to the `boot0` partition of eMMC.
 
@@ -2642,7 +2642,7 @@ D:\uuu>uuu.exe -b sd flash.bin
 
 Example programming output:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872409094-59688238-2287-485c-a86d-ff96d7bde11b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872409094_59688238_2287_485c_a86d_ff96d7bde11b.png)
 
 U-Boot is written at offset 32 KB of the SD card.
 
@@ -2658,7 +2658,7 @@ D:\uuu>uuu.exe -b qspi flash_qspi.bin
 
 Example programming output:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872409163-aa43a502-c5af-4a38-bc4f-33da542ae634.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872409163_aa43a502_c5af_4a38_bc4f_33da542ae634.png)
 
 ### 7.3 OTG Programming of the Filesystem
 
@@ -2674,7 +2674,7 @@ D:\uuu>uuu.exe -b emmc_all flash.bin rootfs.sdcard
 
 Example programming output:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872409237-dcb9c46d-4446-40c7-a4d0-946ae6a55bdd.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872409237_dcb9c46d_4446_40c7_a4d0_946ae6a55bdd.png)
 
 #### 7.3.2 Filesystem Programming to a TF Card
 
@@ -2688,7 +2688,7 @@ D:\uuu>uuu.exe -b sd_all flash.bin rootfs.sdcard
 
 Example programming output:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/50461850/1735872409310-5350571d-e9ff-4a11-a068-96f84e2f9cf1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872409310_5350571d_e9ff_4a11_a068_96f84e2f9cf1.png)
 
 ### 7.4 Programming U-Boot from the Filesystem
 
