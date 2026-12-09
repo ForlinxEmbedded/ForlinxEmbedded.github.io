@@ -26,11 +26,11 @@ Linux can be installed as a standalone operating system, in a dual-boot configur
 
 This manual contains five chapters:
 
-- Chapter 1: Installation of the virtual machine software — a brief introduction to downloading and installing VMware.
-- Chapter 2: Loading the Ubuntu system provided by Forlinx.
-- Chapter 3: Setting up and configuring the Ubuntu system, installing the necessary tools, and common development-environment issues.
-- Chapter 4: Compilation of the kernel and Linux-related source code.
-- Chapter 5: MCUXpresso SDK development.
+- Chapter 1—Installation of the virtual machine software — a brief introduction to downloading and installing VMware.
+- Chapter 2—Loading the Ubuntu system provided by Forlinx.
+- Chapter 3—Setting up and configuring the Ubuntu system, installing the necessary tools, and common development-environment issues.
+- Chapter 4—Compilation of the kernel and Linux-related source code.
+- Chapter 5—MCUXpresso SDK development.
 
 The following conventions are used throughout this manual:
 
