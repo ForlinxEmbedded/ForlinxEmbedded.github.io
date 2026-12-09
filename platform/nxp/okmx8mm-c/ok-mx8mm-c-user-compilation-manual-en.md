@@ -1,4 +1,4 @@
-# Linux 6.1.36_User's Compilation Manual_V1.0
+# Linux 6.1.36_User's Compilation Manual_V1.1
 
 Document classification: □ Top secret □ Secret □ Internal information ■ Open
 
