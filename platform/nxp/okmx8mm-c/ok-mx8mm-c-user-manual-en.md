@@ -68,7 +68,7 @@ The SoM includes 2 GB of DDR4 memory and 8 GB of eMMC storage. The development b
 
 Board interface layout:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/OK-MX8MM-C_Board_Interfaces_EN.jpg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/OK_MX8MM_C_Board_Interfaces_EN.jpg)
 
 📚 **Note:** 
 
@@ -167,7 +167,7 @@ Prepare the following equipment before powering on the board:
 
 Verify that the DIP switches are set to the required boot mode (see Section 1.2).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_2.png)
 
 ### 2.2 Serial Console Login
 
@@ -183,7 +183,7 @@ PuTTY is used here as an example.
 
 1. Connect the board to the PC using a serial cable. In Device Manager, identify the assigned COM port.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-3.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_3.png)
 
 2. Open PuTTY, select the assigned COM port, and set the baud rate to 115200.
 
@@ -228,11 +228,11 @@ Before attempting network login, use `ping` to verify connectivity between the P
 1. Connect the board to the PC using an Ethernet cable, then power on the board. After the kernel starts, the red SoM heartbeat LED blinks and the LINK LED on the PC Ethernet adapter flashes rapidly. The connection is ready for testing.
 2. Disable the PC firewall and open the Run dialog.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-6.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_6.png)
 
 3. Open Command Prompt as an administrator and use `ping` to verify connectivity.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-7.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_7.png)
 
 A successful reply confirms network connectivity.
 
@@ -319,11 +319,11 @@ Install FileZilla on the Windows PC and configure it as shown below. Choose **Fi
 
 The following example shows file transfer using FileZilla.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-10.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_10.png)
 
 After connecting, files can be uploaded or downloaded.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-111.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_111.png)
 
 ### 2.4 System Partitions
 
@@ -1184,7 +1184,7 @@ root@okmx8mm:~# modprobe g_mass_storage file=/dev/sda1 removable=1
 [ 4955.597156] g_mass_storage gadget.0: g_mass_storage ready
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-54.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_54.png)
 
 The PC detects and mounts the USB drive connected to the OK-MX8MM-C carrier board.
 
@@ -1525,7 +1525,7 @@ root@okmx8mm:~#
 
 The phone receives an incoming file request; accept it to start the transfer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572-58.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1796718195572_58.png)
 
 ### 4.15 4G Test
 
