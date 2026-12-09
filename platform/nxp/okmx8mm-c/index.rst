@@ -30,6 +30,8 @@ SOFTWARE
    :caption: SOFTWARE
    :maxdepth: 2
 
+   ok-mx8mm-c-user-manual-en
+
 
 
 
