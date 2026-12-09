@@ -278,8 +278,6 @@ root@okmx8mm:~#
 
 To access the board from a Windows PC, use PuTTY.
 
-
-
 ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx8mm-c/ok-mx8mm-c-user-manual-en/1735872397249_44d22c1c_59fb_42f6_8c35_cb6cff935a2e.png)
 
 Click **Open**, then click **Accept** in the dialog shown below to access the login prompt.
@@ -978,7 +976,7 @@ root@okmx8mm:~# lspci
 
 4. Measure read speed:
 
-   **Note: Reboot the board before measuring read speed.**
+**Note: Reboot the board before measuring read speed.**
 
    ```plain
    root@okmx8mm:~# dd if=/run/media/boot-mmcblk1p1/test.bin of=/dev/null bs=1M count=200 iflag=direct
