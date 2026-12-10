@@ -39,9 +39,9 @@ The Freescale i.MX 6ULL extends the i.MX 6 series with a high-performance, power
 * Portable medical devices
 * Printers and 2D scanners
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775247179-966f29bc-dafb-4683-8312-427c91852a60.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775247179_966f29bc_dafb_4683_8312_427c91852a60.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775247453-6a772cc0-4ded-4bc7-aa51-84f9dcdd7986.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775247453_6a772cc0_4ded_4bc7_aa51_84f9dcdd7986.png)
 
 The FETMX6ULx-S SoM uses the MCIMX6Y2 processor.
 
@@ -57,17 +57,17 @@ For more information about the i.MX 6ULL, visit the NXP (formerly Freescale) web
 
 ### 2.1 FETMX6ULx-S SoM Views
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775248189-1352d3fa-ffa5-4c22-b1b3-f28a01d58444.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775248189_1352d3fa_ffa5_4c22_b1b3_f28a01d58444.png)
 
 **SoM Top View**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775249059-29fe3a9c-b9c4-4a0a-8687-f01256b38a0a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775249059_29fe3a9c_b9c4_4a0a_8687_f01256b38a0a.png)
 
 **SoM Bottom View**
 
 ### 2.2 FETMX6ULx-S SoM Dimensions
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775249441-c86a2ba3-124d-448d-9557-18e1ab3714c3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775249441_c86a2ba3_124d_448d_9557_18e1ab3714c3.png)
 
 Dimensions: 44 mm × 35 mm; IPC Class 2. Refer to the SoM DXF file for details.
 
@@ -181,7 +181,7 @@ Contact Forlinx field application engineering (FAE) for guidance on adjusting th
 
 #### 2.6.1 FETMX6ULx-S SoM Pin Schematic
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775249763-f86d6060-2ec4-4071-913f-f8a1af046732.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775249763_f86d6060_2ec4_4071_913f_f8a1af046732.png)
 
 #### 2.6.2 FETMX6ULx-S SoM Pin Functions
 
@@ -600,11 +600,11 @@ For peripheral circuit design, see Section *3.5. OKMX6ULx-S Carrier Board Design
 
 The OKMX6ULx-S development platform connects the SoM to the carrier board using castellated pads. The main interfaces are shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/43558080/1715775250363-fad200dc-61a5-4c40-ae6a-2dcd59548518.jpeg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775250363_fad200dc_61a5_4c40_ae6a_2dcd59548518.jpeg)
 
 ### 3.2 OKMX6ULx-S Development Board Dimensions
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1715775250756-3da74ffa-f849-4606-820e-74de3c675b77.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1715775250756_3da74ffa_f849_4606_820e_74de3c675b77.png)
 
 PCB dimensions: 190 mm × 130 mm.
 
@@ -671,7 +671,7 @@ When NVCC_CSI_EN is low, the MOSFET conducts and the XC6219 generates NVCC_CSI_I
 
 This circuit ensures that the SoM powers on before the carrier board, preventing latch-up that could damage the CPU.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894746088-c4374931-0b06-4620-8136-7d7bd87dc212.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894746088_c4374931_0b06_4620_8136_7d7bd87dc212.png)
 
 **Note:**
 
@@ -689,7 +689,7 @@ K1, located at the upper-left corner of the carrier board, is the power button. 
 
 Pressing K2, the tactile switch at the upper-left corner of the development board, disables all SoM power supplies to perform a full-board power reset.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894752694-70afe2cc-c40c-48f5-a29b-0b1fceec2003.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894752694_70afe2cc_c40c_48f5_a29b_0b1fceec2003.png)
 
 #### 3.5.3 Boot Configuration
 
@@ -725,7 +725,7 @@ S1 is the boot configuration DIP switch. The upper position is ON; the lower pos
 
 - **NAND Boot:** Switches 4, 5, and 8 ON; switches 1, 2, 3, 6, and 7 OFF.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894760489-13b343e9-1d75-4155-8457-ad329b7285ac.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894760489_13b343e9_1d75_4155_8457_ad329b7285ac.png)
 
 **Note:**
 
@@ -741,7 +741,7 @@ The debug port is a three-wire RS-232 interface with a right-angle male DB9 conn
 
 UART1 is a three-wire, 3.3 V debug UART exposed at P23. The MAX3232 (U7) converts the signals to RS-232 levels at the P13 DB9 connector.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894822454-5a8a3ad1-56b3-444d-a599-6d916f79d1df.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894822454_5a8a3ad1_56b3_444d_a599_6d916f79d1df.png)
 
 **Notes:**
 
@@ -758,31 +758,31 @@ The carrier board provides two CAN interfaces through green DC128-5.0 terminal b
 
 The TJA1040T is populated by default. Its 5 V RX output may affect the SoM 3.3 V supply. Resistor dividers R86/R90 and R73/R77 reduce the output to 3.3 V before it reaches CPU CAN1_RX and CAN2_RX, respectively. For either alternative transceiver, consult its datasheet and modify the circuit accordingly.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894827578-c25f091a-d078-4d06-8b52-ec14b8cb51c3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894827578_c25f091a_d078_4d06_8b52_ec14b8cb51c3.png)
 
 #### 3.5.7 SD Card Slot
 
 P1 is the SD card slot connected to CPU SDHC1. The DIP switch enables programming from an SD card. The interface supports SD, SDHC, and SDXC (UHS-I) cards. UHS-II and faster SDXC cards operate in UHS-I mode because UHS-II introduces additional data contacts.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894831917-1a1195ca-ddc2-434c-b94c-47d37060f31a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894831917_1a1195ca_ddc2_434c_b94c_47d37060f31a.png)
 
 #### 3.5.8 SDIO Interface
 
 The SDIO interface shares SDHC1 with the SD card slot. It supports the Forlinx RTL8189ES SDIO Wi-Fi module and is exposed through the 20-pin, 2 mm pitch connector (P7).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894834748-a76efd44-275a-4940-90a6-00b5f79e3254.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894834748_a76efd44_275a_4940_90a6_00b5f79e3254.png)
 
 #### 3.5.9 RTC
 
 The development board supports both the integrated CPU RTC and an external RTC chip. The external RTC is used by default because the integrated RTC consumes more power. Replace the factory CR2032 battery with the same type when depleted. VDD_COIN_3V supplies the CPU VDD_SNVS_IN power domain. Low battery charge or interference may destabilize this domain and compromise CPU stability. Evaluate the requirements and operating conditions of the application.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/50035847/1732608826065-e950fdc9-d88a-4f93-9995-11f9d6c6a532.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1732608826065_e950fdc9_d88a_4f93_9995_11f9d6c6a532.png)
 
 #### 3.5.10 Wi-Fi and Bluetooth
 
 The combined Wi-Fi and Bluetooth module is RTL8723DU1. Supported standards: IEEE 802.11b/g/n and Bluetooth V2.1/V4.2.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/50035847/1732001429125-d98db2eb-68e7-47df-8bdd-9ec9bb423d02.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1732001429125_d98db2eb_68e7_47df_8bdd_9ec9bb423d02.png)
 
 WIFI_EN controls the module power supply and is active low.
 
@@ -792,13 +792,13 @@ The antenna connector is located at the upper-right corner of the PCB top side. 
 
 The CPU supports an 8-bit parallel DVP interface for cameras up to 5 megapixels. The carrier board exposes the interface through a 20-pin, 2.0 mm pitch connector (P12), supporting the Forlinx OV9650 camera module.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894849741-bdbcff81-8893-4d12-98d5-384099db170a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894849741_bdbcff81_8893_4d12_98d5_384099db170a.png)
 
 #### 3.5.12 User LEDs
 
 The development board provides two user LEDs, LED1 and LED2. Configure the corresponding pins as GPIOs. The LEDs are active low: a low output turns the LED on, and a high output turns it off.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894855199-01de4fac-7d2d-4780-94e3-04a34ff6c88f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894855199_01de4fac_7d2d_4780_94e3_04a34ff6c88f.png)
 
 #### 3.5.13 Audio Interfaces
 
@@ -810,13 +810,13 @@ The integrated Class-D amplifier in the NAU88C22YG audio codec drives two 8 Ω s
 
 Connect one speaker to each connector. Do not share speaker wires or connect either speaker terminal to ground.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/50035847/1732607878778-1dd054b9-894a-413f-8781-4f38015ffc7f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1732607878778_1dd054b9_894a_413f_8781_4f38015ffc7f.png)
 
 #### 3.5.14 Dual Fast Ethernet Interfaces
 
 The CPU supports up to two Fast Ethernet ports. Both carrier board interfaces connect to YT8512H PHYs over RMII and are exposed through RJ45 connectors P27 and P28. The FC62115BNL connectors include isolation transformers.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/50035847/1732608124681-f03d180a-f02f-4e7e-8e9a-627b4c320482.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1732608124681_f03d180a_f02f_4e7e_8e9a_627b4c320482.png)
 
 **Note: Provide a continuous ground plane for the PHY in the PCB layout.**
 
@@ -824,13 +824,13 @@ The CPU supports up to two Fast Ethernet ports. Both carrier board interfaces co
 
 The CPU supports two USB 2.0 interfaces. The development board expands USB_OTG2 into four ports using the FE1.1s-BQFN24BT USB hub. Three ports connect to USB 2.0 host connectors P17, P18, and P19 for peripherals such as mice, 4G modules, and Wi-Fi devices. The fourth connects to the onboard Wi-Fi and Bluetooth module.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/50035847/1732608318650-001d270f-0dec-4978-a462-502a69fec093.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1732608318650_001d270f_0dec_4978_a462_502a69fec093.png)
 
 #### 3.5.16 JTAG Debug Interface
 
 The JTAG connector (P8) supports debugging of the i.MX6UL using a debug probe.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894875598-2ec83143-a71b-4739-906a-2e7735f9a3ae.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894875598_2ec83143_a71b_4739_906a_2e7735f9a3ae.png)
 
 **Note: The JTAG and I2S audio interfaces share pins. Remove R48, R49, R51, R52, and R53 before using JTAG.**
 
@@ -838,7 +838,7 @@ The JTAG connector (P8) supports debugging of the i.MX6UL using a debug probe.
 
 The CPU supports a 24-bit parallel RGB888 LCD interface with resolutions up to WXGA (1366 × 768) at 60 Hz. The development board provides a general-purpose display interface through a 54-pin, 0.5 mm pitch FPC connector (P16), compatible with Forlinx resistive and capacitive touchscreen displays of various sizes. The interface uses 24-bit RGB888 wiring.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894883379-e78a39ec-d3e7-4711-ae54-2d80fbba5f33.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894883379_e78a39ec_d3e7_4711_ae54_2d80fbba5f33.png)
 
 **Notes:**
 
@@ -860,15 +860,15 @@ When a host such as a PC is connected, the ID pin in the Micro USB plug is float
 
 When a peripheral such as a USB flash drive is connected, the ID pin in the Micro USB plug is grounded. The CPU detects USB_OTG1_ID as low, configures the i.MX6UL for host mode, and drives VBUS_EN high. Both P-channel MOSFETs conduct, supplying the peripheral from GEN_5V.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894890614-83f489f9-6ab9-40b4-8d6f-399c7cf54d5b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894890614_83f489f9_6ab9_40b4_8d6f_399c7cf54d5b.png)
 
 For host-only operation, the circuit can be simplified as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894894080-2c60a34d-86cf-48b4-b3c4-6147e9a8d5b8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894894080_2c60a34d_86cf_48b4_b3c4_6147e9a8d5b8.png)
 
 For device-only operation, the circuit can be simplified as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894896675-344172ae-017a-42e5-b9b7-43ed8e43e372.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894896675_344172ae_017a_42e5_b9b7_43ed8e43e372.png)
 
 #### 3.5.19 Serial-to-Parallel Conversion Circuit
 
@@ -876,7 +876,7 @@ To expand the limited number of GPIOs exposed by the SoM, the development board 
 
 The circuit uses four pins to provide eight GPIO outputs for functions including Ethernet PHY reset, Wi-Fi power control, camera power control, and LCD backlight control.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721894900517-0853ea73-2bf3-40a0-87a1-0872e07b196a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721894900517_0853ea73_2bf3_40a0_87a1_0872e07b196a.png)
 
 ## 4. Connector Dimensions
 
@@ -884,11 +884,11 @@ Refer to the supplied DXF files for detailed dimensions.
 
 The following figure identifies the pin numbers of the carrier board castellated pad footprint.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/50035847/1777080775025-cbcd321f-afb9-4c58-b82d-0c9b26f5506d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1777080775025_cbcd321f_afb9_4c58_b82d_0c9b26f5506d.png)
 
 The following figure shows the dimensions of the carrier board castellated pad footprint.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/50035847/1777080802510-9929a476-75a7-4d1b-895b-f911053013d5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1777080802510_9929a476_75a7_4d1b_895b_f911053013d5.png)
 
 ---
 
@@ -957,7 +957,7 @@ The current CPU thermal limits are 85 °C junction temperature for throttling an
 
 ## 7. Minimal System Schematic
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534235/1721895351620-2ba716ef-17c7-4b93-af23-fb36d6bfb1f3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1721895351620_2ba716ef_17c7_4b93_af23_fb36d6bfb1f3.png)
 
 **Note:**
 
