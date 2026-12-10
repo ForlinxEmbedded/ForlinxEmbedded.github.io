@@ -1,6 +1,6 @@
 # Linux 4.1.15_User's Manual_2.5
 
-Document classification: □ Top secret □ Secret □ Internal information ■ Open
+Document classification: 鈻?Top secret 鈻?Secret 鈻?Internal information 鈻?Open
 
 ## Copyright
 
@@ -42,7 +42,6 @@ The OKMX6ULL-S consists of a SoM and carrier board based on the low-power NXP i.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250513851_8a3b0f2f_7a44_4849_b179_46b66b80a5b1.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250513851_8a3b0f2f_7a44_4849_b179_46b66b80a5b1.jpeg)
 
 **Note: Hardware specifications are not repeated in this manual. Before software development, consult the OKMX6ULL-S Hardware Manual in the hardware materials/user manuals directory for product naming conventions and hardware configurations. Original directory: `Hardware documentation\user's manual`.**
 
@@ -78,7 +77,6 @@ The OKMX6ULL-S supports flashing via USB OTG or SD card and booting from NAND or
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250514197_96c5fb5b_2dca_4e96_9d03_6adb27925171.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250514197_96c5fb5b_2dca_4e96_9d03_6adb27925171.png)
 | Mode | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SD card flashing | OFF | OFF | ON | OFF | ON | OFF | OFF | ON |
@@ -106,7 +104,6 @@ Verify that the DIP switches are set to the required boot mode. See Section *1.3
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250514552_776808bb_25f6_4d48_a0f2_e5f844b745f4.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250514552_776808bb_25f6_4d48_a0f2_e5f844b745f4.png)
 
 
 ### 2.2 Serial Console Login
@@ -115,7 +112,7 @@ Verify that the DIP switches are set to the required boot mode. See Section *1.3
 
 **Notes:**
 - **Serial settings: 115200 baud, 8 data bits, 1 stop bit, no parity, and no flow control.**
-- **The default serial console account is `root`, with no password. To change the password, see Section 3.1.4.1, FTP Service. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.4  以太网相关服务>)**
+- **The default serial console account is `root`, with no password. To change the password, see Section 3.1.4.1, FTP Service. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.4  浠ュお缃戠浉鍏虫湇鍔?)**
 - **Install a serial terminal emulator on the Windows PC.**
 
 The following procedure uses PuTTY as an example:
@@ -131,13 +128,10 @@ The following procedure uses PuTTY as an example:
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250515504_b9346e02_2b1f_4504_bc1f_ebb60cd8626f.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250514845_478b058d_59c3_47b8_b185_37e905454535.png)
 
 2. Open PuTTY, select the detected COM port, and set the baud rate to 115200.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250515126_0cbc2a75_89b9_4cdd_8ccb_a2661d852a5f.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250515504_b9346e02_2b1f_4504_bc1f_ebb60cd8626f.png)
 
 
 3. Log in as `root`. No password is required.
@@ -189,15 +183,12 @@ Before network login, verify connectivity using `ping`:
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250516260_cc92ef90_8fa9_4138_8419_cf6085568f0e.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250515732_2426e283_fa24_4348_8823_e7215a34f84f.png)
 
 2. Disable the PC firewall and open the Run dialog.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250515926_22605014_9613_43d7_871f_4e601e5e29ff.png)
 
 3. Open Command Prompt as administrator and run `ping` to verify connectivity.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250516260_cc92ef90_8fa9_4138_8419_cf6085568f0e.png)
 
 
 A successful reply confirms connectivity.
@@ -268,24 +259,22 @@ Click **Open**, then click **Yes** in the dialog to access the login prompt.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250516900_07045b97_7a1a_4480_876a_e7316d826cb3.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250516495_990356c4_6e11_42b8_a686_45f746e32795.png)
 
 Click **Open**, then click **Yes** in the dialog to access the login prompt.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250516900_07045b97_7a1a_4480_876a_e7316d826cb3.png)
 
 
 ```text
-Login as：root
+Login as锛歳oot
 -sh: /home/root: Is a directory
 root@fl-imx6ull:~#
 ```
 
 ### 2.4 Display Selection
 
-The platform supports 4.3-, 5.6-, 7-, 8-, and 10.4-inch resistive touchscreens, a 7-inch capacitive touchscreen, and a 10.1-inch LVDS display. The default is a 7-inch LCD at 1024 × 600.
+The platform supports 4.3-, 5.6-, 7-, 8-, and 10.4-inch resistive touchscreens, a 7-inch capacitive touchscreen, and a 10.1-inch LVDS display. The default is a 7-inch LCD at 1024 脳 600.
 
-**Note:** **For the Forlinx 10.4-inch resistive touchscreen (800 × 600), see Section 3.1.13.3, Touchscreen. The default touch orientation is for the 8-inch 800 × 600 resistive touchscreen. [Source reference**](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.13  LCD test>)
+**Note:** **For the Forlinx 10.4-inch resistive touchscreen (800 脳 600), see Section 3.1.13.3, Touchscreen. The default touch orientation is for the 8-inch 800 脳 600 resistive touchscreen. [Source reference**](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.13  LCD test>)
 
 Select the display size and resolution from the U-Boot menu during startup.
 
@@ -294,14 +283,13 @@ Open PuTTY and press **Space** after powering on the board to enter the main men
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250517127_8a78711c_706d_4580_8f64_c0b107f900ab.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250517127_8a78711c_706d_4580_8f64_c0b107f900ab.png)
 
 
 U-Boot main menu options:
 
 | No. | Function |
 | --- | --- |
-| 1 | Display selection (factory default: 7-inch LCD, 1024 × 600) |
+| 1 | Display selection (factory default: 7-inch LCD, 1024 脳 600) |
 | 2 | Touchscreen calibration settings |
 | 9 | U-Boot command line |
 | 0 | Reset |
@@ -311,10 +299,9 @@ Enter **1** to open **Switch panel**. The system restarts after a display is sel
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250517441_fac27b88_7ff3_47fb_8bef_31586cad46ed.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250517441_fac27b88_7ff3_47fb_8bef_31586cad46ed.png)
 
 
-The menu columns show the option number, resolution, and display size/type (`c` for capacitive, `r` for resistive). For example, enter 1 to select the 7-inch capacitive touchscreen at 800 × 480.
+The menu columns show the option number, resolution, and display size/type (`c` for capacitive, `r` for resistive). For example, enter 1 to select the 7-inch capacitive touchscreen at 800 脳 480.
 
 **Note:** **The display selection menu is unavailable when using a Forlinx auto-adaptive display.**
 
@@ -323,7 +310,6 @@ Enter **2** to open **Touch calibration**. The system boots after an option is s
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250517657_90456c4c_f989_4260_a1dd_f56a8a9d4266.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250517657_90456c4c_f989_4260_a1dd_f56a8a9d4266.png)
 
 
 ### 2.5 Touchscreen Calibration
@@ -366,19 +352,15 @@ Use the **Calibrate Touchscreen** Qt application:
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250518956_c6517829_5f6a_4da7_9c75_531af2c3c96d.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250518028_d1056b82_bc9d_45d0_a35f_01110c477a6d.png)
 
 2. Open the **Forlinx** menu and select **Utilities**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250518289_9fe4470c_82ef_461f_b929_c3d3147546c8.png)
 
 3. Select **Calibrate Touchscreen**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250518724_181734f5_d778_4b8b_8d9b_93e3fa9ac702.png)
 
 4. Touch each crosshair (+) in sequence to complete calibration.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250518956_c6517829_5f6a_4da7_9c75_531af2c3c96d.png)
 
 
 ### 2.6 System Partitions
@@ -478,7 +460,6 @@ The test programs are included in the Forlinx demo image.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250519165_b755f6a5_5fc5_43e8_977a_02b171210ddc.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250519165_b755f6a5_5fc5_43e8_977a_02b171210ddc.png)
 
 
 The system detects and mounts the SD card automatically. Read and write operations are available after mounting.
@@ -552,7 +533,6 @@ The system detects and mounts the SD card automatically. Read and write operatio
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250519977_bda7085a_8f4f_4005_8eed_6a39e42bd066.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250519977_bda7085a_8f4f_4005_8eed_6a39e42bd066.jpeg)
 
 
 Use any of the three USB host ports. The system automatically detects and mounts the drive; terminal output may vary by device.
@@ -613,7 +593,6 @@ Connect an OTG-to-host adapter to the OTG port and insert a USB flash drive to a
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250520331_97104df9_0255_4601_b573_4a1a6235e87a.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250520331_97104df9_0255_4601_b573_4a1a6235e87a.jpeg)
 
 
 ```text
@@ -672,7 +651,6 @@ The USB drive is mounted on the PC and can be read or written.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250520644_719acb32_79bb_4d09_8c9d_34b869b657c9.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250520644_719acb32_79bb_4d09_8c9d_34b869b657c9.png)
 
 
 Unload the module:
@@ -839,7 +817,7 @@ root@fl-imx6ull:~# rmmod g_mass_storage
 
 4. Capture YUV images and preview them on the LCD.
 
-   `-d`: device file; `-f`: YUV format; `-s`: 800 × 448 resolution; `-i`: 25 fps.
+   `-d`: device file; `-f`: YUV format; `-s`: 800 脳 448 resolution; `-i`: 25 fps.
 
    ```text
    root@fl-imx6ull:~# fltest_cmd_luvcivew -d /dev/video2 -f yuv -s 800x448 -i 25 	//Select an image size appropriate for the display.
@@ -859,7 +837,7 @@ root@fl-imx6ull:~# rmmod g_mass_storage
 
 5. Capture MJPEG images and preview them on the LCD. Recording occurs simultaneously; the AVI file is saved in the current directory and can be played with a standard media player.
 
-   `-d`: device file; `-f`: JPG format; `-s`: 800 × 448 resolution; `-i`: 30 fps.
+   `-d`: device file; `-f`: JPG format; `-s`: 800 脳 448 resolution; `-i`: 30 fps.
 
    ```text
    root@fl-imx6ull:~# fltest_cmd_luvcivew -d /dev/video2 -f jpg -s 800x448 -i 30
@@ -1044,15 +1022,12 @@ root@fl-imx6ull:~# fec 20b4000.ethernet eth0: Link is Up - 100Mbps/Full - flow c
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250521469_b2fa1c2f_a02f_4578_a538_5f327f38a659.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250520824_ec7971b6_5f18_4c24_8ec3_2fb49a7e3f8b.png)
 
    Right-click **Ethernet** and select **Properties**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250521088_2beec6ad_3f9b_44b6_80c6_9912e5c5c215.png)
 
    Disable IPv4, enable IPv6, and double-click **Internet Protocol Version 6 (TCP/IPv6)**. Configure the settings as shown.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250521469_b2fa1c2f_a02f_4578_a538_5f327f38a659.png)
 
 
 3. Connect the board directly to the PC using an Ethernet cable and test connectivity with `ping6`:
@@ -1090,7 +1065,7 @@ root@fl-imx6ull:~# fec 20b4000.ethernet eth0: Link is Up - 100Mbps/Full - flow c
 - **Default account: `root`, with no password.**
 - **Default `eth0` IP address: 192.168.0.232.**
 
-Verify network connectivity before testing. See Section 3.1.3, Ethernet Tests. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.3  有线网络测试>)
+Verify network connectivity before testing. See Section 3.1.3, Ethernet Tests. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.3  鏈夌嚎缃戠粶娴嬭瘯>)
 
 1. Set the `root` password. This example uses `forlinx`.
 
@@ -1116,9 +1091,7 @@ Verify network connectivity before testing. See Section 3.1.3, Ethernet Tests. [
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250524330_3d602239_b513_4aa5_a86c_6665787662be.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250524071_a265aa93_b396_466d_b476_7d47006f0385.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250524330_3d602239_b513_4aa5_a86c_6665787662be.png)
 
 
 ##### 3.1.4.2 SSH Client Test
@@ -1184,7 +1157,6 @@ The following procedure tests wireless connectivity in station (STA) mode:
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250524705_f9b8f8fa_20f8_4cff_8c84_851f9d57589c.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250524705_f9b8f8fa_20f8_4cff_8c84_851f9d57589c.png)
 
 
 3. Specify the parameters in the following format:
@@ -1230,7 +1202,7 @@ The following procedure tests wireless connectivity in station (STA) mode:
    Successfully initialized wpa_supplicant
    rfkill: Cannot open RFKILL controRTL871X: set bssid:00:00:00:00:00:00
    l device
-   RTL871X: set ssid [g▒isQ▒J▒)ͺ▒▒▒▒F|▒T▒▒vZ.c3▒ɚ𞌌<▒▒▒▒] fw_state=0x00000008
+   RTL871X: set ssid [g鈻抜sQ鈻扟鈻?秃鈻掆枓鈻掆枓F|鈻扵鈻掆枓vZ.c3鈻捝氿瀸?鈻掆枓鈻掆枓] fw_state=0x00000008
    ioctl[SIOCSIWAP]: Operation not permitted
    ioctl[SIOCGIWSCAN]: Resource temporarily unavailable
    ioctl[SIOCGIWSCAN]: Resource temporarily unavailable
@@ -1312,7 +1284,6 @@ The optional onboard Wi-Fi module is soldered to the evaluation board at the loc
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250525163_f46aec37_6344_4085_acbb_dd7e0b0e30b9.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250525163_f46aec37_6344_4085_acbb_dd7e0b0e30b9.png)
 
 
 Verify that the module is installed as shown and connect the antenna.
@@ -1557,7 +1528,6 @@ wlan0: CTRL-EVENT-DISCONNECTED bssid=04:d7:a5:f9:26:1d reason=0
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250525696_496cdd4a_d0c1_4fbe_b762_102ce32ee54a.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250525696_496cdd4a_d0c1_4fbe_b762_102ce32ee54a.png)
 
 
 **Note:**
@@ -1643,7 +1613,6 @@ wlan0: CTRL-EVENT-DISCONNECTED bssid=04:d7:a5:f9:26:1d reason=0
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250526092_a5c62608_f780_40f2_8948_c78f2436bd6f.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250526092_a5c62608_f780_40f2_8948_c78f2436bd6f.png)
 
 
 The GPRS module connects to the board through a serial interface.
@@ -1816,7 +1785,7 @@ root@fl-imx6ull:~# fltest_cmd_wdt /dev/watchdog settimeout 60 &
 
 The timeout is configurable. For a 10-second timeout, replace 60 with 10. The minimum configurable reset interval is 2 s.
 
-**Periodic Watchdog Servicing Test** — Configure a reset if the watchdog is not serviced within 10 s. With `keepalive`, the test services the watchdog every 2 s. Terminating the background `wdttest` process causes a timeout reset within 10 s.
+**Periodic Watchdog Servicing Test** 鈥?Configure a reset if the watchdog is not serviced within 10 s. With `keepalive`, the test services the watchdog every 2 s. Terminating the background `wdttest` process causes a timeout reset within 10 s.
 
 ```text
 root@fl-imx6ul:~# fltest_cmd_wdt /dev/watchdog keepalive 10 &
@@ -1861,7 +1830,6 @@ The board provides an onboard microphone (MIC1) and a standard 3.5 mm stereo aud
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250526429_be0aefea_ae20_451c_b1b7_0d5f8cdc2b2b.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250526429_be0aefea_ae20_451c_b1b7_0d5f8cdc2b2b.png)
 
 
 1. Configure the parameters using the following commands:
@@ -1911,7 +1879,6 @@ The board provides an onboard microphone (MIC1) and a standard 3.5 mm stereo aud
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250526727_a340c33c_4f4b_44f9_a4e6_26518afe29cb.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250526727_a340c33c_4f4b_44f9_a4e6_26518afe29cb.jpeg)
 
 
 NAU88C22
@@ -1957,12 +1924,11 @@ Playing WAVE 'record.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo
 
 ##### 3.1.8.2 Speaker Test
 
-The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, CON16 and CON17. They can drive two 8 Ω speakers with a maximum output power of 1 W. For a higher-power external amplifier, use the headphone output, not the speaker output. Disconnect headphones before testing the speakers:
+The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, CON16 and CON17. They can drive two 8 惟 speakers with a maximum output power of 1 W. For a higher-power external amplifier, use the headphone output, not the speaker output. Disconnect headphones before testing the speakers:
 
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250527172_e7ae29ee_e803_440c_8da9_7af0af08ff92.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250527172_e7ae29ee_e803_440c_8da9_7af0af08ff92.jpeg)
 
 
 ```text
@@ -1978,8 +1944,7 @@ Playing /forlinx/audio/test.mp3.
 libavformat version 57.25.100 (internal)
 Audio only file format detected.
 Load subtitles in /forlinx/audio/
-……
-```
+鈥︹€?```
 
 ##### 3.1.8.3 Video Playback Test
 
@@ -2041,7 +2006,7 @@ Press Ctrl+C to stop playback, or wait until `Exiting... (End of file)` appears.
 
 **Note:**
 
-- **The OKMX6ULL supports OV9650 resolutions of 320 × 240 and 640 × 480, but not 1280 × 1024.**
+- **The OKMX6ULL supports OV9650 resolutions of 320 脳 240 and 640 脳 480, but not 1280 脳 1024.**
 - **Image capture and preview are supported; autofocus is not supported.**
 - **The `ov9650.c` source is not currently released. The kernel module and application are provided in the Linux/test programs directory (`Linux/test program`).**
 
@@ -2050,7 +2015,6 @@ The CPU supports an 8-bit parallel DVP interface. The OV9650 camera interface is
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250527583_dae170c6_d9b9_4f94_842c_e7f799b90032.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250527583_dae170c6_d9b9_4f94_842c_e7f799b90032.jpeg)
 
 
 1. Check whether the kernel modules are loaded:
@@ -2138,11 +2102,9 @@ This example tests UART2 by exchanging data between the board and a PC serial te
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250528145_e7a09d17_fd66_4e09_a114_50f062158bd5.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250527906_9c08081c_95f2_4d35_813f_c5f087f3b733.png)
 
 2. Open the PC serial terminal and select the detected COM port. Configure 115200 baud, 8 data bits, 1 stop bit, no parity, and no flow control. Set it to transmit `abcdefg` every second, then open the port.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250528145_e7a09d17_fd66_4e09_a114_50f062158bd5.png)
 
 
 3. Run the board-side test program with matching serial settings. The program automatically transmits `abcdefgh`.
@@ -2167,7 +2129,6 @@ This example tests UART2 by exchanging data between the board and a PC serial te
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250528474_753de3f3_586c_4552_a2b1_7d8a8646dcce.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250528474_753de3f3_586c_4552_a2b1_7d8a8646dcce.png)
 
 
    The PC terminal receives data from the board test program.
@@ -2219,10 +2180,9 @@ This example tests UART2 by exchanging data between the board and a PC serial te
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250528833_46e1ed5d_af7f_4f55_b43c_690312d203c1.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250528833_46e1ed5d_af7f_4f55_b43c_690312d203c1.png)
 
 
-4. Follow the procedure in Section 3.1.10, UART Test. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.10  UART串口测试>)
+4. Follow the procedure in Section 3.1.10, UART Test. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.10  UART涓插彛娴嬭瘯>)
 
 #### 3.1.12 FlexCAN Test
 
@@ -2231,7 +2191,6 @@ Connect CAN1 to CAN2 on the board, matching CAN_H to CAN_H and CAN_L to CAN_L.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529152_734b42f4_e8d8_4425_86b2_4b4fe386fce7.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529152_734b42f4_e8d8_4425_86b2_4b4fe386fce7.png)
 
 
 1. Configure CAN1:
@@ -2321,12 +2280,12 @@ List input devices:
 ```text
 root@fl-imx6ull:~# export DISPLAY=:0.0
 root@fl-imx6ull:~# DISPLAY=:0 xinput list
-⎡ Virtual core pointer                          id=2    [master pointer  (3)]
-⎜   ↳ Virtual core XTEST pointer                id=4    [slave  pointer  (2)]
-⎜   ↳ iMX6UL TouchScreen Controller             id=6    [slave  pointer  (2)]
-⎜   ↳ goodix-ts                                 id=7    [slave  pointer  (2)]
-⎣ Virtual core keyboard                         id=3    [master keyboard (2)]
-    ↳ Virtual core XTEST keyboard               id=5    [slave  keyboard (3)]
+鈳?Virtual core pointer                          id=2    [master pointer  (3)]
+鈳?  鈫?Virtual core XTEST pointer                id=4    [slave  pointer  (2)]
+鈳?  鈫?iMX6UL TouchScreen Controller             id=6    [slave  pointer  (2)]
+鈳?  鈫?goodix-ts                                 id=7    [slave  pointer  (2)]
+鈳?Virtual core keyboard                         id=3    [master keyboard (2)]
+    鈫?Virtual core XTEST keyboard               id=5    [slave  keyboard (3)]
 ```
 
 Display information for device ID 6 (resistive touchscreen):
@@ -2362,7 +2321,7 @@ Device 'iMX6UL TouchScreen Controller':
         Evdev Drag Lock Buttons (257):  0
 ```
 
-**Note:** **The 8-inch and 10.4-inch resistive touchscreens (both 800 × 600) have different touch orientations when calibrated with `xinput_calibrate`. The 8-inch orientation is the default. For the 10.4-inch display, swap the X and Y axes as follows.**
+**Note:** **The 8-inch and 10.4-inch resistive touchscreens (both 800 脳 600) have different touch orientations when calibrated with `xinput_calibrate`. The 8-inch orientation is the default. For the 10.4-inch display, swap the X and Y axes as follows.**
 
 Run:
 
@@ -2537,28 +2496,28 @@ The board supports command-line CPU frequency adjustment.
 #### 3.1.17 CPU Temperature
 
 **Notes:**
-- **The CPU junction temperature setting in U-Boot is 105 °C.**
-- **With default kernel settings, the CPU reduces its frequency above 85 °C and restarts above 105 °C.**
+- **The CPU junction temperature setting in U-Boot is 105 掳C.**
+- **With default kernel settings, the CPU reduces its frequency above 85 掳C and restarts above 105 掳C.**
 
 Read the current CPU temperature:
 
 ```text
 root@fl-imx6ull:~# cat /sys/class/thermal/thermal_zone0/temp
-51890                                 //Temperature: 51.890 °C (51890/1000).
+51890                                 //Temperature: 51.890 掳C (51890/1000).
 ```
 
 Read the kernel CPU throttling temperature threshold:
 
 ```text
 root@fl-imx6ull:~#  cat /sys/devices/virtual/thermal/thermal_zone0/trip_point_0_temp
-85000		                               //Temperature: 85 °C
+85000		                               //Temperature: 85 掳C
 ```
 
 Read the kernel CPU restart temperature threshold:
 
 ```text
 root@fl-imx6ull:~#  cat /sys/devices/virtual/thermal/thermal_zone0/trip_point_1_temp
-105000		                                //Temperature: 105 °C
+105000		                                //Temperature: 105 掳C
 ```
 
 #### 3.1.18 Bluetooth Test
@@ -2604,7 +2563,6 @@ After configuration, scan for the board on the phone and select it to initiate p
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529421_ed95f925_681c_49a2_9582_930412942af0.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529421_ed95f925_681c_49a2_9582_930412942af0.png)
 
 
 Enter `yes` at the board-side prompt:
@@ -2624,7 +2582,6 @@ Select pairing on the phone.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529703_70e957fc_d8f5_423e_aff8_eb96bd3a70d9.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529703_70e957fc_d8f5_423e_aff8_eb96bd3a70d9.png)
 
 
 The board displays another prompt:
@@ -2723,7 +2680,6 @@ After establishing a Bluetooth connection, select a file on the phone and send i
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529938_24a85dbc_fee0_435c_88d3_86216ee939b4.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250529938_24a85dbc_fee0_435c_88d3_86216ee939b4.png)
 
 
 After transfer, the received image is available in `/home/root/`.
@@ -2739,8 +2695,7 @@ IMG_20210710_103755.jpg
 root@imx6ulevk:~# obexctl	                                   //Start the obexd daemon
 [NEW] Client /org/bluez/obex
 [obex]# connect BC:2E:F6:57:30:68		                           //Connect to the target Bluetooth device
-……
-rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+鈥︹€?rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
 [NEW] Session /org/bluez/obex/client/session0 [default]
 [NEW] ObjectPush /org/bluez/obex/client/session0
 Connection successful
@@ -2756,11 +2711,9 @@ Accept the request to begin the transfer.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250530606_3b4ddba5_e20f_4b0c_817c_179c917a83e7.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250530318_f4aa4804_fc13_46cc_8f84_87070b6ba0f3.png)
 
 Accept the request to begin the transfer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250530606_3b4ddba5_e20f_4b0c_817c_179c917a83e7.png)
 
 
 After transfer, the image is available on the phone.
@@ -2778,7 +2731,7 @@ Add applications to `/etc/rc.local` to launch them automatically at boot. See th
 
 - **Ensure peripherals are connected and drivers are loaded. Complete the command-line tests before testing GUI functions.**
 
-Qt test source path: User Materials/Linux/Test Programs/qt5.6 (original directory: `用户资料/Linux/测试程序/qt5.6`).
+Qt test source path: User Materials/Linux/Test Programs/qt5.6 (original directory: `鐢ㄦ埛璧勬枡/Linux/娴嬭瘯绋嬪簭/qt5.6`).
 
 The test programs are included in the Forlinx demo image.
 
@@ -2787,7 +2740,6 @@ The Qt filesystem includes Qt 5.6.2 with X protocol support and the Matchbox des
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250530880_5faee70e_b8a6_457c_a622_eecb25f1cb02.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250530880_5faee70e_b8a6_457c_a622_eecb25f1cb02.png)
 
 
 ### 4.1 Ethernet Configuration
@@ -2801,11 +2753,9 @@ IP configuration interface:
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250531390_7f4bc9f6_9463_4a6f_9aaa_a449385ab9bd.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250531115_354006f4_e594_454a_bcf0_a0260a43e7a4.png)
 
 IP configuration interface:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250531390_7f4bc9f6_9463_4a6f_9aaa_a449385ab9bd.png)
 
 
 **Configuration:** IP assignment mode. DHCP assigns addresses dynamically; MANUAL uses a static address.
@@ -2823,7 +2773,6 @@ Open the **Ping** application after configuring the network. Enter the target IP
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250531666_30933239_15dc_4361_86ff_c4d51f65cb94.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250531666_30933239_15dc_4361_86ff_c4d51f65cb94.png)
 
 
 ### 4.3 4G Module Test
@@ -2841,15 +2790,12 @@ After connecting, enter an IP address on the same subnet in the IP field and run
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532441_e912967f_42ef_4c23_93a4_66927c698a56.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250531993_02090b62_7476_470c_9240_c4bdfa6eed3e.png)
 
 Connect the module and power on both the module and board. Select the installed module. This example uses EC20. Click **ec20** to connect. No output appears during connection setup; a notification appears when it completes.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532233_8db015ad_c9ac_4654_a3d7_b6460b780329.png)
 
 After connecting, enter an IP address on the same subnet in the IP field and run a ping test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532441_e912967f_42ef_4c23_93a4_66927c698a56.png)
 
 
 ### 4.4 GPRS Module Test
@@ -2869,7 +2815,6 @@ Click **Ping** to verify GPRS connectivity.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532688_b15dc8ed_11a8_470a_ba28_36d948774b3b.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532688_b15dc8ed_11a8_470a_ba28_36d948774b3b.png)
 
 
 ### 4.5 Watchdog Test
@@ -2879,7 +2824,6 @@ Open the **Watchdog** application:
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532892_c502e5e5_d906_45d3_af66_98efeeaabc49.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250532892_c502e5e5_d906_45d3_af66_98efeeaabc49.png)
 
 
 Select **feed dog** and click **open watchdog**. The application services the watchdog every 10 s, preventing a system reset.
@@ -2903,15 +2847,12 @@ Open the Qt 5.6 **Wifi** application. Click the keyboard icon in the upper-right
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250533881_6b77c698_14b4_4e65_afc7_553f1c1b5c0a.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250533251_e9a31fc9_fbb5_4957_a233_6d61802d71c7.png)
 
 **SSID** is the hotspot name, **PAWD** is the Wi-Fi password, and **IP** is the ping target. Enter the values and click **connect**. The assigned IP address appears on the left after connection. Click **Ping** to test connectivity.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250533574_22954c8e_8f31_485b_b998_8ecac36aa037.png)
 
 ### 4.7 Audio Playback and Recording Tests
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250533881_6b77c698_14b4_4e65_afc7_553f1c1b5c0a.png)
 
 
 Open the **Audio** test application.
@@ -2924,14 +2865,13 @@ Click **record**, speak into the microphone for several seconds, and click **sto
 
 #### Playback Test
 
-The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, P5 and P6. They can drive two 8 Ω speakers with a maximum output power of 1 W. Use the headphone output, not the speaker output, to connect a higher-power external amplifier.
+The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, P5 and P6. They can drive two 8 惟 speakers with a maximum output power of 1 W. Use the headphone output, not the speaker output, to connect a higher-power external amplifier.
 
 Connect headphones or speakers, click **add** to select an audio file, and click **play**. Audible playback confirms operation.
 
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250534236_acb01684_4ada_4fd2_8118_28f76b65494c.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250534236_acb01684_4ada_4fd2_8118_28f76b65494c.png)
 
 
 ### 4.8 RTC Test
@@ -2945,7 +2885,6 @@ Open the **RTC** application:
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250534511_e1bbe509_c47a_4371_983d_1ac00230c942.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250534511_e1bbe509_c47a_4371_983d_1ac00230c942.png)
 
 
 Click **set** to adjust the system time and **save** to store it. Power off the board, wait, then power it on again. Reopen the RTC application and verify synchronization.
@@ -2975,23 +2914,18 @@ This example tests UART2 (`ttymxc1`) by exchanging data between the board and a 
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250535718_e6a50147_364f_444c_a4ad_76cbe6b36ff2.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250534731_daae98ae_8943_4109_8955_d17c5467769e.png)
 
 2. Open the PC serial terminal and configure 9600 baud, 8 data bits, 1 stop bit, no parity, and no flow control. Set periodic transmission of `abcdefg`, then open the port.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250535028_7000800a_dad8_48c3_bda1_1165a3ec6355.png)
 
 3. Open **Qt5 SerialPort** on the Qt desktop, select the port, and configure matching serial parameters.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250535233_415ac081_1964_4737_b1ae_f3a95dca66f2.png)
 
 4. Open the port and verify reception of PC data. Enter data in the transmit field and send it.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250535466_a45a8d76_8705_4e2d_a94b_7ea4ba430594.png)
 
 5. Verify that the PC terminal receives the data sent by the Qt application, confirming UART2 transmission and reception.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250535718_e6a50147_364f_444c_a4ad_76cbe6b36ff2.png)
 
 
 ### 4.10 FlexCAN Test
@@ -3011,15 +2945,12 @@ Verify reception of `123456` on the other board.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250536527_32c7d115_01c2_4eb8_bc03_26a18d1bae68.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250535967_38a584d9_f998_441e_a3ab_251b82c89485.png)
 
 Transmit `123456` from the board and `654321` from the other board. Verify reception of `654321` on the board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250536188_5b3b75c9_85c4_498c_9df3_512ee0047023.png)
 
 Verify reception of `123456` on the other board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250536527_32c7d115_01c2_4eb8_bc03_26a18d1bae68.png)
 
 
 ### 4.11 RGB Display Backlight Test
@@ -3029,7 +2960,6 @@ Move the slider to adjust backlight brightness.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250536806_4af442b0_a59c_40fc_94e9_4bf8e966aeb2.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250536806_4af442b0_a59c_40fc_94e9_4bf8e966aeb2.png)
 
 
 ### 4.12 LED Test
@@ -3039,7 +2969,6 @@ Open **LED test**. The user LEDs are initially off.
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250537051_37e7871b_2d24_4b23_8099_52a805547895.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250537051_37e7871b_2d24_4b23_8099_52a805547895.png)
 
 
 Select the **LED1** checkbox to turn on LED1.
@@ -3050,7 +2979,7 @@ Select the **LED2** checkbox to turn on LED2.
 
 ## 5. System Flashing
 
-The OKMX6ULL-S supports USB OTG and SD card flashing. Both flashing tools and factory images are included in the user materials/Linux/flashing tools directory (`用户资料/Linux/烧写工具`).
+The OKMX6ULL-S supports USB OTG and SD card flashing. Both flashing tools and factory images are included in the user materials/Linux/flashing tools directory (`鐢ㄦ埛璧勬枡/Linux/鐑у啓宸ュ叿`).
 
 Individual images can be updated when only specific components have changed.
 
@@ -3099,7 +3028,6 @@ Copy `nand-burnsd` to an Ubuntu directory, such as `/home/forlinx/work`.
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250537261_bdd81e9c_ff96_4828_a716_4bc8697f04a9.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250537261_bdd81e9c_ff96_4828_a716_4bc8697f04a9.png)
 
 
 4. After the virtual machine detects the SD card, close the directory window before flashing. Change to `/home/forlinx/work/nand-burnsd` and run the script:
@@ -3222,7 +3150,6 @@ Copy `nand-burnsd` to an Ubuntu directory, such as `/home/forlinx/work`.
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250537934_10b51b33_fb10_44d4_aab0_9c962d13781a.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250537934_10b51b33_fb10_44d4_aab0_9c962d13781a.png)
 
 
 #### 5.2.2 Flashing Card Contents
@@ -3236,7 +3163,6 @@ The flashing card contains two directories, `sdrun` and `target`:
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250538105_c0400856_f824_4428_a75a_176c6438cf32.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250538105_c0400856_f824_4428_a75a_176c6438cf32.png)
 
 
 - `sdrun`: Contains files used to initiate system flashing. Modification is generally unnecessary.
@@ -3263,11 +3189,9 @@ Wait for flashing to complete. The serial console displays the following output:
 
 ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250538791_31a47052_641a_4f7d_9bfd_9f96cad079f6.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250538386_3cc0bf16_c6f2_4438_b483_39600b07921f.jpeg)
 
 Wait for flashing to complete. The serial console displays the following output:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250538791_31a47052_641a_4f7d_9bfd_9f96cad079f6.png)
 
 
 LED1 on the carrier board also blinks.
@@ -3306,7 +3230,7 @@ This example flashes the 256 MB NAND configuration:
 
 1. Copy the MfgTool archive to the Windows PC and extract it.
 
-   Archive path: `用户资料/Linux/烧录工具/mfgtools.zip`.
+   Archive path: `鐢ㄦ埛璧勬枡/Linux/鐑у綍宸ュ叿/mfgtools.zip`.
 
 2. Connect the 5 V power supply and move the power switch toward the power connector, as shown.
 
@@ -3333,27 +3257,21 @@ This example flashes the 256 MB NAND configuration:
 
    ![](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250540659_1a378d22_9ae2_4f4b_8573_2c383d788f9d.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250539169_014d8913_fc05_4ce9_b33a_5825508363c8.png)
 
 3. Set DIP switches 1 and 2 to ON. Other positions may be set arbitrarily.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250539525_9089cb30_5956_4842_8b2d_47d9d4569d2c.jpeg)
 
 4. Double-click `mx6ull-256mnand-256mddr-cmd.vbs` to launch the preconfigured flashing script.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250539817_babeb5db_5815_47a6_906b_d1862f501580.png)
 
 5. Connect the USB OTG cable as shown.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250540095_d01468ce_4b7c_42c6_a430_8856c41116b8.png)
 
    The device is automatically detected as HID:
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250540390_69848ea0_a2cd_4313_8e21_00c7b2ca7e2d.png)
 
 6. Click **start** to begin flashing. If a formatting dialog appears, click **Cancel** or leave it untouched. Wait for flashing to complete.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/1715250540659_1a378d22_9ae2_4f4b_8573_2c383d788f9d.png)
 
 
 7. When **Done** appears, click **stop**, then **Exit**. Power off the board. Set DIP switches 4, 5, and 8 to ON and 1, 2, 3, 6, and 7 to OFF. Power on the board to boot from NAND.
@@ -3431,8 +3349,7 @@ root@fl-imx6ull:~# nandwrite -p /dev/mtd4 /run/media/sda1/target/zImage
 Writing data to block 0 at offset 0x0
 Writing data to block 1 at offset 0x20000
 Writing data to block 2 at offset 0x40000
-…
-```
+鈥?```
 
 **Device Tree Update**
 
