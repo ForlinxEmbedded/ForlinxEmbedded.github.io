@@ -20,6 +20,8 @@ HARDWARE
    :caption: HARDWARE
    :maxdepth: 2
 
+   okmx6ull-s-hardware-manual-en
+
    
 
 
@@ -29,6 +31,9 @@ SOFTWARE
 .. toctree::
    :caption: SOFTWARE
    :maxdepth: 2
+
+   okmx6ull-s-linux4.1.15-user-manual-en
+   okmx6ull-s-linux4.1.15-user-compilation-manual-en
 
 
 
