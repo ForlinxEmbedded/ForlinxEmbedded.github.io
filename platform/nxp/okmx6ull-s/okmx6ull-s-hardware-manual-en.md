@@ -51,8 +51,6 @@ For more information about the i.MX 6ULL, visit the NXP (formerly Freescale) web
 
 [https://www.nxp.com/products/processors-and-microcontrollers/arm-processors/i.mx-applications-processors/i.mx-6-processors/i.mx-6ull-single-core-processor-with-arm-cortex-a7-core:i.MX6ULL](<https://www.nxp.com/products/processors-and-microcontrollers/arm-processors/i.mx-applications-processors/i.mx-6-processors/i.mx-6ull-single-core-processor-with-arm-cortex-a7-core:i.MX6ULL>)
 
----
-
 ## 2. SoM Overview
 
 ### 2.1 FETMX6ULx-S SoM Views
@@ -890,8 +888,6 @@ The following figure shows the dimensions of the carrier board castellated pad f
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-hardware-manual-en/1777080802510_9929a476_75a7_4d1b_895b_f911053013d5.png)
 
----
-
 ## 5. Hardware Design Guidelines
 
 ### 5.1 Boot Configuration
@@ -952,8 +948,6 @@ The current CPU thermal limits are 85 °C junction temperature for throttling an
 
 - **Peak current: Maximum current during startup.**
 - **Steady-state current: Current measured at the startup screen after boot.**
-
----
 
 ## 7. Minimal System Schematic
 
