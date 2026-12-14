@@ -1,4 +1,4 @@
-# Linux 4.1.15_User's Manual_2.5
+# Linux 4.1.15_User's Manual_V2.5
 
 Document classification: □ Top secret □ Secret □ Internal information ■ Open
 
