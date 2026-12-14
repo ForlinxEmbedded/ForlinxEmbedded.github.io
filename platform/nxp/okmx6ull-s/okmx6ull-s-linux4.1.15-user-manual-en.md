@@ -109,7 +109,7 @@ Verify that the DIP switches are set to the required boot mode. See Section *1.3
 
 **Notes:**
 - **Serial settings: 115200 baud, 8 data bits, 1 stop bit, no parity, and no flow control.**
-- **The default serial console account is `root`, with no password. To change the password, see Section 3.1.4.1, FTP Service. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.4  浠ュお缃戠浉鍏虫湇鍔?)**
+- **The default serial console account is `root`, with no password. To change the password, see Section 3.1.4.1, FTP Service. **
 - **Install a serial terminal emulator on the Windows PC.**
 
 The following procedure uses PuTTY as an example:
