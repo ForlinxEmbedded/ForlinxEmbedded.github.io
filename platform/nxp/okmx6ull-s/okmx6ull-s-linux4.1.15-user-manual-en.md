@@ -2053,7 +2053,7 @@ This example tests UART2 by exchanging data between the board and a PC serial te
 
 2. Open the PC serial terminal and select the detected COM port. Configure 115200 baud, 8 data bits, 1 stop bit, no parity, and no flow control. Set it to transmit `abcdefg` every second, then open the port.
 
-   ![](images/37.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/37.png)
 
 3. Run the board-side test program with matching serial settings. The program automatically transmits `abcdefgh`.
 
@@ -2075,7 +2075,7 @@ This example tests UART2 by exchanging data between the board and a PC serial te
    The output confirms that UART2 receives data from the PC terminal.
 
 
-   ![](images/38.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/38.png)
 
  The PC terminal receives data from the board test program.
 
