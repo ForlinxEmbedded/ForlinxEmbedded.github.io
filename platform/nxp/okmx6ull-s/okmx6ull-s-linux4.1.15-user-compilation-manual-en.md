@@ -40,7 +40,7 @@ After downloading the installer, double-click it to launch the installation wiza
 
 1. Double-click the installer to open the installation wizard.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/OKMX6ULL-C_Linux4_1_15_User_Compilation_Manual/1715130553055_61c21413_07de_4beb_bed5_891acde85934.png)
+   ![Image](1715130553055_61c21413_07de_4beb_bed5_891acde85934.png)
 
 2. Click **Next**.
 
