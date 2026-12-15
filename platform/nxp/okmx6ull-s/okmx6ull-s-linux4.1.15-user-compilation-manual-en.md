@@ -32,7 +32,7 @@ This chapter uses VMware Workstation 15 Pro v15.1.0 to demonstrate virtual machi
 
 Download Workstation Pro from the [VMware website](<https://www.vmware.com/cn.html>) and obtain a product key. The licensing options described in this manual are a purchased license or a trial version.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250649578_09e16fbc_59c1_4d49_a5a8_3172ed25c323.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/OKMX6ULL-C_Linux4_1_15_User_Compilation_Manual/1715130552795_1efff5fc_4341_43b9_aeb1_bd723941779d.png)
 
 After downloading the installer, double-click it to launch the installation wizard.
 
@@ -40,39 +40,37 @@ After downloading the installer, double-click it to launch the installation wiza
 
 1. Double-click the installer to open the installation wizard.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250649944_b0987105_6acb_4501_9663_cf6d1a540211.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/OKMX6ULL-C_Linux4_1_15_User_Compilation_Manual/1715130553055_61c21413_07de_4beb_bed5_891acde85934.png)
 
 2. Click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250650194_b10c092b_77fe_4913_bbbd_86486dd3cbee.png)
+   ![Image](1715130553376_df065571_fcfa_4fde_83f1_e25539acc3b4.png)
 
 3. Check **I accept the terms in the license agreement** and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250650471_0a54974c_df2d_4b1b_9c02_a5d106ff6fee.png)
+   ![Image](1715130553578_781988f3_7dac_4da4_ab14_4ffc52417275.png)
 
 4. Select the desired installation location and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250650743_e5ddca04_05d5_46f6_a19f_6c5b33c640f6.png)
+   ![Image](1715130553799_5e6fd4d4_9d73_41e7_b325_2e3b3a3423cf.png)
 
 5. Select the checkbox shown below and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250650979_63c982b4_db34_4564_8a06_641828ffa7d9.png)
+   ![Image](1715130554136_cf6e6cf5_3ff8_4e60_b72f_7d96205b4ce7-1797299804055.png)
 
 6. Select the shortcut options and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250651289_595b38db_24dc_4734_abd1_380b1ab91231.png)
+   ![Image](1715130554602_7f51a899_ebcf_4dd9_bad3_1be0b24bd24f.png)
 
 7. Click **Install**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250651590_c560b970_19f8_4ab8_8213_ba1267f98e38.png)
+   ![Image](1715130554863_0a8ad89a_74aa_4fb0_8ed5_e8ae0bfe9798.png)
 
 8. Wait for the installation to complete.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250651864_51dcc286_cc19_4621_a781_6556cbcbe41b.png)
+   ![Image](1715130555089_e26d12b8_7cc4_4afe_b9e1_3ff3d86cc4ae.png)
 
 9. Click **Finish** to begin using the trial version. For long-term use, obtain a license from the official website and enter the license key.
-
----
 
 ## 2. Preconfigured Ubuntu Development Environment
 
@@ -85,11 +83,11 @@ VMware supports importing an existing virtual machine or creating a new one. Thi
 
 Download the Forlinx development environment and compare the MD5 checksum of the downloaded archive with the supplied checksum. If the values differ, download the archive again.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402951335_d7801284_b8dd_4dd5_a6ab_6ceb3f82eec4.png)
+![Image](1715130667841_7dd3f795_e862_4ab5_9123_97a4322a44b8.png)
 
 Select all archive files, right-click, and extract them to `MX6UL&MX6ULL-linux4.1.15-VM15.1.0-ubuntu18.04`:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402951493_24f7ded4_9905_41e9_8a17_379611892b0e.png)
+![Image](1715130668092_deb6353e_c58e_47a8_8f2c_0494bcde9373.png)
 
 The extracted files are shown below:
 
@@ -99,7 +97,7 @@ Open the `Ubuntu18.04 64 位.vmx` file in the `MX6UL&MX6ULL-linux4.1.15-VM15.1.0
 
 1. Open VMware Workstation.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402951929_ed8f1ee9_2b2d_4d35_aae8_4ba6f06d4919.png)
+   ![Image](1715130668618_c3be439a_e840_4e42_a78f_1544448e447f.png)
 
 2. Navigate to the extracted `MX6UL&MX6ULL-linux4.1.15-VM15.1.0-ubuntu18.04` directory and double-click the virtual machine configuration file.
 
@@ -107,27 +105,17 @@ Open the `Ubuntu18.04 64 位.vmx` file in the `MX6UL&MX6ULL-linux4.1.15-VM15.1.0
 
 3. Click **Start this virtual machine** to boot Ubuntu.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402952378_b9ac95a7_b068_4ffe_ad9d_73e683e505e8.png)
+   ![Image](1715130669055_44003c55_25ea_4813_a29a_21ae2bb43ac1.png)
 
 4. Enter the default username and password (`forlinx` for both), then click **Sign in**.
 
    ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402952623_cc74cd33_52f9_4cac_b31b_ea7303d6f1ff.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402952902_73e3106b_f33e_4dcb_9f86_2428add6a2b3.jpeg)
-
----
+   ![Image](1715130669640_b1da4f71_0317_425c_962b_04428e1b57bc.png)
 
 ## 3. New Ubuntu Development Environment Setup
 
- **Note:  The following screenshots repeat the virtual machine import procedure in Chapter 2.**
-
-
-
-
-
-
-
-
+**Note:  The following screenshots repeat the virtual machine import procedure in Chapter 2.**
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250652290_d87c37ef_9b47_4754_92c0_c9759b632989.png)
 
@@ -149,16 +137,6 @@ Open the `Ubuntu18.04 64 位.vmx` file in the `MX6UL&MX6ULL-linux4.1.15-VM15.1.0
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250653246_50ee0206_8600_4f6f_8d30_14c5a51739d1.png)
 
-
-
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250653553_4e443eeb_a8df_47e8_982e_abbb7724c10b.png)
-
-
-
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250653810_1520eb35_3257_4c89_90f2_5b7244e1a44c.png)
-
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250654125_77cf7581_2da1_4d9e_9bf2_3f0bd98d79db.png)
-
 **Note: Use the preconfigured virtual machine if you are unfamiliar with environment setup. Skip this chapter if you do not need to create a new environment.**
 
 This chapter covers Ubuntu setup, cross-compiler installation, and Qt Creator installation. Skip the Qt Creator installation if Qt is not required.
@@ -169,61 +147,61 @@ This chapter covers Ubuntu setup, cross-compiler installation, and Qt Creator in
 
 1. Open VMware Workstation and click **Create a New Virtual Machine**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250654331_159ec813_aa75_47d5_9667_5968740c4dc3.png)
+   ![Image](1715130873710_b80a1010_8d6a_4ba1_8849_570651261519.png)
 
 2. Select Custom and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250654582_fb5c5910_498f_44bd_82e0_5733d9f217b3.png)
+   ![Image](1715130873998_716f2d13_f787_45ab_8034_3684dd19f526.png)
 
 3. Select the hardware compatibility level for your VMware version. To check the installed version, select **Help → About VMware Workstation**. Click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250654941_53e5ddba_0152_4d5a_803b_b53fc71b1ac6.png)
+   ![Image](1715130874359_e15e9c36_4757_4c02_9d31_2b1f6621e444.png)
 
 4. Select **Install operating system later** and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250655160_fc056e2c_0edf_42a0_8bc4_3dfdedafb3ce.png)
+   ![Image](1715130874643_3c1b5ca9_329e_4aee_bff3_3cbe693f69a2.png)
 
 5. Keep the default and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250655400_fa1c96f0_b54d_4670_a26d_0901977e7232.png)
+   ![Image](1715130874873_6a547ee4_c88f_4467_aa57_6f62406eef17.png)
 
 6. Change the virtual machine name and installation location, and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250655631_15658fc1_9803_461d_ba87_6fc7e9159d71.png)
+   ![Image](1715130875136_bf052855_fc99_4273_8e0e_30c7e6de4c5e.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250655884_acb053c9_3652_4875_9f19_f7c4bd0dd771.png)
+   ![Image](1715130875393_5d7c2ff3_a199_44b9_93cc_384f20420379.png)
 
 7. Allocate memory according to the host system resources.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250656109_6e63f81d_9497_4184_9780_d5fedd41a3d2.png)
+   ![Image](1715130875638_fb0ecd2e_a95f_45cc_95b8_033ac8bed1c4.png)
 
 8. Select the network type (NAT by default) and click **Next**. Retain the default settings until the disk capacity configuration step.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250656358_db31cb18_1a69_4083_9cbd_02db0b32014a.png)
+   ![Image](1715130875870_58ea3361_855b_4639_b0f5_923e361758bd.png)
 
 9. Retain the default LSI I/O controller:
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250656591_4b8cdae0_c791_410a_a960_c6cd67c32dce.png)
+   ![Image](1715130876113_0bc98951_16b5_4084_90c8_37d896225d4b.png)
 
 10. Retain the default SCSI disk type.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250656848_6700f71a_c6f5_4ebd_9f7b_2501a052f7bd.png)
+  ![Image](1715130876355_b630e6a2_e66c_4629_bad9_95a5142f811e.png)
 
 11. Here, select **Create a new virtual disk**:
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250657119_02f63bc2_c9e8_4f04_b85e_069bb30ff41d.png)
+   ![Image](1715130876565_ef041689_7337_4abc_9d05_63b82dfd2f92.png)
 
 12. Set the disk capacity to 200 GB, select the virtual disk storage format, and click **Next**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250657393_834fba94_2792_47ef_8e94_21c60e662a61.png)
+   ![Image](1715130876873_7c0856e0_6814_46f2_b1c3_4777c3f1ba82.png)
 
 13. Retain the default disk filename.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250657782_0418e264_ad77_4ef1_9d23_2cf6c63b5d8a.png)
+   ![Image](1715130877128_50148b1b_37d8_4af0_9227_6bf60c93f956.png)
 
 14. Retain the default settings and click **Finish**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250657988_98de6671_745e_486a_a923_590d484b5180.png)
+   ![Image](1715130877325_cd17f07f_bb68_4ef0_bf8d_bcffdcef5d5e.png)
 
 The virtual machine is now ready for operating system installation.
 
@@ -237,19 +215,19 @@ Download the 64-bit Ubuntu 18.04.5 image (`ubuntu-18.04.5-desktop-amd64.iso`) fr
 
 1. Right-click the new Ubuntu 64-bit virtual machine and select **Settings**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250658473_de8c5d2c_1d08_4537_bf45_a2f558581ed1.png)
+   ![Image](1715130877889_7e5b736b_ed71_4266_9d79_2af0c01d3ea4.png)
 
    The **Virtual Machine Settings** dialog appears:
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250658757_b5a5f240_a3a9_44ee_8fa2_88f76a2be2b8.png)
+   ![Image](1715130878173_7f3b9c86_a789_4b74_9139_237498289208.png)
 
 2. Select **CD/DVD (SATA)**, choose **Use ISO image file**, browse to the downloaded Ubuntu image, and click **OK**.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250659133_f325cb05_e991_4161_a68f_c9939452af4e.png)
+   ![Image](1715130878386_465f332a_846b_4654_9492_c7b334ae6452.png)
 
 3. Verify network connectivity, then start the virtual machine to install Ubuntu.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250659373_c7dca9f7_183a_4630_badb_154d46224d0f.png)
+   ![Image](1715130878629_7b9c4978_111f_4d6a_87c8_d74e18db979f.png)
 
    Wait for the Ubuntu installer to appear:
 
@@ -271,7 +249,7 @@ Download the 64-bit Ubuntu 18.04.5 image (`ubuntu-18.04.5-desktop-amd64.iso`) fr
 
 7. Select your time zone (Shanghai in this example) and click **Continue**. Set the username and password, then click **Continue** to start installation.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250661064_de71116f_08ef_47a8_82fc_1923d9178e4f.png)
+   ![Image](1715130880702_8f6f15db_0b72_41bb_baf3_8223b6f98062.png)
 
 8. If the network connection is slow, click **Skip**. This does not affect installation.
 
@@ -281,17 +259,17 @@ Download the 64-bit Ubuntu 18.04.5 image (`ubuntu-18.04.5-desktop-amd64.iso`) fr
 
    ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250661628_90b80530_29b1_4007_bed1_1cf68dcc8a79.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250661941_2b6d6a33_970e_4bd9_9492_3ec34a514ea3.png)
+   ![Image](1715130881280_a25cd0ea_662d_4a5e_804d_c3409035be54.png)
 
 10. After restarting, log in with the configured username and password.
 
    ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250662245_fb9f41e7_d24a_4629_97b1_0f255f8549d6.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250662574_58381b3f_1da9_4862_b373_839b54f71db9.png)
+   ![Image](1715130881840_80f09913_0c90_45a6_8bcc_f8bf91fa6d34.png)
 
 11. Configure the virtual machine as shown below, click **OK**, then restart it to verify that Ubuntu boots normally.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250662852_6d162bcc_d18e_4e89_9f11_9954113785db.png)
+  ![Image](1715130882093_342df8a6_a76b_4820_8df6_adae03cb2607.png)
 
 #### 3.1.3 Basic Ubuntu Configuration
 
@@ -300,8 +278,6 @@ Configure Ubuntu 18.04 after installation.
 ##### VMware Tools Installation
 
 1. VMware Tools enables clipboard sharing and file drag-and-drop between the Windows host and Ubuntu guest. Select **Virtual Machine → Install VMware Tools**.
-
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250663205_d0bec76a_ce59_4a94_ad32_58561811b733.png)
 
 2. In Ubuntu, open the VMware Tools CD icon on the desktop.
 
@@ -315,7 +291,7 @@ Configure Ubuntu 18.04 after installation.
 
    ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250663889_aa23e1aa_e0b9_4dfb_bb3f_b2ae80421729.png)
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250664176_59dd525c_9f71_4287_8c5c_a983cfb28e1f.png)
+   ![Image](1715130883509_768a0307_4af6_4ee0_88af_6715ef57e4b2.png)
 
 5. Press **Ctrl+Alt+T** to open a terminal and extract the archive. When prompted by `sudo`, enter the password and press Enter. Password characters are not displayed.
 
@@ -353,7 +329,7 @@ Configure Ubuntu 18.04 after installation.
 
 After installation, clipboard sharing and automatic display resizing are available. If the guest does not fill the screen, select **View → Auto Adjust Size → Fit Guest Now** to verify display resizing.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250664407_5c5b939b_3514_4dc3_b76f_81f47e3fc962.png)
+![Image](1715130883706_0b9259e7_9335_4895_9e6a_47c8b270fd70.png)
 
 ##### Basic Settings
 
@@ -367,7 +343,7 @@ Use the Ubuntu settings interface shown below to configure the system.
 
 Verify Internet connectivity. In the virtual machine settings, select **Network Adapter → NAT Mode**.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250664850_426b93c2_7c9b_4d7a_91fa_243e1ff3d0fc.png)
+![Image](1715130884252_18d04452_e6c6_4ac7_a7be_b8243e124e2a.png)
 
 In NAT mode, Ubuntu can obtain an IP address dynamically and access the Internet through the host network adapter.
 
@@ -383,7 +359,7 @@ Configure dynamic IP address assignment.
 
 For the TFTP and SFTP server configurations in this manual, use bridged networking. The host and guest network adapters communicate through a virtual bridge. Configure Ubuntu on the same subnet as the host.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250665664_f28edc2d_29d3_4b2d_8cdf_88279a9a2067.png)
+![Image](1715130885296_2e06ca75_268a_48ca_b8d8_d3e0df3cf340.png)
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250665963_a669c00c_d5ba_4131_bf90_ade0a2933857.png)
 
@@ -399,13 +375,13 @@ Assign a static IP address on the same subnet as the host.
 
 In the virtual machine settings, select **USB Controller**, set compatibility to USB 3.0, and click **OK**. This enables USB 3.0 device connectivity.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250666517_80d9b767_1b4d_476d_9a8f_dd56fddd00a6.png)
+![Image](1715130886408_8d3ca670_ba9e_4095_8922_fa0612b8ebbb.png)
 
 Start the virtual machine and insert a USB flash drive. Right-click the USB device icon in the lower-right corner and select **Connect**. A new mount directory indicates that the drive is connected.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250666787_851404e7_f650_4495_b07a_095751a6b002.png)
+![Image](1715130886606_5c2f1d8f_b5b5_41b9_9380_b4658f50c8ae.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250667108_447fa612_457d_4c9e_8a39_5311d768f6ca.png)
+![Image](1715130886802_39cd79c3_8476_4aee_840b_4909dfce8097.png)
 
 #### 3.1.6 Required Library Installation
 
@@ -491,9 +467,9 @@ forlinx@ubuntu:~/work$ ./qt-creator-opensource-linux-x86_64-3.2.1.run
 
 Follow the prompts in the graphical installer:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250668799_4745684c_4a5b_4fe5_8a67_4e441be2ad1e.png)
+![Image](1715130888223_7286e0f2_c770_4453_b3ca_ea4551750c0b.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250669000_4fdc8c16_426d_4916_8daa_6b47e8b08e3d.png)
+![Image](1715130888466_f4e7734a_41e3_4822_b570_e3363bdf6067.png)
 
 Select the desired installation directory.
 
@@ -541,7 +517,7 @@ Configure the Qt Creator build environment before compiling applications.
 
 4. You will return to the Qt Version configuration box. Enter Qt 5.6.2 for Version name.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250670159_e0bfb7ea_0f68_4e1b_a2a9_008d88b33448.png)
+   ![Image](1715130889406_5c81a0f9_9e69_47ba_8799_704f8bc84dbe.png)
 
 5. Click **Apply**, then **OK**.
 
@@ -630,11 +606,11 @@ VMware Tools enables shared folders between the Windows host and Ubuntu guest. T
 
 Select **Virtual Machine → Settings**.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250671057_8862cd7e_512e_4bd3_83b9_0e8d131f11a8.png)
+![Image](1715131102725_8c309a2c_faeb_452b_b442_009fea435688.png)
 
 Click **Options**, enable **Shared Folders**, set the shared directory on the Windows host, and click **OK**.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715250671449_7c3cd503_50cd_4462_aaea_da10d90f8e8e.png)
+![Image](1715131102937_07075d0b_532f_48f2_947d_8aaa50a98e27.png)
 
 Place the required files in the Windows shared folder: `linux-4.1.15.tar.bz2`, `rootfs-console.tar.bz2` (the example filesystem), `wdttest.c`, and the Qt test application `audio`.
 
