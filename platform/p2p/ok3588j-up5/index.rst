@@ -2,15 +2,15 @@
 
    📌 To return to the **main Forlinx documentation site**, visit:
 
-   `Forlinx Documentation Main Page <https://forlinxembedded.github.io/>`_
+   `Forlinx Documentation Main Page <https://docs.forlinx.net/>`_
 
    🔗 Official product overview:
-   
-   **OK3588-UP5** (Coming Soon)
+
+   `FET3588J-UP5 System On Module <https://www.forlinx.net/product/fet3588j-up5-rockchip-rk3588-som-197.html?utm_source=forlinxdocs&utm_medium=organic&utm_campaign=docs>`_
 
 
 ====================
-OK3588-UP5 Manual
+OK3588J-UP5 Manual
 ====================
 
 HARDWARE
@@ -21,31 +21,13 @@ HARDWARE
    :maxdepth: 2
 
 
-
-   
-
-
-
-
-
-   
-
-   
-
-
-SOFTWARE 
+SOFTWARE
 ---------
 .. toctree::
    :caption: SOFTWARE
    :maxdepth: 2
 
-   ok3588-up5-linux6.1-user-manual-en
-
-
-
-
-
-
+   OK3588J-UP5_Linux6_1_User_Manual
 
 APPLICATION NOTE
 -----------------
@@ -53,9 +35,8 @@ APPLICATION NOTE
 .. toctree::
    :caption: APPLICATION NOTE
    :maxdepth: 2
-   
-   RK Development Manual <https://forlinxembedded.github.io/rockchip/rk-development-manual/index.html>
 
+   RK Development Manual <https://forlinxembedded.github.io/rockchip/rk-development-manual/index.html>
 
 
 ===========
