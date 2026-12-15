@@ -243,7 +243,7 @@ Before network login, first make sure the direct network connection between the 
 1. Connect eth0 of the development board to the computer with a network cable and power on the board. After the kernel starts, the blue heartbeat LED on the SoM blinks; once the network card connected to the computer starts normally, its LED blinks rapidly, and the network connection can then be tested.
 2. **Turn off the computer firewall (how to turn off the firewall is not described here; it is a general computer operation)**, press Win+R to open the Run window, enter cmd, and click OK.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/Image_20261215141310.png)
+​        ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/Image_20261215141310.png) 
 
 3. Use the ping command to test the network connection between the computer and the development board.
 
@@ -512,7 +512,7 @@ Generally, you can simply turn off the power. If there are operations such as da
 
 **Note: For products that users design based on the SoM, if an accidental power loss may cause an abnormal system shutdown, measures such as power-loss protection can be added to the design.**
 
-## 3. OK3588-UP5 GUI Function Test
+## 3. GUI Function Test
 
 The OK3588 platform provides very complete support for Qt, especially for multimedia-related classes such as video decoding and playback, camera, and video recording, all of which can achieve the best results by combining hardware encoding/decoding with OpenGL.
 
@@ -801,7 +801,7 @@ Configure the OK3588 in different-screen mode and connect two MIPI displays; tou
 
 ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351321180_01971e73_4b5f_4962_b944_b9c62ce98167.png)
 
-## 4. OK3588-UP5 Command Line Function Test
+## 4. Command Line Function Test
 
 The OK3588-UP5 platform has a rich set of built-in command-line tools for users.
 
@@ -2548,7 +2548,7 @@ New clock: GstAudioSinkClock
 0:00:03.5 / 0:00:30.1 (11.9 %)
 ```
 
-## 6. OK3588-UP5 Camera Test
+## 6. Camera Test
 
 ### 6.1 Camera Interface Introduction
 
@@ -3308,7 +3308,7 @@ Redistribute latency...
 0:00:03.7 / 99:99:99.**Note: In the current version, do not use waylandsink for display; encoding with gst-launch-1.0 will stutter.**
 ```
 
-## 7. OK3588-UP5 Display Interface Test
+## 7. Display Interface Test
 
 ### 7.1 Display Interface Introduction
 The OK3588-UP5 is based on the RK3588 VOP2 (Video Output Processor 2.0) unified display architecture and supports multiple display interfaces including HDMI, eDP, MIPI DSI and DP. It can drive up to 4 independent display outputs simultaneously.
