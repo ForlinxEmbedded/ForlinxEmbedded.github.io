@@ -75,11 +75,11 @@ The SoM and carrier board of the Forlinx OK3588-UP5 development platform are con
 
 The main interfaces are shown in the figures below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_0.png)
 
 **Front View**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1787705265362_5b355cb6_f140_4778_ac9f_18f0cc5176e7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1787705265362_5b355cb6_f140_4778_ac9f_18f0cc5176e7.png)
 
 **Rear View**
 
@@ -112,7 +112,7 @@ Table 3-2 Recommended operating conditions:
 
 To switch to "Normal Mode", simply add `#include "rk3588j.dtsi"` to the include references in the kernel device tree. The path is: kernel/arch/arm64/boot/dts/rockchip/OK3588-UP5-common.dtsi
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1788251825210_a1c0142b_67d0_4413_816b_cbbb955f7fa2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1788251825210_a1c0142b_67d0_4413_816b_cbbb955f7fa2.png)
 
 The RK3588 commercial-grade SoM frequencies are as follows:
 
@@ -177,7 +177,7 @@ The OK3588 development board provides two system login methods: serial port logi
 + Network cable (for SSH network login)
 + Screen: connect the screen according to the interfaces of the development board (to view the system display)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1797305544788_3_1797312204085.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1797305544788_3_1797312204085.png)
 
 ### 2.2 Installing the Debug Serial Port Driver
 The debug serial port of the OK3588-UP5 platform uses a Type-C interface with an on-board USB-to-UART chip, so customers do not need to buy a USB-to-serial debug tool; it is extremely simple and convenient to use.
@@ -186,15 +186,15 @@ The debug serial port of the OK3588-UP5 platform uses a Type-C interface with an
 
 After extraction, double-click xrusbser_ver2200_installer.EXE; the following interface appears.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351313278_31e8cea1_be9a_4848_8e4b_9b8be76302a2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351313278_31e8cea1_be9a_4848_8e4b_9b8be76302a2.png)
 
 Click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351313373_06404340_7a23_43c8_9de1_666a73813f03.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351313373_06404340_7a23_43c8_9de1_666a73813f03.png)
 
 Click "Finish".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351313500_82519009_9258_4a29_8256_98d1b3d99ae8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351313500_82519009_9258_4a29_8256_98d1b3d99ae8.png)
 
 ### 2.3 Serial Port Login
 #### 2.3.1 Serial Connection Settings
@@ -209,22 +209,22 @@ The following uses the PuTTY terminal program as an example to introduce the ser
 
 1. First confirm the serial port number connected to the computer: check the serial port number in Device Manager, and use the port number actually recognized by the computer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1718954727852_9c9b1c4a_e1c9_4599_b47f_7248258645a1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1718954727852_9c9b1c4a_e1c9_4599_b47f_7248258645a1.png)
 
 2. Open PuTTY settings; set Serial line to the COM number used by the computer and select a baud rate of 115200.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351313651_00068a65_4382_44c2_8b0a_ba47a778411c.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351313651_00068a65_4382_44c2_8b0a_ba47a778411c.png)
 
 3. After the above settings, you can enter the COM number used by the computer in Saved Sessions. The figure below uses COM42 as an example; save the settings, then when opening the serial port again simply select the saved port number and click "Open".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351313721_43e7e2e6_0605_4661_ba93_536054545061.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351313721_43e7e2e6_0605_4661_ba93_536054545061.png)
 
 #### 2.3.2 Serial Port Login
 After the terminal software on the PC is configured, connect the PC and the development board with the serial cable, connect the power supply, and power on the board. The boot information can be seen in the terminal software.
 
 The following boot information indicates a successful boot; press Enter to create a new command line:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351313823_daf9a2aa_5f22_4157_a731_677e65109b20.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351313823_daf9a2aa_5f22_4157_a731_677e65109b20.png)
 
 ### 2.4 Network Login
 #### 2.4.1 Network Connection Test
@@ -243,11 +243,11 @@ Before network login, first make sure the direct network connection between the 
 1. Connect eth0 of the development board to the computer with a network cable and power on the board. After the kernel starts, the blue heartbeat LED on the SoM blinks; once the network card connected to the computer starts normally, its LED blinks rapidly, and the network connection can then be tested.
 2. **Turn off the computer firewall (how to turn off the firewall is not described here; it is a general computer operation)**, press Win+R to open the Run window, enter cmd, and click OK.
 
-​        ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/Image_20261215141310.png) 
+​        ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/Image_20261215141310.png) 
 
 3. Use the ping command to test the network connection between the computer and the development board.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1718954728585_22cc0ffd_0558_45ae_90c2_d581345a261a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1718954728585_22cc0ffd_0558_45ae_90c2_d581345a261a.png)
 
 If data is returned, the network connection is normal.
 
@@ -259,15 +259,15 @@ If data is returned, the network connection is normal.
 
 Log in to the development board using SSH
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351314042_c79ad4a6_df3a_45d9_aace_66ffb640ffe9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351314042_c79ad4a6_df3a_45d9_aace_66ffb640ffe9.png)
 
 Click "Accept".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351314112_3d3a708b_6763_4f34_b3bf_dd6f61ce786d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351314112_3d3a708b_6763_4f34_b3bf_dd6f61ce786d.png)
 
 After the window opens, enter the account root and the password root.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351314198_ae580892_f4f7_47d5_b731_914bd24c59cb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351314198_ae580892_f4f7_47d5_b731_914bd24c59cb.png)
 
 #### 2.4.3 SFTP
 🛤️ Path: `User Materials\3-Tools\FileZilla_3.24.0.0_win64-setup.exe`
@@ -276,7 +276,7 @@ The OK3588 development board supports the SFTP service and it is enabled automat
 
 Install and open the FileZilla tool in Windows, then click to open the Site Manager.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1718954729099_282246fe_f588_46d3_b4ea_4c670fb661bc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1718954729099_282246fe_f588_46d3_b4ea_4c670fb661bc.png)
 
 **Note:**
 
@@ -361,7 +361,7 @@ The device tree path is: `kernel/arch/arm64/boot/dts/rockchip/OK3588-UP5-common.
 
 In the kernel source, open the device dtsi file and find the following node:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351314501_a0223b1d_a188_42f0_802f_0530a965c5ff.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351314501_a0223b1d_a188_42f0_802f_0530a965c5ff.png)
 
 This node is **disabled** by default; change it to okay to enable the node. Modify it according to the screen requirements.
 
@@ -413,7 +413,7 @@ The optional disp_type parameters are "sync" for same-screen display and "async"
 
 Assign VP0 to HDMI0 and VP1 to HDMI1; VP2 is unused. Set the primary display to HDMI0.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351314601_3eca831d_f0d3_4f4c_837c_d785119a3442.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351314601_3eca831d_f0d3_4f4c_837c_d785119a3442.png)
 
 After saving, recompile to generate the image.
 
@@ -525,36 +525,36 @@ Qt version: `Qt5.15.11`
 ### 3.1 GUI Function Introduction
 After the development board boots, the desktop is displayed as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316344_463429f7_4a31_4674_bad8_d8c902ce592c.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316344_463429f7_4a31_4674_bad8_d8c902ce592c.png)
 
 ### 3.2 Hardware Decoding Experience
 Click the desktop icon to open the video player `video player`
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316425_0676a655_ce3d_46a8_b9de_5e48d636e8bc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316425_0676a655_ce3d_46a8_b9de_5e48d636e8bc.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789725290558_60bc6ab2_f7f2_4c66_b7a8_91fc85806450.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789725290558_60bc6ab2_f7f2_4c66_b7a8_91fc85806450.png)
 
 **Note: The directory containing the test video files is: /userdata/media/*.mp4**
 
 ### 3.3 OpenGL Test
 The OK3588 supports OpenGL ES3.2; click the desktop icon to perform the OpenGL test
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316606_01358464_aa36_4f36_9a07_0d3bd1d8398a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316606_01358464_aa36_4f36_9a07_0d3bd1d8398a.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316684_672ffdbf_959f_46ca_ae9e_3fb01a47f498.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316684_672ffdbf_959f_46ca_ae9e_3fb01a47f498.png)
 
 ### 3.4 Music Playback Test
 `musicplayer` is a simple audio test application that can be used to check whether the sound card works properly, and can also be used as a simple audio player.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1719278341970_5c6cd369_0684_4285_9340_adfa65217a71.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1719278341970_5c6cd369_0684_4285_9340_adfa65217a71.png)
 
 Click the application icon and the following interface appears
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316756_28a3b672_db71_4ba2_8ae1_a6428a27311b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316756_28a3b672_db71_4ba2_8ae1_a6428a27311b.png)
 
 Click the button in the lower left corner and select the test audio `/usrdata/piano2-CoolEdit.mp3`
 
@@ -594,30 +594,30 @@ The `4G/5G` test program is used to test the OK3588 external 5G module (RM500U).
 
 This test also supports the 4G module (EM05-CE). With the power off, insert the 4G module and SIM card; after powering on and the system starts, open the test application.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1719278342369_aae4c7ce_35ea_4a39_9d07_a58b76a04fb3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1719278342369_aae4c7ce_35ea_4a39_9d07_a58b76a04fb3.png)
 
 After clicking the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316868_c47e047e_04c1_4268_b83d_9c813f903b9b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316868_c47e047e_04c1_4268_b83d_9c813f903b9b.png)
 
 Click the connect button; the program automatically enters the dialing process and obtains the IP and sets DNS, etc. After waiting patiently for a few seconds, click the ping button to perform the test.
 
 ### 3.6 Network Configuration Test
 The OK3588 can use the `Network` network configuration application to select between dhcp and static modes; static mode can configure the IP address, subnet mask, gateway and DNS.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351316939_e9ddaf90_0ee5_4931_9372_e65ecb79bc66.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351316939_e9ddaf90_0ee5_4931_9372_e65ecb79bc66.png)
 
 Click the application icon:
 
 The DHCP mode interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317009_4286ad7a_c56a_408d_8ada_7de0be61d8ed.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317009_4286ad7a_c56a_408d_8ada_7de0be61d8ed.png)
 
 Select DHCP, select the network card device to be configured in interface, check Enable below, and click Setting to restart the network and obtain an IP address automatically.
 
 The STATIC mode interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317142_0cb3af17_3fa0_4ec0_b6b1_71d7321c309f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317142_0cb3af17_3fa0_4ec0_b6b1_71d7321c309f.png)
 
 Select the network card device to be configured in interface, enter the IP to be set in the IP field, the subnet mask in the Netmask field, the gateway in the Gataway field, and DNS in the DNS field.
 
@@ -628,22 +628,22 @@ Select the network card device to be configured in interface, enter the IP to be
 
 **Note: An abnormal time on the development board can cause certificate problems. When using the browser, do not turn off the power immediately, or use the sync command on the command line before turning off the power; otherwise the browser may exit abnormally and fail to run properly, which can only be resolved by reflashing.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317260_e7c1248e_e6b3_4560_8e9a_57e446bfea36.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317260_e7c1248e_e6b3_4560_8e9a_57e446bfea36.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1718954745936_2b14cb7c_5b24_4d52_b285_03c603531ff6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1718954745936_2b14cb7c_5b24_4d52_b285_03c603531ff6.png)
 
 **Note: Click File->Quit at the top to exit the browser.**
 
 ### 3.8 Watchdog Test
 `Watchdog` is an application used to test whether the watchdog function works properly
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317433_94b90a68_9cef_44a3_8ec9_4fb0e2505c4f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317433_94b90a68_9cef_44a3_8ec9_4fb0e2505c4f.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317519_4e22b6e4_494e_4a39_b789_3a1a6158d282.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317519_4e22b6e4_494e_4a39_b789_3a1a6158d282.png)
 
 Check Feed dog and click the Start button; the watchdog function is then started and the program feeds the watchdog, so the system does not reboot under normal conditions;
 
@@ -652,22 +652,22 @@ Uncheck Feed dog and click the Start button; the watchdog function starts normal
 ### 3.9 Keypad Test
 `Keypad` is used to test whether the platform's built-in keys are available:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317596_36ef4a69_0516_4fee_8d2b_f81dae4bdea8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317596_36ef4a69_0516_4fee_8d2b_f81dae4bdea8.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317679_fc41b2e4_0eae_4806_9e73_57453a6e3e43.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317679_fc41b2e4_0eae_4806_9e73_57453a6e3e43.png)
 
 The OK3588 platform configures the 4 physical keys V+, V-, HOME, MENU and ENTER by default as the volume+ key, volume- key, HOME key, MENU key and ENTER key. When a key is pressed, the corresponding key in the test application turns blue, indicating that the key function works properly.
 
 ### 3.10 RTC Test
 With the `RTC` application, you can view and set the current system time:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317762_d0889285_df9c_476d_a194_aa2c3378f0d1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317762_d0889285_df9c_476d_a194_aa2c3378f0d1.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317844_34ea013d_5a0d_459b_b7d3_fd22004a47eb.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317844_34ea013d_5a0d_459b_b7d3_fd22004a47eb.png)
 
 In Manual mode you can set the desired time; after setting, click the apply button to complete the setting.
 
@@ -676,7 +676,7 @@ With the RTC backup battery installed, power off and restart the development boa
 ### 3.11 UART Test
 The `Terminal` application is a tool for testing the on-board UART interfaces of the OK3588.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317916_32c9f1d5_a689_4d01_a745_a9f2bd72e2a4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317916_32c9f1d5_a689_4d01_a745_a9f2bd72e2a4.png)
 
 The schematic of the OK3588 carrier board shows 3 serial ports brought out: UART2, UART4 and UART9, of which UART2 is the debug serial port and UART9 is the 485 serial port. The default device names of UART4 and UART9 on the development board are ttyS4 and ttyS9 respectively. 
 
@@ -690,37 +690,37 @@ The schematic of the OK3588 carrier board shows 3 serial ports brought out: UART
 
 This test uses UART9 (ttyS9) and performs the serial port test in loopback mode. According to the development board schematic, short the TX and RX pins of UART9, corresponding to PIN20 and PIN22 respectively.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351317992_63c44538_d18b_4eff_b962_5e01900855a6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351317992_63c44538_d18b_4eff_b962_5e01900855a6.png)
 
 After shorting, open the test program.
 
 Click the settings on the right, select the serial port, baud rate and other parameters, and click apply. The parameters are set successfully. Then click the first button on the right to connect.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318102_9494f664_8a1d_4c91_a594_37954c3f9783.jpg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318102_9494f664_8a1d_4c91_a594_37954c3f9783.jpg)
 
 Click "1" on the keyboard to send automatically; because of the short, the received "1" is also displayed on the terminal.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318256_8529a108_54ad_46a0_a218_67b19579034c.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318256_8529a108_54ad_46a0_a218_67b19579034c.png)
 
 ### 3.13 Backlight Test
 `BackLight` is the LCD backlight adjustment application:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318382_8ae72085_54df_4385_aeda_a7e316314d4f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318382_8ae72085_54df_4385_aeda_a7e316314d4f.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318551_d13dae64_3911_4853_bb99_2e285296067e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318551_d13dae64_3911_4853_bb99_2e285296067e.png)
 
 Drag the slider in the interface to set the LCD backlight brightness. The minimum brightness in the APP is set to 5 and the maximum to 200. If the brightness you need is outside this range, adjust it on the command line or refer to `04_Command-Line Function Tests/LCD Backlight Adjustment Function`.
 
 ### 3.14 Ping Test
 `Ping` is a GUI version of the commonly used network test command ping:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318721_567f2723_b77d_49f5_b45a_a4c26d96eca8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318721_567f2723_b77d_49f5_b45a_a4c26d96eca8.png)
 
 Click the application icon
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318807_2f54cfb0_df02_4286_a1d4_391e8f7d4825.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318807_2f54cfb0_df02_4286_a1d4_391e8f7d4825.png)
 
 Enter the target IP to ping in the hostname field; after clicking the ping key, the result field shows the ping result. Click stop to stop the ping test, and click clear to clear the information in result.
 
@@ -734,20 +734,20 @@ Click the desktop icon `QtMultScreen` to test multi-screen different-screen disp
 
 Enable multiple screens according to the UBOOT menu configuration chapter, and set HDMI as the primary screen.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351318980_06679843_ea48_459c_9847_a444a7852570.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351318980_06679843_ea48_459c_9847_a444a7852570.png)
 
 After clicking the "show" button, a window pops up on the other screen; the Qt window can be moved on the other screen with the mouse.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351319111_7cecfcea_40b5_46d5_b1e5_8835c8863570.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351319111_7cecfcea_40b5_46d5_b1e5_8835c8863570.png)
 
 ### 3.16 Database Test
 `Sqlite` is the Sqlite database test application
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351319202_550cd790_6e32_4637_8db3_1b2eb54dfba9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351319202_550cd790_6e32_4637_8db3_1b2eb54dfba9.png)
 
 Click the application icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351319416_a5b2526d_fcdc_401c_a923_12b27e906621.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351319416_a5b2526d_fcdc_401c_a923_12b27e906621.png)
 
 ### 3.17 Tftp System Upgrade
  **Note:**
@@ -762,7 +762,7 @@ Click the application icon:
 
 Install and open Tftpd64.4.64.exe to perform the test
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351319583_e2fa93bc_924e_4aaa_83e0_872fd89bdb5a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351319583_e2fa93bc_924e_4aaa_83e0_872fd89bdb5a.png)
 
 **CurrentDirectory**: select the path where the OK3588-UP5 partition firmware is stored.
 
@@ -772,9 +772,9 @@ Install and open Tftpd64.4.64.exe to perform the test
 
 1. Open the desktop `TftpUpdate` application
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1787727031662_55c533c0_e877_49eb_8535_40deadf7df4a.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1787727031662_55c533c0_e877_49eb_8535_40deadf7df4a.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351320372_cb5508d6_34a6_46c0_9c41_92614e6c5650.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351320372_cb5508d6_34a6_46c0_9c41_92614e6c5650.png)
 
 Fill it in according to the actual situation. Select the firmware to be updated.
 
@@ -782,14 +782,14 @@ Click `Tftp:Off` to change it to `Tftp:On`; restart the board.
 
 The serial port print information is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351320656_ca522624_bf9d_4cbf_9126_1c4740d585b0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351320656_ca522624_bf9d_4cbf_9126_1c4740d585b0.png)
 
 ### 3.18 UbootMenu
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351320846_32399cad_be82_4786_9b9e_ba02cde099c4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351320846_32399cad_be82_4786_9b9e_ba02cde099c4.png)
 
 Click the application icon to enter:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789725295581_0f06e653_50ba_4e80_86df_23e18431c64f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789725295581_0f06e653_50ba_4e80_86df_23e18431c64f.png)
 
 ### 3.19 Different-Screen Touch
 Configure the OK3588 in different-screen mode and connect two MIPI displays; touching each MIPI screen does not affect the other.
@@ -799,7 +799,7 @@ Configure the OK3588 in different-screen mode and connect two MIPI displays; tou
 - **This function is supported only when MIPI is set as the primary screen first;**
 - **When HDMI0 is set as the primary screen and MIPI1 as the secondary screen, touching MIPI1 affects the primary screen.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351321180_01971e73_4b5f_4962_b944_b9c62ce98167.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351321180_01971e73_4b5f_4962_b944_b9c62ce98167.png)
 
 ## 4. Command Line Function Test
 
@@ -963,7 +963,7 @@ root@OK3588-UP5-buildroot:~# memory_bandwidth.sh
 
 Taking the OK3588-UP5 as an example, the print information is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351323283_1ada25d7_ae48_4265_959d_143c709090b9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351323283_1ada25d7_ae48_4265_959d_143c709090b9.png)
 
 The DDR write bandwidth of the OK3588-UP5 is about 4500M/s and the read bandwidth is about 7658M/s.
 
@@ -1007,7 +1007,7 @@ The schematic of the OK3588-UP5 platform carrier board shows 4 serial ports brou
 
 This test uses UART9 (ttyS9) and requires a loopback serial port test (connected with a jumper cap/DuPont wire). According to the development board schematic, short the RX and TX pins of UART9, corresponding to PIN20 and PIN22 respectively.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351323516_a4685384_f9f9_4d21_bf44_15b326eaa448.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351323516_a4685384_f9f9_4d21_bf44_15b326eaa448.png)
 
 After shorting, open the test program.
 
@@ -1025,9 +1025,9 @@ If the serial port prints the above content after execution, the serial communic
 #### 4.6.2 485 Interface Test
 The test uses the two RS485 interfaces UART5 and UART7 to test against each other. Before the test, connect the A and B pins of the two RS485 interfaces, A to A and B to B. The carrier board connectors of the two RS485 interfaces are as follows: UART5 corresponds to PIN2 and PIN3 of P29, and UART7 corresponds to PIN2 and PIN3 of P31:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786350641605_1c00da47_70d5_4d40_b0a4_550bab994775.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786350641605_1c00da47_70d5_4d40_b0a4_550bab994775.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786350641683_b4fbae59_b991_4a32_98dc_17f92dce00ed.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786350641683_b4fbae59_b991_4a32_98dc_17f92dce00ed.png)
 
 Use two terminals to log in to the development board: one is the UART0 debug port, the other uses SSH login.
 
@@ -1570,7 +1570,7 @@ The OK3588-UP5 platform supports two types of WIFI/Bluetooth combo modules: AW-X
 
 WiFi module installation method:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789961065646_ee54c90a_14ab_45d1_91c2_657f0e2f7eb5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789961065646_ee54c90a_14ab_45d1_91c2_657f0e2f7eb5.png)
 
 ### 4.14.1 STA Mode
 Before using the wifi function, configure it with the following steps:
@@ -1772,15 +1772,15 @@ The OK3588-UP5 supports the 4G module EM05-CE. Connect the 4G module and insert 
 
 4G module installation method:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789961140861_6683c426_04a8_4324_bfd5_4549d9e5abb1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789961140861_6683c426_04a8_4324_bfd5_4549d9e5abb1.png)
 
 SIM card type:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351323644_1bdf754b_81f3_4d53_b7f8_fd8160e1c052.jpg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351323644_1bdf754b_81f3_4d53_b7f8_fd8160e1c052.jpg)
 
 SIM card insertion direction:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789961156904_b283468a_30ec_4f71_ade6_4900091432c6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789961156904_b283468a_30ec_4f71_ade6_4900091432c6.png)
 
 1. After the module is connected and the development board and module are powered on, use the lsusb command to view the USB status
 
@@ -1860,15 +1860,15 @@ OK3588-UP5 supports the 5G module RM500U. Connect the 5G module and insert the S
 
 5G module installation method:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789961190638_e767e261_bd05_4f0a_9910_3a044a8169fc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789961190638_e767e261_bd05_4f0a_9910_3a044a8169fc.png)
 
 SIM card type:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351323827_78a7d0fc_bc3c_4e55_ba5b_c21edb9bb4b5.jpg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351323827_78a7d0fc_bc3c_4e55_ba5b_c21edb9bb4b5.jpg)
 
 SIM card installation method:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1789961254014_c1ec7fe6_c2bd_41c7_a1d3_49adda88a3be.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1789961254014_c1ec7fe6_c2bd_41c7_a1d3_49adda88a3be.png)
 
 1. After the module is connected and the development board and module are powered on, use the lsusb command to view the USB status
 
@@ -2025,7 +2025,7 @@ The inference result considers it 88.5% likely to be a Borzoi.
 
 The image used in this test is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351323939_ccdaa89c_93c7_476f_81d8_5d66fff0f3a6.jpg)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351323939_ccdaa89c_93c7_476f_81d8_5d66fff0f3a6.jpg)
 
 ### 4.19 Type-C Test
 The OK3588-UP5 has 2 Type-C interfaces with automatic HOST/DEVICE mode detection. Device mode can be used for flashing, ADB file transfer and debugging; Host mode accepts ordinary USB devices.
@@ -2033,7 +2033,7 @@ The OK3588-UP5 has 2 Type-C interfaces with automatic HOST/DEVICE mode detection
 #### 4.19.1 Host Mode
 Connect a USB flash drive and view the insertion information.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351324030_7a686b8d_e65c_48f4_b1ba_19a43dd2aecf.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351324030_7a686b8d_e65c_48f4_b1ba_19a43dd2aecf.png)
 
 #### 4.19.2 Device Mode
 Connect the Type-C0 interface of the development board to a PC with a USB data cable; the development board is recognized by the PC as a slave device. You can interact with it or transfer files via ADB.
@@ -2139,7 +2139,7 @@ sqlite> .quit			                                                // Exit the data
 ### 4.22 ADC Test
 The OK3588-UP5 development board provides 8 ADC channels; an adjustable resistor is connected to the saradc2, saradc3 and saradc4 channels. saradc2 is selected for the test. The ADC pin hardware diagram is shown below; input voltage is applied to pin 1 of P12. The chip currently uses a 1.8 V reference voltage corresponding to the 12-bit ADC maximum value of 4096.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351324209_550aa7aa_19be_4dc3_a210_b86f0e68fe89.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351324209_550aa7aa_19be_4dc3_a210_b86f0e68fe89.png)
 
 Corresponding relationship:
 
@@ -2160,7 +2160,7 @@ root@OK3588-UP5-buildroot:~# cat /sys/bus/iio/devices/iio:device0/in_voltage2_ra
 
 The schematic of the OK3588-UP5 platform carrier board shows two SPI interfaces brought out: SPIA and SPIB. The default device names of SPIA and SPIB on the development board are spidev0.0 and spidev1.0 respectively. 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351324281_e40ad1e8_afac_4bf7_81f9_08bb0dc449fc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351324281_e40ad1e8_afac_4bf7_81f9_08bb0dc449fc.png)
 
 **After shorting, open the test program.**
 
@@ -2218,11 +2218,11 @@ The OK3588-UP5 platform supports sleep and wake-up.
 
 Short-press the power key (KEY3); the effect is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351324374_782d98eb_6e06_405a_aadd_1d3d5ac0385f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351324374_782d98eb_6e06_405a_aadd_1d3d5ac0385f.png)
 
 Short-press the power key (KEY3) again to wake up:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351324469_49c92d1d_60b4_41aa_92a2_b6cc1f617ad9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351324469_49c92d1d_60b4_41aa_92a2_b6cc1f617ad9.png)
 
 ### 4.26 Adding a Startup Script
 #### 4.26.1 Temporarily Adding a Startup Script
@@ -2896,7 +2896,7 @@ Freeing pipeline ...
 
 For raw sensors such as the OV13855, each sensor corresponds to 5 device nodes:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1788251794281_b429bb98_316f_4f55_85a3_5a37953792f6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1788251794281_b429bb98_316f_4f55_85a3_5a37953792f6.png)
 
 `Mainpath:` refers to an output node of the Rockchip ISP, which can output full-resolution images; it is generally used for taking photos and capturing Raw images.
 
@@ -3327,7 +3327,7 @@ The RK3588 VOP2 contains 4 Video Ports (VPs); each VP can independently drive on
 
 The connection relationship between **RK3588 VPs** and the display interfaces is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351330423_e167b2bb_b675_40a5_893f_5dfbf7365bc3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351330423_e167b2bb_b675_40a5_893f_5dfbf7365bc3.png)
 
 ### 7.3 Display Interface Specifications
 The maximum output resolutions and protocol standards of the RK3588 display interfaces are as follows:
@@ -3370,11 +3370,11 @@ Extract the file from the above path to any directory and run it with administra
 
 Open the DriverInstall.exe program and click "Driver Installation".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_80_1797317138771.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_80_1797317138771.png)
 
 When the driver is installed successfully, click "OK".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_81.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_81.png)
 
 #### 8.2.2 Full OTG Flashing Test
 **8.2.2.1 RKDevTool Flashing Test**
@@ -3396,15 +3396,15 @@ Hold down the recovery key on the development board without releasing it, then p
 
 Open the Rockchip development tool:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_82_1797317250077.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_82_1797317250077.png)
 
 Click "Advanced Function" -> "Erase All" to perform the erase operation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_83_1797317334556.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_83_1797317334556.png)
 
 Click the "Upgrade Firmware" tab, then click the "Firmware" button to select the complete upgrade image update.img. The program will parse the firmware, so wait a moment. Once the firmware is loaded, click "Upgrade".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_84_1797317847256.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_84_1797317847256.png)
 
 **8.2.2.2 FactoryTool Flashing Test**
 
@@ -3417,23 +3417,23 @@ FactoryTool is used for batch OTG flashing in factory production. It does not ne
 
 🛤️ Path: `User Materials\3-Tools\FactoryTool_v1.91.zip`
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_85_1797317873732.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_85_1797317873732.png)
 
 Click to select the firmware.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_86_1797317896554.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_86_1797317896554.png)
 
 Click Start; when a loader device is detected, flashing will begin automatically.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_87.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_87.png)
 
 Downloading firmware:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_88_1797317932799.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_88_1797317932799.png)
 
 The upgrade succeeds; the system will not reboot, so power it off and on again to start, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_89_1797317947562.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_89_1797317947562.png)
 
 #### 8.2.3 Step-by-Step OTG Flashing Test
 During the R&D phase, performing a full flash every time is very time-consuming, so this section introduces how to flash individual partitions with the OTG flashing tool.
@@ -3442,25 +3442,25 @@ During the R&D phase, performing a full flash every time is very time-consuming,
 
 First, after the OK3588-linux-release compilation is complete, the individual partition images can be found in the rockdev directory.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351333959_bf347d3f_4fae_421b_8676_e9b54edae421.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351333959_bf347d3f_4fae_421b_8676_e9b54edae421.png)
 
 Take flashing the userdata partition alone as an example to demonstrate the flashing method.
 
 Connect the development board to the host with a Type-C cable, hold down the recovery key without releasing it, then press the reset key to reset the system; release the recovery key after about two seconds. The system will prompt that a loader device has been found.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_95_1797318023410.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_95_1797318023410.png)
 
 Click the Device Partition Table" button to read the partition addresses automatically.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_92_1797318045467.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_92_1797318045467.png)
 
 When prompted whether to update the download addresses, click "Yes"; "Read partition table succeeded" will be reported:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_93_1797318069669.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_93_1797318069669.png)
 
 Check the partition and click the area to the right of the partition to select the partition image.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_94_1797318100725.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_94_1797318100725.png)
 
 Click the "Run" button to flash automatically and restart.
 
@@ -3468,7 +3468,7 @@ Click the "Run" button to flash automatically and restart.
 
 If the loader is damaged and Loader mode cannot be entered, hold down the maskrom key on the carrier board (next to the RTC battery holder on the carrier board), then press the reset key to enter maskrom mode for flashing.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_96_1797318155209.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_96_1797318155209.png)
 
 The system will then prompt that a maskrom device has been found. The flashing process is the same as in loader mode; it is best to use update.img for flashing.
 
@@ -3485,19 +3485,19 @@ TF card creation and flashing test
 
 Copy SDDiskTool_v1.78.zip to any directory in Windows. Run SD_Firmware_Tool.exe with administrator privileges.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_97_1797318174731.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_97_1797318174731.png)
 
 Select the disk device, check `Firmware Upgrade`, select update.img, and click Start to create.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_98_1797318208817.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_98_1797318208817.png)
 
 Format the TF card and click "Yes".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_99_1797318282223.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_99_1797318282223.png)
 
 When card creation succeeds, click "OK".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1796977826333_100_1797318331006.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1796977826333_100_1797318331006.png)
 
 Insert the TF card into the development board and start it; the system will automatically enter the flashing process. When flashing is complete, both the screen and the serial port will prompt:
 
@@ -3514,7 +3514,7 @@ In mass production, the heartbeat LED on the SoM can be used to judge whether fl
 
 Serial port information about the flashing status:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588-up5/ok3588-up5-linux6.1-user-manual-en/1786351334826_432350cf_33fc_4433_a2bd_bd7ef0079891.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/OK3588J-UP5_Linux6_1_User_Manual/1786351334826_432350cf_33fc_4433_a2bd_bd7ef0079891.png)
 
 If the system does not restart automatically after the TF card is removed, a manual restart also completes the flashing. Please wait patiently during the flashing process.
 
