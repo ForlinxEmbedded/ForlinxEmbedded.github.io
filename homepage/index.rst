@@ -386,9 +386,9 @@ Pin-to-Pin UP Series
 
     <div class="product-card">
      <a href="p2p/ok3588-up5/index.html" target="_blank" rel="noopener noreferrer">
-       <img src="_static/images/p2p/OK3588-UP5.webp" alt="OK3588-UP5" class="product-image" />
+       <img src="_static/images/p2p/OK3588J-UP5.webp" alt="OK3588J-UP5" class="product-image" />
      </a>
-     <h3 class="product-title">OK3588-UP5</h3>
+     <h3 class="product-title">OK3588J-UP5</h3>
      <div class="btn-group">
        <a href="https://www.forlinx.net/product/fet3588j-up5-rockchip-rk3588-som-197.html" target="_blank" rel="noopener noreferrer" class="btn btn-website">Specs</a>
        <a href="p2p/ok3588-up5/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-doc">Docs</a>
