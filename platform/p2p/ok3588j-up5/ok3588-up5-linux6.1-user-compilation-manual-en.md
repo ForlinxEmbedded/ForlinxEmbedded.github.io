@@ -75,21 +75,21 @@ This chapter covers installation of VMware Workstation 17 Pro v17.0.0.
 
 Register for a Broadcom account, sign in, and download VMware Workstation Pro from [https://support.broadcom.com/group/ecx/downloads](https://support.broadcom.com/group/ecx/downloads).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351236198-c2c485fc-7660-4c2b-8652-4b0df234ef77.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351236198_c2c485fc_7660_4c2b_8652_4b0df234ef77.png)
 
 Search for **VMware Workstation** and select VMware Workstation Pro in the results.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351236345-41174115-357d-4f59-9da9-4849cbebe864.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351236345_41174115_357d_4f59_9da9_4849cbebe864.png)
 
 Download the required version of VMware Workstation Pro.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351236437-ee4b136b-dcae-480d-9170-c75fc927503b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351236437_ee4b136b_dcae_480d_9170_c75fc927503b.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351236539-a121e471-c41d-4981-884d-b49a67f1fe6f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351236539_a121e471_c41d_4981_884d_b49a67f1fe6f.png)
 
 Click **Yes**, fill in your personal information, and then click **Yes**.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351236772-1fd92e6f-480e-4eee-b292-0fbf6c68b36d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351236772_1fd92e6f_480e_4eee_b292_0fbf6c68b36d.png)
 
 ### 1.2 VMware Workstation Installation
 
@@ -141,19 +141,19 @@ VMware supports both preconfigured and newly created virtual machines. This sect
 
 Download the development environment provided by Forlinx. Calculate the MD5 checksum of each archive and compare it with the supplied checksum file. Download the archive again if the values do not match.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351239248-fd56aead-7af4-47fe-afe1-d476b1415c92.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351239248_fd56aead_7af4_47fe_afe1_d476b1415c92.png)
 
 1. Hold down the **Shift** key, right-click an empty area of the folder, and select **Open PowerShell window here** to open the window shown below.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351239391-0e6f2158-5242-4c39-8c0f-de16e79da320.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351239391_0e6f2158_5242_4c39_8c0f_de16e79da320.png)
 
 2. Enter the command `certutil -hashfile <filename> md5` to verify each archive in turn, and compare the result with the MD5 values in the `checksums.md5` file. If a checksum does not match, download the source again from the network drive.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351239487-bb7c6065-4e5a-4502-ae59-341ed07978e4.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351239487_bb7c6065_4e5a_4502_ae59_341ed07978e4.png)
 
 3. After verifying the checksums, select all archives and extract them to the current directory.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351239573-8b060822-fa0d-48ba-8ba2-faf31b9b7336.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351239573_8b060822_fa0d_48ba_8ba2_faf31b9b7336.png)
 
 ### 2.2 Development Environment Startup
 
@@ -163,7 +163,7 @@ Download the development environment provided by Forlinx. Calculate the MD5 chec
 
 2. Browse to the extracted `OK35XX-linux6.1-VM17-ubuntu22.04` directory, select **OK35XX.vmx**, and click **Open**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351239739-7c148c4d-32dd-49c2-9495-9f983576f73e.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351239739_7c148c4d_32dd_49c2_9495_9f983576f73e.png)
 
 3. After loading, click **Power on this virtual machine**.
 
@@ -175,7 +175,7 @@ Download the development environment provided by Forlinx. Calculate the MD5 chec
 
 5. Log in with the default username `forlinx` and password `forlinx`.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351240002-7e44a76c-fc17-4a1c-9f68-a86c7a9fdd17.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351240002_7e44a76c_fc17_4a1c_9f68_a86c7a9fdd17.png)
 
    The system display is shown below.
 
@@ -259,7 +259,7 @@ The next section describes Ubuntu installation in the virtual machine.
 
 Download the 64-bit Ubuntu 22.04.5 image, `ubuntu-22.04.5-desktop-amd64.iso`, from [https://releases.ubuntu.com/jammy/](https://releases.ubuntu.com/jammy/).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351243303-8c320e35-6dde-4820-a351-44e78da724d3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351243303_8c320e35_6dde_4820_a351_44e78da724d3.png)
 
 ##### 3.1.2.2 Ubuntu Image Installation
 
@@ -279,39 +279,39 @@ Download the 64-bit Ubuntu 22.04.5 image, `ubuntu-22.04.5-desktop-amd64.iso`, fr
 
 5. After the virtual machine starts, wait for the installation screen shown below to appear and click **Install Ubuntu** on the right.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244157-27338450-3dd2-422e-bbd2-2607e2def408.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244157_27338450_3dd2_422e_bbd2_2607e2def408.png)
 
 6. Select the preferred language and click **Continue**. The default language is English and can be changed later.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244251-843fad95-fd60-457b-b414-46b5b030a91b.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244251_843fad95_fd60_457b_b414_46b5b030a91b.png)
 
 7. Select **Normal installation** and click **Continue**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244351-cdd6abd4-0e53-4bd0-b4cc-6eff81ce63a3.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244351_cdd6abd4_0e53_4bd0_b4cc_6eff81ce63a3.png)
 
 8. Select **Erase disk and install Ubuntu** and click **Install Now**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244444-9c6549f2-4beb-4e86-bc59-3bccd6047e97.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244444_9c6549f2_4beb_4e86_bc59_3bccd6047e97.png)
 
 9. Click **Continue**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244531-fc7ac72a-7dea-4e59-8d28-256353e2c215.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244531_fc7ac72a_7dea_4e59_8d28_256353e2c215.png)
 
 10. Enter **Shanghai** and click **Continue**.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796691705118-a686e8e1-f622-445e-9eaf-1eacccb821e7.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1796691705118_a686e8e1_f622_445e_9eaf_1eacccb821e7.png)
 
 11. Set your name, computer name, account, password, and confirm password, then click **Continue**.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244736-58891a44-f216-497f-8a70-e1d4fd204deb.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244736_58891a44_f216_497f_8a70_e1d4fd204deb.png)
 
 12. When the installation is complete, the system screen is shown below. Click the `forlinx` account and enter the password `forlinx`.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244837-c642b486-dd2f-443d-9cff-f6d7e3e70118.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244837_c642b486_dd2f_443d_9cff_f6d7e3e70118.png)
 
 You will then enter the system desktop.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351244971-529a5f99-8e1d-4419-911d-9b0f57442d1b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351244971_529a5f99_8e1d_4419_911d_9b0f57442d1b.png)
 
 #### 3.1.3 Basic Ubuntu Configuration
 
@@ -321,7 +321,7 @@ After installing Ubuntu 22.04, some configuration is required.
 
 Install open-vm-tools to enable clipboard sharing and file drag-and-drop between the Windows host and the virtual machine. Right-click the desktop and select **Open in Terminal**.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245112-d26027e8-0cca-404b-8b67-ccf4e09fdb58.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245112_d26027e8_0cca_404b_8b67_ccf4e09fdb58.png)
 
 ```plain
 forlinx@ubuntu:~$ sudo apt-get update                        //update the download source information
@@ -330,13 +330,13 @@ forlinx@ubuntu:~$ sudo apt-get install open-vm-tools open-vm-tools-desktop //ins
 
 After installing open-vm-tools, restart the virtual machine. Click **View** in the menu bar, then **Resize Guest Display**, then **Autofit Guest** to enable full-screen display.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245234-3f1f97b0-a0a1-4cd8-92f8-30a0678bf1fc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245234_3f1f97b0_a0a1_4cd8_92f8_30a0678bf1fc.png)
 
 ##### 3.1.3.2 Basic Settings
 
 Use the Ubuntu settings interface shown below to configure the system.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245406-b778a8fb-61fa-4dda-a74c-4f360b94b713.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245406_b778a8fb_61fa_4dda_a74c_4f360b94b713.png)
 
 #### 3.1.4 Ubuntu Network Configuration
 
@@ -352,15 +352,15 @@ In NAT mode, the virtual machine can obtain its IP address dynamically and acces
 
 Open Settings:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245766-d6340c53-122a-4d6a-b593-0dfce48cd561.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245766_d6340c53_122a_4d6a_b593_0dfce48cd561.png)
 
 Configure the network:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245870-6d92621b-c27a-4ad2-b89d-f1368a1c7c3f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245870_6d92621b_c27a_4ad2_b89d_f1368a1c7c3f.png)
 
 Set the network to obtain an IP address automatically, set DNS to `8.8.8.8`, and click **Apply**.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245969-ae58f7a1-d3c1-4b76-a5bf-627de336f582.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245969_ae58f7a1_d3c1_4b76_a5bf_627de336f582.png)
 
 ##### 3.1.4.2 Bridged Mode
 
@@ -372,15 +372,15 @@ Change the network adapter's network connection mode to **Bridged mode**.
 
 Open Settings:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351245766-d6340c53-122a-4d6a-b593-0dfce48cd561.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351245766_d6340c53_122a_4d6a_b593_0dfce48cd561.png)
 
 Configure the network:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351246508-4d1fc906-b51e-429a-904c-3366984cdc70.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351246508_4d1fc906_b51e_429a_904c_3366984cdc70.png)
 
 Configure a static IP address on the same subnet as the host PC.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351246841-e481d060-7228-49c3-bb39-283e80f3f2d0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351246841_e481d060_7228_49c3_bb39_283e80f3f2d0.png)
 
 **Note: The IP addresses and DNS values in this section are examples only. Adjust them to match your network configuration.**
 
@@ -392,13 +392,13 @@ Open the virtual machine settings, select the USB controller, set compatibility 
 
 After starting the virtual machine, insert the USB flash drive. Right-click the USB drive icon in VMware Workstation and select **Connect**.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247015-e28c2dcc-0ac1-4f35-a3a4-e2bb151548a9.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247015_e28c2dcc_0ac1_4f35_a3a4_e2bb151548a9.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247151-fabcada4-71b4-4a59-afa1-d73370491cbd.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247151_fabcada4_71b4_4a59_afa1_d73370491cbd.png)
 
 Click the USB drive icon to enter the USB drive directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247245-d5f05072-6f3c-4b5e-9f0c-716a6130638b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247245_d5f05072_6f3c_4b5e_9f0c_716a6130638b.png)
 
 #### 3.1.6 Basic Library Installation
 
@@ -457,35 +457,35 @@ forlinx@ubuntu:~/aarch64-buildroot-linux-gnu_sdk-buildroot$ ./relocate-sdk.sh
 
 2. A graphical installation window will appear. Click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247350-6d92729e-f9ba-4eba-9fe9-0e0b6eca3984.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247350_6d92729e_f9ba_4eba_9fe9_0e0b6eca3984.png)
 
 3. If you already have a Qt account, enter your account and password in the Login field. If you do not have a Qt account, enter your email address, password, and confirmation password in the Sign-up section, select the service terms, and click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247462-b86a32fc-32be-43d1-8bbc-91b31e4dea3e.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247462_b86a32fc_32be_43d1_8bbc_91b31e4dea3e.png)
 
 4. Click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247562-87802ab7-63c2-4d68-9844-30e549769077.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247562_87802ab7_63c2_4d68_9844_30e549769077.png)
 
 5. Select the installation path or retain the default, then click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247791-2dd9c550-c431-4b0b-98ef-066e880eedbf.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247791_2dd9c550_c431_4b0b_98ef_066e880eedbf.png)
 
 6. Select the complete installation and click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247887-272cbdf6-9d26-49ab-994f-11222e79fa8c.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247887_272cbdf6_9d26_49ab_994f_11222e79fa8c.png)
 
 7. Accept the license agreement and click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351247974-e133fa5a-4f73-41e1-b3ef-9c10f79eb9ac.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351247974_e133fa5a_4f73_41e1_b3ef_9c10f79eb9ac.png)
 
 8. Click **Install** to begin the installation.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351248155-1fe62c0e-1780-4e01-91dd-0998725729e0.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351248155_1fe62c0e_1780_4e01_91dd_0998725729e0.png)
 
 9. Launch Qt Creator and click **Finish**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351248300-1f85048e-1699-4c76-b79c-cd016f8e6017.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351248300_1f85048e_1699_4c76_b79c_cd016f8e6017.png)
 
 Qt Creator opens automatically. To launch it in the background from a terminal, run the following commands using your installation path:
 
@@ -496,7 +496,7 @@ forlinx@ubuntu:~$ ./qtcreator &
 
 The startup screen is shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351248396-5db82c9d-2ccc-47c3-ae46-3e892fb94f6d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351248396_5db82c9d_2ccc_47c3_ae46_3e892fb94f6d.png)
 
 ## 4. SDK Source Code Compilation and Development
 
@@ -590,11 +590,11 @@ forlinx@ubuntu:~/work/OK3588-linux-source$ ./build.sh
 
 **Note: The SDK uses a prebuilt filesystem by default, located at `OK3588-linux-source/prebuilts/forlinx/rk3588/buildroot/rootfs.ext4`. If you need to build the filesystem yourself, simply delete or move this file.**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250181-a2a05504-fde4-4bcc-af20-8263264d70bd.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250181_a2a05504_fde4_4bcc_af20_8263264d70bd.png)
 
 After a successful build, the system images are generated in the `rockdev` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250274-2d9772a2-8c77-4f64-8b94-a20eeab7a3cc.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250274_2d9772a2_8c77_4f64_8b94_a20eeab7a3cc.png)
 
 Generated file descriptions:
 
@@ -627,7 +627,7 @@ Run the build script from the source directory:
 forlinx@ubuntu: ~/work/OK3588-linux-source$ ./build.sh cleanall
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250346-12678c8b-aeb1-4f51-8ddf-0de8c3180c14.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250346_12678c8b_aeb1_4f51_8ddf_0de8c3180c14.png)
 
 This operation clears all intermediate files but does not affect the source files, including source files that have been modified.
 
@@ -714,25 +714,25 @@ forlinx@ubuntu:~/work/OK3588-linux-source$ ./build.sh kconfig
 
 After adding or modifying the configuration, save and exit. You can then build directly.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250426-cef443a4-5fe3-4bf7-ba49-489fad192420.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250426_cef443a4_5fe3_4bf7_ba49_489fad192420.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250506-972df5e4-9b72-44b6-8ca2-8538b16ef54f.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250506_972df5e4_9b72_44b6_8ca2_8538b16ef54f.png)
 
 Press **/**, enter `USB_SERIAL_CH341`, and press Enter to view the configuration option.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250609-49691f3f-8406-40f4-95ad-9af64a435ebe.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250609_49691f3f_8406_40f4_95ad_9af64a435ebe.png)
 
 Press 1 to open the configuration menu.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250695-150f6937-b55b-4ba9-821a-11ec1ef650d3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250695_150f6937_b55b_4ba9_821a_11ec1ef650d3.png)
 
 The CH341 option is initially disabled. Select it using the space bar. `<*>` builds the driver into the kernel, while `<M>` builds it as a loadable kernel module. Built-in drivers cannot be unloaded after boot; modules can be loaded dynamically at startup and unloaded manually.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250778-589dc8da-f57b-42c2-a5f9-28d834b04ea1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250778_589dc8da_f57b_42c2_a5f9_28d834b04ea1.png)
 
 Select `< Save >`, press Enter, select OK, and exit.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250855-9eb25f90-5dba-4488-a8fb-9a1be23746cf.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250855_9eb25f90_5dba_4488_a8fb_9a1be23746cf.png)
 
 ##### Method 2: Default Configuration File Modification
 
@@ -742,11 +742,11 @@ Add the CH341 configuration `USB_SERIAL_CH341` to the development board kernel c
 forlinx@ubuntu:~/work/OK3588-linux-source$ vi kernel/arch/arm64/configs/OK3588-UP5-linux_defconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351250963-9b9d5e75-286e-4cc0-85ed-ef2ff0fbf62e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351250963_9b9d5e75_286e_4cc0_85ed_ef2ff0fbf62e.png)
 
 Add the `USB_SERIAL_CH341` configuration directly to the configuration file.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251071-80573abf-dae9-47c8-bafa-46415ee7c45e.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251071_80573abf_dae9_47c8_bafa_46415ee7c45e.png)
 
 After completing either configuration method, build the kernel and device tree and replace the corresponding image on the development board.
 
@@ -821,29 +821,29 @@ Complete a full build before configuring Buildroot. Run the following command fr
 forlinx@ubuntu:~/work/OK3588-linux-source$ ./build.sh bconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251166-d5341e2f-78ca-4ab6-833f-a7ced27121e7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251166_d5341e2f_78ca_4ab6_833f_a7ced27121e7.png)
 
 The following page appears after running the command.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251281-782947ed-a078-47ce-bd8d-3b6fad4a2d5d.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251281_782947ed_a078_47ce_bd8d_3b6fad4a2d5d.png)
 
 Press **/**, enter `BR2_PACKAGE_GDB`, and press Enter to view the GDB configuration option.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251359-b8630df0-cff7-40d5-9be8-f0d976750a71.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251359_b8630df0_cff7_40d5_9be8_f0d976750a71.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251518-a06be968-11ad-4545-a580-e79946fe6999.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251518_a06be968_11ad_4545_a580_e79946fe6999.png)
 
 Press 1 to open the configuration menu.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251596-92d3879a-9b6d-4c41-9ef1-c17364b04e22.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251596_92d3879a_9b6d_4c41_9ef1_c17364b04e22.png)
 
 Select gdb using the space bar. The `[*]` indicator confirms that the option is enabled.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251679-7cbf8ccc-1793-466e-88a4-35a6660d4a1b.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251679_7cbf8ccc_1793_466e_88a4_35a6660d4a1b.png)
 
 When gdb is enabled (`[*]`), gdbserver is automatically selected (`-*-`). Select `< Save>`, press Enter, select OK, and exit.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251770-6bffa6f5-d9d9-41e6-8174-4c5ff9748f72.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251770_6bffa6f5_d9d9_41e6_8174_4c5ff9748f72.png)
 
 ##### Method 2: Default Configuration File Modification
 
@@ -853,11 +853,11 @@ Add the GDB configuration `BR2_PACKAGE_GDB` to the development board Buildroot c
 forlinx@ubuntu:~/work/OK3588-linux-source$ vi buildroot/configs/rockchip_ok3588-up5_defconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251873-fb67367d-085b-4372-96eb-7f41829215c0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251873_fb67367d_085b_4372_96eb_7f41829215c0.png)
 
 Open the configuration file and add the GDB configuration. Once the GDB configuration is added, the GDBSERVER feature is automatically included.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351251957-3dcfdfba-657d-4ca3-9ac6-334ed84fb749.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351251957_3dcfdfba_657d_4ca3_9ac6_334ed84fb749.png)
 
 After enabling the feature, build Buildroot individually.
 
@@ -1010,7 +1010,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    demo
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351253743-7385bb77-7ef1-4784-8ce7-46c9d0182085.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351253743_7385bb77_7ef1_4784_8ce7_46c9d0182085.png)
 
 2. Configure the network environment.
 
@@ -1020,7 +1020,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
 
    Set the host IP according to section 3.1.4 of this compilation manual.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351253843-f7d48f1c-7bfc-418d-9dfb-1d7d485d39f3.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351253843_f7d48f1c_7bfc_418d_9dfb_1d7d485d39f3.png)
 
    Development board IP setting:
 
@@ -1028,7 +1028,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    root@OK3588-UP5-buildroot:~# ifconfig eth0 172.20.0.133
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351253932-55a7b8c7-acde-4b24-acc9-db1322f0ab7e.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351253932_55a7b8c7_acde_4b24_acc9_db1322f0ab7e.png)
 
 3. Start remote debugging.
 
@@ -1040,7 +1040,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    root@OK3588-UP5-buildroot:~# gdbserver 172.20.0.195:1234 demo
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254040-99a89df5-3254-4176-ac57-48f74f537f9a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254040_99a89df5_3254_4176_ac57_48f74f537f9a.png)
 
    Host side:
 
@@ -1073,7 +1073,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    (gdb) target remote 172.20.0.133:5021
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254148-0b162d97-1188-41c8-a0d7-16bf3800ff68.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254148_0b162d97_1188_41c8_a0d7_16bf3800ff68.png)
 
    Once connected, you can begin debugging.
 
@@ -1095,7 +1095,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    (gdb) file demo
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254246-9ee2fd01-6acb-461c-ac9c-d6c3d82fb3e4.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254246_9ee2fd01_6acb_461c_ac9c_d6c3d82fb3e4.png)
 
    View the file contents.
 
@@ -1103,7 +1103,7 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    (gdb) l
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254369-77755bfd-443e-4514-80d2-680216ed0b2d.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254369_77755bfd_443e_4514_80d2_680216ed0b2d.png)
 
    Insert breakpoints and view them.
 
@@ -1121,15 +1121,15 @@ GDB implements remote debugging in an embedded system through **gdbserver** (tar
    3       breakpoint     keep y   0x0000005555555808 in main at demo.c:17
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254460-f3255b8e-6c5a-48b6-8287-d03b37f48ae2.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254460_f3255b8e_6c5a_48b6_8287_d03b37f48ae2.png)
 
    Enter `c` to run to each breakpoint and print, until execution finishes.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254550-70594947-f4e5-440b-8b02-78934321b19a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254550_70594947_f4e5_440b_8b02_78934321b19a.png)
 
    Output on the development board:
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254632-f051546e-630f-4f40-8a0f-bf729ea351d0.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254632_f051546e_630f_4f40_8a0f_bf729ea351d0.png)
 
 ### 5.3 Qt Creator Environment Configuration
 
@@ -1145,41 +1145,41 @@ Configure the Qt Creator build environment before compiling Qt applications.
 
 2. Click **Tools** --> **Options** in the Qt Creator menu bar, as shown below.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254718-18f006f8-b4cd-4d0c-8663-ea52cb8c7dd0.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254718_18f006f8_b4cd_4d0c_8663_ea52cb8c7dd0.png)
 
 3. Click **Kits**, then **Compilers**, then **Add** --> **GCC** --> **C**, as shown below.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254795-076ad689-2fbc-4568-a8f4-d67e9f87cc00.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254795_076ad689_2fbc_4568_a8f4_d67e9f87cc00.png)
 
 4. Enter `GCC` in the Name field and the following path in the Compiler path field, then click **Apply**.
 
    🛤️ Path: `/home/forlinx/aarch64-buildroot-linux-gnu_sdk-buildroot/bin/aarch64-linux-gcc`
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254882-3415ba55-e98d-4a2e-ab9e-76116db4d35f.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254882_3415ba55_e98d_4a2e_ab9e_76116db4d35f.png)
 
 5. Click **Kits**, then **Compilers**, then **Add** --> **GCC** --> **C++**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254961-38f284c4-0359-4769-a5a5-a821c367eb9a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254961_38f284c4_0359_4769_a5a5_a821c367eb9a.png)
 
 6. Enter `G++` in the Name field and the following path in the Compiler path field, then click **Apply**.
 
    🛤️ Path: `/home/forlinx/aarch64-buildroot-linux-gnu_sdk-buildroot/bin/aarch64-linux-g++`
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255040-0a5a04ee-d5a2-4a84-a45a-fee8568dcd26.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255040_0a5a04ee_d5a2_4a84_a45a_fee8568dcd26.png)
 
 #### 5.3.2 Qt Version Configuration
 
 1. Click **Kits**, then **Qt Versions**, then **Add**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255132-c88f3cec-f4a5-43b1-9dc8-3d27568def77.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255132_c88f3cec_f4a5_43b1_9dc8_3d27568def77.png)
 
 2. In the dialog that appears, select `/home/forlinx/aarch64-buildroot-linux-gnu_sdk-buildroot/bin/qmake` and click **Open**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255212-befb06ea-5519-42d2-82f4-26e9aadc00f4.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255212_befb06ea_5519_42d2_82f4_26e9aadc00f4.png)
 
 3. In the Qt Versions configuration box, enter `QMAKE` as the Version name, then click **Apply**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255291-3ead088b-5c74-4ed3-ae29-eb1204975bdb.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255291_3ead088b_5c74_4ed3_ae29_eb1204975bdb.png)
 
 #### 5.3.3 Kit Configuration
 
@@ -1187,11 +1187,11 @@ A kit defines the build environment for a project. Combine the previously config
 
 1. Click **Kits**, then **Add**. The configuration section appears.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255380-46c93665-75fd-401d-a5ef-9df3f3fa457f.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255380_46c93665_75fd_401d_a5ef_9df3f3fa457f.png)
 
 2. Change the Name as desired; select **GCC** and **G++** as the Compilers; select **QMAKE** as the Qt Version; then click **Apply** and **OK**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255591-44aed872-c2d7-472a-9381-3b95b5f5ed20.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255591_44aed872_c2d7_472a_9381_3b95b5f5ed20.png)
 
 ### 5.4 Qt Project Compilation, Execution, and Debugging
 
@@ -1245,31 +1245,31 @@ A kit defines the build environment for a project. Combine the previously config
 
 2. Click **File** --> **Open File or Project** in Qt Creator.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255855-b0dea606-a1c0-414b-9799-f53f844aea6d.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255855_b0dea606_a1c0_414b_9799_f53f844aea6d.png)
 
 3. In the dialog that appears, select the `watchdog.pro` project and click **Open**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255978-87bd6594-178a-4851-bc54-5b8fb1dac323.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255978_87bd6594_178a_4851_bc54_5b8fb1dac323.png)
 
 4. Configure the project kit, select **35XXLinux**, and click **Configure Project**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256062-3993f616-a597-4ab3-8b2d-0cc3cc41f0ce.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256062_3993f616_a597_4ab3_8b2d_0cc3cc41f0ce.png)
 
    The project interface is shown below.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256149-936fc70d-67f6-4686-8d3b-626cf05b97cc.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256149_936fc70d_67f6_4686_8d3b_626cf05b97cc.png)
 
 5. Click **Build** --> **Clean All** to clean the project.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256233-42d4ec59-c22d-4706-b0d7-6433381778d1.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256233_42d4ec59_c22d_4706_b0d7_6433381778d1.png)
 
 6. Click **Projects**, then **Build**, and deselect **Shadow build**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256316-1dcbefde-8c3a-4ef0-8098-ac9582929a7c.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256316_1dcbefde_8c3a_4ef0_8098_ac9582929a7c.png)
 
 7. Then click the **hammer icon** to build.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256402-de51a881-2ef1-4d89-aa49-5c9002d8da5d.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256402_de51a881_2ef1_4d89_aa49_5c9002d8da5d.png)
 
    After the build completes, the executable `fltest_qt_watchdog` is generated in `/home/forlinx/work/OK3588-linux-source/app/forlinx/flapp_out/`.
 
@@ -1308,61 +1308,61 @@ A kit defines the build environment for a project. Combine the previously config
 
    Click **Tools** --> **Options** in the Qt Creator menu bar, as shown below.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351254718-18f006f8-b4cd-4d0c-8663-ea52cb8c7dd0.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351254718_18f006f8_b4cd_4d0c_8663_ea52cb8c7dd0.png)
 
    Click **Kits** --> **Debuggers** --> **Add**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256482-13aab587-680f-47a6-86b3-f5ed1f8dea26.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256482_13aab587_680f_47a6_86b3_f5ed1f8dea26.png)
 
    Set Name to `GDB` and Path to `/usr/bin/gdb-multiarch`, then click **Apply**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256677-f7923894-bd71-4d48-84d8-311718d9721f.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256677_f7923894_bd71_4d48_84d8_311718d9721f.png)
 
 4. Configure devices.
 
    Tools --> Options --> Devices --> Devices --> Add.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256831-940ac547-2b37-4082-951f-3b3684558da5.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256831_940ac547_2b37_4082_951f_3b3684558da5.png)
 
    Select **Generic Linux Device** and click **Start Wizard**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256919-1735e2c2-7bc1-48ec-893b-0b49cf0d9507.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256919_1735e2c2_7bc1_48ec_893b_0b49cf0d9507.png)
 
    Enter `Generic Linux Device`, the development board IP address, the development board SSH account and password, and click **Next**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257000-55f99c68-5b4e-4f57-8c9a-f7f54261da51.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257000_55f99c68_5b4e_4f57_8c9a_f7f54261da51.png)
 
    Click **Finish**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257079-0f2c8065-bc96-469a-a202-e2dfb2e133e2.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257079_0f2c8065_bc96_469a_a202_e2dfb2e133e2.png)
 
    The figure below shows that the Ubuntu virtual machine and the development board are connected normally. Click **Close**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1787563244991-eea8280f-3323-493c-9a56-5c24915c195c.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1787563244991_eea8280f_3323_493c_9a56_5c24915c195c.png)
 
    Click **Apply**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257251-85ec8b76-1f94-4b60-98af-5e8722a10aea.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257251_85ec8b76_1f94_4b60_98af_5e8722a10aea.png)
 
 5. Configure the kit.
 
    Open the project file and select the Kit configured earlier.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257343-5284a610-4ada-452c-9c2f-c98d402a711a.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257343_5284a610_4ada_452c_9c2f_c98d402a711a.png)
 
 6. Open the project.
 
    Click **File** and select **Open File or Project**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257438-b620a19a-3e27-4bc0-97e3-b24e31d68e29.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257438_b620a19a_3e27_4bc0_97e3_b24e31d68e29.png)
 
    Select the `watchdog.pro` project and click **Open**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351255978-87bd6594-178a-4851-bc54-5b8fb1dac323.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351255978_87bd6594_178a_4851_bc54_5b8fb1dac323.png)
 
    Select the **35XXLinux** kit to configure the project.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351256062-3993f616-a597-4ab3-8b2d-0cc3cc41f0ce.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351256062_3993f616_a597_4ab3_8b2d_0cc3cc41f0ce.png)
 
    > **Note: To remotely compile and debug this demo, you need to modify the current source code.**
 
@@ -1374,7 +1374,7 @@ A kit defines the build environment for a project. Combine the previously config
    QMAKE_CXXFLAGS_DEBUG += -O0
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257565-0e0eed6c-8d99-4da1-801a-6acc73f9c9f1.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257565_0e0eed6c_8d99_4da1_801a_6acc73f9c9f1.png)
 
    Comment out the following in `buildout.pri`:
 
@@ -1382,23 +1382,23 @@ A kit defines the build environment for a project. Combine the previously config
    #appdata.files = $$PWD/../resource/*
    ```
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257686-b15aff44-ab19-4f9d-b3ec-f216fee16f89.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257686_b15aff44_ab19_4f9d_b3ec_f216fee16f89.png)
 
    Save the files.
 
 7. Configure the project.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257821-3196451e-9837-4fe0-a814-5c3e3291160f.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257821_3196451e_9837_4fe0_a814_5c3e3291160f.png)
 
 8. Build and run the application.
 
    Click the **hammer icon** to build the project, and click the **triangle icon** to run the program on the development board.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351257912-de8ed447-bd8a-47e9-be7a-ba5302ef8069.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351257912_de8ed447_bd8a_47e9_be7a_ba5302ef8069.png)
 
    The development board will run and display the corresponding Qt demo.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258001-1f74bb5d-e8aa-47e6-9be2-0e37b1d7b21d.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258001_1f74bb5d_e8aa_47e6_9be2_0e37b1d7b21d.png)
 
    ```plain
    root@OK3588-UP5-buildroot:~# cd /var/run
@@ -1410,26 +1410,26 @@ A kit defines the build environment for a project. Combine the previously config
 
    Click the X to close the application.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258116-a67e5103-f560-454e-bf9a-09aebe1a535c.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258116_a67e5103_f560_454e_bf9a_09aebe1a535c.png)
 
    Click **Force Quit**.
 
-   ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258208-f9cd0e32-5934-44b9-85f5-a74f5571adad.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258208_f9cd0e32_5934_44b9_85f5_a74f5571adad.png)
 
 10. Debug the application remotely.
 
     Set a breakpoint at the line number on the left side of the code.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258324-63e0e643-11ec-4b9a-9e9c-2b821d619112.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258324_63e0e643_11ec_4b9a_9e9c_2b821d619112.png)
 
     Click the triangle-with-bug icon to debug the code.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258476-b44cddec-ab72-400c-9902-7b327dde92e9.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258476_b44cddec_ab72_400c_9902_7b327dde92e9.png)
 
     Click the icon below to debug at breakpoints.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258575-07e79731-82cc-4e80-a66a-de8c0d0f827c.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258575_07e79731_82cc_4e80_a66a_de8c0d0f827c.png)
 
     Click the button below to stop debugging.
 
-    ![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1786351258671-514b893f-081a-478c-b467-d8bdc2f2f87e.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1786351258671_514b893f_081a_478c_b467_d8bdc2f2f87e.png)
