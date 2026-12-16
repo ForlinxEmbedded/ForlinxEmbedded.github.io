@@ -52,6 +52,8 @@ HARDWARE
    :caption: HARDWARE
    :maxdepth: 2
 
+   ok3588-up5-hardware-manual-en
+
 
 SOFTWARE
 ---------
@@ -60,7 +62,7 @@ SOFTWARE
    :maxdepth: 2
 
    ok3588j-up5-linux6-1-user-manual-en
-   ok3588-up5-linux6.1-user-compilation-manual-en
+   ok3588j-up5-linux6.1-user-compilation-manual-en
 
 APPLICATION NOTE
 -----------------
