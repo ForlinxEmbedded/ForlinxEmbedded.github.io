@@ -27,7 +27,7 @@ SOFTWARE
    :caption: SOFTWARE
    :maxdepth: 2
 
-   OK3588J-UP5_Linux6_1_User_Manual
+   ok3588j-up5-linux6-1-user-manual-en
 
 APPLICATION NOTE
 -----------------
