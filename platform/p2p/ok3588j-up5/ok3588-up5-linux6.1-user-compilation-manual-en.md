@@ -933,7 +933,7 @@ Extract the archive first, then run the following command to relocate the cross 
 forlinx@ubuntu:~/aarch64-buildroot-linux-gnu_sdk-buildroot$ ./relocate-sdk.sh
 ```
 
-### 5.2 C Application Compilation, Execution, and Debugging
+### 5.2 Application Compilation, Execution, and Debugging
 
 #### 5.2.1 Command-Line C Application Compilation and Execution
 
