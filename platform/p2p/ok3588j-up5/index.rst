@@ -35,7 +35,7 @@ OK3588J-UP5 Manual
             </div>
 
             <div style="text-align: center;">
-                <img src="_static/OK3588J-UP5.webp" alt="OK3588J-UP5 Dev Board" style="max-width: 180px; height: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+                <img src="https://forlinx.net/image/p2p/OK3588-UP5.webp" alt="OK3588J-UP5 Dev Board" style="max-width: 180px; height: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
                 <div style="font-size: 13px; color: var(--theme-fg); margin-top: 10px; font-weight: 600; opacity: 0.8;">OK3588J-UP5 Board</div>
             </div>
 
