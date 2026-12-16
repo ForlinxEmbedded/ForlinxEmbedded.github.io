@@ -95,35 +95,35 @@ Click **Yes**, fill in your personal information, and then click **Yes**.
 
 1. Double-click the downloaded installer and click **Next** in the installation wizard.
 
-   ![Image](2.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/2.png)
 
 2. Select **I accept the terms in the license agreement** and click **Next**.
 
-   ![Image](3.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/3.png)
 
 3. Select the installation directory and click **Next**.
 
-   ![Image](4.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/4.png)
 
 4. Select the product update and customer experience improvement program options, and click **Next**.
 
-   ![Image](5.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/5.png)
 
 5. Select the option to create shortcuts and click **Next**.
 
-   ![Image](6.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/6.png)
 
 6. Click **Install**.
 
-   ![Image](7.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/7.png)
 
 7. Wait for the installation to complete.
 
-   ![Image](8.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/8.png)
 
 8. When the installation is complete, click **Finish**; alternatively, click **License** and enter your license key.
 
-   ![Image](9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/9.png)
 
 ## 2. Pre-configured Ubuntu Development Environment
 
@@ -159,7 +159,7 @@ Download the development environment provided by Forlinx. Calculate the MD5 chec
 
 1. Open VMware Workstation and click **Open a Virtual Machine**.
 
-   ![Image](11.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/11.png)
 
 2. Browse to the extracted `OK35XX-linux6.1-VM17-ubuntu22.04` directory, select **OK35XX.vmx**, and click **Open**.
 
@@ -167,11 +167,11 @@ Download the development environment provided by Forlinx. Calculate the MD5 chec
 
 3. After loading, click **Power on this virtual machine**.
 
-   ![Image](12.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/12.png)
 
 4. Click **I copied it**.
 
-   ![Image](1719278549304_2128d94e_45fa_4091_83c8_678157602b7b.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1719278549304_2128d94e_45fa_4091_83c8_678157602b7b.png)
 
 5. Log in with the default username `forlinx` and password `forlinx`.
 
@@ -179,7 +179,7 @@ Download the development environment provided by Forlinx. Calculate the MD5 chec
 
    The system display is shown below.
 
-   ![Image](1779074935696_ad89ca8a_9c1c_4538_8541_0b0c4bc19fbe.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1779074935696_ad89ca8a_9c1c_4538_8541_0b0c4bc19fbe.png)
 
 ## 3. New Ubuntu Development Environment Setup
 
@@ -191,63 +191,63 @@ Download the development environment provided by Forlinx. Calculate the MD5 chec
 
 1. Open VMware Workstation and click **Create a New Virtual Machine**. Select **Custom (advanced)** and click **Next**.
 
-   ![Image](1719278531825_28237039_37c8_4a5f_8597_f64b71e7e312.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1719278531825_28237039_37c8_4a5f_8597_f64b71e7e312.png)
 
 2. Select the hardware compatibility **Workstation 17.x** and click **Next**.
 
-   ![Image](1719278532008_920d71ea_3371_425c_9b27_a15b1789fdf9.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1719278532008_920d71ea_3371_425c_9b27_a15b1789fdf9.png)
 
 3. Select **Install the operating system later** and click **Next**.
 
-   ![Image](1730771137989_9e9d0e8c_e015_469c_8a26_8317cb9b1097.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/1730771137989_9e9d0e8c_e015_469c_8a26_8317cb9b1097.png)
 
 4. Select **Linux** as the operating system and **Ubuntu 64-bit** as the version, then click **Next**.
 
-   ![Image](16.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/16.png)
 
 5. Specify the virtual machine name and installation path, then click **Next**.
 
-   ![Image](17.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/17.png)
 
 6. Set the number of processors to **4** and the number of cores per processor to **1**, then click **Next**.
 
-   ![Image](18.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/18.png)
 
 7. Set the virtual machine memory to **16384 MB** and click **Next**.
 
-   ![Image](19.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/19.png)
 
 8. Select **Use network address translation (NAT)** and click **Next**.
 
-   ![Image](20.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/20.png)
 
 9. Select **LSI Logic** and click **Next**.
 
-   ![Image](21.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/21.png)
 
 10. Select **SCSI** and click **Next**.
 
-    ![Image](22.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/22.png)
 
 11. Select **Create a new virtual disk** and click **Next**.
 
-    ![Image](23.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/23.png)
 
 12. Set the maximum disk size to **200 GB**, select **Split virtual disk into multiple files**, and click **Next**.
 
-    ![Image](24.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/24.png)
 
 13. Use the default name and click **Next**.
 
-    ![Image](25.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/25.png)
 
 14. Click **Finish**.
 
-    ![Image](26.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/26.png)
 
 Review the virtual machine configuration in VMware Workstation.
 
-![Image](27.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/27.png)
 
 The virtual machine is now ready for Ubuntu installation.
 
@@ -265,17 +265,17 @@ Download the 64-bit Ubuntu 22.04.5 image, `ubuntu-22.04.5-desktop-amd64.iso`, fr
 
 1. Click **Edit virtual machine settings**.
 
-   ![Image](28.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/28.png)
 
    The virtual machine settings menu appears, as shown below.
 
 2. Click **CD/DVD (SATA)**, select **Use ISO image file**, browse to and select the previously downloaded `ubuntu-22.04.5-desktop-amd64.iso` image, and then click **OK**.
 
-   ![Image](29.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/29.png)
 
 3. Ensure network connectivity, then click **Power on this virtual machine** to start Ubuntu installation.
 
-   ![Image](30.png)
+   ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/30.png)
 
 5. After the virtual machine starts, wait for the installation screen shown below to appear and click **Install Ubuntu** on the right.
 
@@ -368,7 +368,7 @@ For the TFTP and SFTP setups described in this manual, use bridged mode. Configu
 
 Change the network adapter's network connection mode to **Bridged mode**.
 
-![Image](34.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/34.png)
 
 Open Settings:
 
@@ -388,7 +388,7 @@ Configure a static IP address on the same subnet as the host PC.
 
 Open the virtual machine settings, select the USB controller, set compatibility to USB 3.1, and click **OK**. This setting enables USB 3.1 devices to connect to the virtual machine.
 
-![](vm_settings_en.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588-up5-linux6.1-user-compilation-manual-en/vm_settings_en.png)
 
 After starting the virtual machine, insert the USB flash drive. Right-click the USB drive icon in VMware Workstation and select **Connect**.
 
