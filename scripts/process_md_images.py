@@ -16,6 +16,7 @@ ROOT_DIR = Path('.')
 TEMP_UPLOAD_DIR = Path('./_temp_upload') 
 # 飞凌官网后台服务器对外公开访问的图片 URL 前缀
 SERVER_BASE_URL = "https://assets.forlinx.net/docs_assets/images"
+IMAGE_EXTENSIONS = {'.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.bmp', '.avif'}
 
 # 改进的正则匹配：支持带尖括号 <...>、title 以及含空格的路径
 IMG_REGEX = re.compile(r'!\[.*?\]\(\s*<?(?P<url>[^)\s]+(?:\s[^)]*)?)>?\s*\)')
@@ -29,7 +30,7 @@ def get_clean_filename(url: str) -> str:
     path = urlparse(url).path if url.startswith(('http://', 'https://')) else url
     raw_name = os.path.basename(path)
     name_part, ext = os.path.splitext(raw_name)
-    ext = ext.lower() if ext.lower() in ['.png', '.jpg', '.jpeg', '.gif', '.webp'] else '.png'
+    ext = ext.lower() if ext.lower() in IMAGE_EXTENSIONS else '.png'
     # 只保留字母数字下划线，最长 64 个字符，防止文件名过长报错
     safe_name = re.sub(r'[^\w]', '_', name_part)[-64:]
     return safe_name + ext
