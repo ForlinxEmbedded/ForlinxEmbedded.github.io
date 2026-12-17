@@ -337,7 +337,7 @@ Power Voltage: DC 12V
 
 The OK-MX93xx-UP4 carrier board is equipped with two mounting holes for heat sinks (3.2 mm in diameter). You may choose to install a heat sink according to the on-site environment. Please add a insulating thermal pad between the contact surface of the heat sink and the SoM. Recommended heat sink: 38mm × 38mm × 10mm. See below for details.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_User_Hardware_Manual/1784270598511_f8afbe20_7b30_4920_8466_a6608cfd0dd9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_User_Hardware_Manual/1784270598511_f8afbe20_7b30_4920_8466_a6608cfd0dd9.bmp)
 
 ### 3.3 Naming Rules
 

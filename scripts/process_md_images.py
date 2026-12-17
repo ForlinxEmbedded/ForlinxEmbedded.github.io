@@ -1,165 +1,154 @@
+import hashlib
 import os
 import re
+import subprocess
 import sys
-import requests
-import shutil
+import time
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlparse
-import time
 
-# ==========================================
-# 🌟 核心配置区
-# ==========================================
+import requests
 
 ROOT_DIR = Path('.')
-# 统一打包的临时收件箱，给 GitHub Actions 稍后上传使用
-TEMP_UPLOAD_DIR = Path('./_temp_upload') 
-# 飞凌官网后台服务器对外公开访问的图片 URL 前缀
+TEMP_UPLOAD_DIR = Path('_temp_upload')
 SERVER_BASE_URL = "https://assets.forlinx.net/docs_assets/images"
-IMAGE_EXTENSIONS = {'.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.bmp', '.avif'}
-
-# 改进的正则匹配：支持带尖括号 <...>、title 以及含空格的路径
 IMG_REGEX = re.compile(r'!\[.*?\]\(\s*<?(?P<url>[^)\s]+(?:\s[^)]*)?)>?\s*\)')
+MIME_EXT = {
+    'image/png': '.png', 'image/jpeg': '.jpg', 'image/gif': '.gif',
+    'image/bmp': '.bmp', 'image/x-ms-bmp': '.bmp', 'image/webp': '.webp',
+    'image/avif': '.avif', 'image/svg+xml': '.svg',
+}
 
-# ==========================================
-# 🛠️ 核心功能函数区
-# ==========================================
 
-def get_clean_filename(url: str) -> str:
-    """提取并清洗图片文件名，确保没有非法字符"""
-    path = urlparse(url).path if url.startswith(('http://', 'https://')) else url
-    raw_name = os.path.basename(path)
-    name_part, ext = os.path.splitext(raw_name)
-    ext = ext.lower() if ext.lower() in IMAGE_EXTENSIONS else '.png'
-    # 只保留字母数字下划线，最长 64 个字符，防止文件名过长报错
-    safe_name = re.sub(r'[^\w]', '_', name_part)[-64:]
-    return safe_name + ext
+def image_extension(data, mime='', suffix=''):
+    """Trust the bytes over the server and filename, especially for legacy .png URLs."""
+    suffix = suffix.lower()
+    if data.startswith(b'\x89PNG\r\n\x1a\n'):
+        return '.png'
+    if data.startswith(b'\xff\xd8\xff'):
+        return '.jpeg' if suffix == '.jpeg' else '.jpg'
+    if data.startswith((b'GIF87a', b'GIF89a')):
+        return '.gif'
+    if data.startswith(b'BM') and len(data) >= 26:
+        return '.bmp'
+    if data.startswith(b'RIFF') and data[8:12] == b'WEBP':
+        return '.webp'
+    if data[4:8] == b'ftyp':
+        end = min(int.from_bytes(data[:4], 'big'), len(data))
+        if any(data[i:i+4] in (b'avif', b'avis') for i in range(8, end, 4) if i != 12):
+            return '.avif'
+    if data.lstrip(b'\xef\xbb\xbf \r\n\t').startswith(b'<'):
+        try:
+            root = ET.fromstring(data)
+        except (ET.ParseError, ValueError, LookupError) as exc:
+            raise ValueError('Invalid XML or HTML response') from exc
+        if root.tag not in ('svg', '{http://www.w3.org/2000/svg}svg'):
+            raise ValueError('Expected SVG, got a different document')
+        for node in root.iter():
+            if node.tag.split('}')[-1].lower() in ('script', 'foreignobject'):
+                raise ValueError('Active SVG content')
+            for key, value in node.attrib.items():
+                if key.split('}')[-1].lower().startswith('on') or 'javascript:' in value.lower():
+                    raise ValueError('Active SVG attribute')
+        return '.svg'
 
-def download_image(url: str, save_path: Path) -> bool:
-    """下载网络图片，自带 3 次重试和超时防卡死机制"""
-    if save_path.exists():
-        print(f"✅ 已存在 (跳过下载): {save_path.name}")
-        return True
+    mime = mime.partition(';')[0].strip().lower()
+    if not data or mime.startswith('text/') or b'\0' not in data[:512]:
+        raise ValueError('Empty or non-image response')
+    ext = MIME_EXT.get(mime, suffix)
+    if ext not in ('.png', '.jpg', '.jpeg', '.bmp', '.webp', '.gif', '.avif'):
+        raise ValueError('Unknown image format')
+    return ext
 
+
+def download_image(url):
     for attempt in range(3):
         try:
-            print(f"⬇️ 正在下载: {url}")
-            r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-            r.raise_for_status()
-            save_path.write_bytes(r.content)
-            return True
-        except Exception as e:
-            print(f"⚠️ 下载失败 ({attempt+1}/3) {url}: {e}")
+            response = requests.get(url, timeout=30, headers={'User-Agent': 'Mozilla/5.0'})
+            response.raise_for_status()
+            return response.content, response.headers.get('Content-Type', '')
+        except requests.RequestException:
+            if attempt == 2:
+                raise
             time.sleep(5)
-    return False
 
-def copy_local_image(src_path: Path, save_path: Path) -> bool:
-    """将本地图片提取并复制到临时打包目录"""
-    try:
-        if save_path.exists():
-            print(f"✅ 已存在 (跳过提取): {save_path.name}")
-            return True
-        shutil.copy2(src_path, save_path)
-        print(f"📂 已提取到打包目录: {save_path.name}")
-        return True
-    except Exception as e:
-        print(f"❌ 复制失败 {src_path}: {e}")
-        return False
 
-# ==========================================
-# 🚀 业务执行主逻辑
-# ==========================================
+def stage_image(url, md_path, target_dir, expected_name=None):
+    if url.startswith(('http://', 'https://')):
+        data, mime = download_image(url)
+        name = Path(urlparse(url).path)
+    else:
+        name = md_path.parent / url
+        if not name.is_file():
+            raise FileNotFoundError(name)
+        data, mime = name.read_bytes(), ''
+    ext = image_extension(data, mime, name.suffix)
+    stem = re.sub(r'[^\w]', '_', name.stem)[-64:] or 'image'
+    if expected_name:
+        if name.with_suffix(ext).name != expected_name:
+            raise ValueError(f'Content does not match {expected_name}')
+        stem = name.stem
+    target = target_dir / (stem + ext)
+    if target.exists() and target.read_bytes() != data:
+        if expected_name:
+            raise ValueError(f'Conflicting repair target: {target}')
+        digest = hashlib.sha256(data).hexdigest()[:12]
+        target = target_dir / f'{stem}_{digest}{ext}'
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_bytes(data)
+    return target.name
 
-def process_md_file(md_path: Path):
-    """处理单个 Markdown 文件的完整生命周期"""
-    print(f"\n📄 正在分析: {md_path}")
-    if not md_path.exists():
-        print(f"⚠️ 文件不存在: {md_path}")
-        return
 
-    content = md_path.read_text(encoding='utf-8')
-    matches = list(re.finditer(IMG_REGEX, content))
-    if not matches:
-        print("🔍 未发现任何图片引用，跳过。")
-        return
-
-    md_name = md_path.stem
-    
-    # 🌟 1. 方案B核心：直接获取 MD 文件在项目里的原生相对路径
-    relative_dir = md_path.parent 
-    
-    # 🌟 2. 建立 1:1 的原生镜像物理目录
-    target_dir = (TEMP_UPLOAD_DIR / relative_dir / md_name).resolve()
-    target_dir.mkdir(parents=True, exist_ok=True)
-    print(f"📦 目标存储结构: {relative_dir} / {md_name}")
+def process_md_file(md_path: Path, previous=''):
+    content = md_path.read_bytes().decode('utf-8')
+    relative = md_path.with_suffix('')
+    target_dir = TEMP_UPLOAD_DIR / relative
+    prefix = f'{SERVER_BASE_URL}/{relative.as_posix()}/'
+    previous_urls = {m['url'].strip() for m in IMG_REGEX.finditer(previous)}
+    staged = {}
 
     def repl(match):
-        img_url = match.group('url').strip()
-        # Preserve managed URLs, including legacy filenames and shared images.
-        if img_url.startswith(SERVER_BASE_URL + "/"):
+        url = match['url'].strip()
+        if url.startswith(SERVER_BASE_URL + '/'):
+            # A suffix-only correction needs a new upload before Pages publishes it.
+            if previous_urls and url.startswith(prefix) and url not in previous_urls:
+                name = url[len(prefix):]
+                old = prefix + Path(name).stem + '.png'
+                if (re.fullmatch(r'[\w.-]+\.(?:svg|bmp|webp|gif|jpe?g|avif)', name)
+                        and old in previous_urls and url not in staged):
+                    stage_image(old, md_path, target_dir, expected_name=name)
+                    staged[url] = url
             return match.group(0)
 
-        img_name = get_clean_filename(img_url)
-        save_path = target_dir / img_name
-        
-        # 将 Windows 的反斜杠 \ 转换为 URL 标准的正斜杠 /
-        url_path = str(relative_dir).replace('\\', '/')
-        # 计算出这幅图在 1:1 镜像下【理应具备的最完美 URL】
-        perfect_server_url = f"{SERVER_BASE_URL}/{url_path}/{md_name}/{img_name}"
-
-        if img_url.startswith(('http://', 'https://')):
-            # 如果是官网的老路径图，脚本会把它重新下载回来，放进新的 1:1 目录备用
-            success = download_image(img_url, save_path)
-        else:
+        if url not in staged:
             try:
-                abs_path = (md_path.parent / img_url).resolve()
-                exists = abs_path.is_file()
-            except OSError:
-                # Invalid local paths from editors must not stop the whole build.
+                staged[url] = prefix + stage_image(url, md_path, target_dir)
+            except (OSError, ValueError, requests.RequestException) as exc:
+                print(f'Image not imported: {url} ({exc})')
                 return match.group(0)
-            if exists:
-                success = copy_local_image(abs_path, save_path)
-            else:
-                print(f"⚠️ 物理文件丢失: {img_url}")
-                success = False
+        start = match.start('url') - match.start()
+        return match[0][:start] + staged[url] + match[0][start + len(match['url']):]
 
-        # 🌟 5. 源码改写机制：直接替换为最完美的原生路径
-        if success:
-            return f"![Image]({perfect_server_url})"
-        else:
-            return match.group(0)
+    updated = IMG_REGEX.sub(repl, content)
+    if updated != content:
+        md_path.write_bytes(updated.encode('utf-8'))
 
-    # 执行替换并写回文件
-    new_content = IMG_REGEX.sub(repl, content)
-    if new_content != content:
-        md_path.write_text(new_content, encoding='utf-8')
-    print("✅ 该文件处理完毕，云端原生链接已更新！")
 
 def main():
-    md_files = []
-    
-    # 支持命令行参数传入特定文件，方便 GitHub Actions 增量调用
-    if len(sys.argv) > 1:
-        for arg in sys.argv[1:]:
-            path = Path(arg.strip())
-            if path.exists() and path.suffix == '.md':
-                md_files.append(path)
-            else:
-                print(f"⚠️ 忽略非 Markdown 文件: {arg}")
-    else:
-        # 默认全量扫描当前目录下所有的 .md 文件
-        md_files = list(ROOT_DIR.rglob('*.md'))
+    paths = [Path(arg) for arg in sys.argv[1:]] or ROOT_DIR.rglob('*.md')
+    before = os.environ.get('IMAGE_BASE_SHA')
+    for path in paths:
+        if not path.is_file() or path.suffix != '.md':
+            continue
+        previous = ''
+        if before and before.strip('0'):
+            # New manuals have no prior version.
+            spec = f'{before}:{path.as_posix()}'
+            if subprocess.run(['git', 'cat-file', '-e', spec], stderr=subprocess.DEVNULL).returncode == 0:
+                previous = subprocess.check_output(['git', 'show', spec]).decode('utf-8')
+        process_md_file(path, previous)
 
-    if not md_files:
-        print("🔹 当前路径下未找到需要处理的 Markdown 文件")
-        return
 
-    print(f"🔎 启动 1:1 镜像原生图床分离流水线，共 {len(md_files)} 个任务...")
-    for md in md_files:
-        try:
-            process_md_file(md)
-        except Exception as e:
-            print(f"❌ 严重崩溃 {md} : {e}")
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

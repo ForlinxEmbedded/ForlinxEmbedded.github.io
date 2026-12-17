@@ -72,7 +72,7 @@ Target Applications:
 
 **RK3576 Block Diagram**
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535903750_ded114e7_1c78_46be_9001_4d37cf04010f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535903750_ded114e7_1c78_46be_9001_4d37cf04010f.bmp)
 
 ## 2. FET3576-UP5 SoM Description
 
@@ -90,7 +90,7 @@ Target Applications:
 
 FET3576-UP5 SoM Dimension Diagram：
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535905683_d775d8b9_3a77_4f90_a6d1_f7f8e05c6dd6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535905683_d775d8b9_3a77_4f90_a6d1_f7f8e05c6dd6.bmp)
 
 Unit: mm
 
@@ -225,13 +225,13 @@ Plate making process: 1.6mm thickness, 10-layer immersion gold PCB.
 
 #### 2.5.1 FET3576x-UP5 SoM Pin Schematic
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535905796_2e5c8e00_125d_487f_a128_cf70338ef97f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535905796_2e5c8e00_125d_487f_a128_cf70338ef97f.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535905903_78af8972_e66e_4c4e_bedd_e3753ece4a4b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535905903_78af8972_e66e_4c4e_bedd_e3753ece4a4b.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535906099_3929f8dd_6b15_4542_a382_eb45c4c97db7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535906099_3929f8dd_6b15_4542_a382_eb45c4c97db7.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535906216_e63779e8_583b_4078_b776_363c7db2d885.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535906216_e63779e8_583b_4078_b776_363c7db2d885.bmp)
 
 #### 2.5.2 FET3576-UP5 SoM Pin Function Description
 
@@ -758,7 +758,7 @@ Connection: LGA soldered
 
 OK3576-UP5 Development Board Dimension Diagram：
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535910028_ce01c4ae_2d6e_4441_8ac1_2a7f06f30ace.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535910028_ce01c4ae_2d6e_4441_8ac1_2a7f06f30ace.bmp)
 
 Carrier Board PCB Size: 130mm × 190mm, for more detailed dimensions, please refer to the user information DXF document;
 
@@ -838,11 +838,11 @@ VCC12V_DCIN is stepped down to VCC_5V via U62 (DC-DC converter). VCC_5V powers o
 
 After the SoM is powered on normally by 12V, it outputs a high level via the EXTP_EN pin to control U62 and enable the output of VCC_5V to power some peripherals on the development board. (This signal operates at 3.3V with 1K pull-up driving capability. If the driving capacity required by the enable pin of the enabled device exceeds this range, a buffer or gate circuit shall be added to boost the driving capacity, so as to ensure the normal power-on of both the SoM and the carrier board.)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535910418_6ffe6211_8baa_4d10_b704_741c9c4e938f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535910418_6ffe6211_8baa_4d10_b704_741c9c4e938f.bmp)
 
 U39 outputs VCC_5V_USB as a dedicated USB power rail to supply the USB interfaces and HUB.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535910707_c88f9bde_b68e_4977_ac59_fa5baeb66304.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535910707_c88f9bde_b68e_4977_ac59_fa5baeb66304.bmp)
 
 VCC_5V is further stepped down to VCC_3V3 via U40 (DC-DC converter). VCC_3V3 powers some devices on the SoM.  
 
@@ -1171,17 +1171,17 @@ The FET3576 supports one USB/DP combo interface, supporting USB 3.2 Gen1x1 and D
 
 The figure below shows the circuit for the USB3.0 Hub section:
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913396_3fda47d8_6628_43cb_ab53_ff299e3be3bf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913396_3fda47d8_6628_43cb_ab53_ff299e3be3bf.bmp)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913541_409c27aa_9938_4e9a_8aa6_6b7112bb9cbc.png)
 
 Two additional switching power supplies are used to provide 3.3V and 1.2V power to the USB Hub chip.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913654_cd735c8d_495d_42ff_9d14_d91e5514c482.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913654_cd735c8d_495d_42ff_9d14_d91e5514c482.bmp)
 
 The USB hub chip features one USB 3.0 port, which is a Type-A connector.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913759_07e37f25_eab3_42b6_9066_5331a1314b28.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913759_07e37f25_eab3_42b6_9066_5331a1314b28.bmp)
 
 **Note:** 
 
@@ -1191,7 +1191,7 @@ The USB hub chip features one USB 3.0 port, which is a Type-A connector.
 
 The following diagram shows the circuit of the Type-C USB 3.0 interface:
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913924_006cd513_085e_4173_9817_d89c88cc8cd4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535913924_006cd513_085e_4173_9817_d89c88cc8cd4.bmp)
 
 The diagram above shows the circuit for the Type-C interface CC protocol chip, which is used to support functions such as Type-C reversible plug recognition.
 
@@ -1512,7 +1512,7 @@ When operating in HDMI 2.0 or lower mode, HDMI_TX_ON_H is configured to high lev
 
 **If it only needs to support HDMI 2.0 and below mode, Q17, Q18, Q19, and Q20 also can not be omitted; it needs to ensure that the machine is not power-on, the tube can not be on, as HDMI CTS Test ID 7-3 TMDS Voff test item requires that the DUT is not power-on, Voff voltage must be within AVcc +- 10mV, or this test item can not pass.**
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535915659_da45f485_1ae4_483f_836b_f465614b8609.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535915659_da45f485_1ae4_483f_836b_f465614b8609.bmp)
 
 FRL mode: In a traditional TMDS architecture, a separate channel is used to transmit the clock signal; however, in the FRL architecture, the clock is embedded within the data channel and is extracted at the sink end via clock recovery.
 
@@ -1539,7 +1539,7 @@ The CEC protocol specifies a 3.3 V logic level; however, the protocol requires t
 
 When the RK3576 IO Domain is not powered, if there is voltage on the IO, leakage current may occur. For example, after the RK3576 is powered off, if the HDMI cable is still connected to the sink device (such as a TV or monitor), the CEC signal from the sink device carries voltage, which can leak to the RK3576 IO through the HDMI cable. This can cause CEC leakage current to exceed 1.8µA. Therefore, an external isolation circuit is required. The resistance value of R521, R635 must not be modified arbitrarily and must be set to 27 kΩ. For Q19, the default selection is the 2SK3018. If another model is to be used, its junction capacitance must be comparable. If the junction capacitance is too large, it will not only affect operation but also fail certification.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535915902_c2faca17_0fdd_4e18_81b5_01e572dfdd03.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535915902_c2faca17_0fdd_4e18_81b5_01e572dfdd03.bmp)
 
 HDMI_TX_SCL and HDMI_TX_SDA are the I2C/DDC buses of the HDMI transmitter (TX) controller. Their functions are multiplexed onto standard GPIO pins. The voltage levels for these signals depend on the power domain’s supply voltage. If the supply voltage of the power domain changes, the power supply for the pull-up resistors in the peripheral circuitry must also be adjusted accordingly.
 
@@ -1551,7 +1551,7 @@ Diode D11 must not be omitted; it is used to prevent leakage current from the Si
 
 For the level shifting of the SDA signal, a 1K resistor must be connected in series between the MOSFET gate and the power supply, and a 100pF capacitor must be placed in parallel between the MOSFET gate and source to improve timing characteristics. These components must not be removed.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535916021_efe11d3c_af36_41c6_b1e3_9c28f0b71bf1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535916021_efe11d3c_af36_41c6_b1e3_9c28f0b71bf1.bmp)
 
 The voltage on Pin 18 of the HDMI connector must be maintained between 4.8V and 5.3V. A 1μF decoupling capacitor must be placed for this pin and cannot be omitted. During layout, this capacitor must be positioned close to the HDMI connector pin.
 
@@ -1780,13 +1780,13 @@ It is strongly recommended that when designing the carrier board, please refer t
 
 ### 5.1 SoM Pin Layout Diagram
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535920816_1823d853_eea1_42db_acde_c7e3b6dd58cf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535920816_1823d853_eea1_42db_acde_c7e3b6dd58cf.bmp)
 
 ### 5.2 Packaging Design Diagram
 
 The SoM is packaged using LGA packaging method, with units in millimeters. Please refer to the following diagram for packaging design:
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535920969_d20288f6_a0a4_4785_9ec9_4d43ced3fd92.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535920969_d20288f6_a0a4_4785_9ec9_4d43ced3fd92.bmp)
 
 ### 5.3 Steel Mesh Design Drawing
 
@@ -1815,32 +1815,32 @@ The SoM is packaged using LGA packaging method, with units in millimeters. Pleas
 
 ## 7. Minimum System Diagram
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925485_ce6ce5c2_e18c_42f4_b9cc_205843d735db.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925485_ce6ce5c2_e18c_42f4_b9cc_205843d735db.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925626_c9d3f3ca_cf0a_49de_8196_972c0d31abc8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925626_c9d3f3ca_cf0a_49de_8196_972c0d31abc8.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925715_c14fa4ec_4dc3_4fb5_8a22_bf55a2b4d9fa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925715_c14fa4ec_4dc3_4fb5_8a22_bf55a2b4d9fa.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925816_9c809d05_2103_4332_b648_76ea5372fd73.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925816_9c809d05_2103_4332_b648_76ea5372fd73.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925926_ddcceec1_c287_4e82_a0be_3ae07bf00061.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535925926_ddcceec1_c287_4e82_a0be_3ae07bf00061.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926011_f5cac08e_bdc3_40a9_8a60_49f7cf5f0df6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926011_f5cac08e_bdc3_40a9_8a60_49f7cf5f0df6.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926136_9b87be52_b471_49a0_9390_144edd66e1ea.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926136_9b87be52_b471_49a0_9390_144edd66e1ea.bmp)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926252_34e5aae6_b8cd_4568_bbbd_545da12a68c3.png)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926340_e755d3ba_46ff_4da5_947a_5102cbd71d43.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926340_e755d3ba_46ff_4da5_947a_5102cbd71d43.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926678_60a71d17_e924_47af_9e66_a14c3c6c0e1e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926678_60a71d17_e924_47af_9e66_a14c3c6c0e1e.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926953_cbfcec7d_3467_4321_8146_33b70762fc54.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535926953_cbfcec7d_3467_4321_8146_33b70762fc54.bmp)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535927114_57984b95_2424_4399_b11a_c38350ba3c5a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535927114_57984b95_2424_4399_b11a_c38350ba3c5a.bmp)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1721202586705_41cde625_2184_463f_ba3d_48247cf83ec2.png)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535927210_d5c2d7d4_e0a3_4878_8fb1_84cf97d26044.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_User_Hardware_Manual/1791535927210_d5c2d7d4_e0a3_4878_8fb1_84cf97d26044.bmp)
 
 The diagram above is for illustrative purposes only; please refer to the schematic in the source file for the actual connections. To ensure the proper operation of the SoM, the minimum system includes the SoM power supply circuit, system programming/burning circuit, and debug serial port circuit.
