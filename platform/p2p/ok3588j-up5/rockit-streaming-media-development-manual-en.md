@@ -22,7 +22,7 @@ Rockit is Rockchip’s multimedia application development platform based on the 
 
 **System Architecture:**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920370-34217639-5b93-404e-886c-532db8c3feb1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920370_34217639_5b93_404e_886c_532db8c3feb1.png)
 
 - **Application layer:** User applications built on RK MPI and other driver interfaces.
 - **RK MPI layer:** Abstracts the hardware and exposes common media processing APIs.
@@ -60,7 +60,7 @@ mpi_camera_display is a real-time camera preview program based on Rockit MPI. It
 
 ### 1.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799920461-3610eef8-c5d0-445e-a1ac-88b847d26c2f.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920461_3610eef8_c5d0_445e_a1ac_88b847d26c2f.jpg)
 
 This program implements a complete hardware preview pipeline from camera capture to screen display. After the main thread initializes the MPI system, it creates the VI camera capture channel, VPSS image processing channel, and VO display channel in sequence. The three modules are bound with RK_MPI_SYS_Bind to form a hardware pipeline. After VI starts receiving the stream, video frames automatically flow through VPSS (the actual hardware is RGA) for processing and are displayed on the screen.
 
@@ -72,7 +72,7 @@ Copy the executable from the program’s `bin` directory to a directory on the d
 root@OK3588-UP5-buildroot:~# ./mpi_camera_display --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920637-ca1fff0d-37a5-4555-a700-f6e0c660ebb3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920637_ca1fff0d_37a5_4555_a700_f6e0c660ebb3.png)
 
 **Parameter Descriptions:**
 
@@ -117,7 +117,7 @@ Run the following command to identify the device number:
 root@OK3588-UP5-buildroot:~# grep -A2 "Video Port" /sys/kernel/debug/dri/0/summary
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -149,7 +149,7 @@ Run the following command to capture and display video. Press Ctrl+C to stop.
 root@OK3588-UP5-buildroot:~# ./mpi_camera_display --iw 4224 --ih 3136 --ow 1024 --oh 600 -d 0 -I 0 -m 0 -p 0 -l 2 -o 2 -t 2 -f 30
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920860-eab0a984-d96e-42db-bf6f-b736c71bf16c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920860_eab0a984_d96e_42db_bf6f_b736c71bf16c.png)
 
 ### 1.4 Program Compilation
 
@@ -157,17 +157,17 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_camera_display` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920936-af28228a-d7aa-4525-88ae-3f71f1b34d49.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920936_af28228a_d7aa_4525_88ae_3f71f1b34d49.png)
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799921008-12dc8751-4d1a-42ed-aa3b-bb6846fd0d0c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921008_12dc8751_4d1a_42ed_aa3b_bb6846fd0d0c.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799921208-ee0463c9-fdac-4dd3-ac1b-54e205117885.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921208_ee0463c9_fdac_4dd3_ac1b_54e205117885.png)
 
 ## 2. Multi-Camera Display (`mpi_multi_camera_display`)
 
@@ -177,7 +177,7 @@ mpi_multi_camera_display captures video from up to four cameras concurrently and
 
 ### 2.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799921307-87c697d6-aa3e-4fb9-bb0d-bc51efe48093.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921307_87c697d6_aa3e_4fb9_bb0d_bc51efe48093.jpg)
 
 The main thread initializes MPI, creates a VI capture channel and a dedicated VPSS channel for each camera specified on the command line, and binds each VPSS channel to a separate VO channel. Display area coordinates form the 2 × 2 layout, enabling multiple video streams on a single VO layer.
 
@@ -189,7 +189,7 @@ Copy the executable from the program’s `bin` directory to a directory on the d
 root@OK3588-UP5-buildroot:~# ./mpi_multi_camera_display --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799921409-9dd283c3-ad76-4f5d-aa82-64453a93fe58.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921409_9dd283c3_ad76_4f5d_aa82_64453a93fe58.png)
 
 **Parameter Descriptions:**
 
@@ -235,7 +235,7 @@ Run the following command to identify the device number:
 root@OK3588-UP5-buildroot:~# grep -A2 "Video Port" /sys/kernel/debug/dri/0/summary
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -347,7 +347,7 @@ Run the following command to capture and display video. Press Ctrl+C to stop.
 root@OK3588-UP5-buildroot:~# ./mpi_multi_camera_display -d 0,1,2,3 --iw 1920 --ih 1080 --ow 1024 --oh 600 -m 0 -p 0 -l 2 -o 2 -t 2 -f 25
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799921560-a7c69426-67e9-4635-b4f0-e760337de363.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921560_a7c69426_67e9_4635_b4f0_e760337de363.png)
 
 ### 2.4 Program Compilation
 
@@ -355,17 +355,17 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_multi_camera_display` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799921716-34ae2134-9533-456c-8691-adeb0138857f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921716_34ae2134_9533_456c_8691_adeb0138857f.png)
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799921815-099b2641-f2ab-4494-b21d-17c073098bf6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921815_099b2641_f2ab_4494_b21d_17c073098bf6.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799922305-8493836e-683b-44d5-9907-d23031f7e2e4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799922305_8493836e_683b_44d5_9907_d23031f7e2e4.png)
 
 ## 3. Video Decoding and Display (`mpi_decode_display`)
 
@@ -375,7 +375,7 @@ mpi_decode_display uses Rockit MPI to decode local H.264/H.265 raw video streams
 
 ### 3.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799923416-afabd97c-6ada-4001-89e5-2d5f1ca90e46.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799923416_afabd97c_6ada_4001_89e5_2d5f1ca90e46.jpg)
 
 The main thread initializes MPI and creates VDEC, VPSS, and VO channels. RK_MPI_SYS_Bind connects the modules into a hardware pipeline. A worker thread reads NAL units from the file and submits them through RK_MPI_VDEC_SendStream. Decoded frames pass through VPSS and are displayed by VO.
 
@@ -387,7 +387,7 @@ Copy the executable from the program’s `bin` directory and the video files und
 root@OK3588-UP5-buildroot:~# ./mpi_decode_display --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799923666-a568d00b-4e94-461a-8439-d17db6a2c244.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799923666_a568d00b_4e94_461a_8439_d17db6a2c244.png)
 
 **Parameter Descriptions:**
 
@@ -423,7 +423,7 @@ OK3588-UP5 layer assignment is as follows:
 
 - `-o`: VO device number, default: 0.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -455,7 +455,7 @@ Play an H.264 video:
 root@OK3588-UP5-buildroot:~# ./mpi_decode_display --ifile ../video/output.h264 -v H264 -w 1024 -h 600 -m 0 -p 0 -l 2 -o 2 -t 2 -f 30
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799923837-abec2478-d26f-4063-873e-f00d0a9cf067.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799923837_abec2478_d26f_4063_873e_f00d0a9cf067.png)
 
 Play an H.265 video:
 
@@ -463,7 +463,7 @@ Play an H.265 video:
 root@OK3588-UP5-buildroot:~# ./mpi_decode_display --ifile ../video/output.h265 -v H265 -w 1024 -h 600 -m 0 -p 0 -l 2 -o 2 -t 2 -f 30
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799923958-20e55864-6b33-479e-b1d2-d1836e071b41.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799923958_20e55864_6b33_479e_b1d2_d1836e071b41.png)
 
 ### 3.4 Program Compilation
 
@@ -471,19 +471,19 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_decode_display` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799924109-abe77276-d868-4e63-ad72-ecccd8b91bc0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924109_abe77276_d868_4e63_ad72_ecccd8b91bc0.png)
 
 The video folder contains test videos. output.h264 is H.264 video data with a resolution of 1920 × 1080 and a frame rate of 30 fps. output.h265 is H.265 video data with a resolution of 1920 × 1080 and a frame rate of 30 fps.
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799924192-fbf4e0d4-c6b4-4ddc-8803-e17b167c3786.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924192_fbf4e0d4_c6b4_4ddc_8803_e17b167c3786.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799924335-ac5495c1-a5ea-41a3-8abe-50626fff1d1b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924335_ac5495c1_a5ea_41a3_8abe_50626fff1d1b.png)
 
 ## 4. Video Encoding and Display (`mpi_encode_display`)
 
@@ -493,7 +493,7 @@ mpi_encode_display provides real-time camera preview and simultaneous hardware H
 
 ### 4.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799924687-a6b1e2c9-0450-4268-bbfe-b366863eafb1.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924687_a6b1e2c9_0450_4268_bbfe_b366863eafb1.jpg)
 
 After initializing MPI, the main thread creates VI and VPSS channels. The VPSS output is split into two hardware paths: VPSS is bound to VO through RK_MPI_SYS_Bind for preview and to VENC for encoding. A worker thread writes encoded data to a local file.
 
@@ -505,7 +505,7 @@ Copy the executable from the program’s `bin` directory to a directory on the d
 root@OK3588-UP5-buildroot:~# ./mpi_encode_display --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799924823-dbdcfd44-6614-4ca7-9a53-c5c8e4251cdd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924823_dbdcfd44_6614_4ca7_9a53_c5c8e4251cdd.png)
 
 - `-d`: VI device number.
 
@@ -556,7 +556,7 @@ OK3588-UP5 layer assignment is as follows:
 
 - `-o`: VO device number, default: 0.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -586,7 +586,7 @@ Encode and save an H.264 video:
 root@OK3588-UP5-buildroot:~# ./mpi_encode_display  --ofile output.h264 -v H264 -d 0 -I 0 -w 1024 -h 600 -m 0 -p 0 -l 2 -o 2 -t 2
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799924962-f4ff8466-454b-4e21-a357-6b3aa17d27da.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924962_f4ff8466_454b_4e21_a357_6b3aa17d27da.png)
 
 Play the generated H.264 file:
 
@@ -594,7 +594,7 @@ Play the generated H.264 file:
 root@OK3588-UP5-buildroot:~# gst-play-1.0 output.h264
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925063-efd22189-aedb-4842-82f8-3eda75a8ca55.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925063_efd22189_aedb_4842_82f8_3eda75a8ca55.png)
 
 Encode and save an H.265 video:
 
@@ -602,7 +602,7 @@ Encode and save an H.265 video:
 root@OK3588-UP5-buildroot:~# ./mpi_encode_display  --ofile output.h265 -v H265 -d 0 -I 0 -w 1024 -h 600 -m 0 -p 0 -l 2 -o 2 -t 2
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925307-7d0c5ae0-b4cd-4b84-a24e-0c68374916d0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925307_7d0c5ae0_b4cd_4b84_a24e_0c68374916d0.png)
 
 Play the generated H.265 file:
 
@@ -610,7 +610,7 @@ Play the generated H.265 file:
 root@OK3588-UP5-buildroot:~# gst-play-1.0 output.h265
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925423-b331493a-30fa-4c9d-bbca-c8a97a0b618a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925423_b331493a_30fa_4c9d_bbca_c8a97a0b618a.png)
 
 ### 4.4 Program Compilation
 
@@ -618,17 +618,17 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_encode_display` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925496-8ddae3ca-bca0-4983-898b-3ca3b32434be.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925496_8ddae3ca_bca0_4983_898b_3ca3b32434be.png)
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925647-4dd008bd-c89c-4a9f-9359-a306b60df92b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925647_4dd008bd_c89c_4a9f_9359_a306b60df92b.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925728-71aa80ad-beb4-4ded-8bc3-63cc26f09228.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925728_71aa80ad_beb4_4ded_8bc3_63cc26f09228.png)
 
 ## 5. RTSP Encoding and Stream Transmission (`mpi_encode_rtsp_push`)
 
@@ -638,7 +638,7 @@ mpi_encode_rtsp_push previews camera video locally and transmits an encoded RTSP
 
 ### 5.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799925807-127cf9ee-6a5e-49e8-b8cc-d649e6571299.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925807_127cf9ee_6a5e_49e8_b8cc_d649e6571299.jpg)
 
 After initializing MPI, the main thread creates VI and VPSS channels. VPSS feeds both VO for local preview and VENC for hardware encoding. A worker thread retrieves encoded H.264 frames from VENC, submits them to the ZLMediaKit media source, and publishes the RTSP stream.
 
@@ -650,7 +650,7 @@ Copy the executable from the program’s `bin` directory to a directory on the d
 root@OK3588-UP5-buildroot:~# ./mpi_encode_rtsp_push --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799925950-275532d3-86a3-454c-8f8e-601eb283e94a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925950_275532d3_86a3_454c_8f8e_601eb283e94a.png)
 
 **Parameter Descriptions:**
 
@@ -703,7 +703,7 @@ OK3588-UP5 layer assignment is as follows:
 
 - `-o`: VO device number, default: 0.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -732,7 +732,7 @@ Run the following command to transmit the stream and display the video locally. 
 root@OK3588-UP5-buildroot:~# ./mpi_encode_rtsp_push -d 0 -I 0 -w 1024 -h 600 -m 0 -p 0 -l 2 -o 2 -t 2
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926072-18e39107-d89f-4892-9f2a-c9d0aab28a5e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926072_18e39107_d89f_4892_9f2a_c9d0aab28a5e.png)
 
 On the virtual machine, run the following command to receive the stream:
 
@@ -740,7 +740,7 @@ On the virtual machine, run the following command to receive the stream:
 forlinx@ubuntu:~$ gst-launch-1.0 rtspsrc location=rtsp://<development board IP>/live/test protocols=tcp latency=30 ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! autovideosink
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926229-9f9592b1-356f-4ab5-be4c-b6d782690f40.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926229_9f9592b1_356f_4ab5_be4c_b6d782690f40.png)
 
 If the system reports that h264parse and avdec_h264 are missing, run the following commands to install them:
 
@@ -756,17 +756,17 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_encode_rtsp_push` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926345-9c06a284-2504-4309-8eba-4420d21782e0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926345_9c06a284_2504_4309_8eba_4420d21782e0.png)
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926541-4bdc2a39-e15d-48cb-9dec-763f949b4986.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926541_4bdc2a39_e15d_48cb_9dec_763f949b4986.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926639-8adb64a1-9f66-4742-a3a0-d997332fe7b8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926639_8adb64a1_9f66_4742_a3a0_d997332fe7b8.png)
 
 ## 6. RTSP Reception and Decoding (`mpi_rtsp_pull_decode`)
 
@@ -776,7 +776,7 @@ mpi_rtsp_pull_decode receives an RTSP stream from a network camera and displays 
 
 ### 6.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799926714-fae3a07e-d2c8-4edc-b18d-2f3cc8cff60e.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926714_fae3a07e_d2c8_4edc_b18d_2f3cc8cff60e.jpg)
 
 The main thread initializes MPI, creates VDEC, VPSS and VO channels, and binds them. The ZLMediaKit mk_player API connects to the remote RTSP URL. The frame callback allocates MMZ memory, copies each received H.264/H.265 frame, and submits it to RK_MPI_VDEC_SendStream. Decoded frames pass through VPSS to the display.
 
@@ -788,7 +788,7 @@ Copy the executable from the program’s `bin` directory to a directory on the d
 root@OK3588-UP5-buildroot:~# ./mpi_rtsp_pull_decode --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926796-fd386aac-3a42-46d1-8955-bcfaf1287fd7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926796_fd386aac_3a42_46d1_8955_bcfaf1287fd7.png)
 
 **Parameter Descriptions:**
 
@@ -822,7 +822,7 @@ OK3588-UP5 layer assignment is as follows:
 
 - `-o`: VO device number, default: 0.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -867,7 +867,7 @@ Run the following command to receive the stream and display the video. Press Ctr
 root@OK3588-UP5-buildroot:~# ./mpi_rtsp_pull_decode -u rtsp://admin:@192.168.1.117 --iw 2560 --ih 1440 -ow 1024 -oh 600 -v H265 -m 0 -p 0 -l 2 -o 2 -t 2 -f 30
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799926874-e52eaeb4-e2f6-4a58-8d4a-bdb224312e7d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926874_e52eaeb4_e2f6_4a58_8d4a_bdb224312e7d.png)
 
 ### 6.4 Program Compilation
 
@@ -875,17 +875,17 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_rtsp_pull_decode` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927035-ebbc7ef3-b733-4c57-8be8-0abd73fd4e3b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927035_ebbc7ef3_b733_4c57_8be8_0abd73fd4e3b.png)
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927191-6365b55e-f0ba-4bc0-8007-a932eb617b7c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927191_6365b55e_f0ba_4bc0_8007_a932eb617b7c.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927262-e095fa13-f1e9-4080-8bd8-a9f7b6bf750e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927262_e095fa13_f1e9_4080_8bd8_a9f7b6bf750e.png)
 
 ## 7. OSD Overlay and RTSP Transmission (`mpi_osd_rtsp_push`)
 
@@ -895,7 +895,7 @@ mpi_osd_rtsp_push adds an OSD timestamp to the real-time preview and RTSP stream
 
 ### 7.2 Program Workflow
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796799927333-c1ad4ed5-5cae-49b7-adc6-6d7c7ebd0e1e.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927333_c1ad4ed5_5cae_49b7_adc6_6d7c7ebd0e1e.jpg)
 
 The program attaches an OVERLAY_EX_RGN region to the VPSS channel. A worker thread uses FreeType to render the current system time as white text in an ARGB8888 bitmap and submits it to RGN. VPSS hardware scales the image and overlays the timestamp. The resulting video is sent to VENC for RTSP streaming and VO for local display.
 
@@ -907,7 +907,7 @@ Copy the executable from the program’s `bin` directory and the rkipc_en.ttf fo
 root@OK3588-UP5-buildroot:~# ./mpi_osd_rtsp_push --help
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927454-96152dc9-f408-4bf0-8991-6eb9e0665126.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927454_96152dc9_f408_4bf0_8991_6eb9e0665126.png)
 
 **Parameter Descriptions:**
 
@@ -960,7 +960,7 @@ OK3588-UP5 layer assignment is as follows:
 
 - `-o`: VO device number, default: 0.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799920715-825bd458-f63f-468c-adaf-c6ba4d224dc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920715_825bd458_f63f_468c_adaf_c6ba4d224dc2.png)
 
 VO device numbering starts at 0 and follows the display order. DSI-1 corresponds to interface P12 and DSI-2 corresponds to interface P11.
 
@@ -989,7 +989,7 @@ Run the following command to transmit the stream and display the video locally. 
 root@OK3588-UP5-buildroot:~# ./mpi_osd_rtsp_push -d 0 -I 0 -w 1024 -h 600 -m 0 -p 0 -l 2 -o 2 -t 2
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927605-c0be2ce6-f377-4f83-84a5-b53c17fc087f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927605_c0be2ce6_f377_4f83_84a5_b53c17fc087f.png)
 
 On the virtual machine, run the following command to receive the stream:
 
@@ -997,7 +997,7 @@ On the virtual machine, run the following command to receive the stream:
 forlinx@ubuntu:~$ gst-launch-1.0 rtspsrc location=rtsp://<development board IP>/live/test protocols=tcp latency=30 ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! autovideosink
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927748-a26affb4-5ff1-42e3-880d-90ff8dc39d6f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927748_a26affb4_5ff1_42e3_880d_90ff8dc39d6f.png)
 
 ### 7.4 Program Compilation
 
@@ -1005,16 +1005,16 @@ Copy the `forlinx_rockit_demo` directory to the virtual machine. This example us
 
 Change to the `forlinx_rockit_demo/mpi_osd_rtsp_push` directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927881-2afd6df7-b609-4728-88b8-bb79e2fad246.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927881_2afd6df7_b609_4728_88b8_bb79e2fad246.png)
 
 The rkipc_en.ttf file is a font file.
 
 Open the `Makefile` and update its configuration.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799927962-0492b9d8-b09c-4297-93be-df75c28f3046.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927962_0492b9d8_b09c_4297_93be_df75c28f3046.png)
 
 Set `TOOLCHAIN_DIR` to the cross-compilation toolchain path.
 
 Save the file and run `make` in the current directory.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799928051-f6826930-2635-409b-8e0c-97170d548095.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799928051_f6826930_2635_409b_8e0c_97170d548095.png)

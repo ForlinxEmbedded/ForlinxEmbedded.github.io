@@ -72,7 +72,7 @@ Rockchip provides the RKNN and RKLLM toolchains for model conversion, inference,
 
 The RKNN software stack helps users quickly deploy AI models to the OK3588. The overall framework is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799912195-12db05e5-3a9f-47b2-87ff-f585f04563c9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/npu-development-case-manual-en/1796799912195_12db05e5_3a9f_47b2_87ff_f585f04563c9.png)
 
 Figure 1-1 RKNN software stack
 
@@ -96,7 +96,7 @@ RKNN Runtime loads RKNN models and executes inference on the NPU through the NPU
 
 The RKLLM software stack supports large language model deployment on the OK3588. Its architecture is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799913111-8f971582-0c1b-4240-836c-b1c00bdbf836.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/npu-development-case-manual-en/1796799913111_8f971582_0c1b_4240_836c_b1c00bdbf836.png)
 
 Figure 1-2 RKLLM software stack
 
@@ -491,7 +491,7 @@ root@OK3588-UP5-buildroot:/home/forlinx/rknn_yolov5_demo# ./rknn_yolov5_demo mod
 ```
 
 The output image out.png is generated in the current directory, as shown below:
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799913505-707dfe87-594c-4944-b1c9-0d7e13ef082e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/npu-development-case-manual-en/1796799913505_707dfe87_594c_4944_b1c9_0d7e13ef082e.png)
 
 ### 3.2 DeepSeek Model Deployment Example
 
@@ -509,7 +509,7 @@ forlinx@ubuntu:~$ source ~/miniforge3/bin/activate          # the directory wher
 Model path: User Materials\5-Examples and Patches\npu_demos\DeepSeek-R1-Distill-Qwen-1.5B
 
 Or download the DeepSeek-R1-Distill-Qwen-1.5B model from [https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/tree/main](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/tree/main).
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796799913677-67c8e7f3-29c6-41a4-b828-43d6367ac19a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/npu-development-case-manual-en/1796799913677_67c8e7f3_29c6_41a4_b828_43d6367ac19a.png)
 
 Rename the downloaded folder to DeepSeek-R1-Distill-Qwen-1.5B and transfer it to the /home/forlinx/rknn-llm/examples path of the virtual machine.
 
