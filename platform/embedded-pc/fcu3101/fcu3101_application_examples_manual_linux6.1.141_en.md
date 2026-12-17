@@ -58,11 +58,11 @@ Debug terminal output:
 
 Transmitting side:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465391_531da414_4d8c_4ef6_a862_57ac95a75160.png){width=800px}
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465391_531da414_4d8c_4ef6_a862_57ac95a75160.png){width=800px}
 
 Receiving side:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465775_4eb570d1_de67_46bd_bc1d_f270ea2b941f.png){width=800px}
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728465775_4eb570d1_de67_46bd_bc1d_f270ea2b941f.png){width=800px}
 
 ## 2. Ethernet Port Test
 
@@ -99,9 +99,9 @@ Usage: `./net_demo [options]...`
 
 #### 2.2.1 Board as a TCP Client
 
-+ Open a TCP/UDP test tool, for example ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728466184_b45059b0_6c65_4884_86c7_4924163d52b8.png), create a server, and start it.
++ Open a TCP/UDP test tool, for example ![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728466184_b45059b0_6c65_4884_86c7_4924163d52b8.png), create a server, and start it.
 
-   ![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_3.png)
+   ![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_3.png)
 
   (The tool is located at `Software\3. Tools\Serial Assistant Tools\TCP&UDP Test Tool.zip`.)
 
@@ -111,26 +111,26 @@ Usage: `./net_demo [options]...`
 
 + When the TCP/UDP test tool sends data, the board echoes it back. The interface is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_4.png)
 
 + Output on the board:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728466957_b293bfdf_9ddb_4629_8752_aee4fb01be8a.png){width=800px}
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728466957_b293bfdf_9ddb_4629_8752_aee4fb01be8a.png){width=800px}
 
 #### 2.2.2 Board as a TCP Server
 
 + Run `net_demo` in the debug serial console. Enter `net_demo -ip 192.168.0.2 -t -s 1002 -L` to put the board into listening mode.
 + Open the TCP/UDP test tool, create a connection, and click Connect. The interface is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_6.png)
 
 + Send data from the TCP/UDP test tool. The interface is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1796365738745_7.png)
 
 + Output on the board:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728467802_185803aa_b187_4f41_bebb_54b2aba61e37.png){width=800px}
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728467802_185803aa_b187_4f41_bebb_54b2aba61e37.png){width=800px}
 
 ## 3. Bluetooth Communication Test
 
@@ -173,11 +173,11 @@ Step 2: Test the demo program
 
 Output from device 1:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728469072_a346ec38_8231_4180_92cd_6326f4ead25e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728469072_a346ec38_8231_4180_92cd_6326f4ead25e.png)
 
 Output from device 2:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470245_ad779003_719b_4c3c_b9b5_c3edadbd2237.png){width=800px}
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470245_ad779003_719b_4c3c_b9b5_c3edadbd2237.png){width=800px}
 
 #### 3.2.2 Bluetooth Data Exchange Between Two Devices over RFCOMM
 
@@ -186,11 +186,11 @@ Output from device 2:
 
 Output from device 1:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470638_dbea5fae_ebdc_4880_8294_70cb7e41c7b9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470638_dbea5fae_ebdc_4880_8294_70cb7e41c7b9.png)
 
 Output from device 2:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470914_6bcc474e_22b8_4421_ae72_2e15fe2a2bde.png){width=800px}
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728470914_6bcc474e_22b8_4421_ae72_2e15fe2a2bde.png){width=800px}
 
 ## 4. Watchdog
 
@@ -214,4 +214,4 @@ Usage: `./watchdog`
 
 Run the `watchdog` script. A keepalive (feed) operation occurs approximately every 5 seconds, and the system does not reboot. Output:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728471535_b7bb344c_c98c_4d3a_adff_f779064ea7ab.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3101/fcu3101_application_examples_manual_linux6.1.141_en/1787728471535_b7bb344c_c98c_4d3a_adff_f779064ea7ab.png)

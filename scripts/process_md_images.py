@@ -15,7 +15,7 @@ ROOT_DIR = Path('.')
 # 统一打包的临时收件箱，给 GitHub Actions 稍后上传使用
 TEMP_UPLOAD_DIR = Path('./_temp_upload') 
 # 飞凌官网后台服务器对外公开访问的图片 URL 前缀
-SERVER_BASE_URL = "https://www.forlinx.net/docs_assets/images" 
+SERVER_BASE_URL = "https://assets.forlinx.net/docs_assets/images"
 
 # 改进的正则匹配：支持带尖括号 <...>、title 以及含空格的路径
 IMG_REGEX = re.compile(r'!\[.*?\]\(\s*<?(?P<url>[^)\s]+(?:\s[^)]*)?)>?\s*\)')
@@ -94,6 +94,10 @@ def process_md_file(md_path: Path):
 
     def repl(match):
         img_url = match.group('url').strip()
+        # Preserve managed URLs, including legacy filenames and shared images.
+        if img_url.startswith(SERVER_BASE_URL + "/"):
+            return match.group(0)
+
         img_name = get_clean_filename(img_url)
         save_path = target_dir / img_name
         
@@ -102,18 +106,17 @@ def process_md_file(md_path: Path):
         # 计算出这幅图在 1:1 镜像下【理应具备的最完美 URL】
         perfect_server_url = f"{SERVER_BASE_URL}/{url_path}/{md_name}/{img_name}"
 
-        # 🌟 3. 升级版智能锁：不仅要看域名，还要看路径对不对！
-        if img_url == perfect_server_url:
-            # 只有当目前的链接和最完美的 1:1 链接一模一样时，才真正跳过
-            return match.group(0)
-
-        # 🌟 4. 安全落地机制：发现是旧链接、外链或本地图，统统重新抓取！
         if img_url.startswith(('http://', 'https://')):
             # 如果是官网的老路径图，脚本会把它重新下载回来，放进新的 1:1 目录备用
             success = download_image(img_url, save_path)
         else:
-            abs_path = (md_path.parent / img_url).resolve() if not os.path.isabs(img_url) else Path(img_url)
-            if abs_path.exists():
+            try:
+                abs_path = (md_path.parent / img_url).resolve()
+                exists = abs_path.is_file()
+            except OSError:
+                # Invalid local paths from editors must not stop the whole build.
+                return match.group(0)
+            if exists:
                 success = copy_local_image(abs_path, save_path)
             else:
                 print(f"⚠️ 物理文件丢失: {img_url}")
@@ -127,7 +130,8 @@ def process_md_file(md_path: Path):
 
     # 执行替换并写回文件
     new_content = IMG_REGEX.sub(repl, content)
-    md_path.write_text(new_content, encoding='utf-8')
+    if new_content != content:
+        md_path.write_text(new_content, encoding='utf-8')
     print("✅ 该文件处理完毕，云端原生链接已更新！")
 
 def main():

@@ -58,11 +58,11 @@ The OK-x-UP4 development board currently offers documentation for the Linux oper
 
 RK3562J is a low-power, high-performance processor based on the ARM64 architecture. It integrates four ortex-A53 cores, one Conrtex-M0 core, and an independent NEON coprocessor, making it suitable for applications in computers, mobile phones, personal mobile internet devices, and digital multimedia equipment. Connection method: Stamp hole. The main interfaces are shown in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213028960_4d2f9d07_af5f_47eb_918e_a4c7b7016c79.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213028960_4d2f9d07_af5f_47eb_918e_a4c7b7016c79.png)
 
 **Front**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/10.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/10.png)
 
 **Back**
 
@@ -126,7 +126,7 @@ The debug serial port on the development board is a USB Type-C port. You can con
 + Ethernet cable (for network login)
 + Display screen — connect the screen according to the development board interface (optional if display is not needed)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/6.png)
 
 ### 2.2 Driver Installation Failure
 
@@ -150,15 +150,15 @@ The following example uses PuTTY to illustrate the serial login procedure:
 
 Step 1: Confirm the serial port number connected to the computer, checking the port number in Device Manager, based on the actual port recognized by the computer;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213030762_0f8f72f0_9a7b_4b8c_ba18_490645b3cfe3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213030762_0f8f72f0_9a7b_4b8c_ba18_490645b3cfe3.png)
 
 Step2: Open the putty and set the serial line according to the com port of the computer used. The baud rate is 115200.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1736730512384_873b6eed_2f4f_4c7e_a0c6_74559ee3ba64.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1736730512384_873b6eed_2f4f_4c7e_a0c6_74559ee3ba64.png)
 
 Step 3: After completing the above settings, enter the COM port number used by your computer in the “Saved Sessions” field (as shown in the following figure, using COM43 as an example), and save the configuration. Subsequently, when reopening the serial port, simply click the saved port number to directly apply the settings.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1736730550283_79cf2052_3505_4631_828e_5f7c6735f691.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1736730550283_79cf2052_3505_4631_828e_5f7c6735f691.png)
 
 Step 4: Turn on the power switch of the development board. Boot messages will be displayed on the serial terminal, and the system will log in automatically without a password.
 
@@ -200,9 +200,9 @@ Temporarily disable the computer’s firewall (this is a general operation; spec
 
 Press Win + R, type cmd, then press Ctrl + Shift + Enter to run Command Prompt as administrator;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/4.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/3.png)
 
 Data is returned, indicating that the network connection is normal.
 
@@ -216,11 +216,11 @@ Data is returned, indicating that the network connection is normal.
 
 1\. Use SSH to log in to the development board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417653640_cd0cf583_62bc_4715_824a_58f2939f6143.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417653640_cd0cf583_62bc_4715_824a_58f2939f6143.png)
 
 After clicking “Open”, a dialog box will appear. Click “Yes” to proceed to the login interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417654059_94355051_1e28_4cfd_8a4b_f559d4ff136a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417654059_94355051_1e28_4cfd_8a4b_f559d4ff136a.png)
 
 ```bash
 Login as：forlinx
@@ -240,11 +240,11 @@ Install the file Zilla tool on windows and follow the steps shown in the figure 
 
 Open the filezilla tool, click File, and select Site Manager.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1736821815147_143e5974_7597_4afc_8d80_0717468acfee.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1736821815147_143e5974_7597_4afc_8d80_0717468acfee.png)
 
 After successful login, upload and download operations can be performed.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417654928_2b604387_bb81_4ac6_a13d_02437d5c0800_1785912045619.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417654928_2b604387_bb81_4ac6_a13d_02437d5c0800_1785912045619.png)
 
 ### 2.5 Screen Switch
 
@@ -279,7 +279,7 @@ The device tree path is: kernel/arch/arm64/boot/dts/rockchip/OK-x-UP4-common.dts
 
 In the kernel source code, open the specified DTSI file and locate the forlinx-control node, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213031075_1958261e_3b7d_4065_945c_390195998621.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213031075_1958261e_3b7d_4065_945c_390195998621.png)
 
 The node is disabled by default and needs to be changed to "okay" to enable it. Modify according to the screen requirements.
 
@@ -312,17 +312,17 @@ The OK3562J-UP4 platform provides excellent support for Qt, particularly for mul
 
 After booting, the development board will display the following desktop:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417666181_97e8edf0_a899_44c8_a864_e5e77c6f2276.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417666181_97e8edf0_a899_44c8_a864_e5e77c6f2276.png)
 
 #### 3.1.2 Hardware Decoding Experience
 
 Click the desktop icon to open the video player.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417666490_b1592cbf_8e29_4d12_bdb1_8fad5e6947ee.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417666490_b1592cbf_8e29_4d12_bdb1_8fad5e6947ee.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417666946_d492a7d7_638a_4d45_916e_53f5a6d86da1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417666946_d492a7d7_638a_4d45_916e_53f5a6d86da1.png)
 
 **Note: The directory where the test video file is located:/userdata/media/.mp4.**
 
@@ -330,21 +330,21 @@ Application Icons
 
 OK3562J-UP4 supports OpenGL ES3.2, click the desktop icon for OpenGL testing.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417667252_b669ae1a_e4b1_4d6e_9375_3d551571ea04.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417667252_b669ae1a_e4b1_4d6e_9375_3d551571ea04.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417667643_205cee09_c967_46fa_910a_e6f5507c97cc.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417667643_205cee09_c967_46fa_910a_e6f5507c97cc.jpeg)
 
 #### 3.1.4 Music Playback Test
 
 “musicplayer” is a simple audio test application that can be used to test whether the sound card functions normally and also serves as a simple audio player.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417667864_988c35ee_7595_49ff_8c34_bcbd534ab54f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417667864_988c35ee_7595_49ff_8c34_bcbd534ab54f.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668047_619205fa_d4bb_4973_9442_0f2ec7c83d4c.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668047_619205fa_d4bb_4973_9442_0f2ec7c83d4c.jpeg)
 
 Application Interface
 
@@ -356,29 +356,29 @@ Click the button in the lower left corner and select the audio test file /userda
 
 The test supports the 4G module (EC20). Insert the 4G module and SIM card in case of power failure, and open the test application after the power-on system is started.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668348_585760c6_d57a_4312_a9f8_286595ed0d0f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668348_585760c6_d57a_4312_a9f8_286595ed0d0f.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668538_6c3dab1c_2eff_4bec_8297_5e79bb4855bf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668538_6c3dab1c_2eff_4bec_8297_5e79bb4855bf.png)
 
 Click the connect button, and the program will automatically enter the dial-up process and obtain IP settings, DNS, etc.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668807_5dbde941_f04f_42a2_af8d_3af71f8867b7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417668807_5dbde941_f04f_42a2_af8d_3af71f8867b7.png)
 
 Click the ping button to test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417669155_ecacded0_2bcd_408b_9a47_cbcff79124f3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417669155_ecacded0_2bcd_408b_9a47_cbcff79124f3.png)
 
 #### 3.1.6 WiFi Test
 
 “"WIFI" is a tool for configuring WiFi. The OK- x- UP4 platform comes with the AW-CM358 module onboard by default. The wifi module will exist in the form of mlan node in the system, and this test corresponds to mlan0:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417669341_739a22d7_ace1_4f5b_9db5_e21cb35038ce.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417669341_739a22d7_ace1_4f5b_9db5_e21cb35038ce.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213032706_61a0ab29_d4be_4eea_a691_6312ee0eb2ae.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213032706_61a0ab29_d4be_4eea_a691_6312ee0eb2ae.png)
 
 Application Interface
 
@@ -388,25 +388,25 @@ Open the Wifi test application, enter the correct network name and password, and
 
 After a successful connection, click “ping” to perform a network test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213032834_48677749_8878_41c8_9844_a8f21f2cb49f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213032834_48677749_8878_41c8_9844_a8f21f2cb49f.png)
 
 #### 3.1.7 Network Configuration Test
 
 Upon startup, the eth0 interface on the OK3562J-UP4 is configured by default with a static IP address. You can select between DHCP and static modes via the system’s “Network” configuration application. In static mode, the following network parameters are configurable: IP address, subnet mask, gateway, and DNS servers.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417670236_95f31c04_1439_4dae_bd45_8cb27d6a5717.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417670236_95f31c04_1439_4dae_bd45_8cb27d6a5717.png)
 
 Application Icons
 
 DHCP mode interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417670841_cdf93cc4_07a3_4d22_92d3_bfe765899391.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417670841_cdf93cc4_07a3_4d22_92d3_bfe765899391.jpeg)
 
 Select DHCP, choose the network card device to be configured in the “interface” section, and click “Apply and Restart Network” at the bottom of the interface to automatically restart the network and obtain an IP address.
 
 Static Mode Configuration Interface:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417671088_cd701fbb_b498_49fe_a689_bb0f128f8a8d.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417671088_cd701fbb_b498_49fe_a689_bb0f128f8a8d.jpeg)
 
 Select the network card device to be configured in the Interface. Enter the desired IP address in the IP field. Enter the subnet mask in the Netmask field. Enter the gateway address in the Gateway field. Enter the DNS server address , in the Gateway field, .
 
@@ -416,11 +416,11 @@ Select the network card device to be configured in the Interface. Enter the desi
 
 “Ping” is a GUI version of the commonly used network testing command ping:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417671316_6cd27dc4_35ea_4210_a228_3f9e3bd4cf24.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417671316_6cd27dc4_35ea_4210_a228_3f9e3bd4cf24.png)
 
 In the hostname field, write the target IP to ping. After clicking the “ping” button, the result field will show the ping result. Click stop to stop the ping test, and click “clear” to clear the information in result.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417671577_2a67d0ff_3784_490d_b011_185caee8256a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417671577_2a67d0ff_3784_490d_b011_185caee8256a.png)
 
 #### 3.1.9 Browser Test
 
@@ -428,7 +428,7 @@ In the hostname field, write the target IP to ping. After clicking the “ping�
 
 **Note: If the development board’s time is abnormal, it may cause certificate issues. After using the browser, avoid turning off the power immediately. If you need to turn off the power, run the sync command in the command line first, otherwise, the browser may crash and fail to operate properly, requiring a re-flash to resolve the issue.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/2.png)
 
 To exit the browser, use the navigation bar: File -> Quit.
 
@@ -436,11 +436,11 @@ To exit the browser, use the navigation bar: File -> Quit.
 
 "WatchDog" is an application used to test the proper functioning of the watchdog:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417672177_e78efff9_8460_476b_bc51_217d84bb258a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417672177_e78efff9_8460_476b_bc51_217d84bb258a.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417672436_3e31ca5e_1b33_4d74_a750_5b8b2eb5f815.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417672436_3e31ca5e_1b33_4d74_a750_5b8b2eb5f815.jpeg)
 
 Application Interface
 
@@ -452,11 +452,11 @@ If you uncheck the “feed dog” option and then click the “open watchdog” 
 
 "Keypad" is used to test the platform built-in keys:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417672658_04c01b7c_a3a7_4ca1_88fc_38f2858709de.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417672658_04c01b7c_a3a7_4ca1_88fc_38f2858709de.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213032920_ee768158_f22f_4034_81ab_d6efbee0c00e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213032920_ee768158_f22f_4034_81ab_d6efbee0c00e.png)
 
 Application Interface
 
@@ -468,11 +468,11 @@ Press Exit to exit the current test and return to the system desktop.
 
 The "RTC" application allows you to view and set the current system time:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673244_81838d8f_0c72_47e6_b63b_6ac8d9e821d6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673244_81838d8f_0c72_47e6_b63b_6ac8d9e821d6.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673493_22d3d302_ed26_4b4d_b7fc_4a50a3764fa3.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673493_22d3d302_ed26_4b4d_b7fc_4a50a3764fa3.jpeg)
 
 Application Interface
 
@@ -486,15 +486,15 @@ Click the desktop icon to open the Camera. This test application supports both U
 
 **Note: The camera must be connected before opening the application.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673759_9cf0f95f_7979_491a_b458_d5517100e3bd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673759_9cf0f95f_7979_491a_b458_d5517100e3bd.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673981_ab8ce1a2_a069_4571_8d99_cda8fa26f30c.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417673981_ab8ce1a2_a069_4571_8d99_cda8fa26f30c.jpeg)
 
 Once the application is opened, click UVC Camera to start the camera preview.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1722218411300_e4824847_5eeb_40e7_9ea6_6d8d8cf9c669.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1722218411300_e4824847_5eeb_40e7_9ea6_6d8d8cf9c669.png)
 
 In Video Mode, click the record button to begin recording. To stop recording, click the recording button. The generated video file will be saved at /userdata/VIDEO0.MOV.
 
@@ -502,15 +502,15 @@ Playback testing can be done using the command: gst-play-1.0 /userdata/VIDEO0.mo
 
 Click the Video Mode button to switch to photo mode, then click Capture to take a photo.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1722218425115_0b9f51f2_5300_463e_99de_3688a456611a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1722218425115_0b9f51f2_5300_463e_99de_3688a456611a.png)
 
 The generated file is located at /userdata/PIC0.jpg
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417675235_d9e50c99_9ff6_4a35_8468_6c5fee72c104.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417675235_d9e50c99_9ff6_4a35_8468_6c5fee72c104.png)
 
 #### 3.1.14 UART Test
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417675445_75a88339_39db_44d0_8e0b_fa22bbfb8f74.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417675445_75a88339_39db_44d0_8e0b_fa22bbfb8f74.png)
 
 Application Icons
 
@@ -518,7 +518,7 @@ In this test, a serial loopback test was carried out by short-circuiting the UAR
 
 Click the UART test icon to enter the following interface for serial port parameter configuration;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417675669_65b7392d_6502_4a9c_b25d_5b378d404585.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417675669_65b7392d_6502_4a9c_b25d_5b378d404585.jpeg)
 
 Click the settings button in the upper left corner and set the serial port parameters to be consistent with the computer-side serial port tool parameters, as shown below:
 
@@ -531,33 +531,33 @@ Click the settings button in the upper left corner and set the serial port param
 | Stop bits| Set stop bits (1 bit)|
 | Flow control| Set flow control (no flow control)|
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033002_e27f8a5e_069d_4a3c_8359_dbc25629c1fb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033002_e27f8a5e_069d_4a3c_8359_dbc25629c1fb.png)
 
 After setting the serial port parameters, click the connect button in the upper left corner. At this point, the test program can perform data transmission and receiving tests;
 
 Click the "1" to automatically send the signal. Due to the shorting, the received "1" will also be displayed on the terminal.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033093_fa12a6ac_b8e4_4057_92d0_2d5b1f84d88c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033093_fa12a6ac_b8e4_4057_92d0_2d5b1f84d88c.png)
 
 #### 3.1.15 Data Test
 
 Click the desktop icon to use the SQLite test database.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417676999_a26c436c_2b6b_43a5_ac34_061022a7b9ea.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417676999_a26c436c_2b6b_43a5_ac34_061022a7b9ea.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677226_5613cd21_0ac5_4fee_9c03_7c5281487fe0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677226_5613cd21_0ac5_4fee_9c03_7c5281487fe0.png)
 
 #### 3.1.16 Backlight Test
 
 "BackLight" is the application for adjusting LCD backligh
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677503_ce25fa41_3c86_4b58_8a69_b97342e9b73d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677503_ce25fa41_3c86_4b58_8a69_b97342e9b73d.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677716_64116b20_28e6_407b_b818_94daa5ac90a1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677716_64116b20_28e6_407b_b818_94daa5ac90a1.png)
 
 Slide the bar in the interface to set the LCD backlight brightness. Level 0 represents the lowest brightness, and level 255 represents the highest brightness.
 
@@ -565,7 +565,7 @@ Slide the bar in the interface to set the LCD backlight brightness. Level 0 repr
 
 #### 3.1.17 Uboot Menu
 
-Click the desktop icon![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677943_fb582525_076e_45bc_a77c_8cebe5ad2667.png)to launch the Uboot menu configuration tool.
+Click the desktop icon![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417677943_fb582525_076e_45bc_a77c_8cebe5ad2667.png)to launch the Uboot menu configuration tool.
 
 disp\_type Tab: Select the display screen.
 
@@ -591,17 +591,17 @@ USB: combphy multiplexing as USB function
 
 Configuration changes are saved automatically. A board restart is required for the new settings to take effect.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033191_13c76178_1417_4628_87ee_6a61472a2050.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033191_13c76178_1417_4628_87ee_6a61472a2050.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417678430_81a084f5_0d93_419a_9b4a_8bb02bf23f01.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417678430_81a084f5_0d93_419a_9b4a_8bb02bf23f01.jpeg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033300_a526a5f8_c1bc_4c0a_a718_8f2474d0c8f8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033300_a526a5f8_c1bc_4c0a_a718_8f2474d0c8f8.png)
 
 #### 3.1.18 Web Service
 
 The OK3562J-UP4 development board comes pre-installed with the Lighttpd web server, and the service is automatically started upon system boot. To access the web pages hosted on the board’s webserver, simply enter the board’s IP address in a web browser on your PC.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417679107_12d1f44a_8fba_4165_a4fe_ba2b015f28a7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417679107_12d1f44a_8fba_4165_a4fe_ba2b015f28a7.png)
 
 **Note: The development board network IP must be in the same subnet as the PC network IP, or the PC must be in the same network subnet as the development board.**
 
@@ -617,11 +617,11 @@ GPADC\_B corresponds to saradc0\_in3
 GPADC\_C corresponds to saradc0\_in4  
 For this test, select saradc0\_in2. Apply the input voltage to Pin 1 of connector P34, as shown in the ADC pin hardware diagram below. The chip uses a 1.8V reference voltage, corresponding to a maximum digital value of 1024 for its 10-bit ADC.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033392_de0b283c_c58c_48e6_872b_ad000fbe5c40.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033392_de0b283c_c58c_48e6_872b_ad000fbe5c40.png)
 
-Run the QT ADC![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417679554_156d7ae2_e065_46d6_9c57_64c76b6bfc6f.png)application to view the test results.
+Run the QT ADC![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417679554_156d7ae2_e065_46d6_9c57_64c76b6bfc6f.png)application to view the test results.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033483_a7a0df5d_7b71_4dc1_879e_7b50743cfb43.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213033483_a7a0df5d_7b71_4dc1_879e_7b50743cfb43.png)
 
 #### 3.1.20 TFTP System Upgrade
 
@@ -636,7 +636,7 @@ Run the QT ADC![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/o
 - Install and run Tftpd64.4.64.exe;
 - Turn on Tftpd64.4.64.exe to test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417679978_d7fe01c5_7320_4e80_99cf_77b53dc1772d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417679978_d7fe01c5_7320_4e80_99cf_77b53dc1772d.png)
 
 CurrentDirectory: Set to the path containing the OK-x-UP4 partition firmware files.
 
@@ -644,9 +644,9 @@ Server interfaces: Select your PC’s local IP address.
 
 **Note: Temporarily disable the Windows Firewall for testing. Users should verify TFTP file download functionality independently.**
 
-Open the desktop “Tftp Update” icon![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417680230_85b319c8_f19d_4966_9000_aaacc308263b.png)on the development board.
+Open the desktop “Tftp Update” icon![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417680230_85b319c8_f19d_4966_9000_aaacc308263b.png)on the development board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417680441_fabc1d48_0621_4c0a_9800_b1bbfa3f7ba1.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417680441_fabc1d48_0621_4c0a_9800_b1bbfa3f7ba1.jpeg)
 
 Fill in the configuration fields according to your actual setup and select the firmware to be updated. 
 
@@ -654,7 +654,7 @@ Click “Tftp:Off” to change it to “Tftp:On”, then restart the board.
 
 Serial Port Print information as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417680673_7b21e433_6173_4ed2_ba79_62d3d45120c3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417680673_7b21e433_6173_4ed2_ba79_62d3d45120c3.png)
 
 #### 3.1.21 CPU Frequency Configuration Test
 
@@ -662,14 +662,14 @@ Serial Port Print information as follows:
 
 Click the desktop icon to access the submenu:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681023_ee7bea0e_f25f_4ec2_be12_3580bff6f6e7.png)**->**![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681224_3d726585_e187_49e3_9e1a_06953e06559c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681023_ee7bea0e_f25f_4ec2_be12_3580bff6f6e7.png)**->**![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681224_3d726585_e187_49e3_9e1a_06953e06559c.png)
 
 Application Icons
 
 The OK3562J-UP4 CPU clock is up to 2.0 GHz. By default, the CPU will dynamically adjust the clock speed according to the load, but a fixed CPU clock speed can also be set.   
 Click the desktop Power icon to enter the CPU frequency settings page:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681462_a08c0939_ae79_4034_8ea4_4da675d8f09b.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681462_a08c0939_ae79_4034_8ea4_4da675d8f09b.jpeg)
 
 Set Userspace Governor：Set the main clock in user space.
 
@@ -677,13 +677,13 @@ Set FrequencyCPU0-3：Set the main clock.
 
 Take setting the main frequency as an example. If you need to set a fixed frequency, first click Set Userspace Governor, then click Run. Afterward, return to the interface shown above and click Set Frequency CPU0-3 to configure the desired frequency.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681695_f3a43e8f_34e2_4593_a70f_87260bd357e8.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681695_f3a43e8f_34e2_4593_a70f_87260bd357e8.jpeg)
 
 Select the corresponding frequency according to needs for setting.
 
 #### 3.1.22 Recording Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681925_8a69aa3a_5bf4_4727_87c2_035e69ef3ce5.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681925_8a69aa3a_5bf4_4727_87c2_035e69ef3ce5.png)
 
 Connect the microphone to the MIC jack.
 
@@ -693,17 +693,17 @@ Select a save location for the recording, then click "Start" to begin and "Stop"
 
 Click the “Input Device” radio button to select “alsa:sysdefault:CARD=rockchiprk809”, then click the “Channels” radio button to select “2”. The interface is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417682239_d0793e27_2ace_4398_bb45_1ee1ca099016.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417682239_d0793e27_2ace_4398_bb45_1ee1ca099016.jpeg)
 
 Click the Record button to start the test. The audio file is saved to the root directory as /clip\_XXXX.avi.
 
 #### 3.1.23 SPI Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417682440_b869fc6d_7106_4ff7_b299_c35c55dc0c37.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417682440_b869fc6d_7106_4ff7_b299_c35c55dc0c37.png)
 
 Click the icon to enter the SPI test interface. Short the SPI2\_MOSI\_M0 and SPI2\_MISO\_M0 pins, click send below, and you can receive the sent data to complete the test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417682692_9a531955_6bdb_4c5f_beec_1e2c0d5d078f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417682692_9a531955_6bdb_4c5f_beec_1e2c0d5d078f.png)
 
 ## 4\. OK3562J-UP4 Command Line Function Test
 
@@ -915,7 +915,7 @@ Mon Dec 12 17:23:20 CST 2022
 
 #### 4.1.7 Key Test
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035220_c1968536_f9ae_4397_ba30_c8a7bb52820b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035220_c1968536_f9ae_4397_ba30_c8a7bb52820b.png)
 
 Use the fltest\_keytest command-line tool to test the keys. Currently, fltest\_keytest supports testing the five keys on the carrier board: VOL+, VOL-, MENU and ENTER, HOME, with key codes, 115, 114, 139, 158 and 102 respectively.
 
@@ -958,7 +958,7 @@ UART3 \& UART5: Function as general-purpose Serial/UART ports. Supports baud rat
 
 Taking the UART3 serial port as an example, short-circuit the UART3 transmit and receive pins—which correspond to PIN2 and PIN4 respectively—in accordance with the development board’s schematic diagram.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035362_443b8406_7ad4_4d7a_946e_b1e9858df568.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035362_443b8406_7ad4_4d7a_946e_b1e9858df568.png)
 
 Enter the following command in the development board serial port:
 
@@ -975,7 +975,7 @@ rx_0: dYalODr7wVnRsPHLlktSduGxsP8fqlAR
 
 The OK3562-UP4 development board features 13 x ADC internally, with one adjustable resistor connectable to each channel. Select “saradc0\_in2” for testing. The hardware diagram of the ADC pins is shown below; apply the input voltage to pin 1 of P34. The chip uses a 1.8V reference voltage, corresponding to a maximum digital value of 1024 for its 10-bit ADC.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035558_b6f18cce_58b3_4dae_b431_2d470ad822f1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035558_b6f18cce_58b3_4dae_b431_2d470ad822f1.png)
 
 The following section uses the SARADC\_VIN2 as an example to test the values of adjustable resistors:
 
@@ -991,7 +991,7 @@ root@OK-x-UP4:/sys/bus/iio/devices/iio:device0# cat in_voltage2_raw
 
 Before powering on, insert the TF card into the TF card slot on the carrier board. Power on the board, run the command “dmesg”, and the following information will be displayed in the terminal:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035706_5d50a40d_6f42_47ea_b7be_886c92b2b457.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035706_5d50a40d_6f42_47ea_b7be_886c92b2b457.png)
 
 Check the mount directory:
 
@@ -1056,7 +1056,7 @@ root@OK-x-UP4:/# dd if=/test of=/dev/null bs=1M iflag=direct
 
 Connect a USB mouse to the USB port on the OK3562-UP4 platform and use the “dmesg” command; the output on the serial terminal is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035793_45ee6f9e_7b87_4bad_b76f_ea7b290c0906.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035793_45ee6f9e_7b87_4bad_b76f_ea7b290c0906.png)
 
 <font style="color:#000000;">An arrow cursor will appear on the screen, indicating that the mouse is functioning properly.</font>
 
@@ -1068,7 +1068,7 @@ The terminal will print information about the USB drive. Since there are various
 
 After the development board boots, connect a USB flash drive to the board USB HOST interface. Since the default log level is relatively low, no message may be printed directly; You can use the dmesg command to view messages and locate the USB-drive-related information.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035879_fef7aae1_72d7_4b29_bf8f_47f6a9dd27cb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213035879_fef7aae1_72d7_4b29_bf8f_47f6a9dd27cb.png)
 
 View the mount directory:
 
@@ -1158,7 +1158,7 @@ root@OK-x-UP4:/# ls /dev/ ttyXRUSB*
 
 The correspondence between the four extended serial ports and the device nodes is shown in the following figure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684392_b4febc8c_5724_401d_a9a4_20165a269a9c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684392_b4febc8c_5724_401d_a9a4_20165a269a9c.png)
 
 For the test method, refer to Section 3.2.8 UART Test.
 
@@ -1185,7 +1185,7 @@ Set the carrier board DIP switch S2 to the ON position;
 
 Edit the device tree file “arch/arm64/boot/dts/rockchip/OK-x-UP4-common.dtsi” (this is the default setting in the factory image, so no changes are required) and set the “dr\_mode” attribute of the “usbdrd\_dwc3” node to “host”, as shown in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684738_0e90d5d6_c5d0_4484_806e_8fc65da65829.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684738_0e90d5d6_c5d0_4484_806e_8fc65da65829.png)
 
 Recompile the kernel image and flash it to the development board;
 
@@ -1261,7 +1261,7 @@ root@OK-x-UP4:~# umount /run/media/sda1
 
 Modify the “usbdrd\_dwc3” node in the device tree file “arch/arm64/boot/dts/rockchip/OK-x-UP4-common.dtsi”, as shown in the figure below：
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684997_25146b9b_12f9_40f2_a6e2_3938db623bb8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684997_25146b9b_12f9_40f2_a6e2_3938db623bb8.png)
 
 Recompile the kernel image and flash it to the development board;
 
@@ -1295,7 +1295,7 @@ For Device mode, set DIP switch S2 on the carrier board to OFF.
 
 Connect your computer to the P35 USB-C socket on the development board using a USB-A to USB-C cable, then simply restart the development board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1731548994367_66e6de27_538b_4c85_846f_8b31ffcf140d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1731548994367_66e6de27_538b_4c85_846f_8b31ffcf140d.png)
 
 Once the Rockchip development tools display the message “An ADB device is detected”, you can use “adb pull” to download files from the development board to your computer, and “adb push” to upload files from your computer to the development board.
 
@@ -1576,7 +1576,7 @@ Development board receives files
 
 After successful pairing, on the computer side, you can use Bluetooth to send files to the OK-x-UP4.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1718935056697_d3bf8d5c_555b_48b7_92b1_85bee6b12e49.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1718935056697_d3bf8d5c_555b_48b7_92b1_85bee6b12e49.png)
 
 The received file is saved in the /tmp directory.
 
@@ -1597,7 +1597,7 @@ Connection successful
 [C4:E1:A1:BA:A4:9E]# send /userdata/media/test.mp3	      		   //Send files
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1718935056980_6b3a368f_01d4_451e_9c5c_ee4713defc5d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1718935056980_6b3a368f_01d4_451e_9c5c_ee4713defc5d.png)
 
 Your mobile phone will receive a request to receive a file; tap “Accept” to transfer the file.
 
@@ -1821,7 +1821,7 @@ The CAN\_L terminal is connected to the L terminal of other CAN devices.
 
 Short-circuit CAN0 and CAN1, and short-circuit the CAN1\_L, CAN0\_L, CAN1\_H and CAN0\_H pin headers on port P23, as shown in the figure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036175_dfc532b8_1883_476d_a110_3d3af0043bf8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036175_dfc532b8_1883_476d_a110_3d3af0043bf8.png)
 
 Execute the following command in the terminal on the development board:
 
@@ -1883,11 +1883,11 @@ The OK3562-UP4 platform supports sleep-to-wake functionality; the sleep-to-wake 
 
 Short press PWRON:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036256_ae8c3ad0_3eec_4728_b2bd_80b417aec8d2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036256_ae8c3ad0_3eec_4728_b2bd_80b417aec8d2.png)
 
 Short press the PWRon key to wake up again:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036351_92768dca_d117_46f0_9dce_c9ba23936f59.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036351_92768dca_d117_46f0_9dce_c9ba23936f59.png)
 
 #### 4.1.24 SQLite3 Test
 
@@ -1916,7 +1916,7 @@ root@OK-x-UP4:/#
 
 The SPI test pin is led out from the OK3562-UP4 carrier board; it is located at P31.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036437_94a343c7_e6db_4a4c_8179_284037c13ddd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213036437_94a343c7_e6db_4a4c_8179_284037c13ddd.png)
 
 Short-circuit the SPI\_A\_MOSI and SPI\_A\_MISO pins.
 
@@ -2331,7 +2331,7 @@ Freeing pipeline ...
 
 For sensors like the OV13855 and other raw sensors, each sensor corresponds to five device nodes:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213038257_7f533a1f_8ac1_47d4_9e65_773fcb6e10a8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213038257_7f533a1f_8ac1_47d4_9e65_773fcb6e10a8.png)
 
 Mainpath: This is an output node from the Rockchip ISP capable of outputting full-resolution images, typically used for taking photos and capturing raw images.
 
@@ -2560,7 +2560,7 @@ root@OK-x-UP4:/#  gst-launch-1.0 uridecodebin uri=file:///oem/SampleVideo_1280x7
 
 Screen display result:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720421272829_c87e727b_555c_4c7f_8bd4_ab16f9a33c94.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720421272829_c87e727b_555c_4c7f_8bd4_ab16f9a33c94.jpeg)
 
 **Note: During multi-channel decoding and playback of H264 1080P60 and H265 4KP30 videos, playback stuttering occurs, caused by insufficient decoding capability.**
 
@@ -2647,11 +2647,11 @@ Extract the file above to any directory and run it with administrator privileges
 
 Open the DriverInstall.exe program.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278371049_36807242_44b2_4463_b794_e1bc53500a6d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278371049_36807242_44b2_4463_b794_e1bc53500a6d.png)
 
 Click Install Driver.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278371239_c88b99ca_e7f1_452b_a2e9_5e6bfea8bb73.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278371239_c88b99ca_e7f1_452b_a2e9_5e6bfea8bb73.png)
 
 #### 6.1.2 Complete OTG Flashing
 
@@ -2666,27 +2666,27 @@ It is a development tool provided by Rockchip. Extract it to a directory with on
 + **Device detection occurs when the VOL+ button is pressed during the power-on of the development board;**
 + **The extraction directory for Rockchip's development tools can be arbitrary, but users have reported that the directory should contain only English characters. If the development tool interface does not match the image shown below, consider extracting it to a directory with only English characters.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/7.png)
 
 Open the Rockchip development tool:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1735268293437_d10c6629_d1b4_437f_9503_0f35995b4bf9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1735268293437_d10c6629_d1b4_437f_9503_0f35995b4bf9.png)
 
 Click the "Upgrade Firmware" tab, click the "Firmware" button to select the full upgrade image update.img. The programme will analyse the firmware, so please wait a moment.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278372340_48a49afa_af0a_4e29_8b4b_eadc70da5820.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278372340_48a49afa_af0a_4e29_8b4b_eadc70da5820.png)
 
 Tap “Switch” and wait for the board to enter LOADER mode, then tap the “Upgrade” button to proceed with the upgrade.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1731548994367_66e6de27_538b_4c85_846f_8b31ffcf140d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1731548994367_66e6de27_538b_4c85_846f_8b31ffcf140d.png)
 
 **MASKROM Mode Introduction**
 
 If Loader mode is inaccessible (loader problem, etc.), press and hold the USBLOAD key, then press the reset key to enter maskrom mode for burning.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213040377_7e4625d6_6ced_437f_9c3d_a1985fbb7d07_1785918808674.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213040377_7e4625d6_6ced_437f_9c3d_a1985fbb7d07_1785918808674.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278374849_c9e0d481_4360_4856_a155_88cd30e07767.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278374849_c9e0d481_4360_4856_a155_88cd30e07767.png)
 
 At this time, the system will prompt that a maskrom device is found. The programming process is consistent with the loader mode. It is better to use the update. img for programming.
 
@@ -2704,11 +2704,11 @@ FactoryTool is used for batch OTG flashing in the factory. It does not require r
 + **Device detection occurs when the VOL+ button is pressed during the power-on of the development board;**
 + **The extraction directory for Rockchip's development tools can be arbitrary, but users have reported that the directory should contain only English characters. If the development tool interface does not match the image shown below, consider extracting it to a directory with only English characters.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/8.png)
 
 After selecting the firmware, click Start. The loader device will be detected, and the flashing process will begin automatically.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
 
 #### 6.1.3 OTG Step-by-Step Flashing Test
 
@@ -2722,7 +2722,7 @@ Take separate flashing boot. img (including device tree and startup logo) as an 
 
 Connect the development board to the host using a Type-C cable, hold down the VOL+ key without releasing it, then press the reset key to perform a system reset. Release the VOL+ key after approximately two seconds. The system will prompt “ Find Loader Device”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278374098_1e8ed88d_ec1b_4839_9831_a5d20a5f1a8c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278374098_1e8ed88d_ec1b_4839_9831_a5d20a5f1a8c.png)
 
 Click the Device Partition Table button. The partition addresses will be read automatically. When prompted whether to update the download address, click Yes. After the partition table is read successfully, select the partition image in the area on the right side of the partition entry and check the corresponding partition.
 
@@ -2736,13 +2736,13 @@ Flashing TF card making and testing.
 
 Copy SDDiskTool\_v1.76.zip from the user profile tool directory to any windows directory. Run SD\_Firmware\_Tool.exe with administrator privileges.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278375046_ccb93f8c_d97c_4c76_811c_4f0eda82c2e2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278375046_ccb93f8c_d97c_4c76_811c_4f0eda82c2e2.png)
 
 Select the disk device, tick the “Firmware Update” box, and select update.img. Click to start creating.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278375372_2a2e23f1_1e24_43f9_ba08_803a28b79464.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1719278375372_2a2e23f1_1e24_43f9_ba08_803a28b79464.png)
 
 Insert the TF card into the development board and power it on; the system will automatically begin the flashing process. Once the flashing is complete, both the screen and the serial port will display the following message:
 
@@ -2759,6 +2759,6 @@ At this time, remove the TF card, and the system will automatically restart (do 
 
 Serial port information during the flashing process:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213040605_214bd911_2b8c_402d_9986_34abd0ddb47a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1773213040605_214bd911_2b8c_402d_9986_34abd0ddb47a.png)
 
 If the device does not restart automatically after removing the TF card, you can complete the flashing process by restarting it manually. Please wait patiently whilst the data is being written.

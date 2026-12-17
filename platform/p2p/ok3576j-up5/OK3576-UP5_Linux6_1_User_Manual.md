@@ -64,13 +64,13 @@ The RK3576 is a low-power, high-performance processor based on the ARM64 archite
 
 Connection method: Board-to-board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image.png)
 
 
 
 **Front**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_1793349435307.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_1793349435307.png)
 
 **Back** 
 
@@ -119,7 +119,7 @@ Hardware preparation before system startup:
 
 - Display screen — connect the screen according to the development board interface (optional if display is not needed)
 
-  ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_003.png)
+  ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_003.png)
 
 ### 2.2 Debugging Serial Port Driver Installation
 
@@ -129,15 +129,15 @@ Path:`CP210x_VCP_Windows_XP_Vista.zip driver package in User Materials\3-Tools`
 
 After decompression, directly run CP210xVCPInstaller \_ x64.exe, the following interface will pop up, and click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633374_df5d0eb4_7303_41e3_a36d_c106d53ac9f9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633374_df5d0eb4_7303_41e3_a36d_c106d53ac9f9.png)
 
 Check "I accept this agreement" and click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633464_df760b99_1655_4fcb_ae01_61d1ac52d5e8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633464_df760b99_1655_4fcb_ae01_61d1ac52d5e8.png)
 
 Click “Finish”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633557_cf912983_7761_4b6a_ae40_6e579866a44f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633557_cf912983_7761_4b6a_ae40_6e579866a44f.png)
 
 To ensure that the latest driver is installed, please click Uninstall Driver before installing the driver.
 
@@ -157,15 +157,15 @@ Take PuTTY as an example to introduce the setting mode of the putty terminal:
 
 - Confirm the serial port number connected to the computer, checking the port number in Device Manager, based on the actual port recognized by the computer;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1718954727852_9c9b1c4a_e1c9_4599_b47f_7248258645a1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1718954727852_9c9b1c4a_e1c9_4599_b47f_7248258645a1.png)
 
 - Open the PuTTY configuration interface. Set the “Serial line” field to the COM port number of your PC, and select 115200 as the baud rate.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633761_2af4faf1_931a_4d93_9161_0a73113119c2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633761_2af4faf1_931a_4d93_9161_0a73113119c2.png)
 
 - After completing the above settings, enter the PC’s active COM port number in the “Saved Sessions” field. Taking COM42 as an example in the figure below, save the configuration. When you open the serial port next time, directly select the saved port number and click “Open” to establish the connection.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633855_3aea7145_3c07_4b29_b410_7087569c2846.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633855_3aea7145_3c07_4b29_b410_7087569c2846.png)
 
 #### 2.3.2 Serial Port Login
 
@@ -173,7 +173,7 @@ After the PC terminal software is configured, connect the PC and the development
 
 The following startup message indicates a successful boot, and you can press Enter to create a new command line:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633955_368b4dcf_925d_4561_a12f_622f78d0586e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350633955_368b4dcf_925d_4561_a12f_622f78d0586e.png)
 
 ### 2.4 Network Login
 
@@ -194,11 +194,11 @@ Specific Operations:
 - Connect the eth0 of the development board to the computer via a network cable, power on the development board, and after the kernel starts, the Blue heartbeat light on the SoM will flash. After the network card connected to the computer starts normally, the network card light will flash rapidly. At this point, you can test the network connection;
 - Disable your computer’s firewall (this process will not be elaborated here, as it follows general operating procedures for computers). Press the Win+R shortcut keys to open the Run window, type “cmd”, and then click "OK";
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1720417653045_77232463_9341_42e0_99fd_fff6c8c185f3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1720417653045_77232463_9341_42e0_99fd_fff6c8c185f3.png)
 
 - Use the ping command to test the network connection between the computer and the development board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1720417653364_4f5e0630_f435_4a4d_9c88_23a027ea9bcb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1720417653364_4f5e0630_f435_4a4d_9c88_23a027ea9bcb.png)
 
 Data is returned, indicating that the network connection is normal.
 
@@ -211,15 +211,15 @@ Data is returned, indicating that the network connection is normal.
 
 Logging into the development board via SSH.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350634304_8864122d_7029_4f9b_aa7e_ebf1a1ea4fb8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350634304_8864122d_7029_4f9b_aa7e_ebf1a1ea4fb8.png)
 
 Click “Accept”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350634417_e4d4c597_fe06_4302_9375_a2e53e5a6737.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350634417_e4d4c597_fe06_4302_9375_a2e53e5a6737.png)
 
 Open the window and enter the account root.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350634513_d1b6fe10_ffe5_40c2_bb64_2c6f2b869577.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350634513_d1b6fe10_ffe5_40c2_bb64_2c6f2b869577.png)
 
 #### 2.4.3 SFTP
 
@@ -231,9 +231,9 @@ Path: Install the file Zilla tool on windows and set it up as shown in the follo
 
 Install FileZilla on Windows, open the program, and click on “Site Manager”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278323255_21c94a98_fc27_402d_b5a2_70a423c00aab.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278323255_21c94a98_fc27_402d_b5a2_70a423c00aab.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278323417_a7df861d_c88e_49c5_a0f1_a343c9f3270a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278323417_a7df861d_c88e_49c5_a0f1_a343c9f3270a.png)
 
 Once connecting, the directory structures of the PC and the development board will be displayed.
 
@@ -306,7 +306,7 @@ The device tree path is: `arch/arm64/boot/dts/rockchip/OK3576-UP5-common.dtsi`
 
 In the kernel source code, open the device DTSI file and locate the following node:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350635173_4b575acd_9121_496d_850a_948f64493b8c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350635173_4b575acd_9121_496d_850a_948f64493b8c.png)
 
 The node is disabled by default and needs to be changed to "okay" to enable it. Modify according to the screen requirements.
 
@@ -314,7 +314,7 @@ For example:
 
 Switch off the HDMI screen.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350635266_1640bbca_219d_4e03_aef3_aa666d165f0e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350635266_1640bbca_219d_4e03_aef3_aa666d165f0e.png)
 
 After saving, recompile to generate the image.
 
@@ -441,17 +441,17 @@ Qt Version:`Qt5.15.11`
 
 After booting, the development board will display the following desktop:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637049_4e4b9c47_b57e_46dd_9ee7_b409a8ee7ac8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637049_4e4b9c47_b57e_46dd_9ee7_b409a8ee7ac8.png)
 
 ### 3.2 Video Playback Test
 
 Launch the video player by clicking the desktop icon`video player`:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637178_efb09d2e_10d3_453c_9abb_e25cc635490b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637178_efb09d2e_10d3_453c_9abb_e25cc635490b.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637293_c7a76041_6b7d_4e07_af81_4ab600a2ab01.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637293_c7a76041_6b7d_4e07_af81_4ab600a2ab01.png)
 
 **Note: Test video files are stored in the directory: /userdata/media/\*.mp4**
 
@@ -459,11 +459,11 @@ Click app icon:
 
 `musicplayer` is a lightweight audio test application, designed to verify the normal function of the sound card, and can also be used as a basic audio player.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278341970_5c6cd369_0684_4285_9340_adfa65217a71.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278341970_5c6cd369_0684_4285_9340_adfa65217a71.png)
 
 Click the application icon to bring up the following interface:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637399_4aa897d8_b1fe_4da2_b53c_3f8230996581.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637399_4aa897d8_b1fe_4da2_b53c_3f8230996581.png)
 
 Tap the button at the bottom left corner to select the test audio file.`/userdata/piano2-CoolEdit.mp3`
 
@@ -475,11 +475,11 @@ Tap the button at the bottom left corner to select the test audio file.`/userdat
 
 The test supports the 4G module (EM05). Insert the 4G module and SIM card in case of power failure, and open the test application after the power-on system is started.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278342369_aae4c7ce_35ea_4a39_9d07_a58b76a04fb3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278342369_aae4c7ce_35ea_4a39_9d07_a58b76a04fb3.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637483_ededab21_2bb2_472c_8637_5089a9e2789f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637483_ededab21_2bb2_472c_8637_5089a9e2789f.png)
 
 Click the Start button, and the program will automatically initiate the dial-up process to obtain an IP address, configure DNS, etc. Please wait for a few seconds. Once an IP address is displayed on the screen, you may exit the application. Refer to the Browser Test chapter for testing. If the application can successfully access the Forlinx Embedded official website, it indicates a successful connection..
 
@@ -487,13 +487,13 @@ Click the Start button, and the program will automatically initiate the dial-up 
 
 The OK3576-UP5 supports selecting between DHCP and Static modes through the "`Network`" network configuration application. In Static mode, you can configure the IP address, subnet mask, gateway, and DNS.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637564_30856ec4_c452_425e_93d4_bbb9d87695ac.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350637564_30856ec4_c452_425e_93d4_bbb9d87695ac.png)
 
 Click app icon:
 
 DHCP mode interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638103_81ac2b8d_215c_47a2_a195_d3617a47acdc.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638103_81ac2b8d_215c_47a2_a195_d3617a47acdc.png)
 
 Select eth0 or eth1, choose DHCP, and click “Setting” at the bottom of the interface to restart the network and automatically obtain an IP address.
 
@@ -503,7 +503,7 @@ Clicking “Setting” will automatically tick the “Enable”, indicating that
 
 After entering the URL, click ping. The result will be displayed in the left-side prompt box, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959803534_61ba7780_e305_4e98_8cf3_e9e85b71c89e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959803534_61ba7780_e305_4e98_8cf3_e9e85b71c89e.png)
 
 **Note: The IP and other information configured in static mode will be saved in the system's relevant configuration files, so the network settings will persist after each reboot. However, the network information configured in DHCP mode does not need to be considered, as an IP address will be dynamically assigned each time the system restarts.**
 
@@ -513,11 +513,11 @@ After entering the URL, click ping. The result will be displayed in the left-sid
 
 **Note: If the development board’s time is abnormal, it may cause certificate issues. After using the browser, avoid turning off the power immediately. If you need to turn off the power, run the sync command in the command line first, otherwise, the browser may crash and fail to operate properly, requiring a re-flash to resolve the issue.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638409_bd701728_03a4_4bab_8ede_ad91dbaed543.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638409_bd701728_03a4_4bab_8ede_ad91dbaed543.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1718954745936_2b14cb7c_5b24_4d52_b285_03c603531ff6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1718954745936_2b14cb7c_5b24_4d52_b285_03c603531ff6.png)
 
 **Note: Click File-> Quit above to exit the browser.**
 
@@ -525,11 +525,11 @@ Click app icon:
 
 `Watchdog`is an application designed to test whether the watchdog function is working correctly.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638584_55c483cd_9351_4db8_ae16_b49f8044bfd8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638584_55c483cd_9351_4db8_ae16_b49f8044bfd8.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638672_3c485f52_a7be_4e80_a8eb_280543dd6dcb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638672_3c485f52_a7be_4e80_a8eb_280543dd6dcb.png)
 
 Check the Feed dog box, then click the Start button: the watchdog will be enabled, and the program will automatically feed the dog periodically. Under normal conditions, the system will not reboot.
 
@@ -539,11 +539,11 @@ Uncheck the Feed dog box, then click Start: the watchdog will still run normally
 
 `Keypad`is used to test whether the platform’s built-in buttons are functional:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638752_6a745dfd_1200_4615_89ad_92aca9777757.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638752_6a745dfd_1200_4615_89ad_92aca9777757.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638842_fee7b126_6062_4366_988d_1e0e86e2794f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638842_fee7b126_6062_4366_988d_1e0e86e2794f.png)
 
 On the OK3576-UP5 platform, the 5 physical buttons are mapped by default as: V+ for Volume+, V- for Volume-, the HOME button, MENU button, and ENTER button. When a key is pressed, the corresponding button in the test application will turn blue, indicating that the key function is working properly.
 
@@ -551,11 +551,11 @@ On the OK3576-UP5 platform, the 5 physical buttons are mapped by default as: V+ 
 
 Using the`RTC`, you can view and set the current system time:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638923_6cde796b_5f90_4717_b86b_6e370b7967ea.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350638923_6cde796b_5f90_4717_b86b_6e370b7967ea.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639003_7dd68295_fde5_4dde_96a7_039c7544fcfa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639003_7dd68295_fde5_4dde_96a7_039c7544fcfa.png)
 
 In Manual mode, enter the target time and click the Apply button to complete the configuration.
 
@@ -565,7 +565,7 @@ With the RTC backup battery installed, power off and restart the development boa
 
 `Terminal` is a tool for testing the on-board UART interface of the OK3576-UP5 board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639107_b6d9d1cc_b62a_42f1_8cc6_1b07065ebd6e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639107_b6d9d1cc_b62a_42f1_8cc6_1b07065ebd6e.png)
 
 4 x UART are routed out in total:   
 UART0, UART2, UART5 and UART8.
@@ -588,27 +588,27 @@ UART8 is a TTL level serial port.
 
 This test utilises UART8 (ttyS8) and requires a loopback connection (via jumper caps or DuPont wires) to perform the serial port test. According to the carrier board schematic, short the SPI2 transmit (TX) and receive (RX) pins, which correspond to PIN20 and PIN22 respectively.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639191_0958efab_114e_4418_8df7_2ca894903701.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639191_0958efab_114e_4418_8df7_2ca894903701.png)
 
 Once the shorting is complete, open the test program.
 
 In the interface, set the ttyS8, with a baud rate of 115200, 8 data bits and 1 stop bit. Click “Apply”. The parameters will be set successfully. Next, click the first button on the right to establish a connection.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639269_dd4e0516_3d59_4d0d_99ad_ff3c3b52024b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639269_dd4e0516_3d59_4d0d_99ad_ff3c3b52024b.png)
 
 Pressing the “1” key on the keyboard triggers automatic transmission; due to a short circuit, the application will receive the “1” and display it on the terminal.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639401_b613d983_c40e_4293_8510_419e9ce8ff46.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639401_b613d983_c40e_4293_8510_419e9ce8ff46.png)
 
 ### 3.11 Backlight Test
 
 `BackLight`is mipi screen backlight adjustment application:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639488_6d0ffd2b_96d4_45bf_8867_9f8e87589c37.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639488_6d0ffd2b_96d4_45bf_8867_9f8e87589c37.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959837795_30bc9744_5bee_43fc_961c_813bd95c180e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959837795_30bc9744_5bee_43fc_961c_813bd95c180e.png)
 
 Drag the slider on the screen to adjust the backlight brightness of the MIPI display; within the app, the minimum brightness setting is 5 and the maximum is 200. If the brightness you wish to adjust falls outside this range, you can adjust it via the command line or refer to the `4. Command Line Function Test/LCD Backlight Adjustment`settings.
 
@@ -616,21 +616,21 @@ Drag the slider on the screen to adjust the backlight brightness of the MIPI dis
 
 `Sqlite`is a SQLite database testing application.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639700_6869fc3a_33c5_4798_916f_7a0dc28eb2e1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639700_6869fc3a_33c5_4798_916f_7a0dc28eb2e1.png)
 
 Click app icon:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639776_f0c391d3_9c5e_4322_9efc_6220f555fda3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350639776_f0c391d3_9c5e_4322_9efc_6220f555fda3.png)
 
 ### 3.13 System Information Test
 
 Clicking the desktop icon displays system information.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1778231447024_7a9d5dc7_3bd7_4e33_a951_ad52c5f04e91.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1778231447024_7a9d5dc7_3bd7_4e33_a951_ad52c5f04e91.png)
 
 Application Icons
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1778231447150_25235b70_078c_4c8c_831b_e0f86ef34a31.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1778231447150_25235b70_078c_4c8c_831b_e0f86ef34a31.png)
 
 ## 4\. OK3576-UP5 Command Line Test
 The OK3576-UP5 platform offers a comprehensive set of command-line programs for reference purposes. You can use these programs to verify the interfaces and functions of the development board. However, because these test programs have limited capabilities, it is not advisable to use Forlinx’s test programs directly for developing end products. Instead, it's recommended to create your own applications tailored to actual usage scenarios.
@@ -895,7 +895,7 @@ UART8 is a TTL level serial port.
 
 This test utilises UART8 (ttyS8) and requires a loopback connection (via jumper caps or DuPont wires) to perform the serial port test. According to the carrier board schematic, short the SPI2 transmit (TX) and receive (RX) pins, which correspond to PIN20 and PIN22 respectively.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364257_c8489e3b_e653_4774_a981_b12565017b2b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364257_c8489e3b_e653_4774_a981_b12565017b2b.png)
 
 Once the shorting is complete, open the test program.
 
@@ -914,9 +914,9 @@ If the following content is printed on the serial port after execution, it indic
 
 The test uses two RS485 ports, UART2 and UART5, for mutual testing. Before testing, you need to connect the A and B pins of the two RS485 interfaces: connect A to A, B to B, and GND to GND. The two RS485 ports are as follows: UART2 corresponds to PIN2 and PIN3 of P29, while UART5 corresponds to PIN2 and PIN3 of P31.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364426_20d43cd9_b8c3_4790_8696_b1d6d929ad55.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364426_20d43cd9_b8c3_4790_8696_b1d6d929ad55.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364593_0754d2f9_82f0_4605_ae42_2dc145a7d17d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364593_0754d2f9_82f0_4605_ae42_2dc145a7d17d.png)
 
 Use two terminals to log in to the development board: one via the UART0 debug port, and the other via SS	
 
@@ -1151,7 +1151,7 @@ An arrow cursor appears on the screen, and the mouse is now working properly.
 
 The OK3576-UP5 development board features eight internal ADC channels. An adjustable resistor is connected to the saradc4, saradc5 and saradc6 channels. For the purposes of this test, saradc4 has been selected. The hardware diagram of the ADC pins is shown below; the input voltage is applied to pin 1 of P2. The chip uses a 1.8V reference voltage, corresponding to a maximum digital value of 4096 for its 12-bit ADC.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364751_c97feb94_544d_4b13_8bde_461afd88597b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364751_c97feb94_544d_4b13_8bde_461afd88597b.png)
 
 | **GPADC\_A**| **saradc4**|
 |:----------:|:----------:|
@@ -1203,9 +1203,9 @@ The OK3576-UP5 platform features two CAN bus interfaces. The CAN wiring method i
 
 Short-circuit CAN0 and CAN1, as shown in the diagram:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364860_7772cf6d_cd07_4922_a1df_cd79a0e505f9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364860_7772cf6d_cd07_4922_a1df_cd79a0e505f9.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364979_1a075f0c_cf69_4dfe_8257_8154720acc9b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607364979_1a075f0c_cf69_4dfe_8257_8154720acc9b.png)
 
 Short-circuit CAN0 and CAN1, then execute the following command in the development board terminal to view CAN network devices:
 
@@ -1979,15 +1979,15 @@ The OK3576-UP5 supports a 4G moduleEM05-CE. Connect the 4G module and insert the
 
 4G Module Installation:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959914853_6a8124fe_cd1f_4d2b_a6df_973935fe90f3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959914853_6a8124fe_cd1f_4d2b_a6df_973935fe90f3.png)
 
 SIM card type:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365078_72355395_c1b0_47b7_ae99_434a7c2af9a3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365078_72355395_c1b0_47b7_ae99_434a7c2af9a3.png)
 
 Installation:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959929541_2047a4ed_cebb_4cfe_b21d_d8e9cde993cf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789959929541_2047a4ed_cebb_4cfe_b21d_d8e9cde993cf.png)
 
 After connecting the module and powering on the development board and module, you can check the USB status using the lsusb command.
 
@@ -2065,15 +2065,15 @@ The OK3576-UP5 supports a 5G moduleRM500U. Connect the 5G module and insert the 
 
 5G Module Installation:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789960060034_1f26eabc_7d32_4d58_8320_7822cf7c976d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789960060034_1f26eabc_7d32_4d58_8320_7822cf7c976d.png)
 
 SIM card type:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365293_31b68e03_23d0_4889_b96f_1505fb7d78e6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365293_31b68e03_23d0_4889_b96f_1505fb7d78e6.png)
 
 Installation:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789960381007_9a0a70ed_9715_4d51_9798_ffb46f6035f7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789960381007_9a0a70ed_9715_4d51_9798_ffb46f6035f7.png)
 
 After connecting the module and powering on the development board and module, you can check the USB status using the lsusb command.：
 
@@ -2232,13 +2232,13 @@ The OK3576-UP5 features two Type-C ports, with automatic detection of Type-C HOS
 
 Plug in the USB disk to view the insertion details
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365533_34a1c78e_2724_4a72_996a_ef5a990df7a9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365533_34a1c78e_2724_4a72_996a_ef5a990df7a9.png)
 
 #### 4.22.2 Device Mode
 
 Connect the Type-C0 port on the development board to a PC using a USB cable; the development board will be recognised by the PC as a slave device. You can interact with the device or transfer files via ADB.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1718954727852_9c9b1c4a_e1c9_4599_b47f_7248258645a1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1718954727852_9c9b1c4a_e1c9_4599_b47f_7248258645a1.png)
 
 📌 Path:`User Materials/3-Tools/platform-tools-latest-windows.zip`
 
@@ -2276,7 +2276,7 @@ C:\platform-tools-latest-windows\platform-tools> adb pull /root/iperf3.exe ./
 
 Two routed SPI channels: SPIA and SPIB are marked on the schematic of the OK3576 platform The default device names of SPIA and SPIB on the development board are spidev0.0 and spidev4.0 respectively.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365755_39bdb51b_8884_40e4_a322_f0fe27fecea3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365755_39bdb51b_8884_40e4_a322_f0fe27fecea3.png)
 
 After short-circuiting, launch the test program. The following takes SPIA as an example to demonstrate the test procedure:
 
@@ -2396,11 +2396,11 @@ The OK3576-UP5 platform supports wake-up from sleep mode.
 
 Short press the power key:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365881_0e310eba_e965_4d2c_b805_507277b3eea3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365881_0e310eba_e965_4d2c_b805_507277b3eea3.png)
 
 Short press the power key (KEY3) again to wake up the device:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365987_41294e09_ae7b_4dc2_ad49_dd91455a24d1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1789607365987_41294e09_ae7b_4dc2_ad49_dd91455a24d1.png)
 
 ### 4.28 Adding a Startup Script
 
@@ -3099,7 +3099,7 @@ Freeing pipeline ...
 
 For sensors like the OV13855 and other raw sensors, each sensor corresponds to five device nodes:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350647524_3e313d33_b0f7_47e8_be30_851a73f61941.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350647524_3e313d33_b0f7_47e8_be30_851a73f61941.png)
 
 `Mainpath:`An output node of the Rockchip ISP, capable of outputting full-resolution images, typically used for capturing photos or raw images.
 
@@ -3478,7 +3478,7 @@ The RK3576 VOP2 integrates four independent Video Ports (VP), each capable of dr
 
 The connection diagram for the RK3576 VP and the various display interfaces is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350649172_31dd131c_7ef3_4c32_87fc_5fd2f51f176e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350649172_31dd131c_7ef3_4c32_87fc_5fd2f51f176e.png)
 
 ### 7.3 Specifications of Each Display Interface
 
@@ -3526,11 +3526,11 @@ Extract the file above to any directory and run it with administrator privileges
 
 Open the DriverInstall.exe programme and click “Install Drivers”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278371049_36807242_44b2_4463_b794_e1bc53500a6d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278371049_36807242_44b2_4463_b794_e1bc53500a6d.png)
 
 The driver is installed successfully. Click “OK”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278371239_c88b99ca_e7f1_452b_a2e9_5e6bfea8bb73.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278371239_c88b99ca_e7f1_452b_a2e9_5e6bfea8bb73.png)
 
 #### 8.2.2 OTG Full Flashing Test
 
@@ -3556,21 +3556,21 @@ The extraction directory for Rockchip's development tools can be arbitrary, but 
 
 Open the Rockchip development tool:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_070.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_070.png)
 
 Click "Advanced Functions" -> "Erase All" to erase the operation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_071.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_071.png)
 
 Click the "Upgrade Firmware" tab, click the "Firmware" button to select the full upgrade image update.img. The program will analyse the firmware, so please wait a moment. After the firmware is loaded, click "Upgrade".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_072.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_072.png)
 
 **MASKROM Mode Flashing：**
 
 If the loader is corrupted and the device fails to enter Loader mode, press and hold the maskrom key (KEY5) on the carrier board, then press the reset key to enter maskrom mode for flashing.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_073.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_073.png)
 
 At this time, the system will prompt that a maskrom device is found. The programming process is consistent with the loader mode. It is better to use the update. img for programming.
 
@@ -3590,11 +3590,11 @@ FactoryTool is used for batch OTG flashing in the factory. It does not require r
 
 Click to select the firmware.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278372564_b2d07d5e_1a3a_489b_833e_a89f8b946368.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278372564_b2d07d5e_1a3a_489b_833e_a89f8b946368.png)
 
 Click “Start”; once the loader device is detected, the flashing process will begin automatically.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
 
 Downloading firmware.
 
@@ -3610,29 +3610,29 @@ During the development phase, performing full flashing every time can be time-co
 
 Firstly, once the OK3576-linux-source compilation is complete, the system image will be generated in the OK3576-linux-source/output/update/Image/ directory, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350652808_c09f8fc2_c809_4849_964d_fc8665b9d5bd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350652808_c09f8fc2_c809_4849_964d_fc8665b9d5bd.png)
 
 Taking the userdata partition as an example, here is the method for flashing it:
 
 Use the Type-C cable to connect the development board and the host, press and hold the recovery key (key1) without releasing, then press the reset key (key4) to reset the system, and release the recovery key after about two seconds. The system will prompt “ Find Loader Device”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_080.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_080.png)
 
 Click the "Device Partition Table" button to automatically read the partition . address.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_081.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_081.png)
 
 It will ask if you want to update the download address. Click "Yes," and the partition table will be read successfully.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_082.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_082.png)
 
 Check the partition, and click the right test area of the partition to select the partition mirror.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_083.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_083.png)
 
 Click the “Execute” button to automatically flash and restart.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_084.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_084.png)
 
 **8.2.3.2 Independent Partition Overwriting in MASKROM Mode**
 
@@ -3659,11 +3659,11 @@ Tool path:`User Materials/3-Tools/SDDiskTool_v1.78.zip`
 
 Copy SDDiskTool\_v1.78.zip to any directory on Windows. Run SD\_Firmware\_Tool.exe with administrator privileges.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_087.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_087.png)
 
 Select the disk device, tick the`Firmware Upgrade`, and select update.img. Click to start creating.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_088.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/image_088.png)
 
 Format the TF card, then click “Yes”.
 
@@ -3684,6 +3684,6 @@ At this time, remove the TF card, and the system will automatically restart (do 
 
 Serial port information during the flashing process:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350654582_1845743c_1168_40ab_8418_0763a3ceb1da.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/OK3576-UP5_Linux6_1_User_Manual/1786350654582_1845743c_1168_40ab_8418_0763a3ceb1da.png)
 
 If the device does not restart automatically after removing the TF card, you can complete the flashing process by restarting it manually. Please wait patiently whilst the data is being written.

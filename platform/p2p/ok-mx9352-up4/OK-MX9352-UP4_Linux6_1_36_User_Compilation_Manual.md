@@ -54,7 +54,7 @@ Popular virtualization software includes VMware (VMware ACE), VirtualBox, and Vi
 
 Visit the VMware official website at [VMware Official Website](https://www.vmware.com/cn.html) to download Workstation Pro and obtain the product key. VMware is paid software that requires individual purchase, or you can choose to use a trial version.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869388755_5131c433_6e67_401b_b5b4_c170c04079d5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869388755_5131c433_6e67_401b_b5b4_c170c04079d5.png)
 
 After the download is complete, double-click the setup file to launch the installer.
 
@@ -62,43 +62,43 @@ After the download is complete, double-click the setup file to launch the instal
 
 Step 1: Double-click the programme to launch the installation wizard, then click “Next”;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389043_f74bf566_192f_491f_ba86_ba89ac4d3387.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389043_f74bf566_192f_491f_ba86_ba89ac4d3387.png)
 
 Step 2: Check “I accept the terms in the license agreement” and click “Next.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389490_5a3d20ca_4d31_48be_8616_ab0a75e3ec49.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389490_5a3d20ca_4d31_48be_8616_ab0a75e3ec49.png)
 
 Step 3: Modify the installation location to the partition on your computer where software is typically installed, then click “Next.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389680_112bd577_2c6d_49d7_a926_14c37f5cf801.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389680_112bd577_2c6d_49d7_a926_14c37f5cf801.png)
 
 Step 4: Decide whether to check the two checkboxes based on your needs, then click “Next”;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389918_74426b44_42fd_43f9_9d6b_fb9233a1f8e7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869389918_74426b44_42fd_43f9_9d6b_fb9233a1f8e7.png)
 
 Step 5: Check the option to add shortcuts, then click “Next”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869390105_1692ed6e_6a20_4ea9_96c7_34b88610d161.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869390105_1692ed6e_6a20_4ea9_96c7_34b88610d161.png)
 
 Step 6: Click “Install”;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869390345_53dd7b59_4eb1_4675_93af_06dfe3f840d6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869390345_53dd7b59_4eb1_4675_93af_06dfe3f840d6.png)
 
 Step 7: Wait for the installation to complete;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869391636_8bdb6e34_2add_4c4f_bb15_ba7e6d267c51.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869391636_8bdb6e34_2add_4c4f_bb15_ba7e6d267c51.png)
 
 Step 8: After installation, click “Finish” to start a trial. For long-term use, please purchase from the official website and enter the license key. You will then enter the license activation page, where you can enter your purchased license key.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869391907_b9518f16_956c_46bd_b992_1b861689c91a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869391907_b9518f16_956c_46bd_b992_1b861689c91a.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869392115_6aa81085_4ef3_4290_a489_4bd4b65ae433.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869392115_6aa81085_4ef3_4290_a489_4bd4b65ae433.png)
 
 You can also click "Skip." After completion, open the VMware software, click on "Help" in the top menu bar, and enter the license key in the pop-up window.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869393116_048ac61f_998e_4c35_9c13_033f04e39e01.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869393116_048ac61f_998e_4c35_9c13_033f04e39e01.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869393464_5f491171_240d_4973_8247_732c7e0c02a9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869393464_5f491171_240d_4973_8247_732c7e0c02a9.png)
 
 ### 1.3 VMware Network Connection Method
 
@@ -106,7 +106,7 @@ By default, after the virtual machine installation is complete, the network conn
 
 In the virtual machine, when the VMware virtual network adapter is set to NAT mode, the network in the Ubuntu environment should be set to dynamic IP. In this mode, the virtual NAT device connects and communicates with the host’s network card for internet access. This is the most commonly used method for the virtual machine to access the external network.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869393704_9ebd2008_6f6b_4d92_b0f0_f0a80afd18db.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869393704_9ebd2008_6f6b_4d92_b0f0_f0a80afd18db.png)
 
 ## 2\. Importing Forlinx Development Environment
 
@@ -120,29 +120,29 @@ Forlinx provides a pre-installed Ubuntu development environment that customers c
 
 First, download the development environment provided by Forlinx. The development environment package includes an MD5 checksum file. After downloading the package, you should verify the integrity of the compressed file by performing an MD5 checksum check. You can either use an online MD5 verification tool or download a dedicated MD5 verification tool, depending on your preference. Compare the checksum that you generate with the one listed in the checksum file. If they match, the downloaded file is intact. If they do not match, the file may be corrupted, and you will need to download it again.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480341_fd356203_20ec_4038_9252_fcfd7d8b07e6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480341_fd356203_20ec_4038_9252_fcfd7d8b07e6.png)
 
 Select all compressed files, right-click, and choose “Extract to ok-mx93 development environment”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480561_28a51d86_9c7a_4ee1_8669_47c154e57a72_1787295872569.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480561_28a51d86_9c7a_4ee1_8669_47c154e57a72_1787295872569.png)
 
 After extraction, locate the file ok-mx93 development environment.vmx inside the “ok-mx93 development environment” folder. This is the file to open in VMware.
 
 Open the installed virtual machine software.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480763_8f97fe83_3047_4f3a_8ff2_dbcdb1a3e088.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480763_8f97fe83_3047_4f3a_8ff2_dbcdb1a3e088.png)
 
 Select the directory containing the “ok-mx93 development environment” virtual machine files that were just extracted, then double-click to open the startup file:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480974_13f1ba72_0ea4_4d9b_b2de_1565bd59fdc1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869480974_13f1ba72_0ea4_4d9b_b2de_1565bd59fdc1.png)
 
 Once loading is complete, click “Start this virtual machine” to run it. Enter the system interface:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869481174_f9c5f34e_7fbc_47de_9f8e_a0191695a3de.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869481174_f9c5f34e_7fbc_47de_9f8e_a0191695a3de.png)
 
 Development Environment Account: forlinx; password: forlinx：
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869481385_39aa46fb_8fd4_43d8_a799_58da81ec3f3d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869481385_39aa46fb_8fd4_43d8_a799_58da81ec3f3d.png)
 
 You have now successfully entered the development environment provided by Forlinx. You can place the source code from the user data folder into the development environment to begin compilation and other operations. (Refer to 04\_Linux Compilation Section for details.)
 
@@ -170,7 +170,7 @@ The installed Ubuntu version is 22.04, and all the introductions and development
 
 Download the “ubuntu-22.04.1-desktop-amd64.iso” version (the specific version to download can be based on your own needs; here we use version 22.04.1 as an example).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869583250_18390b4b_1196_4c82_8307_9f22c4e71d8f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869583250_18390b4b_1196_4c82_8307_9f22c4e71d8f.png)
 
 #### 3.1.1 Installing the Ubuntu image on VMware
 
@@ -178,79 +178,79 @@ If you want to learn how to set up a virtual machine themselves, please install 
 
 Step 1: Open the VMware software and click “Create a New Virtual Machine”. On the following screen, check “Custom (advanced)” and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869583459_8dfde8cf_89c3_42ef_b2b5_7f7ce4d7a604.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869583459_8dfde8cf_89c3_42ef_b2b5_7f7ce4d7a604.png)
 
 Step 2: Select the compatibility for the corresponding VMware version (you can view the version under Help -> About VMware Workstation). After confirming, click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869583744_1f8c88f2_57f3_4baa_b596_74af1fb215f1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869583744_1f8c88f2_57f3_4baa_b596_74af1fb215f1.png)
 
 Choose “Installer disc image file (iso)” and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584192_6793524b_482b_43e1_aeb3_db1dec72da60.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584192_6793524b_482b_43e1_aeb3_db1dec72da60.png)
 
 Enter the virtual machine name and configure the installation location, then click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584398_5d249503_a64d_4a3f_8489_e54a4a9eb694_1787295999282.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584398_5d249503_a64d_4a3f_8489_e54a4a9eb694_1787295999282.png)
 
 Configure the number of cores, then click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584636_4fe029f5_73d3_42cf_8d01_5d8266c5aefe.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584636_4fe029f5_73d3_42cf_8d01_5d8266c5aefe.png)
 
 Allocate the appropriate amount of memory, then select “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584848_750d03fd_581d_4130_9966_9ef1025939cb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869584848_750d03fd_581d_4130_9966_9ef1025939cb.png)
 
 Set the network type, use the default NAT networking, and click “Next”. Subsequent steps remain at their default values until the disk capacity step is specified.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585093_76b7f0ed_f7a1_40e9_8509_7e6039bea53a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585093_76b7f0ed_f7a1_40e9_8509_7e6039bea53a.png)
 
 Use the recommended I/O controller and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585428_016b5a4f_3818_4a68_a631_d2498120bc8f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585428_016b5a4f_3818_4a68_a631_d2498120bc8f.png)
 
 Use the recommended disk type and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585713_c06b7cbe_d288_4f2a_af55_7d6e99107012.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585713_c06b7cbe_d288_4f2a_af55_7d6e99107012.png)
 
 Use the default option, “Create a new virtual disk”, and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585907_c658e5b0_f32e_4662_a9fe_c5ffb3748d94.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869585907_c658e5b0_f32e_4662_a9fe_c5ffb3748d94.png)
 
 Allocate a disk size of 80GB and choose “Split virtual disk into multiple files”, then click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586141_7e8a4dab_0ff2_4645_84e9_323fd7008529.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586141_7e8a4dab_0ff2_4645_84e9_323fd7008529.png)
 
 Use the default settings and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586324_4ae2f79f_159f_4d43_901d_a38b1efba18b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586324_4ae2f79f_159f_4d43_901d_a38b1efba18b.png)
 
 Click “Finish”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586503_50bcaff6_9a7f_4ac5_a5ce_a3a1c9638117.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586503_50bcaff6_9a7f_4ac5_a5ce_a3a1c9638117.png)
 
 Once the virtual machine has booted up, select “Try to Install Ubuntu”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586970_cffad2de_72c1_4f4e_a8af_eb5808a32729.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869586970_cffad2de_72c1_4f4e_a8af_eb5808a32729.png)
 
 Select a language, then select “Install Ubuntu”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587201_dffb2ce0_3826_49ec_8ff8_1e8505780671.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587201_dffb2ce0_3826_49ec_8ff8_1e8505780671.png)
 
 Select a keyboard layout.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587425_cd6dfdfd_fb60_4bb3_a9ac_1ceddaa0360c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587425_cd6dfdfd_fb60_4bb3_a9ac_1ceddaa0360c.png)
 
 Select “Upgrade and install software”, leave the default settings as they are, then click “Continue”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587693_96841510_6f1d_4cbb_8226_5f6b08b525fb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587693_96841510_6f1d_4cbb_8226_5f6b08b525fb.png)
 
 Select the installation method and hard drive partitions; the default settings are fine. Click “Install now” to continue.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587952_9463364d_3878_4b10_9ce8_295d6494a33c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869587952_9463364d_3878_4b10_9ce8_295d6494a33c.png)
 
 Enter account details.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869588554_7e9e7f72_e56f_4f8b_a02e_bdcf739a95fb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869588554_7e9e7f72_e56f_4f8b_a02e_bdcf739a95fb.png)
 
 The virtual machine will then begin installing the image; please wait patiently.
 
@@ -262,13 +262,13 @@ Solution: Right-click “My Computer”, select “Manage”, then go to “Serv
 
 **Error 2**: Internal Error.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869589342_acc3167f_f1bc_4e26_ab17_5e9f35b7591e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869589342_acc3167f_f1bc_4e26_ab17_5e9f35b7591e.png)
 
 Solution: Refer to Error 1
 
 Error **3**: Unable to install the VMware Authorization Service (VMAuthdService)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869589591_d34021d8_fca9_461e_a9e0_cb7d0e3a072f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869589591_d34021d8_fca9_461e_a9e0_cb7d0e3a072f.png)
 
 Solution:
 
@@ -276,7 +276,7 @@ win+R
 
 Enter services.msc
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/Image_20260821151237.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/Image_20260821151237.png)
 
 Then find the service and start it because this service is used for authorization and authentication to start and access virtual machines.
 
@@ -284,7 +284,7 @@ The WMI service must be started first
 
 Error 4: Failed to install the hcmon driver
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869590665_c36e2101_6100_454f_8aa5_3ca6957f749a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869590665_c36e2101_6100_454f_8aa5_3ca6957f749a.png)
 
 Solution: Delete C:\\Windows\\System32\\drivers\\hcmon.sys, then reinstall.
 
@@ -328,17 +328,17 @@ The host does not have enough memory to meet the maximum requirements of the vir
 
 Click on the package-like icon on the left side of the desktop to see some tools. You can also search for the tool you want. For example, download the VSCode tool, which is very convenient for daily code writing.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869592379_88da66b9_82c5_4005_8e7f_edb58d0aa2ea.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869592379_88da66b9_82c5_4005_8e7f_edb58d0aa2ea.png)
 
 Search for the tool you need, click to view the details, click “Install” to download, wait for the download to complete and install automatically, then click “Launch” to run it.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869592679_2fb3764d_0037_41e4_9af4_58ea85585a1b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869592679_2fb3764d_0037_41e4_9af4_58ea85585a1b.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869592939_3b9a36d8_33cd_41b2_91fc_c6a49f4e81d7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869592939_3b9a36d8_33cd_41b2_91fc_c6a49f4e81d7.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869593272_13fb8849_88df_47ef_85a3_4acb70beaee3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869593272_13fb8849_88df_47ef_85a3_4acb70beaee3.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869593542_98dcaa2a_5828_4e6c_823d_050f711a226e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869593542_98dcaa2a_5828_4e6c_823d_050f711a226e.png)
 
 #### 3.2.2 Specifying a Download Source with the APT Command
 
@@ -384,7 +384,7 @@ Execute the following command in the terminal:
 forlinx@ubuntu:~$ sudo apt-get install -y nfs-kernel-server nfs-common portmap
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869593819_49fb6680_cb15_4789_b1ea_4743a3407d96.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869593819_49fb6680_cb15_4789_b1ea_4743a3407d96.png)
 
 #### 3.2.4 FTP the Server
 
@@ -417,13 +417,13 @@ forlinx@ubuntu:~$ sudo /etc/init.d/vsftpd restart
 
 Once installation is complete, open the client to see the following screen:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869594191_62172235_1998_4ed9_a19c_e134416074e6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869594191_62172235_1998_4ed9_a19c_e134416074e6.png)
 
 Click “File” – “Site Management”.
 
 Enter the IP address on the host running Ubuntu; username: forlinx, password: forlinx. Click “Connect.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869594622_0a022d2f_e436_4806_afe1_7800463e9bae.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869594622_0a022d2f_e436_4806_afe1_7800463e9bae.png)
 
 Once connected, Ubuntu’s directory structure will be displayed, allowing file transfers between systems.
 
@@ -477,11 +477,11 @@ forlinx@ubuntu:~$ sudo vi /opt/fsl-imx-xwayland/6.1-mickledore/sysroots/armv8a-p
 QtGui/qtgui-config.h
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721784641202_09bd3467_efd3_4e0c_9b45_d3eb95fa7076.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721784641202_09bd3467_efd3_4e0c_9b45_d3eb95fa7076.png)
 
 Modify to
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721784664032_02aaf006_3d2f_431d_82fb_cdc8b20643ee.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721784664032_02aaf006_3d2f_431d_82fb_cdc8b20643ee.png)
 
 #### 3.3.2 Setting Environment Variables
 
@@ -533,35 +533,35 @@ forlinx@ubuntu:~/ok-mx93$ ./qt-creator-opensource-linux-x86_64-8.0.2.run
 
 The following screen will appear. Enter your Qt account details and click “Next” to proceed to the next step:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595129_2c47b18c_f7d4_44de_aa48_f85bc89b896a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595129_2c47b18c_f7d4_44de_aa48_f85bc89b896a.png)
 
 Agree to the terms, then click "Next" to proceed to the next step:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595340_47905606_270f_46e2_8ef2_e76eb9d09968.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595340_47905606_270f_46e2_8ef2_e76eb9d09968.png)
 
 Click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595613_4820d0e4_d6ba_4615_a58a_42bfa5aad177.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595613_4820d0e4_d6ba_4615_a58a_42bfa5aad177.png)
 
 In the following screen, click "Browse …" Select the installation path of Qtcreator, and then click "Next" to enter the next step:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595845_430e2d1a_8db2_4da7_917e_219b156a9e49.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869595845_430e2d1a_8db2_4da7_917e_219b156a9e49.png)
 
 Click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596171_be3b6e90_527a_4cb3_b106_9e32f482ff4a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596171_be3b6e90_527a_4cb3_b106_9e32f482ff4a.png)
 
 Agree to the license agreement and click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596399_0e3ea346_20de_45ef_917e_91d3202ec93b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596399_0e3ea346_20de_45ef_917e_91d3202ec93b.png)
 
 Click “Install”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596646_6b25adf6_0c2c_46c5_99b2_9ac0dddef58a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596646_6b25adf6_0c2c_46c5_99b2_9ac0dddef58a.png)
 
 After the installation is completed, the following interface will be displayed. Uncheck the option "Launch Qt Creator" "and click " Finish" to complete the installation of Qt Creator:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596923_f2d87052_c711_4661_ac02_b5adf1160842.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869596923_f2d87052_c711_4661_ac02_b5adf1160842.png)
 
 Navigate to the actual installation directory of Qt Creator:  
 **/home/forlinx/qtcreator-8.0.2/Tools/QtCreator/bin/**
@@ -578,7 +578,7 @@ forlinx@ubuntu: ~/qtcreator-8.0.2/bin $ sudo ./qtcreator
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869597142_13b4d91d_fe35_418a_9e8c_35cdf1ebd754.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869597142_13b4d91d_fe35_418a_9e8c_35cdf1ebd754.png)
 
 The Qt Creator tool interface will appear. Qt Creator installation is now complete.
 
@@ -595,11 +595,11 @@ Qt is a cross-platform graphics development library that supports multiple opera
 
 Launch Qt Creator; the Qt development interface will appear. Click Tools → External → Configure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869597448_dcfa9764_a5a2_4057_91c8_b22fde2be1fe.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869597448_dcfa9764_a5a2_4057_91c8_b22fde2be1fe.png)
 
 Go to the Preferences screen, click “Kits” on the left, then click the “Compilers” tab at the top centre, and click “Add → GCC → C++” on the right, as shown in the figure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869597838_fc8c102d_51cf_4da6_aa1b_7c6218ddc4c6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869597838_fc8c102d_51cf_4da6_aa1b_7c6218ddc4c6.png)
 
 The following window will pop up. For the “Compiler path” option, click “Browser,” navigate to the SDK package and locate aarch64-poky-linux-g++ in /opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86\_64-pokysdk-linux/usr/bin/aarch64-poky-linux/. Select it, click “Open,” and change the “Name” to “G++”.
 
@@ -607,7 +607,7 @@ Similarly, add the GCC compiler by clicking “Add -> GCC -> C” on the right, 
 
 In the SDK package, locate aarch64-poky-linux-gcc in /opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86\_64-pokysdk-linux/usr/bin/aarch64-poky-linux/, select it, click “Open,” and set the “Name” to “GCC”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869598324_0cf95d69_e7e0_4b9d_a96a_cfbfd9363658.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869598324_0cf95d69_e7e0_4b9d_a96a_cfbfd9363658.png)
 
 **3.4.2.2 Debugger Configuration**
 
@@ -615,7 +615,7 @@ Click the “Debuggers” tab to open the following interface, then click “Add
 
 In the pop-up window, navigate to the SDK package and find aarch64-poky-linux-gdb in /opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86\_64-pokysdk-linux/usr/bin/aarch64-poky-linux/. Select it, click “Open,” and rename the “Name” to “debuggers”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869598620_474a8c3a_7648_48f5_a95e_060630110d41.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869598620_474a8c3a_7648_48f5_a95e_060630110d41.png)
 
 **3.4.2.3 Qt Version Configuration**
 
@@ -623,17 +623,17 @@ Click the “Qt Versions” tab and then click “Add”:
 
 Find qmake in the directory /opt/fsl-imx-xwayland/6.1-mickledore/sysroots/x86\_64-pokysdk-linux/usr/bin, select it, and click “Open”. After adding, the following interface will be displayed. Click “Apply”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869598822_b09b53a1_5215_46b0_85dc_7add81077c41.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869598822_b09b53a1_5215_46b0_85dc_7add81077c41.png)
 
 If the environment variables are correctly configured, they will appear as configured, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869599056_689d1e1b_e71b_4c82_9f9f_ed6aa233a3af.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869599056_689d1e1b_e71b_4c82_9f9f_ed6aa233a3af.png)
 
 **3.4.2.4 Kits Configuration**
 
 Click the “Kits” tab, click “Add” on the right to add a new Kit. Modify the contents according to the figure below and click “Apply”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869599282_a044f438_f7a0_4ab9_bc84_5ae4497cf0e8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869599282_a044f438_f7a0_4ab9_bc84_5ae4497cf0e8.png)
 
 ## 4\. Linux Compilation
 
@@ -1051,21 +1051,21 @@ forlinx@ubuntu: ~/ok-mx93/qtcreator-8.0.2//bin $ sudo ./qtcreator
 
 Click on File -> Open File or Project in Qt Creator. A window will pop up. Select /home/forlinx/ok-mx93/OKMX93-linux-sdk/appsrc/forlinx-qt/fltest\_qt\_backlight/fltest\_qt\_backlight.pro, then click Open. The Configure Project window will appear. Select the previously configured okmx93 kit as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869651633_bd12e26c_79fe_4765_997f_545c616d4246.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869651633_bd12e26c_79fe_4765_997f_545c616d4246.png)
 
 Then click Configure Project. The interface will then appear as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869651904_d30a8d4e_114a_405e_885d_836fb30f2c38.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869651904_d30a8d4e_114a_405e_885d_836fb30f2c38.png)
 
-Right-click on fltest\_qt\_backlight and select Clean to perform a clean build. When the Clean progress bar in the bottom-right corner turns green, it indicates the clean is complete.![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652121_925ead7a_9924_4c6f_abf9_92b116b8b512.png)
+Right-click on fltest\_qt\_backlight and select Clean to perform a clean build. When the Clean progress bar in the bottom-right corner turns green, it indicates the clean is complete.![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652121_925ead7a_9924_4c6f_abf9_92b116b8b512.png)
 
 Right-click on fltest\_qt\_backlight and select Build to compile it.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652425_acda70ff_6b4c_4472_9224_239ac9ed1b5a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652425_acda70ff_6b4c_4472_9224_239ac9ed1b5a.png)
 
 When the Build progress bar in the bottom-right corner completes, the compilation is finished. At this point, you will see the newly generated binary file fltest\_qt\_backlight in the directory /home/forlinx/ok-mx93/OKMX93-linux-sdk/appsrc/forlinx-qt/fltest\_qt\_backlight/, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652755_8d906d62_fba5_4476_a6b9_755e16202fce.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652755_8d906d62_fba5_4476_a6b9_755e16202fce.png)
 
 Method to replace an existing Qt program running on the desktop:
 
@@ -1151,41 +1151,41 @@ forlinx@ubuntu:~ /qtcreator-8.0.2/bin $ sudo ./qtcreator
 
 Launch the Qt Creator program and enter the Qt Creator interface. Click “Create Project” to create a new project.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652979_8c049000_bb2c_43f7_9fe0_c4a92d63dd68.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869652979_8c049000_bb2c_43f7_9fe0_c4a92d63dd68.png)
 
 Select “Application” -> “Qt Widgets Application”, then click “Choose” in the bottom-right corner:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653265_35d0f946_a53a_43ae_9938_91b46c0c0405.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653265_35d0f946_a53a_43ae_9938_91b46c0c0405.png)
 
 In the following interface, set the project name to “helloworld”. Set the installation path to /home/forlinx, then click “Next”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653494_318f883a_f096_4c67_aa84_9dff77203007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653494_318f883a_f096_4c67_aa84_9dff77203007.png)
 
 Select “qmake” and click “Next” to continue.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653686_ee02a772_e1e4_4df2_aec7_23dac4728d54.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653686_ee02a772_e1e4_4df2_aec7_23dac4728d54.png)
 
 In the following interface, change the “Class name” to “helloworld”, select “QWidget” as the “Base class”, and then click “Next”:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653934_e470b647_6b89_4496_b428_c94022a99646.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869653934_e470b647_6b89_4496_b428_c94022a99646.png)
 
 The following interface does not need to be configured. Click "Next" directly:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654119_4cf5f0f7_1892_4115_b0fa_b17c1beac3f5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654119_4cf5f0f7_1892_4115_b0fa_b17c1beac3f5.png)
 
 In the following interface, select the previously added “okmx93” as the kit for the current project, then click “Next”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654359_f2861d6d_ecf6_46e9_8aba_a08f5c335c4f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654359_f2861d6d_ecf6_46e9_8aba_a08f5c335c4f.png)
 
 In the following interface, click “Finish” to complete the project creation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654592_4449be79_f33b_4387_ba29_ef42598d69f8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654592_4449be79_f33b_4387_ba29_ef42598d69f8.png)
 
 Once the project is created, the following window will appear:
 
 Project created successfully.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654859_08bbaf5b_340e_457e_a2c3_d8d341ee4ff7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869654859_08bbaf5b_340e_457e_a2c3_d8d341ee4ff7.png)
 
 Once the programme has been written, click on the hammer icon in the bottom left-hand corner to perform a cross-compilation. Copy the compiled executable file “helloworld” to the development board, and you can then test the application.
 
@@ -1211,15 +1211,15 @@ Start creating a customised TF card.
 $sudo ./mksdboot.sh
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869723016_c7c3eeca_4246_4569_9357_826d0303e8d4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869723016_c7c3eeca_4246_4569_9357_826d0303e8d4.png)
 
 Select the TF card device; in this example, we’ll use 1. Enter 1 to select the sdb device.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869723715_f5eb1df9_6c15_486a_8f69_a8d5f84e9121.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869723715_f5eb1df9_6c15_486a_8f69_a8d5f84e9121.png)
 
 Type “y” to confirm, allowing the TF card to be repartitioned and formatted.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869724369_18f4178d_458d_45e4_8a81_b4655d30fb11.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869724369_18f4178d_458d_45e4_8a81_b4655d30fb11.png)
 
 Production complete.
 
@@ -1231,7 +1231,7 @@ The above image may also be replaced with an image of the same name compiled by 
 
 Set the OK-MX9352-UP4 DIP switch to SD card boot mode (1 OFF, 2 ON), insert the programmed TF card, and power on the device;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589634_0e0ad3fd_011a_47f1_8d7c_1a73a5725244.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589634_0e0ad3fd_011a_47f1_8d7c_1a73a5725244.png)
 
 When a TF card is inserted, the system will, by default, load the “ramdisk.img.gz” file and the kernel image from the TF card, and boot via a virtual file system; Once the ramdisk it booted, it will automatically write the file system “ok-mx93-linux-fs.sdcard.a\*” to the eMMC. If the script is not run automatically, you will need to run /update.sh manually.
 
@@ -1270,21 +1270,21 @@ forlinx@ubuntu:/usr/bin$ sudo chmod 777 uuu               //Grant uuu execute pe
 
 Step 2: Connect the OTG cable to the USB port of the Linux host; Set the DIP switch to OTG boot mode, and set OTG DIP switch S3 to slave mode. Then, power on the development board. DIP switch settings are shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589827_8726e03b_f3b1_4969_a1fb_4e1e565f324d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589827_8726e03b_f3b1_4969_a1fb_4e1e565f324d.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589914_ebf8417b_2c65_4ec3_8629_5ccc868b6fb4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589914_ebf8417b_2c65_4ec3_8629_5ccc868b6fb4.png)
 
 OTG port location is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589995_a007de97_77d3_496c_bfa7_2d308f2845ef.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589995_a007de97_77d3_496c_bfa7_2d308f2845ef.png)
 
 Power on the development board and mount it to the development environment.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869726866_2f3588d8_65cb_4382_b5cd_f97e45bf05cd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869726866_2f3588d8_65cb_4382_b5cd_f97e45bf05cd.png)
 
 **It is recommended to check “Remember my choice, do not ask again in the future.”**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869727168_e7e138ad_8ae3_4ae0_b0ef_fdffef545296.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869727168_e7e138ad_8ae3_4ae0_b0ef_fdffef545296.png)
 
 Step 3: Enter the flashing command in the Linux host.
 
@@ -1307,7 +1307,7 @@ forlinx@ubuntu:~/OKMX93-linux-image$ sudo uuu -b emmc ok-mx93-uboot.bin
 
 Successful flashing example is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869727813_026b43fd_0b55_48c6_b254_13fcd59eb4a6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869727813_026b43fd_0b55_48c6_b254_13fcd59eb4a6.png)
 
 #### 5.2.2 Using UUU on Windows
 
@@ -1319,13 +1319,13 @@ Copy uuu.exe from the disc materials to the D:\\uuu directory.
 
 Step 2: Connect the computer’s USB port to the development board’s OTG port using a Type-C data cable. Set the DIP switch to OTG boot mode, and set OTG DIP switch S3 to slave mode. Then, power on the development board; DIP switch settings are shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589827_8726e03b_f3b1_4969_a1fb_4e1e565f324d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589827_8726e03b_f3b1_4969_a1fb_4e1e565f324d.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589914_ebf8417b_2c65_4ec3_8629_5ccc868b6fb4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270589914_ebf8417b_2c65_4ec3_8629_5ccc868b6fb4.png)
 
 OTG port location is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270590072_f52cb6b8_419d_4a37_817d_4f672f05383d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1784270590072_f52cb6b8_419d_4a37_817d_4f672f05383d.png)
 
 Step 3: Copy the images;
 
@@ -1339,7 +1339,7 @@ forlinx@ubuntu:~/OKMX93-linux-image$ cat ok-mx93-linux-fs.sdcard.a* > rootfs.bin
 
 After copying, the files in the UUU directory should look like this:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869729608_ce3bdca8_7909_441a_aa3c_7f762c865836.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1718869729608_ce3bdca8_7909_441a_aa3c_7f762c865836.png)
 
 Flash u-boot, kernel, and filesystem to eMMC:
 
@@ -1354,7 +1354,7 @@ D:\uuu>uuu.exe -b emmc_all ok-mx93-uboot.bin rootfs.bin
 
 Successful flashing example is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721804454203_4be12765_a6ae_4cf4_ba01_967583707784.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721804454203_4be12765_a6ae_4cf4_ba01_967583707784.png)
 
 Successful flashing example is shown below:
 
@@ -1369,7 +1369,7 @@ D:\uuu>uuu.exe -b emmc ok-mx93-uboot.bin
 
 Successful flashing example is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721804563797_7a891711_6e29_4ccf_a053_41157446f6c2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Compilation_Manual/1721804563797_7a891711_6e29_4ccf_a053_41157446f6c2.png)
 
 ### 5.3 Updating Images Separately
 

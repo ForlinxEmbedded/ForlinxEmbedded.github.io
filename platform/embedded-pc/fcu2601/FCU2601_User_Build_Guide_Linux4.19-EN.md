@@ -16,34 +16,34 @@ This chapter shows how to install VMware Workstation and configure a virtual mac
 ### 1.1 Downloading and Purchasing VMware Software
 [Visit the VMware website](https://www.vmware.com/cn.html) to download Workstation Pro and get a product key. VMware is paid software; purchase a license, or use the trial version.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278513268_e1e3d73c_ea58_4db6_86b2_2bcb430bf195.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278513268_e1e3d73c_ea58_4db6_86b2_2bcb430bf195.png)
 
 Once the download finishes, double-click the setup file to start the installation.
 
 ### 1.2 Installing VMware Software
 Double-click the setup file to open the installation wizard, then click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209495516_2577c76e_b873_4413_bd12_9cdb9bb35cd1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209495516_2577c76e_b873_4413_bd12_9cdb9bb35cd1.png)
 
 Select "I accept the terms in the License Agreement" and click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209495744_b2803b4e_0808_49a0_a39c_37b0e1bb062e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209495744_b2803b4e_0808_49a0_a39c_37b0e1bb062e.png)
 
 Change the install location to the partition where you install software, click "Next", then uncheck the boxes and click "Next"
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209495901_47b073cf_6bcf_4610_9da4_eabfb0dcd192.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209495901_47b073cf_6bcf_4610_9da4_eabfb0dcd192.png)
 
 Check the shortcut options and click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209496313_08157317_dbf5_40e0_a9cf_610e2526d95f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209496313_08157317_dbf5_40e0_a9cf_610e2526d95f.png)
 
 Click Install and wait for the installation to finish.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209496500_20204188_b425_4016_b17c_de930587ae2e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209496500_20204188_b425_4016_b17c_de930587ae2e.png)
 
 Click Finish to start the trial. For long-term use, purchase a license from the official site and enter the key.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209497041_1df7c12a_752d_4fa8_9730_2a07c6cafa98.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719209497041_1df7c12a_752d_4fa8_9730_2a07c6cafa98.png)
 
 ​     
 
@@ -58,11 +58,11 @@ There are two ways to use a VM environment in VMware: load an existing one or cr
 
 First, download the development environment from Forlinx; the package includes an MD5 checksum file. After downloading, verify the MD5 checksum of the archive (use an online MD5 tool or a local MD5 utility, whichever suits you) and compare it with the value in the checksum file. If they match, the download is intact; if not, the file may be corrupted, so download it again.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/085.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/085.png)
 
 Select all the archives, right-click, and extract them to the current folder or a directory of your choice:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/086.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/086.png)
 
 After extraction, you get the development environment OK3568-VM15.1.0-ubuntu18.04
 
@@ -75,17 +75,17 @@ After extraction, you get the development environment OK3568-VM15.1.0-ubuntu18.0
 
 Open the installed VMware Workstation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278549304_2128d94e_45fa_4091_83c8_678157602b7b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278549304_2128d94e_45fa_4091_83c8_678157602b7b.png)
 
 Select the directory containing the extracted 3568.vmx virtual machine file, then double-click the startup file
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/088.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/088.png)
 
 After loading, click Power On This Virtual Machine to boot into the system.
 
 The development environment logs in automatically at boot as "forlinx" with password "forlinx".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1779074935696_ad89ca8a_9c1c_4538_8541_0b0c4bc19fbe.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1779074935696_ad89ca8a_9c1c_4538_8541_0b0c4bc19fbe.png)
 
 ## 3. Setting Up a New Ubuntu Development Environment
 **Note: Beginners should use the provided VM environment instead of building their own; skip this section if you do not need to set up an environment.**
@@ -98,59 +98,59 @@ The Ubuntu version used here is 18.04.3 LTS, and all descriptions and developmen
 #### 3.1.1 Creating an Ubuntu Virtual Machine
 Step 1: Open VMware and click Create a New Virtual Machine. In the following screen, select "Custom (Advanced)" and click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278531825_28237039_37c8_4a5f_8597_f64b71e7e312.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278531825_28237039_37c8_4a5f_8597_f64b71e7e312.png)
 
 Step 2: Select the compatibility for your VMware version (check the version under Help -> About VMware Workstation), then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532008_920d71ea_3371_425c_9b27_a15b1789fdf9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532008_920d71ea_3371_425c_9b27_a15b1789fdf9.png)
 
 Select "Installer disc image file" and click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532173_48b35578_2a3d_4aff_9888_513f9b66eaaf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532173_48b35578_2a3d_4aff_9888_513f9b66eaaf.png)
 
 Enter your full name, username, and password, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/094.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/094.png)
 
 Enter the virtual machine name and choose its location, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/095.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/095.png)
 
 Set the number of processor cores, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532718_2cd2ea2a_0f97_46d5_ad8b_4f004e889a20.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532718_2cd2ea2a_0f97_46d5_ad8b_4f004e889a20.png)
 
 Allocate at least 8 GB of memory, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532900_dd3f7357_07c5_4dc4_9fd1_7d367c7a7111.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278532900_dd3f7357_07c5_4dc4_9fd1_7d367c7a7111.png)
 
 Set the network type to the default NAT mode, then click "Next". Keep the defaults for the remaining steps until you reach the disk capacity step.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533112_8f49bb5a_64b5_47df_8798_044888bfa83b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533112_8f49bb5a_64b5_47df_8798_044888bfa83b.png)
 
 Use the recommended I/O controller type, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533381_8dc68236_561d_4840_abb7_3512def5cecf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533381_8dc68236_561d_4840_abb7_3512def5cecf.png)
 
 Use the recommended disk type, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533635_d54cda44_50e2_4643_b3d3_54dc41a1bfa6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533635_d54cda44_50e2_4643_b3d3_54dc41a1bfa6.png)
 
 Keep the default option, Create a new virtual disk, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533807_86b2d601_916f_4f7d_b7c0_4a672e97d659.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278533807_86b2d601_916f_4f7d_b7c0_4a672e97d659.png)
 
 Set the disk size to 200 GB, split the virtual disk into multiple files, then click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278534036_c400a9dc_bdac_4dde_bd52_d4e721fb4ccd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278534036_c400a9dc_bdac_4dde_bd52_d4e721fb4ccd.png)
 
 Keep the defaults and click "Next":
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/103.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/103.png)
 
 Click Finish:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/104.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/104.png)
 
 The virtual machine is now created. Click Power On This Virtual Machine to start installing the image, and wait for it to finish. The Ubuntu installation is complete. The next section explains how to install Ubuntu in the virtual machine; the procedure is similar on a physical machine. This section covers installing Ubuntu in a virtual machine.
 
@@ -163,61 +163,61 @@ Step 1: First, get the 64-bit Ubuntu18.04 image from the Ubuntu website:
 
 Right-click the created virtual machine and select Settings from the menu.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/105.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/105.png)
 
 The "Virtual Machine Settings" dialog opens.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278535121_beaef4c9_b729_4a86_8299_02e28a716d2d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278535121_beaef4c9_b729_4a86_8299_02e28a716d2d.png)
 
 Click CD/DVD (SATA), select Use ISO image file, browse to the Ubuntu image downloaded earlier, then click OK.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278535409_a8fcb60d_f0a2_428c_8be7_0e124dcbc137.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278535409_a8fcb60d_f0a2_428c_8be7_0e124dcbc137.png)
 
 After setting the image, make sure the network is available, then power on the virtual machine to install the Ubuntu image.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278535587_6fcfdee5_51f1_4e1c_9906_d39fc0048711.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278535587_6fcfdee5_51f1_4e1c_9906_d39fc0048711.png)
 
 After the virtual machine starts, wait for the following installation screen:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/109.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/109.png)
 
 Select a language from the list on the left, then click "Install Ubuntu" to open the language selection screen. Ubuntu defaults to English, but you can choose Chinese instead; the default language can also be changed later. After selecting, click continue.
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/110.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/110.png)
 
 Next, keep the default and click continue to proceed; the installation takes a while, then click "continue":
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/111.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/111.png)
 
 Keep the defaults, click Install Now, and in the dialog that appears, click continue:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/112.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/112.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/113.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/113.png)
 
 Next, select the time zone: click the Shanghai time zone or type Shanghai (choose the time zone that applies to you), then click Continue.
 
 Finally, set the username and password, choose automatic login or password login, then click continue to start the automatic installation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/114.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/114.png)
 
 If the network is poor, click Skip; it does not affect the installation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/115.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/115.png)
 
 Click Restart Now to reboot.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/116.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/116.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/117.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/117.png)
 
 The system desktop after the reboot.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/118.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/118.png)
 
 This completes the Ubuntu installation.
 
@@ -228,15 +228,15 @@ VMware Tools Installation:
 
 Next, install VMware Tools. Without it, you cannot copy/paste or drag files between the Windows host and the virtual machine. First, click "Virtual Machine" on the VMware menu bar, then click "Install VMware Tools" in the drop-down list.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/119.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/119.png)
 
 When done, switch to Ubuntu. A VMware Tools CD appears on the desktop; click to open it.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/120.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/120.png)
 
 Inside, you will find an archive named VMwareTools-10.3.10-12406962.tar.gz (the name may vary with the VMware version). Copy it to the home directory (the home/<username> directory).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/121.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/121.png)
 
 Press Ctrl+Alt+T to open a terminal and enter the command:
 
@@ -244,17 +244,17 @@ Press Ctrl+Alt+T to open a terminal and enter the command:
 | --- |
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/122.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/122.png)
 
 After extraction, a vmware-tools-distrib directory appears.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/123.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/123.png)
 
 Back in the terminal, enter cd vmware-tools-distrib to move into that directory.
 
 Then enter sudo ./vmware-install.pl, press Enter, and type your password to start the installation. Enter yes when prompted and press Enter to accept the defaults for everything else.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/124.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/124.png)
 
 Once VMware Tools is installed, you can copy and paste files between Windows and Ubuntu.
 
@@ -262,30 +262,30 @@ Virtual Machine Full-Screen Display:
 
 If the virtual machine does not display in full screen, click View, select Auto Resize, then click Fit Guest to enable full-screen display.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/125.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/125.png)
 
 
 
 Most system settings are configured at the location shown. Most Ubuntu configuration needs can be handled here.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/126.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/126.png)
 
 Virtual Machine Sleep Settings:
 
 Also, the default sleep timeout is 5min. To disable sleep, set Power->Blank screen to Never.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/127.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/127.png)
 
 ### 3.1.4 Virtual Machine Network Settings
 #### 3.1.4.1 NAT Connection Mode
 By default, after the virtual machine is installed, its network connection mode is NAT as shown below, sharing one IP address with the host. You do not need to change it for tasks such as installing dependency packages or compiling code. In the virtual machine, when the VMware virtual network adapter is set to NAT mode, configure the Ubuntu network with a dynamic IP. In this mode, the virtual NAT device connects to the host network adapter to access the internet. This is the most common way for the virtual machine to access the external network.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1740967890224_d642497d_9876_4d31_897d_02276b6462f3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1740967890224_d642497d_9876_4d31_897d_02276b6462f3.png)
 
 #### 3.1.4.2 Bridged Connection Mode
 When the VMware virtual network adapter is in bridged mode, the host NIC and the virtual machine NIC communicate through a virtual bridge. Set the Ubuntu network IP in the same subnet as the host, and set the DNS to match the host NIC if internet access is needed. When using servers such as TFTP or SFTP, set the virtual machine's network connection mode to bridged.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278541083_4d9634db_a591_45be_ad82_f0c7b1e12e3e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/1719278541083_4d9634db_a591_45be_ad82_f0c7b1e12e3e.png)
 
 ### 3.2 Install Libraries Required to Build the Linux System
 **Note: If you use the development environment we provide, you can skip this section.**
@@ -330,41 +330,41 @@ Copy qt-creator-opensource-linux-x86_64-4.1.0.run to any directory under the cur
 
 forlinx@ubuntu:~/3588$ ./qt-creator-opensource-linux-x86_64-4.7.0.run                      
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/130.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/130.png)
 
 The graphical installation window then opens; follow the prompts to install:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/131.png)	
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/131.png)	
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/132.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/132.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/133.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/133.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/134.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/134.png)
 
 For online installation, register a Qt account, or just log in if you already have one. The Qt password must contain uppercase letters, lowercase letters, and digits. After registering and logging in, click next.
 
 For offline installation, click Skip.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/135.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/135.png)
 
 Click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/136.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/136.png)
 
 If needed, change the installation path; here we keep the default. Click ""Next"".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/137.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/137.png)
 
 Select Full installation and click "Next".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/138.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/138.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/139.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/139.png)
 
 Click install and wait for the installation to finish.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/140.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/140.png)
 
 Once installation finishes, click finish. The Qt interface opens automatically. You can also launch Qt Creator from the command line in the background with the commands below; use your actual installation path:
 
@@ -372,7 +372,7 @@ forlinx@ubuntu:~$ cd /home/forlinx/qtcreator-4.7.0/bin
 
 forlinx@ubuntu:~$ ./qtcreator &
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/141.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/141.png)
 
 The Qt Creator interface appears. Qt Creator is now installed.
 
@@ -434,17 +434,17 @@ forlinx@ubuntu: ~/work/OK3568-linux-source$ ./build.sh
 
 The command prompts for a selection as shown below. Enter 1 and press Enter to continue.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/142.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/142.png)
 
 **Note: If the prompt below does not appear, configuration is already complete and the build will finish normally. This step is optional.**
 
 After compiling for a while, the screen below appears and requires a selection. From the information shown, choose 1800000 for VCCIO4 and VCCIO6 and 3300000 for the rest. Use the up/down arrow keys to select an option and press Enter to confirm.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/143.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/143.png)
 
 After a successful build, the system image containing the buildroot-built file system is generated in the Image folder, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/144.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/144.png)
 
 **Note: update.img is the packaged image for full flashing via OTG or a TF card; the other files are for step-by-step flashing**
 
@@ -493,11 +493,11 @@ Qt is a cross-platform graphics development library that supports many operating
 
 **Note: The buildroot output directory is generated only after a full source build.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/145.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/145.png)
 
 - Add the GCC compiler the same way: click "Add->GCC->C++" on the right, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/146.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/146.png)
 
 
 
@@ -508,7 +508,7 @@ Qt is a cross-platform graphics development library that supports many operating
 
 - Click open to add it;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/147.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/147.png)
 
 - You will return to the Qt Version configuration dialog, where you can change the Version name as needed;
 
@@ -529,7 +529,7 @@ Kits is a build suite for building and selecting development and build environme
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/148.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/148.png)
 
 ### 4.5 Compiling and Running Applications
 #### 4.5.1 Compiling and Running a Command-Line Application
@@ -579,30 +579,30 @@ See the "Watchdog Test" section of the User Manual for the test procedure.
 #### 4.5.2 Compile and Run a QT Application
 Open Qt Creator in the development environment (open it from your own path), then click Qt Creator's File->Open File or Project. In the window that opens, select /work/OK3568-linux-source/app/forlinx/forlinx_qt/watchdog/watchdog.pro
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/149.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/149.png)
 
 After opening the project, the interface appears as shown below (if the page does not switch automatically, select it as shown in the screenshot).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/150.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/150.png)
 
 Click Configure Project to use the build environment set up in the "Qt Creator Environment Configuration" section of this manual.
 
 After selection, the interface appears as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/151.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/151.png)
 
 Click Build->Clean All to clean up. (If intermediate files remain, delete them manually.)
 
 Click Projects and uncheck Shadow build.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/152.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/152.png)
 
 Then click Build->Build All to compile.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/153.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/153.png)
 
 When the Build progress bar in the lower-right corner finishes, the build is complete. The newly generated binary fltest_qt_watchdog then appears in /app/forlinx/forlinx_qt/watchdog, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/154.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu2601/FCU2601_User_Build_Guide_Linux4.19-EN/154.png)
 
 Copy the compiled executable to the development board via USB drive, ftp, or similar, then run the test.

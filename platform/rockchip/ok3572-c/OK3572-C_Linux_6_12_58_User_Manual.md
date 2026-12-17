@@ -72,11 +72,11 @@ RK3572 is a low-power, high-performance processor based on the ARM64 architectur
 
 Connection method: Board-to-board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512294298_de6b9bb0_676c_49ab_a239_e5a7ab4502b1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512294298_de6b9bb0_676c_49ab_a239_e5a7ab4502b1.png)
 
 **Front**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512294464_e5259bd2_b1ab_4eca_99d6_659ea1cc755a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512294464_e5259bd2_b1ab_4eca_99d6_659ea1cc755a.png)
 
 **Back**
 
@@ -193,7 +193,7 @@ Step 1: Confirm the serial port number connected to the computer, checking the p
 
 Step2: Open the putty and set the serial line according to the com port of the computer used. The baud rate is 1500000.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512296307_895ae6fa_8397_4d94_b60c_c7b61b8c8729.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512296307_895ae6fa_8397_4d94_b60c_c7b61b8c8729.png)
 
 Step 3: After completing the above settings, enter the COM port number used by your computer in the “Saved Sessions” field (as shown in the following figure as an example), and save the configuration. Subsequently, when reopening the serial port, simply click the saved port number to directly apply the settings.
 
@@ -242,13 +242,13 @@ Before logging in to the network, you need to ensure that the network connection
 
 Temporarily disable the computer’s firewall (this is a general operation; specific steps depend on your Windows version);
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1718954728414_9f9a202c_0ba7_47f1_a14e_b10aa678fa01.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1718954728414_9f9a202c_0ba7_47f1_a14e_b10aa678fa01.png)
 
 3\. Open Command Prompt as administrator;
 
 Press Win + R, type cmd, then press Ctrl + Shift + Enter to run Command Prompt as administrator;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1718954728585_22cc0ffd_0558_45ae_90c2_d581345a261a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1718954728585_22cc0ffd_0558_45ae_90c2_d581345a261a.png)
 
 #### 2.4.2 SSH the server
 
@@ -259,9 +259,9 @@ Press Win + R, type cmd, then press Ctrl + Shift + Enter to run Command Prompt a
 
 1\. Use SSH to log in to the development board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512296693_0eb986ab_dfe6_4fdd_b5a4_631d2f2e3022.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512296693_0eb986ab_dfe6_4fdd_b5a4_631d2f2e3022.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512296764_8e25b7f3_782b_40c7_a489_1ee123381f9d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512296764_8e25b7f3_782b_40c7_a489_1ee123381f9d.png)
 
 #### 2.4.3 SFTP
 
@@ -274,7 +274,7 @@ Path: User Profiles\\3-Tools\\FileZilla\* Install the FileZilla tool on Windows 
 + **For this function, you need to connect a network cable to the development board. The host IP setting and the client are in the same network segment. Make sure that the host and the client are in the same LAN. The user name is root and the password is root;**
 + **The following is tested with the development board IP 192.168.0.232. Please modify it according to the actual situation.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1718954729099_282246fe_f588_46d3_b4ea_4c670fb661bc.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1718954729099_282246fe_f588_46d3_b4ea_4c670fb661bc.png)
 
 ### 2.5 Switching Between Screens and Cameras
 
@@ -569,7 +569,7 @@ Loop 1:
 
 ### 3.5 Key Test
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161121829.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161121829.png)
 
 Use the fltest\_keytest command-line tool to test the keys. Currently, fltest\_keytest supports testing the four keys on the base plate: VOL+, VOL-, MENU and ESC, with key codes 115, 114, 139 and 158 respectively.
 
@@ -607,7 +607,7 @@ The UART supports a maximum baud rate of 8M; actual testing showed 4M. It suppor
 
 The UART9 and UART11 RS485 are used for the test. Before the test, the pins A and B of the two RS485 interfaces shall be connected, with A connected to A and B connected to B. The carrier board interfaces for the two RS485 are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_1783583730899.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_1783583730899.png)
 
 Configure UART9 for reading and UART11 for writing data:
 
@@ -1185,7 +1185,7 @@ Once the configuration is complete, you can manually modify the network interfac
 
 The OK3572 features a NAU88C22YG chip, one standard 3.5mm audio socket and one white PH2.0-4P socket (pin 34), capable of driving an 8Ω speaker, with a maximum output power of 1W. Before conducting playback tests, please plug your headphones into the headphone jack or connect a speaker to the corresponding socket on the base plate for testing. Use the following command to perform the test:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161632530.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161632530.png)
 
 **Note: Before performing the recording test, please plug in the prepared microphone into the 3.5mm headphone jack.**
 
@@ -1228,7 +1228,7 @@ The OK3572 supports a 4G module. Connect the 4G module and insert the SIM card b
 
 - **Use S2 on the carrier baord to switch to 4G.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161655958.png)![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161655959.png)![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106162007999.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161655958.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106161655959.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106162007999.png)
 
 1\. After connecting the module and powering on the development board and module, you can check the USB status using the lsusb command.
 
@@ -1309,11 +1309,11 @@ The default 5G module model supported is the Quectel RM500U.
 
 + **Use S2 on the carrier baord to switch to 5G.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106162023190.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106162023190.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512299311_090a00d5_86ef_4f48_bcc2_315175bc97f5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512299311_090a00d5_86ef_4f48_bcc2_315175bc97f5.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512299403_c434cb47_9444_40c1_9404_adcc5ff8292d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512299403_c434cb47_9444_40c1_9404_adcc5ff8292d.png)
 
 1\. After connecting the module and powering on the development board and module, you can check the USB status using the lsusb command.
 
@@ -1464,7 +1464,7 @@ rtt min/avg/max/mdev = 61.061/85.913/119.619/24.712 ms
 
 Short-circuit CAN0 and CAN1, as shown in the diagram:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_1783583730897.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_1783583730897.png)
 
 Execute the following command in the terminal on the development board:
 
@@ -1593,7 +1593,7 @@ The OK3572 features one Type-C port, with automatic detection of TYPE-C HOST/DEV
 
 Device mode:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image.png)
 
 Host mode:
 
@@ -1738,7 +1738,7 @@ sqlite> .quit
 
 The OK3572 development board features eight internal ADC channels; the saradc4, saradc5 and saradc7 channels are available on port P18. These can be tested by connecting them to pin 4 of the adjacent adjustable resistor using DuPont wires. The hardware diagram for the ADC pins is shown below. The current chip uses a 1.8V reference voltage, corresponding to the 12-bit ADC’s maximum value of 4096. Select saradc4 for testing, and use a DuPont wire to connect pins 1 and 4 of port P18.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106174325530.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20251106174325530.png)
 
 Testing the value of an adjustable resistor
 
@@ -1752,7 +1752,7 @@ root@ok3572-buildroot:/sys/bus/iio/devices/iio:device0# cat in_voltage4_raw
 
 The extended I/O pins are led out from the carrier board, located on P17.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20260520184416.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/image_20260520184416.png)
 
 Taking the GPIO\_P17 pin as an example for testing:
 
@@ -2602,11 +2602,11 @@ Extract the file above to any directory and run it with administrator privileges
 
 Open the DriverInstall.exe program.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267645818_f515fa0c_ce94_4d61_a5a0_664ed7c0640a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267645818_f515fa0c_ce94_4d61_a5a0_664ed7c0640a.png)
 
 Click Install Driver.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267671413_d07d1e53_8b6f_4559_969f_0d921a473a55.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267671413_d07d1e53_8b6f_4559_969f_0d921a473a55.png)
 
 #### 5.1.2 Complete OTG Flashing
 
@@ -2625,15 +2625,15 @@ It is a development tool provided by Rockchip. Extract it to a directory with on
 + **The extraction directory for Rockchip's development tools can be arbitrary, but users have reported that the directory should contain only English characters. If the development tool interface does not match the image shown below, consider extracting it to a directory with only English characters;**
 + **When performing an OTG flash, ensure that the OTG cable is connected to the Type-C port on the board, as shown in the figure below:**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512303420_173004f4_506d_4f5a_8c23_6be561abf52d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512303420_173004f4_506d_4f5a_8c23_6be561abf52d.png)
 
 Open the Rockchip development tool:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267787698_646f1b57_da67_431b_b28c_ad14f616217a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267787698_646f1b57_da67_431b_b28c_ad14f616217a.png)
 
 Click the "Upgrade Firmware" tab, click the "Firmware" button to select the full upgrade image update.img.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267965892_2e0b0d71_79d8_463f_b66a_0f429fabe1a1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1735267965892_2e0b0d71_79d8_463f_b66a_0f429fabe1a1.png)
 
 Click the "Upgrade" button to upgrade. The flashing process will take some time; the system will restart automatically once the update is complete.
 
@@ -2648,7 +2648,7 @@ FactoryTool is used for batch OTG flashing in the factory. It does not require r
 
 After selecting the firmware, click “Start.” The loader device will be detected, and the flashing process will begin automatically.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1720418374490_7567e660_737f_4218_8cfa_3b7c9be57d3e_1783665464482.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1720418374490_7567e660_737f_4218_8cfa_3b7c9be57d3e_1783665464482.png)
 
 Downloading firmware.
 
@@ -2680,31 +2680,31 @@ Take the separate flashing boot partition as an example to demonstrate the flash
 
 Connect the development board and host using a Type-C cable, press and hold the recovery button, then press the reset button for system reset. After about two seconds, release the recovery button. The system will prompt “ Find Loader Device”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278373708_bdf8dc9f_cc02_4fed_b2cf_9591ae9f3c87.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278373708_bdf8dc9f_cc02_4fed_b2cf_9591ae9f3c87.png)
 
 Click the "Device Partition Table" button to automatically read the partition . address.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278373900_a316251a_0f98_4b69_a2ae_f7eeba24f552.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278373900_a316251a_0f98_4b69_a2ae_f7eeba24f552.png)
 
 It will ask if you want to update the download address. Click "Yes," and the partition table will be read successfully.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374098_1e8ed88d_ec1b_4839_9831_a5d20a5f1a8c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374098_1e8ed88d_ec1b_4839_9831_a5d20a5f1a8c.png)
 
 Click the area to the right of the partition to select the partition image, and tick the partition.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374299_664b1139_5d46_477e_8ec7_3640a0573c20.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374299_664b1139_5d46_477e_8ec7_3640a0573c20.png)
 
 Click the “Execute” button to automatically flash and restart.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374639_0858efb1_ae3b_4768_af77_983c9286aaff.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374639_0858efb1_ae3b_4768_af77_983c9286aaff.png)
 
 **MASKROM Mode Introduction**
 
 If the loader is damaged and cannot enter the Loader mode, press and hold the maskrom key (next to the RTC battery) and then press the reset key to enter the maskrom mode for programming.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512304845_32d9a73e_536a_49d4_b8d9_98142a017afb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1781512304845_32d9a73e_536a_49d4_b8d9_98142a017afb.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374849_c9e0d481_4360_4856_a155_88cd30e07767.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278374849_c9e0d481_4360_4856_a155_88cd30e07767.png)
 
 At this time, the system will prompt that a maskrom device is found. The programming process is consistent with the loader mode. It is better to use the update. img for programming. When flashing a partition, in addition to selecting the image to be flashed, you must also add MiniLoaderAll.bin.
 
@@ -2722,13 +2722,13 @@ Flashing TF card making and testing.
 
 SD\_Firmware\_Tool.exe.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278375046_ccb93f8c_d97c_4c76_811c_4f0eda82c2e2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278375046_ccb93f8c_d97c_4c76_811c_4f0eda82c2e2.png)
 
 Select the disk device, tick the “Firmware Update” box, and select update.img. Click to start creating.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278375372_2a2e23f1_1e24_43f9_ba08_803a28b79464.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Linux_6_12_58_User_Manual/1719278375372_2a2e23f1_1e24_43f9_ba08_803a28b79464.png)
 
 Insert the TF card into the development board and power it on; the system will automatically begin the flashing process. Once the flashing is complete, both the screen and the serial port will display the following message:
 

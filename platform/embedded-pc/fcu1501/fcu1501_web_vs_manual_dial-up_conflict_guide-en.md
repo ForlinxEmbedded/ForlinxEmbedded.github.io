@@ -25,19 +25,19 @@ root@FCU1501:/web/shell# [10-09_17:29:19:650] QConnectManager_Linux_V1.6.7
 
 If manual dial-up succeeds but the web interface does not display the connection status, the manual dial-up process and the daemon may be competing for control of the modem.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875452_23acb609_3123_43d7_8f5f_23d70ed19923.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875452_23acb609_3123_43d7_8f5f_23d70ed19923.png)
 
 **3. Stop manual dial-up, then try dialing from the web page**
 
 After terminating the manual dial-up process, the web dial-up operation may fail and display an error:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425876187_3f7df12f_9bb0_4d08_9983_cfa8cfb0f9bb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425876187_3f7df12f_9bb0_4d08_9983_cfa8cfb0f9bb.png)
 
 **4. The daemon cannot report status**
 
 The error may indicate that the daemon cannot report status even though no log file is present in the expected directory.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875741_ab296809_baab_48a6_98ae_4e7d4e8f0e2d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875741_ab296809_baab_48a6_98ae_4e7d4e8f0e2d.png)
 
 ```bash
 root@FCU1501:/# cd /
@@ -57,7 +57,7 @@ rknn3_transfer_proxy devices
 
 The command reports whether an RK182X-class accelerator card is available on the PCIe interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875596_a30743e4_cb26_4bc1_b9db_5bf58ee4e560.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875596_a30743e4_cb26_4bc1_b9db_5bf58ee4e560.png)
 
 Copy the RK182X software package from the `2-RK182X SDK` directory to the board, for example with FTP or SFTP. Create a dedicated working directory:
 
@@ -88,5 +88,5 @@ reboot
 
 After reboot, verify that the hardware and API versions report `1.1.0`. This enables subsequent deployment of supported large models.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875419_57b8b010_0fff_4b5c_9d7f_b8f25535cd63.png)
-![Image](https://www.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875725_01e5eb6f_7d4e_4fa8_bc63_2a7e610dceb2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875419_57b8b010_0fff_4b5c_9d7f_b8f25535cd63.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_web_vs_manual_dial-up_conflict_guide-en/1795425875725_01e5eb6f_7d4e_4fa8_bc63_2a7e610dceb2.png)

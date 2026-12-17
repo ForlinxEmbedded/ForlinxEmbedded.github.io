@@ -60,9 +60,9 @@ This software manual applies to Forlinx OK527-UP4 and OK527N-UP4 development boa
 
 The OK527\_UP4 development board features a SoM + carrier board structural design, developed based on the Allwinner T527 processor. The processor features a multi-core heterogeneous architecture comprising ARM Cortex-A55 CPU, a 2 TOPS NPU, a HiFi4 DSP, and a G57 MC1 GPU. It consists of four small cores running at 1.4 GHz and four large cores running at 1.8 GHz. It is available in two configurations: one with 4GB LPDDR4 RAM and 32GB eMMC storage, and another with 2GB LPDDR4 RAM and 16GB eMMC storage. The OK527\_UP4 development board offers rich functional interface resources and provides a variety of peripheral interfaces. The key interfaces such as Ethernet, the CPU’s built-in audio Codec, GPADC, LRADC, TF Card, LVDS, HDMI, DP, RGB, Wi-Fi, 4G, PCIe, and MIPI-CSI are routed out.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504987401_4ba4a64a_982b_4df1_a139_a6fd1f065ddf.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504987401_4ba4a64a_982b_4df1_a139_a6fd1f065ddf.jpg)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/527.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/527.png)
 
 **Note: Hardware specifications are not covered in this software manual. Before development, please refer to the “ User’s Hardware Manual” to understand the product naming and hardware configuration.**
 
@@ -121,7 +121,7 @@ Display screen — connect the screen according to the development board interfa
 
 Check the boot mode (if a TF card is inserted, the system will boot from the TF card by default; otherwise, it will boot from eMMC).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504989191_e4e3407d_3b77_4706_a452_8f96dcd5f36e.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504989191_e4e3407d_3b77_4706_a452_8f96dcd5f36e.jpg)
 
 ### 2.2 Serial Port Login
 
@@ -140,11 +140,11 @@ The following section uses PuTTY (02-User Files\\01-Software Files\\04-Tools\\pu
 Connect the development board and PC using a serial cable. Confirm the serial port number connected to the computer by checking in "Device Manager". 
 The actual serial port number recognized by the computer shall prevail. Select “USB-Enhanced-SERIAL-A CH342”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852752540_9e2cca09_69df_41fe_9a59_ca302f92aae7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852752540_9e2cca09_69df_41fe_9a59_ca302f92aae7.png)
 
 Configure PuTTY: Open PuTTY. In the “Serial line” field, enter the identified COM port and set the baud rate to 115200;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852766412_cf849bee_2bee_4277_9e11_bcba90fd3e14.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852766412_cf849bee_2bee_4277_9e11_bcba90fd3e14.png)
 
 Power on and log in: Turn on the development board. 
 The serial terminal will display boot-up messages. Once the prompt root@OK527\_UP4:/# appears, the system has fully booted. You are logged in automatically as the root user (no password required).
@@ -171,13 +171,13 @@ Connect the eth0 of the development board to the computer via a network cable, p
 
 After the network card connected to the computer starts normally, the network card light will flash rapidly. At this point, you can test the network connection;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852786972_2c6fb190_a002_4aaa_a36d_36d1f6d5864e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852786972_2c6fb190_a002_4aaa_a36d_36d1f6d5864e.png)
 
 Disable the computer firewall.
 
 Temporarily disable the computer’s firewall (this is a general operation; specific steps depend on your Windows version);
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852798819_2b9890db_2900_46fd_bb1d_34fb7ffc3c35.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852798819_2b9890db_2900_46fd_bb1d_34fb7ffc3c35.png)
 
 Open Command Prompt as administrator.
 
@@ -185,7 +185,7 @@ Press Win + R, type cmd, then press Ctrl + Shift + Enter to run Command Prompt a
 
 Data is returned, indicating that the network connection is normal.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852806972_0f90a319_5894_44cd_ac4c_5e7d58158bbb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852806972_0f90a319_5894_44cd_ac4c_5e7d58158bbb.png)
 
 #### 2.3.2 SSH the server
 
@@ -195,11 +195,11 @@ Data is returned, indicating that the network connection is normal.
 - **The default IP address for the eth0 interface is 192.168.0.232;**  
 - **You can use the scp command for file transfers.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852828220_846ff8b1_62c5_46ac_9e26_8600a5dce468.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852828220_846ff8b1_62c5_46ac_9e26_8600a5dce468.png)
 
 After clicking “Open”, a dialog box will appear. Click “Yes” to proceed to the login interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852834871_326d584b_b5d2_47ff_a6bc_2f4c325934fc.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718852834871_326d584b_b5d2_47ff_a6bc_2f4c325934fc.png)
 
 ```bash
 Login as：root
@@ -359,11 +359,11 @@ This section mainly explains the usage of the development board’s extended int
 
 After the OK527\_UP4 development board starts up, the desktop is displayed as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504990946_3615d400_eaf3_44dc_ba09_b836e2773bd5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504990946_3615d400_eaf3_44dc_ba09_b836e2773bd5.png)
 
 Click the arrow in the upper right corner to go to the next page.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991162_6eb222e9_274c_4941_84df_dbaba2919750.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991162_6eb222e9_274c_4941_84df_dbaba2919750.png)
 
 The current version does not support the Video Player.
 
@@ -375,7 +375,7 @@ The current version does not support the Video Player.
 
 - **The IP address and other details configured are saved to the relevant system configuration file (/etc/network/interfaces), so the network settings configured will be used every time the system is restarted.**
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991274_39917999_99e1_44ba_a847_ad687ef225cb.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991274_39917999_99e1_44ba_a847_ad687ef225cb.png)
 
 Click the network configuration icon to enter the interface program, supporting both STATIC and DHCP modes.
 
@@ -391,7 +391,7 @@ Click the network configuration icon, select STATIC, as shown below: You can con
 | Gateway| Set gateway|
 | DNS| Set DNS|
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853099491_6d4df335_a44e_43e1_846b_a7a5432797aa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853099491_6d4df335_a44e_43e1_846b_a7a5432797aa.png)
 
 **DHCP Mode:**
 
@@ -399,39 +399,39 @@ Click the network configuration icon, select STATIC, as shown below: You can con
 
 Select DHCP, choose the network card device to be configured in the “interface” section, and click “Apply and Restart Network” at the bottom of the interface to automatically restart the network and obtain an IP address.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853107651_99014da8_43c3_4819_a6c4_ddeedb9885a3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853107651_99014da8_43c3_4819_a6c4_ddeedb9885a3.png)
 
 ### 3.3 Browser Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991457_e0518468_224b_40b0_80b4_e5d98c41761b.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991457_e0518468_224b_40b0_80b4_e5d98c41761b.png)
 
 Click the browser icon to enter the browser. Ensure the network is smooth during use, and ensure DNS is available before accessing external networks. The browser defaults to accessing the Forlinx Embedded official website upon startup, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853119024_492a4d35_8742_4cfb_a9b6_34f07b3e773c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853119024_492a4d35_8742_4cfb_a9b6_34f07b3e773c.png)
 
 **Note: If the development board’s time is abnormal, it may cause certificate issues.**
 
 ### 3.4 4G Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991618_7072dab2_01c4_417b_b0f9_46cc9938cb74.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991618_7072dab2_01c4_417b_b0f9_46cc9938cb74.png)
 
 The “4G” test program is used to test the OK527 external 4G module (EC20). Before testing, please power off the development board, insert the 4G module, insert the SIM card (pay attention to the SIM card direction), then power on the development board and open the test application. This test uses the EC20 module as an example:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853134759_967d5501_a0c1_4067_a933_5a9818759cb4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853134759_967d5501_a0c1_4067_a933_5a9818759cb4.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853141138_17bcdf9c_b5db_451c_908a_4db324ea4496.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853141138_17bcdf9c_b5db_451c_908a_4db324ea4496.png)
 
 Click the “connect” button; the program will automatically initiate the dial-up process and obtain IP, set DNS, etc. After waiting a few seconds patiently, click the “ping” button to perform the test.
 
 ### 3.5 UART Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991803_ade9d9ff_46df_4c78_978a_cdec9279e95f.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991803_ade9d9ff_46df_4c78_978a_cdec9279e95f.png)
 
 This test uses UART4 (ttyAS4) and performs a serial port test with the serialTool.
 
 Click the UART test icon to enter the following interface for serial port parameter configuration;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853168898_b3b1fca6_41b1_447b_a0ae_4082f1f75014.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853168898_b3b1fca6_41b1_447b_a0ae_4082f1f75014.png)
 
 Click the settings button in the upper left corner and set the serial port parameters to be consistent with the computer-side serial port tool parameters, as shown below:
 
@@ -444,29 +444,29 @@ Click the settings button in the upper left corner and set the serial port param
 | Stop bits| Set stop bits (1 bit)|
 | Flow control| Set flow control (no flow control)|
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853204104_9e9fe1f3_1252_43c7_8fbe_62cd15e131f2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853204104_9e9fe1f3_1252_43c7_8fbe_62cd15e131f2.png)
 
 After setting the serial port parameters, click the connect button in the upper left corner. At this point, the test program can perform data transmission and receiving tests;
 
 Open the serial port tool on your computer; the screen will then display the data received via the serial port.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853216116_4c5a8a52_e55a_46d1_a07a_8d4e3b395589.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853216116_4c5a8a52_e55a_46d1_a07a_8d4e3b395589.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853223109_9f91d3ea_d2d4_47ca_b272_3b06f556c49a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853223109_9f91d3ea_d2d4_47ca_b272_3b06f556c49a.png)
 
 Tap the black area in the centre of the test screen to bring up the on-screen keyboard; once you have entered 32 characters in succession, the information displayed by the serial port tool will be the data sent by Qt.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853229802_89276bbe_be07_4fdd_ba99_0e93f6e40661.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853229802_89276bbe_be07_4fdd_ba99_0e93f6e40661.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853235153_75db29ed_035a_44fd_8980_cc5f352e09f2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853235153_75db29ed_035a_44fd_8980_cc5f352e09f2.png)
 
 ### 3.6 ADC Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991887_44b172ab_4791_4f21_8cb7_68fca65f46ef.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504991887_44b172ab_4791_4f21_8cb7_68fca65f46ef.png)
 
 The OK527\_UP4 supports 24 channels; 14 GPADC pins are routed out from the OK-x-UP4 carrier board. By default, all channels are left floating; shorting the corresponding pin headers allows the potentiometer values to be measured. The maximum value 4096 corresponds to a voltage of 1.8V.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853255909_9c70b203_9121_45a9_80d5_aa93e148bce8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853255909_9c70b203_9121_45a9_80d5_aa93e148bce8.png)
 
 ### 3.7 WiFi Test
 
@@ -474,47 +474,47 @@ The OK527\_UP4 supports 24 channels; 14 GPADC pins are routed out from the OK-x-
 
 “WIFI” is a tool for configuring WiFi and can test the STA mode of WiFi.
 
-Click the icon![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992126_d4793c58_aeda_44ca_a337_d11a48bf81b5.png)to enter the test interface, select the corresponding module from the drop-down menu, enter the router name to be connected via WiFi in the SSID field,
+Click the icon![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992126_d4793c58_aeda_44ca_a337_d11a48bf81b5.png)to enter the test interface, select the corresponding module from the drop-down menu, enter the router name to be connected via WiFi in the SSID field,
 
 enter the router password in the PASSWORD field, and click "Connect" to connect to the router via WiFi.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853283016_a9c7ff04_05bd_4de8_a0f9_a6470ad95792.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853283016_a9c7ff04_05bd_4de8_a0f9_a6470ad95792.png)
 
 After a successful connection, set the IP and then click “ping” to perform a network test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853291238_2d7a4589_42f6_44c7_9ad1_1fe78bfc79dd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853291238_2d7a4589_42f6_44c7_9ad1_1fe78bfc79dd.png)
 
 ### 3.8 RTC Test
 
 **Note: Ensure that a button battery is installed on the board and the battery voltage is normal.**
 
-Icon: ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992411_63528e43_58a3_4e2f_9389_558c7edb4e5b.png)
+Icon: ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992411_63528e43_58a3_4e2f_9389_558c7edb4e5b.png)
 
 To test the RTC, configure the time via the test software, power cycle the device, and then re-run the software to confirm RTC synchronization.
 
 Run the RTC test software to view and set the current system time RTC, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853301881_2e302918_8fd7_4566_9a09_a5325d549ec7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853301881_2e302918_8fd7_4566_9a09_a5325d549ec7.png)
 
 Click "Set" to configure the time, then click "Save" to apply the changes. You can then switch off the power, wait a while, switch it back on, and run the RTC test software again to automatically read the time. You will see that the RTC time has been synchronised and that the RTC is functioning correctly.
 
 ### 3.9 Key Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992609_fcce17e8_3aa8_4a98_ad06_215df547f91b.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992609_fcce17e8_3aa8_4a98_ad06_215df547f91b.png)
 
 The “Keypad” is used to test the functionality of the built-in keys by verifying whether the corresponding key turns blue when pressed. The interface is shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853340133_a92e9fb9_82d6_497c_b5f6_e520b1b6c3a3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853340133_a92e9fb9_82d6_497c_b5f6_e520b1b6c3a3.png)
 
 The OK527\_UP4 carrier board features five physical buttons on the side: VOL+, VOL-, HOME, MENU and ENTER, which correspond to V+, V-, Home, Menu and Enter in the test programme respectively. When a button is pressed, the corresponding button in the test application will turn blue, indicating that the button is functioning correctly.
 
 ### 3.10 Watchdog Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992773_e6487dca_0042_42ff_ab1d_448ae0675336.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992773_e6487dca_0042_42ff_ab1d_448ae0675336.png)
 
 “WatchDog” is an application used to test whether the watchdog function is normal. The interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853348560_a54150d7_f789_4642_b8dc_c433b6e646ba.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853348560_a54150d7_f789_4642_b8dc_c433b6e646ba.png)
 
 Check “feed dog”, click the “open watchdog” button, and the watchdog function will be started. The program will perform dog feeding operations, and normally the system will not reboot.
 
@@ -522,25 +522,25 @@ Uncheck “feed dog”, click the “open watchdog” button, and the watchdog f
 
 ### 3.11 Pingt Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992932_c2402b2b_648c_441c_834e_2fd00114856f.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504992932_c2402b2b_648c_441c_834e_2fd00114856f.png)
 
 “Ping” is an interface version of the commonly used network test command ping. The interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853360248_4e364094_3548_4ccd_ad5a_a645e0618579.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853360248_4e364094_3548_4ccd_ad5a_a645e0618579.png)
 
 In the hostname field, write the target IP to ping. After clicking the “ping” button, the result field will show the ping result. Click stop to stop the ping test, and click “clear” to clear the information in result.
 
 As shown in the figure, it indicates the network between them is smooth.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853366769_58cb2cca_95e5_4cf7_8502_e6511b2e3e2d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853366769_58cb2cca_95e5_4cf7_8502_e6511b2e3e2d.png)
 
 ### 3.12 Camera Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993020_d91d1029_2a21_4d18_913f_78fa259be448.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993020_d91d1029_2a21_4d18_913f_78fa259be448.png)
 
 Tap the icon to launch the camera test programme, which supports MIPI CSI interfaces and UVC cameras. During testing, you must first connect either the UVC camera or the MIPI OV5645. The UVC device is identified as /dev/video1; the MIPI OV5645 on P48 of the backplane is identified as /dev/video0; and the MIPI OV5645 on P49 of the backplane is identified as /dev/video4. Open the QT test programme.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853377923_3353cea2_6e2d_4214_9a1e_3b539ac83ea6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853377923_3353cea2_6e2d_4214_9a1e_3b539ac83ea6.png)
 
 First, select the camera video device node and the camera resolution setting. Click the "start" button to start capturing camera data, and click the "stop" button to stop capturing camera data. Click the "picture" button to take a picture, and specify the save path and file name for the captured image.
 
@@ -548,30 +548,30 @@ First, select the camera video device node and the camera resolution setting. Cl
 
 Taking the MiPiOV5645 camera as an example, the camera testing will be carried out.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993191_2f937b3d_11e1_456d_8da2_b2272ddf5ecd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993191_2f937b3d_11e1_456d_8da2_b2272ddf5ecd.png)
 
 Click "Picture" to take a photo. 
 The captured image is saved to the /root directory and can be viewed using the standard Windows image viewer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993510_7ac55b91_2bef_4631_b416_7cef7f01ada9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993510_7ac55b91_2bef_4631_b416_7cef7f01ada9.png)
 
 The MIPI OV5645 module currently supports resolutions of 1280x960, 1920x1080 and 2592x1944. The following test is based on an OV5645 module connected to the P48 socket on the backplane, operating at a resolution of 2592x1944.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993700_fa19c89b_1e6d_48ff_aa27_517bbe847d44.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993700_fa19c89b_1e6d_48ff_aa27_517bbe847d44.png)
 
 ### 3.13 Backlight Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993831_68fec2b4_f96d_4c4e_b49e_6555075e5b9c.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993831_68fec2b4_f96d_4c4e_b49e_6555075e5b9c.png)
 
 “BackLight” is an LCD backlight adjustment application. Adjust the progress bar left and right to adjust the backlight brightness. After opening, the interface is as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853428224_e115fd38_6d75_465e_86da_4c6d1426b7ec.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853428224_e115fd38_6d75_465e_86da_4c6d1426b7ec.png)
 
 Drag the slider in the interface to set the LCD backlight brightness. 1 is the dimmest, 255 is the brightest. 0 needs to be set via the command line. Refer to “4.21 LCD Backlight Adjustment”.
 
 ### 3.14 Recording Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993900_db19bcb8_d26a_466b_9133_de9cbffab812.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993900_db19bcb8_d26a_466b_9133_de9cbffab812.png)
 
 Connect the microphone to the MIC jack.
 
@@ -581,19 +581,19 @@ Select a save location for the recording, then click "Start" to begin and "Stop"
 
 Interface:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853445711_275349cf_e1e2_4199_85ba_4358217ee8bd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853445711_275349cf_e1e2_4199_85ba_4358217ee8bd.png)
 
 Click the Record button to start the test. The audio files are saved in the root directory.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853455096_0cce15e5_8919_4f53_a050_7a2134926bc7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853455096_0cce15e5_8919_4f53_a050_7a2134926bc7.png)
 
 ### 3.15 Music Playback Test
 
-Use the application icon “ ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993966_9ac60d06_afdd_4fc8_be7d_5bd14f9ba35d.png) ” to test music playback.
+Use the application icon “ ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504993966_9ac60d06_afdd_4fc8_be7d_5bd14f9ba35d.png) ” to test music playback.
 
 “musicplayer” is a simple audio test application that can be used to test whether the sound card functions normally and also serves as a simple audio player.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853468214_c3aa49a4_25fd_4931_97e6_52a27aae6cb2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853468214_c3aa49a4_25fd_4931_97e6_52a27aae6cb2.png)
 
 Application Interface
 
@@ -603,13 +603,13 @@ Click the button in the bottom left-hand corner and select the test audio file /
 
 OK527: CPU 0–3 have a maximum clock speed of 1.4 GHz, whilst CPU 4–7 have a maximum clock speed of 1.8 GHz. By default, the CPUs dynamically adjust their clock speeds according to the load, but it is also possible to set a fixed clock speed for the CPUs.
 
-Click the desktop settings icon![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994044_49b4b755_d432_4e34_9218_9473b692e946.png)to enter the next-level menu:
+Click the desktop settings icon![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994044_49b4b755_d432_4e34_9218_9473b692e946.png)to enter the next-level menu:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853489823_98ab8bb8_1a52_4bcb_85ec_5b4b9b994427.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853489823_98ab8bb8_1a52_4bcb_85ec_5b4b9b994427.png)
 
-Click the icon![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853495816_aa3a65e6_63a7_49a6_8445_db7d202ae3c5.png)to enter the CPU main frequency setting page.
+Click the icon![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853495816_aa3a65e6_63a7_49a6_8445_db7d202ae3c5.png)to enter the CPU main frequency setting page.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853502932_0d761d48_f870_491d_a7d2_e4c4437417e8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853502932_0d761d48_f870_491d_a7d2_e4c4437417e8.png)
 
 Set OnDemand Governor：Dynamically adjust the main clock on demand.
 
@@ -621,39 +621,39 @@ Set Frequency CPU4-7: Set the main frequency.
 
 Take setting the small core frequency as an example: First click “Set Userspace Governor”, click “RUN” in the pop-up dialog,
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853509090_50711674_801f_456a_a2d4_59f3c8a571ef.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853509090_50711674_801f_456a_a2d4_59f3c8a571ef.png)
 
 then click “Set Frequency CPU0-3” to set a fixed frequency. (Click the arrow in the upper right corner to return to the previous directory, click the icon in the upper right corner to return to the main directory).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853519884_69dc2680_f28c_451e_8bcb_5b7185a9cd94.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853519884_69dc2680_f28c_451e_8bcb_5b7185a9cd94.png)
 
 Select the corresponding frequency according to needs for setting.
 
 ### 3.17 SQLite3 Data Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994118_cbdf2cf8_b7d1_4141_b49c_6cd554379061.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994118_cbdf2cf8_b7d1_4141_b49c_6cd554379061.png)
 
 Click the icon to enter the database test interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853570775_ce85234a_a570_4d1e_97b8_2d575987aed5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853570775_ce85234a_a570_4d1e_97b8_2d575987aed5.png)
 
 Select the section you want to modify, and then click on the blank area after making the changes.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853575981_1469680b_6b04_44e1_8925_123f54a951cc.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853575981_1469680b_6b04_44e1_8925_123f54a951cc.png)
 
 ### 3.18 SPI Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994187_181d6d8b_2da5_4e65_8064_08f42ddca0ce.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994187_181d6d8b_2da5_4e65_8064_08f42ddca0ce.png)
 
 Click the icon to enter the SPI test interface. Short the SPI0\_MOSI and SPI0\_MISO pins, click send below, and you can receive the sent data to complete the test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853586101_d2dd1036_2853_426a_a763_204ee8b303e3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718853586101_d2dd1036_2853_426a_a763_204ee8b303e3.png)
 
 Short-circuit the SPI0\_MOSI and SPI0\_MISO pins, then click “Send” below to receive the transmitted data, thereby completing the test.
 
 ### 3.19 Switching the Screen Display
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994267_c377bfc4_e6fd_4166_a1b7_d890abee0491.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994267_c377bfc4_e6fd_4166_a1b7_d890abee0491.png)
 
 Click the icon to open the interface, then click the relevant button to change the display settings. Click “Apply” to save the configuration; the changes will take effect the next time the system is restarted.
 
@@ -671,33 +671,33 @@ In addition, the following rules must be observed regarding screen configuration
 - HDMI automatically configures the resolution based on EDID.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994338_825eafe6_713a_4d52_a69b_ed4ea06608c0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994338_825eafe6_713a_4d52_a69b_ed4ea06608c0.png)
 
 ### 3.20 OpenGL
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994417_87d22fae_c386_45a9_85f7_4799cd282f7b.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994417_87d22fae_c386_45a9_85f7_4799cd282f7b.png)
 
 The frame rate is currently only 20 frames per second.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994485_2d82ba5d_3b8b_4b26_bed5_65a33b8300a8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994485_2d82ba5d_3b8b_4b26_bed5_65a33b8300a8.png)
 
 ### 3.21 Video Player
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994581_37b6247e_d87c_4ab4_b0e7_706480a68ed2.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994581_37b6247e_d87c_4ab4_b0e7_706480a68ed2.png)
 
 Click “Open File” to select a test video and play it.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994694_4bca9e65_8aab_4219_9b4a_5e231f569779.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994694_4bca9e65_8aab_4219_9b4a_5e231f569779.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994789_7e9c6c7d_9e24_422f_a6f3_cbd95c1ed88b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504994789_7e9c6c7d_9e24_422f_a6f3_cbd95c1ed88b.png)
 
 ### 3.22 CAN Test
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995019_9ccfd1f4_4f80_410e_9cd6_24cf665712c4.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995019_9ccfd1f4_4f80_410e_9cd6_24cf665712c4.png)
 
 Configure can0 as shown in the figure below：
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995152_5de9dbe8_8a67_444c_a646_fdad5d3c61b3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995152_5de9dbe8_8a67_444c_a646_fdad5d3c61b3.png)
 
 ```bash
 root@OK527:/# ip link set awlink1 up type can bitrate 500000
@@ -708,17 +708,17 @@ root@OK527:/# cangen awlink1
 
 Configure CAN1 to transmit via the command line on the development board, and check whether CAN0 has received any data on the interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995269_101df60c_50b5_421d_8d28_aa0e6883d646.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995269_101df60c_50b5_421d_8d28_aa0e6883d646.png)
 
 ### 3.23 NPU\_AI\_CAMERA
 
-Icon:![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995346_efacb185_18fc_408e_a2c3_e30e8bc984e0.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995346_efacb185_18fc_408e_a2c3_e30e8bc984e0.png)
 
 Plug in the UVC camera and simply press the “Start” button.
 
 **Note: NPU testing is only supported in the OK 527N-UP4 version.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995452_b681cd03_bd7b_4224_a3b0_939b81097ef8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995452_b681cd03_bd7b_4224_a3b0_939b81097ef8.png)
 
 ### 3.24 Chinese Input via USB Keyboard
 
@@ -726,7 +726,7 @@ Ctrl+V to switch between Chinese and English input
 
 **Note: This method sometimes freezes and fails to switch to Chinese; it is provided for reference only.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995597_68e8e82f_3f19_4715_868f_a7823e1415cc.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504995597_68e8e82f_3f19_4715_868f_a7823e1415cc.png)
 
 ## 4\. OK527\_UP4 Command Line Function Testing
 
@@ -1058,7 +1058,7 @@ The current version of the SDK supports a maximum of 1.5 Mbps.
 
 This test utilised UART4 and UART7, with the UART-to-485 converter employed for the serial port testing.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854482534_9ac50873_3327_4ebe_b044_552742963dd6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854482534_9ac50873_3327_4ebe_b044_552742963dd6.png)
 
 Enter the following command in the development board serial port:
 
@@ -1118,7 +1118,7 @@ root@OK527:/# ls /dev/ttyXRUSB*
 
 The correspondence between the four extended serial ports and the device nodes is shown in the following figure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854501284_ac1f795f_cf05_4062_98fc_3b552a167b5c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854501284_ac1f795f_cf05_4062_98fc_3b552a167b5c.png)
 
 For testing methods, please refer to “UART Testing”.
 
@@ -1391,7 +1391,7 @@ Run the following command in server mode using iperf3 in the Windows Command Pro
 D:\iperf-3.1.3-win64\iperf-3.1.3-win64>iperf3.exe -s
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854539950_06c8eebd_c99a_4250_9310_1b437aaa0257.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854539950_06c8eebd_c99a_4250_9310_1b437aaa0257.png)
 
 The IP address of eth0 on the development board is 192.168.1.11, and the IP address of the Windows computer is 192.168.1.39. Enter the following in the OK527 serial debugging terminal:
 
@@ -1456,7 +1456,7 @@ eth1: 948 Mbps upload, 945 Mbps download
 
 The OK527 development board comes pre-installed with a lighttpd web server, and the service starts automatically at system boot. Enter the development board’s IP address in a browser to access the web pages on the board’s web server, as shown below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504997482_3c06388d_40e3_4f61_aed8_abcf9244ac63.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504997482_3c06388d_40e3_4f61_aed8_abcf9244ac63.png)
 
 #### 4.16.2 SFTP
 
@@ -1468,9 +1468,9 @@ Install the FileZilla tool on Windows and configure it by following the steps sh
 
 Open the filezilla tool, click File, and select Site Manager.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854565907_d6d577e4_3f10_40b1_be75_c0af16720c56.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854565907_d6d577e4_3f10_40b1_be75_c0af16720c56.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854578304_c6b101f0_d6c3_4756_91c1_fe5ae9b55718.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854578304_c6b101f0_d6c3_4756_91c1_fe5ae9b55718.png)
 
 After successful login, upload and download operations can be performed.
 
@@ -1876,7 +1876,7 @@ root@OK527:/# vi /etc/autorun.sh
 
 Modify the file reference as follows (users need to modify according to their actual situation):
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854651415_ad525e3b_3519_432f_ad11_78ebde105f37.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854651415_ad525e3b_3519_432f_ad11_78ebde105f37.png)
 
 After modification, save and exit, then add execution permission to the script;
 
@@ -1898,7 +1898,7 @@ Navigate to the OK527-linux-sdk source package and create an autorun.sh file in 
 
 Content format reference as follows; please modify according to your actual needs:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854671764_11a6e703_7780_404e_9e7f_1a2c5189ef6c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854671764_11a6e703_7780_404e_9e7f_1a2c5189ef6c.png)
 
 Use the chmod +x autorun.sh command to add execution permission to the file.
 
@@ -2050,7 +2050,7 @@ There are 2 x CAN on the carrier board, which are routed to the P41 connector.
 
 Short-circuit H, L, and GND of can0 and can1 respectively to perform the test.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854704682_13284de8_3806_4254_b731_2a29092d7d3a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854704682_13284de8_3806_4254_b731_2a29092d7d3a.png)
 
 Start CAN service.
 
@@ -2108,7 +2108,7 @@ Board Passive Pairing (Standard pairing process).
 
 After the above settings, open your computer and search for Bluetooth. Click "Add Bluetooth or Other Devices", and a device named "OKT527" will appear. Click on this Bluetooth to attempt pairing,
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854751055_40b40021_d9a9_4094_a8da_bf3e33ded013.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718854751055_40b40021_d9a9_4094_a8da_bf3e33ded013.png)
 
 The print information on the development board is as follows. Enter "yes":
 
@@ -2175,27 +2175,27 @@ After successful pairing, on the computer side, you can use Bluetooth to send fi
 
 Click "Send or receive files via Bluetooth".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855264803_546e43f0_8bac_4568_9251_aba4739cd77a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855264803_546e43f0_8bac_4568_9251_aba4739cd77a.png)
 
 Select the file to send.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855270605_f7d30193_7a16_4d98_8dc8_9ebfd6d2c998.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855270605_f7d30193_7a16_4d98_8dc8_9ebfd6d2c998.png)
 
 Select OKT527.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855278104_bf7b4b2e_47fa_4617_a410_a38274db9230.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855278104_bf7b4b2e_47fa_4617_a410_a38274db9230.png)
 
 Select the file to send.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855311685_52169b3c_eae7_4cc7_a967_26ba5922d0b9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855311685_52169b3c_eae7_4cc7_a967_26ba5922d0b9.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855332997_62ca2ac1_a48c_4274_a517_4a1fbdef84c2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855332997_62ca2ac1_a48c_4274_a517_4a1fbdef84c2.png)
 
 Waiting for sending to complete.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855339406_1f5060a0_9b8c_4600_8b72_a0bf7a216a6d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855339406_1f5060a0_9b8c_4600_8b72_a0bf7a216a6d.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855349195_a5a5d2db_09dc_4203_80c4_b9f46e2fe68f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855349195_a5a5d2db_09dc_4203_80c4_b9f46e2fe68f.png)
 
 The received file is saved in the /tmp directory.
 
@@ -2205,7 +2205,7 @@ Similarly, you can use the development board to send files to the computer. The 
 
 Select "Receive File" on the computer side.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855360798_c018e7d4_f48b_4af9_86da_3b6f4e6741df.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1718855360798_c018e7d4_f48b_4af9_86da_3b6f4e6741df.png)
 
 ```bash
 root@OK527:~# bluetoothctl 
@@ -2309,7 +2309,7 @@ root@OK527:/# gst-launch-1.0 v4l2src device=/dev/video1 ! videoconvert ! video/x
 .
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504999893_9fdf782c_dead_44d8_8f90_71e3f884e137.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772504999893_9fdf782c_dead_44d8_8f90_71e3f884e137.png)
 
 ### 5.2 MIPI\_dsi Format Camera Acquisition Testing
 
@@ -2334,7 +2334,7 @@ Redistribute latency...
 0:00:03.5 / 99:99:99.
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000247_d1730e38_4805_490c_8f4e_185449ec7eee.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000247_d1730e38_4805_490c_8f4e_185449ec7eee.png)
 
 #### 5.2.2 OV13855 Test
 
@@ -2358,7 +2358,7 @@ Redistribute latency...
 0:00:03.4 / 99:99:99.
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000483_5f1dcffd_9a60_45f3_a512_02f0aa47e22e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000483_5f1dcffd_9a60_45f3_a512_02f0aa47e22e.png)
 
 #### 5.2.3 Testing the TP2815 with an AHD Camera
 
@@ -2388,7 +2388,7 @@ Redistribute latency...
 0:00:07.7 / 99:99:99.
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000704_cbb510a2_bb04_49be_acb1_81fa646951b1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000704_cbb510a2_bb04_49be_acb1_81fa646951b1.png)
 
 Simultaneous preview from four cameras.
 
@@ -2453,7 +2453,7 @@ Redistribute latency...
 0:00:01.6 / 99:99:99.
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000890_7b6ebf48_61b3_4ca0_83f2_484a4ccf824f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/1772505000890_7b6ebf48_61b3_4ca0_83f2_484a4ccf824f.png)
 
 ### 5.3 Video Hardware Decoding
 
@@ -2510,11 +2510,11 @@ Unzip the drivers and tools, then connect the development board to your computer
 
 Open the Device Manager on the computer. If an unknown device appears, manually install the driver by right-clicking on it and selecting “Update driver”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/e5f86fbc1486465992bbe76cd757b12d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/e5f86fbc1486465992bbe76cd757b12d.png)
 
 After selecting "Browse my computer to find the driver", choose the unzipped PhoenixSuit\_V1.10 directory.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/92a779fea1264e2bb070bcac89d74dca.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/92a779fea1264e2bb070bcac89d74dca.png)
 
 Select the USBDriver\_64 directory that you just extracted:
 
@@ -2522,7 +2522,7 @@ Click "Next" and wait for the driver installation to complete.
 
 The following interface will appear:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/48ee2faa0d544b98b7f5b783cbf42f3e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/48ee2faa0d544b98b7f5b783cbf42f3e.png)
 
 #### 6.2.2 OTG Flashing Methods
 
@@ -2532,11 +2532,11 @@ This programming method will program the entire img image.
 
 The following interface will appear:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/75907aa320fc4c73b2c2d53ad293a073.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/75907aa320fc4c73b2c2d53ad293a073.png)
 
 In the following interface, click "One-click Flash" and then click "Browse" to select the firmware image file.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/b9d6ce35261d45989b61599133445b73.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/b9d6ce35261d45989b61599133445b73.png)
 
 Connect the development board and the host using a Type-A to Type-C cable, power the board, and press and hold the FEL and RESET buttons simultaneously. Release the RESET button first, then release the FEL button.
 
@@ -2544,11 +2544,11 @@ Connect the development board and the host using a Type-A to Type-C cable, power
 
 In the following interface, click "Yes" to enter the formatting upgrade mode:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/9e841ac83db74c3f8252cd462c7c9b8e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/9e841ac83db74c3f8252cd462c7c9b8e.png)
 
 Wait for the programming to complete. Then, the following interface will pop up:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/25e5db4bcd224c4b90932f18ba8fadf7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/25e5db4bcd224c4b90932f18ba8fadf7.png)
 
 Power up and start the OK527 _ UP4 card.
 
@@ -2562,37 +2562,37 @@ In the following interface, check the checkbox "Single or multi-partition downlo
 
 Check the “BOOT-RESOURCE” and “ENV” tick boxes.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/cdd682f28efa43f3948b34cf987a980f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/cdd682f28efa43f3948b34cf987a980f.png)
 
 Connect the development board to the host computer using a Micro USB cable to power the board. Press the FEL and RESET buttons simultaneously; release the RESET  
 button first, then release the FEL button. Wait for the programming to complete. Then, the following interface will pop up:   
 **Note: Release RESET first, then release FEL.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/f58585e7e2e5409e9916f7fecc70266b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/f58585e7e2e5409e9916f7fecc70266b.png)
 
 OTG Flashing Kernel Image and Device Tree DTB File
 
 In the following interface, check the checkbox "Single or multi-partition download (select this option, the flashing tool will download the partitions you have selected)", then check "BOOT".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/897c8fbb003944ceb6cf8fe34b68de83.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/897c8fbb003944ceb6cf8fe34b68de83.png)
 
 Connect the development board to the host computer using a Micro USB cable to power the board. Press the FEL and RESET buttons simultaneously; release the RESET  
 button first, then release the FEL button. Wait for the programming to complete. Then, the following interface will pop up:   
 **Note: Release RESET first, then release FEL.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/0b2663ee9100475daac085b38192c22d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/0b2663ee9100475daac085b38192c22d.png)
 
 OTG System Flashing
 
 In the following interface, check the checkbox "Single or multi-partition download (select this option, the flashing tool will download the partitions you have selected)", then check "ROOTFS".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/cd45f3bab23048ec97c58521e9db720c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/cd45f3bab23048ec97c58521e9db720c.png)
 
 Connect the development board to the host computer using a Micro USB cable to power the board. Press the FEL and RESET buttons simultaneously; release the RESET  
 button first, then release the FEL button. Wait for the programming to complete. Then, the following interface will pop up:   
 **Note: Release RESET first, then release FEL.**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/10322ba26a994533b0a79b6f331f16af.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/10322ba26a994533b0a79b6f331f16af.png)
 
 #### 6.2.3 Common OTG Flashing Issues
 
@@ -2600,7 +2600,7 @@ Driver Installation Failure
 
 Some users still see an "Unknown Device" in Device Manager after installing the USB driver according to the manual. When they click on this device, an error message appears stating that "the third-party INF file does not contain digital signature information," as shown in the figure below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/add5cacc0f3944ca9e281a9e532154e2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/add5cacc0f3944ca9e281a9e532154e2.png)
 
  This occurs because some Windows systems, to prevent third-party programs from affecting system stability, block unsigned drivers from passing verification, which results in driver installation failure. The user must first disable driver signature enforcement on the computer, then proceed to install the driver following the instructions in the manual.
 
@@ -2608,11 +2608,11 @@ Some users still see an "Unknown Device" in Device Manager after installing the 
 
 First press and hold Shift + Restart;
 
-!![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/8e077ae99f5c45499a2e0d5549cd10c2.png)
+!![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/8e077ae99f5c45499a2e0d5549cd10c2.png)
 
 At startup, select Troubleshoot -- Advanced options -- Startup Settings;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/8a469de93ad145a9929cfa82a67562a1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/8a469de93ad145a9929cfa82a67562a1.png)
 
 In the startup settings interface, click Restart in the lower right corner to restart and enter the startup settings. You can then disable driver signature enforcement using the number key 7 or the function key F7.
 
@@ -2622,11 +2622,11 @@ When programming, you need to press the RESET key and the FEL key at the same ti
 
 Device name appears but the board still cannot be recognized
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/3e0d49691a2b4c8ba31b7d31f69dd091.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/3e0d49691a2b4c8ba31b7d31f69dd091.png)
 
 This may be because there are many unknown devices in Device Manager, and selecting the wrong one could cause the driver to be installed to another device. First right-click the device item mentioned above, select "Uninstall device", and check "Delete the driver software for this device".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/2c3fbd23dae14b61bfc4199fab45dab0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/2c3fbd23dae14b61bfc4199fab45dab0.png)
 
 After uninstalling, disconnect other USB devices connected to the host, put the development board into flashing mode and connect it to the host, then repeat the above steps for installation.
 
@@ -2642,7 +2642,7 @@ Copy the flashing tool PhoenixCard\_V4.1.9.zip to any Windows directory, and dou
 
 The following interface will appear:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/ca21e82750e0406d9531ad7baec66c5a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/ca21e82750e0406d9531ad7baec66c5a.png)
 
 **Note: If the TF card has multiple partitions, click "Restore Card" first, then click "Burn Card"; otherwise, the burning process may fail.**
 
@@ -2650,7 +2650,7 @@ Click "Firmware" to browse and select the OK527 firmware image, select "Mass Pro
 
 Wait until the entire burn process is complete, as shown in the interface below:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/564b183a3bb54e87ab1b8cd8e33b8445.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/564b183a3bb54e87ab1b8cd8e33b8445.png)
 
 #### 6.3.2 TF Card Flashing Method
 
@@ -2718,4 +2718,4 @@ Insert the TF card into a Windows host and run PhoenixCard.exe as an administrat
 
 Click “Restore Card” to restore the programmed TF card to a standard TF card.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/564b183a3bb54e87ab1b8cd8e33b8445_1786697383669.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok527n-up4/OK527_UP4_Linux5_15_147_User_Manual/564b183a3bb54e87ab1b8cd8e33b8445_1786697383669.png)

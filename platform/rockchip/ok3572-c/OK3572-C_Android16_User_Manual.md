@@ -69,11 +69,11 @@ The RK3572 is a low-power, high-performance processor based on the ARM64 archite
 
 Connection method: Board-to-board.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1781512294298_de6b9bb0_676c_49ab_a239_e5a7ab4502b1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1781512294298_de6b9bb0_676c_49ab_a239_e5a7ab4502b1.png)
 
 **Front**
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1781512294464_e5259bd2_b1ab_4eca_99d6_659ea1cc755a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1781512294464_e5259bd2_b1ab_4eca_99d6_659ea1cc755a.png)
 
 **Back**
 
@@ -166,15 +166,15 @@ Take putty as an example to introduce the setting mode of the putty terminal:
 
 Step 1: Confirm the serial port number connected to the computer, checking the port number in Device Manager, based on the actual port recognized by the computer;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image.png)
 
 Step 2: Configure PuTTY: Open PuTTY. In the “Serial line” field, enter the identified COM port and set the baud rate to **1500000**;
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778825266830_503fbc41_1a54_4e2d_b67f_1a34451381a7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778825266830_503fbc41_1a54_4e2d_b67f_1a34451381a7.png)
 
 Step 3: After completing the above settings, enter the COM port number used by your computer in the “Saved Sessions” field (as shown in the following figure, using COM59 as an example), and save the configuration. Subsequently, when reopening the serial port, simply click the saved port number to directly apply the settings.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778825331824_d3887a53_4a9f_44a4_9bda_271edc710cc1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778825331824_d3887a53_4a9f_44a4_9bda_271edc710cc1.png)
 
 #### 2.3.2 Serial Port Login
 
@@ -285,13 +285,13 @@ Long-pressing “PWRON” for 6 seconds will force a power-off.
 
 ### 3.1 Home Screen Display
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778825548905_92158658_bbc6_414d_aad9_920f99c81c80.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778825548905_92158658_bbc6_414d_aad9_920f99c81c80.png)
 
 ### 3.2 App Drawer
 
 Swipe up on the home screen to display the following interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548333802.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548333802.png)
 
 **Note: There may be minor differences after a software version update. The provided images are for reference only and do not represent the exact interface for every subsequent version update.**
 
@@ -299,15 +299,15 @@ Swipe up on the home screen to display the following interface.
 
 Open the “Settings” app from the App Drawer and tap “System”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548358431.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548358431.png)
 
 Tap “Languages \& input” to enter the language settings interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548403430.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548403430.png)
 
 Here, you can select the desired language to set.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548417291.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548417291.png)
 
 ### 3.4 Viewing Images and Videos
 
@@ -317,7 +317,7 @@ Open the “Gallery” app from the App Drawer.
 
 Configure permissions as needed.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548428088.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548428088.png)
 
 ### 3.5 Audio Test
 
@@ -327,11 +327,11 @@ Open the “Music” app from the App Drawer.
 
 Tap “Songs” on this interface to enter the song list interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826086053_ca4b5ab5_376b_4495_b6e3_e281c616b974.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826086053_ca4b5ab5_376b_4495_b6e3_e281c616b974.png)
 
 Tap to play music, entering the playback interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826131842_29729e6a_5b54_44e0_ab7e_dc11d4034d82.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826131842_29729e6a_5b54_44e0_ab7e_dc11d4034d82.png)
 
 You can adjust the volume using the physical VOL+ and VOL- buttons on the development board’s carrier board.
 
@@ -341,15 +341,15 @@ Open the “Recorder” app from the App Drawer.
 
 Tap the “Circle button” to start recording. (Note: The indicator will swing according to sound levels during normal recording.)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826257601_b438d529_d6a3_4629_8db2_827655a00f3e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826257601_b438d529_d6a3_4629_8db2_827655a00f3e.png)
 
 Tap the “Square button” to stop recording, then finally tap the “Save” button to save the recording.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826321640_6ae587c0_29ca_4382_bc63_46a22b57b091.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826321640_6ae587c0_29ca_4382_bc63_46a22b57b091.png)
 
-Tap the “![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1730793553665_5074b3ec_8add_4e87_9fd8_afd11a911166.jpg)” at the bottom to display previously recorded audio files.
+Tap the “![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1730793553665_5074b3ec_8add_4e87_9fd8_afd11a911166.jpg)” at the bottom to display previously recorded audio files.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826345018_cb74b561_f458_4862_97f2_beb00d965924.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778826345018_cb74b561_f458_4862_97f2_beb00d965924.png)
 
 Tap the audio file you want to play to start playback.
 
@@ -357,25 +357,25 @@ Tap the audio file you want to play to start playback.
 
 Open the “Settings” app from the App Drawer, tap “Sound \& vibration” to enter the volume settings interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548496078.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548496078.png)
 
 On this interface, you can adjust the volume for various parts and also use the physical VOL- and VOL+ buttons on the baseboard to adjust media volume.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548507197.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548507197.png)
 
 ### 3.8 Display Settings
 
 Open the “Settings” app from the App Drawer, tap “Display” to enter the display settings interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548522257.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548522257.png)
 
 Tap “Brightness” to adjust the MIPI screen brightness.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548534236.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548534236.png)
 
 The OK3572 is set to “Never” for screen timeout by default. If you need the screen to turn off automatically, tap “Screen timeout” and select a duration.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548543636.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548543636.png)
 
 If there is no operation on the interface within the set timeout period, the screen will enter sleep mode. A short press of the “PWRON” button on the baseboard will wake the screen.
 
@@ -383,15 +383,15 @@ If there is no operation on the interface within the set timeout period, the scr
 
 Open the “Settings” app from the App Drawer and tap “System”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548557405.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548557405.png)
 
 Tap “Date \& time”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548566860.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548566860.png)
 
 Turn off “Automatic date \& time” to use the RTC time. Here you can change the date and time, and the time will remain synchronized and updated after a power cycle (ensure the coin cell battery is installed).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548585280.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548585280.png)
 
 ### 3.10 Ethernet Test
 
@@ -401,17 +401,17 @@ The OK3572 board features two onboard Gigabit Ethernet ports (Ethernet ETH0 and 
 
 After inserting an Ethernet cable, open the “Settings” app from the App Drawer and tap “Network \& internet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548606896.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548606896.png)
 
 Tap “Ethernet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548617840.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548617840.png)
 
 The default IP acquisition method is “DHCP”.
 
 To set a static IP, tap “Ethernet IP mode” and select “Static” to configure a static IP (IPv4 only).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548632935.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548632935.png)
 
 Tap “Connect” to complete the configuration.
 
@@ -419,7 +419,7 @@ After a successful connection, open the “Chromium” app from the App Drawer.
 
 Enter www.forlinx.net in the address bar to test the network.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/Image_20260916165156.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/Image_20260916165156.png)
 
 ### 3.11 WiFi Test
 
@@ -431,21 +431,21 @@ Enter www.forlinx.net in the address bar to test the network.
 
 Open the “Settings” app from the App Drawer and tap “Network \& internet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548805694.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548805694.png)
 
 Tap “Internet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548818419.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548818419.png)
 
 Turn on the “Wi-Fi” switch, select an SSID, and enter the password.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548829183.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548829183.png)
 
 After a successful connection, open the “Chromium” app from the App Drawer.
 
 Enter www.forlinx.net in the address bar to test the network.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/Image_20260916165156.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/Image_20260916165156.png)
 
 ### 3.12 WiFi Hotspot Test
 
@@ -453,19 +453,19 @@ The OK3572 supports sharing an Ethernet or mobile network connection via Wi-Fi, 
 
 Open the “Settings” app from the App Drawer and tap “Network \& internet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548862651.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548862651.png)
 
 Tap “Hotspot \& tethering”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548874672.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548874672.png)
 
 Tap “Wi-Fi hotspot”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image.png)
 
 Enable the Wi-Fi hotspot and set the hotspot name and password.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548899509.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548899509.png)
 
 After a mobile phone connects to the hotspot, it should be able to access the internet normally.
 
@@ -481,11 +481,11 @@ The OK3572 carrier board supports the 4G module (EM05) and the 5G module (RM500U
 
 Open the “Settings” app from the App Drawer and tap “Network \& internet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548941277.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548941277.png)
 
 At this point, you should see a successful connection, for example, to “China Telecom”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548952662.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548952662.png)
 
 After a successful connection, open the “Chromium” app from the App Drawer.
 
@@ -501,23 +501,23 @@ Testing with a Bluetooth mouse is as follows:
 
 Open the “Settings” app from the App Drawer and tap “Connected devices”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548976838.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548976838.png)
 
 Tap “Pair new device”, and simultaneously put the Bluetooth mouse into pairing mode.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548987451.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548987451.png)
 
 Tap the corresponding device name (e.g., the mouse).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548997902.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789548997902.png)
 
 Tap “Pair”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549008456.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549008456.png)
 
 After a successful connection, proceed with file transfer or other operations.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549018963.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549018963.png)
 
 ### 3.15 Keypad Test (Sleep/Wake)
 
@@ -610,17 +610,17 @@ Select the TF card.
 
 Tap “Files” to manage files on the TF card.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549092240.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549092240.png)
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549103341.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549103341.png)
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549113409.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549113409.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549122660.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549122660.png)
 
 ### 3.17 USB Mouse Test
 
@@ -632,23 +632,23 @@ The OK3572 development board supports the USB OTG function.
 
 Connect the board to a computer using the Type-C port.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549136038.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549136038.png)
 
 Open the “Settings” app from the App Drawer and tap “Connected devices”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549146333.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549146333.png)
 
 Tap “USB”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549172168.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549172168.png)
 
 Select “File Transfer.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549182739.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549182739.png)
 
 On the computer, open “This PC” (or equivalent file explorer). You should see a device named “ok3572\_c” and can now transfer files.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549193214.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549193214.png)
 
 ### 3.19 Serial Port Test
 
@@ -664,7 +664,7 @@ The K3572 carrier board features five serial ports: UART0, UART4, UART8, UART9 a
 
 The UART9 and UART11 RS485 are used for the test. Before the test, the pins A and B of the two RS485 interfaces shall be connected, with A connected to A and B connected to B. The carrier board interfaces for the two RS485 are as follows:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778833922151_42872f73_eb4e_49ae_97b8_2a0d70287a25.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778833922151_42872f73_eb4e_49ae_97b8_2a0d70287a25.png)
 
 Open the "Serial Port Test" app in the application drawer and click the "Setup" button.
 
@@ -674,7 +674,7 @@ Set the "Baud rate" to "115200".
 
 Set 'Display format' to "char".
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834088299_64191367_114e_4f7d_abbf_8f6b4f8368e9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834088299_64191367_114e_4f7d_abbf_8f6b4f8368e9.png)
 
 Click on the "CONSOLE" option in the previous menu to perform a sending and receiving test.
 
@@ -690,7 +690,7 @@ console:/ #
 
 At this point, the app received data from ttyS6, as shown in the figure:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834134398_9fd70950_bae3_4cf4_9a1d_83d1a689502e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834134398_9fd70950_bae3_4cf4_9a1d_83d1a689502e.png)
 
 Open ttyS11 in the command line terminal to receive data.
 
@@ -702,7 +702,7 @@ console:/ # cat /dev/ttyS11
 
 Enter the data to be sent in the Emission text box in the app, click SEND to send, as shown in the figure.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834201789_b678dd77_7362_4116_a1b6_f954979c3c37.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834201789_b678dd77_7362_4116_a1b6_f954979c3c37.png)
 
 The command line terminal can receive data from ttyS11.
 
@@ -719,39 +719,39 @@ At present, it supports OV13855 (connected to CAM1 and CAM4 interfaces), OV5645 
 
 Open the "Camera" app in the application drawer interface and configure relevant permissions.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834324004_b8d1332e_d184_420d_87e4_783999da1f83.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834324004_b8d1332e_d184_420d_87e4_783999da1f83.png)
 
 Preview interface.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834347625_3e6f0b60_5cd7_46ee_a6da_ca05646dee55.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834347625_3e6f0b60_5cd7_46ee_a6da_ca05646dee55.png)
 
 Swipe up the bottom right corner of the preview interface to record, and you can choose to take a photo or video
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834430906_f5127e2b_6432_41d0_a642_15d5e16ef268.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834430906_f5127e2b_6432_41d0_a642_15d5e16ef268.png)
 
-Swipe left on the preview interface and click on the first icon![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834469659_5e530739_16e6_4bb9_83d9_5aba60705d3f.png)to switch cameras (this camera app only supports two cameras).
+Swipe left on the preview interface and click on the first icon![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834469659_5e530739_16e6_4bb9_83d9_5aba60705d3f.png)to switch cameras (this camera app only supports two cameras).
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834562400_03e733d5_9790_4769_9376_950b10bf75cd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834562400_03e733d5_9790_4769_9376_950b10bf75cd.png)
 
 Open the "MultipleCamera" app in the application drawer interface to display multiple camera images (640 \* 480) simultaneously.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834594402_cd562326_b8ec_4281_bec0_3be8cefd0fcf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778834594402_cd562326_b8ec_4281_bec0_3be8cefd0fcf.png)
 
 #### 3.21 HDMI Setting Resolution Test
 
 Open the "Settings" app in the application drawer interface, click "Display"
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549263811.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549263811.png)
 
 Click on "HDMI" to switch resolution.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549275418.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549275418.png)
 
 Click the first "Resolution Settings" button to modify the HDMI resolution.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549288445.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549288445.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549299339.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549299339.png)
 
 ### 3.22 Restoring Factory Settings
 
@@ -759,15 +759,15 @@ The OK3572 platform supports restoring factory settings.
 
 Open the “Settings” app from the App Drawer and tap “System”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549310591.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549310591.png)
 
 Click “Reset Options”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549321331.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549321331.png)
 
 Select the data to be reset according to your specific circumstances, and wait for the OK3572 to restore its factory settings. Please do not disconnect the power supply whilst the factory reset is in progress.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549330648.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549330648.png)
 
 ### 3.23 Installing APK via TF Card
 
@@ -775,33 +775,33 @@ Copy the APK file to the TF card. Open the “Files” app and navigate to the T
 
 Click on the APK file, a pop-up window will appear. Click “Settings.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549341639.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549341639.png)
 
 Click “Continue.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549351117.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549351117.png)
 
 ### 3.24 ROOT Authorization Test
 
 From the app drawer, open the “Settings” app, tap “About tablet.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549361984.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549361984.png)
 
 Continuously tap on “Build number” 7 times.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549371036.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549371036.png)
 
 Return to the previous menu, tap “System.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549381119.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549381119.png)
 
 Tap “Developer options.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549389487.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549389487.png)
 
 Find the “Root authorization” setting.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549398119.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549398119.png)
 
 This toggle controls root permissions, including:
 
@@ -813,7 +813,7 @@ This toggle controls root permissions, including:
 
 Open the “RootChecker” app from the app drawer to test whether a system app can obtain root permission.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778838052994_d60bb7a0_0bb3_4ac2_81c8_9a86dfa64ea1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778838052994_d60bb7a0_0bb3_4ac2_81c8_9a86dfa64ea1.png)
 
 ### 3.25 Screen Lock Test
 
@@ -821,17 +821,17 @@ Open the “RootChecker” app from the app drawer to test whether a system app 
 
 Open “Settings” from the app drawer, tap “Security \& privacy.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549419135.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549419135.png)
 
 Tap “Device unlock.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549428752.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549428752.png)
 
 Tap “Screen lock.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549438271.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549438271.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549446981.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549446981.png)
 
 ### **3.26** CAN Test
 
@@ -841,25 +841,25 @@ CAN parameters can be configured in the “Settings” app or via the dedicated 
 
 Open the “Settings” the App Drawer and tap “Network \& internet”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549458570.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549458570.png)
 
 Tap “CAN”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549469985.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549469985.png)
 
 Set the baud rate and mode for can0 and can1.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778838266059_84ecb275_11d5_4422_b896_50be4c3c707c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778838266059_84ecb275_11d5_4422_b896_50be4c3c707c.png)
 
 Short the H and L lines for can0 and can1 respectively.
 
 Open the “can” app from the app drawer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839013583_3b4e3a69_5601_46c3_b55e_4b80dab5a74d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839013583_3b4e3a69_5601_46c3_b55e_4b80dab5a74d.png)
 
 Tap “SETTING” to configure CAN parameters, then tap “CAN\_ON” to enable CAN.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839045120_1bdda404_0221_49fd_8901_eab4ebe22f9d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839045120_1bdda404_0221_49fd_8901_eab4ebe22f9d.png)
 
 Now, execute the cangen command in the terminal (requires root permission), and data will be visible in the app.
 
@@ -872,7 +872,7 @@ console:/ # cangen -vv -n 5 can1
   can1  778   [4]  0D 0D 59 32
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839079060_f7f895a1_9541_44cd_92d8_4f9a3f1c4280.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839079060_f7f895a1_9541_44cd_92d8_4f9a3f1c4280.png)
 
 Execute the candump command in the terminal. Input hexadecimal data in the app’s bottom text box, then click “SEND” to transmit. Data can then be received in the terminal.
 
@@ -883,11 +883,11 @@ console:/ # candump can1
   can1  123   [4]  12 34 56 78 
 ```
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839138802_b9bca387_e777_40db_974b_5919dd437d5f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839138802_b9bca387_e777_40db_974b_5919dd437d5f.png)
 
 For CAN FD testing, the CAN FD mode key needs to be set at boot. 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839355577_39399a79_ba1f_41b6_9dd7_c783bf0b2d35.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839355577_39399a79_ba1f_41b6_9dd7_c783bf0b2d35.png)
 
 The testing method is the same as for standard CAN. You can test this independently, and details are omitted here.
 
@@ -897,13 +897,13 @@ Open the “WatchdogTest” app from the app drawer.
 
 Set the timeout period and click “Start” to activate the watchdog. Click “Feed” to feed the watchdog. If it is not fed within the timeout period, the development board will reboot.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839442242_e948c41f_2fc5_4142_aae6_36ccb5b6ebdd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839442242_e948c41f_2fc5_4142_aae6_36ccb5b6ebdd.png)
 
 ### 3.28 ADC Test
 
 Open the “ADCTest” app from the app drawer. The displayed value is the reading from the ADC.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839460640_885f5bda_a46e_4b34_ab77_7397aab699ff.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839460640_885f5bda_a46e_4b34_ab77_7397aab699ff.png)
 
 ### 3.29 GPIO Test
 
@@ -929,13 +929,13 @@ pin\_number = 515 + 1 \* 8 + 2 = 525
 
 Open the “GPIOTest” app from the app drawer. Enter the calculated pin\_number in the “pin number” text box, click “open” to open the GPIO, and then you can perform read, set to 1, or clear to 0 operations.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839495232_4c550a73_f446_4e4f_83fa_5d37c64a011c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1778839495232_4c550a73_f446_4e4f_83fa_5d37c64a011c.png)
 
 ### 3.30 I2C Test
 
 Open the “FltestI2C” app from the app drawer. Click the “Read” button to read the time from the i2c4 RX8010 RTC chip.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779068751807_c7657695_84d7_40e6_aac9_d508567e7e41.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779068751807_c7657695_84d7_40e6_aac9_d508567e7e41.png)
 
 ### 3.31 Navigation Bar Settings
 
@@ -943,23 +943,23 @@ The current version supports switching between gesture and button navigation bar
 
 Open “Settings” from the app drawer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549523098.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549523098.png)
 
 Swipe down and tap “Accessibility.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549531947.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549531947.png)
 
 Tap “System controls.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549551384.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549551384.png)
 
 Tap “Navigation mode.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549560520.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549560520.png)
 
 Select “Gesture navigation” to test it.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549593658.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/image_1789549593658.png)
 
 To modify the default factory setting for the navigation bar mode:
 
@@ -971,7 +971,7 @@ Change the value of config\_navBarInteractionMode to 2.
 
 Open the “OK3572ForlinxHwConfig” app from the app drawer to configure functions like screen switching and the main display.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779690210390_b9119095_47a7_42ea_8a35_de071217864a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779690210390_b9119095_47a7_42ea_8a35_de071217864a.png)
 
 vp0 screen display:   Currently only supports HDMI.
 
@@ -989,15 +989,15 @@ Automatic Doze mode after wake-up and reboot:  Default is OFF.
 
 Open the “SilentInstallTest” app from the app drawer.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779690560886_cf85c724_dfcb_412e_bfd1_dba21bd48c92.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779690560886_cf85c724_dfcb_412e_bfd1_dba21bd48c92.png)
 
 Click “Select APK file” to choose the app to install.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779690727083_eac2fa47_6898_413a_af51_29ead3d92144.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779690727083_eac2fa47_6898_413a_af51_29ead3d92144.png)
 
 Click “Silent Install.”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779691049560_0edcb51b_4587_40fc_87ce_e110fd51753c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779691049560_0edcb51b_4587_40fc_87ce_e110fd51753c.png)
 
 Currently only supports regular user apps.
 
@@ -1013,11 +1013,11 @@ Extract the file above to any directory and run it with administrator privileges
 
 Open the DriverInstall.exe program.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371049_36807242_44b2_4463_b794_e1bc53500a6d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371049_36807242_44b2_4463_b794_e1bc53500a6d.png)
 
 Click Install Driver.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371239_c88b99ca_e7f1_452b_a2e9_5e6bfea8bb73.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371239_c88b99ca_e7f1_452b_a2e9_5e6bfea8bb73.png)
 
 ##### **4.1.2** OTG Flashing Test
 
@@ -1033,19 +1033,19 @@ The extraction directory for Rockchip's development tools can be arbitrary, but 
 
 Open the Rockchip development tool:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371737_4281eb50_d44c_4429_a0fa_88f574b8da8f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371737_4281eb50_d44c_4429_a0fa_88f574b8da8f.png)
 
 Click the "Upgrade Firmware" tab, click the "Firmware" button to select the full upgrade image update.img. The programme will analyse the firmware, so please wait a moment.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371916_79c15f7c_10ef_4aa4_81d7_9ec9e3b01fd5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278371916_79c15f7c_10ef_4aa4_81d7_9ec9e3b01fd5.png)
 
 Click "Advanced Functions" -> "Erase All" to erase the operation.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372133_1cf4ef2c_8e32_401a_9542_f9cec3cd639b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372133_1cf4ef2c_8e32_401a_9542_f9cec3cd639b.png)
 
 Click the "Upgrade Firmware" button -> "Upgrade" to begin upgrading.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372340_48a49afa_af0a_4e29_8b4b_eadc70da5820.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372340_48a49afa_af0a_4e29_8b4b_eadc70da5820.png)
 
 **MASKROM Mode Introduction**
 
@@ -1076,11 +1076,11 @@ FactoryTool is used for batch OTG flashing in the factory. It does not require r
 
 The extraction directory for Rockchip's development tools can be arbitrary, but users have reported that the directory should contain only English characters. If the development tool interface does not match the image shown below, consider extracting it to a directory with only English characters.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372564_b2d07d5e_1a3a_489b_833e_a89f8b946368.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372564_b2d07d5e_1a3a_489b_833e_a89f8b946368.png)
 
 After selecting the firmware, click Start. The loader device will be detected, and the flashing process will begin automatically.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372817_87ac617a_eae6_4889_bdaa_080eaf0ea09d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278372817_87ac617a_eae6_4889_bdaa_080eaf0ea09d.png)
 
 ### 4.2 TF System Flashing
 
@@ -1090,13 +1090,13 @@ Flashing TF card making and testing
 
 Copy SDDiskTool\_v1.69.zip from the user profile tool directory to any windows directory. Run SD\_Firmware\_Tool.exe with administrator privileges.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278375046_ccb93f8c_d97c_4c76_811c_4f0eda82c2e2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278375046_ccb93f8c_d97c_4c76_811c_4f0eda82c2e2.png)
 
 Select the disk device, tick the “Firmware Update” box, and select update.img. Click to start creating.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1719278375213_b0a0a76e_38c8_46a3_8dee_dbd887313527.png)
 
 Insert the TF card into the development board and power it on; the system will automatically begin the flashing process. Once the flashing is complete, both the screen and the serial port will display the following message:
 
@@ -1142,15 +1142,15 @@ adb push ok3572_c-ota.zip /storage/emulated/0/update.zip
 
 After uploading the upgrade package via ADB, restart the development board to trigger the system to detect the upgrade package. Click “Install”.
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779081464472_77ff4c34_d853_41c3_bc01_0faebecf5840.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779081464472_77ff4c34_d853_41c3_bc01_0faebecf5840.png)
 
 Click “Install”
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779081546280_9685613f_f4cf_4ac6_ba2d_d1d87ac365b6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1779081546280_9685613f_f4cf_4ac6_ba2d_d1d87ac365b6.png)
 
 The debug window will display the following information:
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1730793568499_cd64dd67_8f70_4804_a9cc_fd572e141bd3.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3572-c/OK3572-C_Android16_User_Manual/1730793568499_cd64dd67_8f70_4804_a9cc_fd572e141bd3.jpg)
 
 Afterward, the system will automatically reboot into Recovery mode and complete the OTA package upgrade. Do not power off during this process. 
 

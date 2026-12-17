@@ -56,14 +56,14 @@ The H.264/H.265 video decoder on the RV1126B supports 4Kp30 decoding for both H.
 The RV1126B supports high-performance external DRAM (DDR3/DDR3L/DDR4/LPDDR3/LPDDR4/4X), meeting high-bandwidth memory requirements.
 
 **RV1126B Block Diagram**
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702076399_93726cdb_08d3_4c10_a4fc_4e076fc04b6c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702076399_93726cdb_08d3_4c10_a4fc_4e076fc04b6c.png)
 
 ### 1.2 Introduction to AOV/AOA
 
 AOV (Always On Video) enables 24-hour continuous low-frame-rate recording based on a sleep-wake mechanism. It can switch back to normal frame rate mode when triggered by events such as AI detection, PIR trigger, or Wi‑Fi wake-up. The scenarios are described as follows:
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702076492_7d0bc2a4_5122_4fad_9a52_f6e849525bcf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702076492_7d0bc2a4_5122_4fad_9a52_f6e849525bcf.png)
 
 Normal Frame Rate Mode: Activated during remote preview, PIR events, or human detection events. Requires functions such as recording and network connectivity.
 
@@ -82,15 +82,15 @@ AOA (Always On Audio) utilizes SRAM to cache audio data during sleep, enabling 2
 ### 2.1 FET1126B-C Appearance Diagram
 
 **Front**
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078330_1d51b550_2326_4525_80ba_1b8b5d6a0cd5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078330_1d51b550_2326_4525_80ba_1b8b5d6a0cd5.png)
 
 **Back**
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078538_ebf25fd0_5a77_4bdb_9f95_8ba1313ee86c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078538_ebf25fd0_5a77_4bdb_9f95_8ba1313ee86c.png)
 
 ### 2.2 FET1126B-C SoM Dimension Diagram
 
 **FET1126B-C SoM Dimension Diagram: **
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078644_54f74bf8_e0cf_4e86_84cf_6f92cc26ef22.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078644_54f74bf8_e0cf_4e86_84cf_6f92cc26ef22.png)
 
 Dimensions: 56mm × 36mm, dimensional tolerance ±0.13mm. For more dimensional details, please refer to the DXF file.
 
@@ -119,8 +119,8 @@ Gender: Female socket, with positioning pillars
 See Section 04 for the connector dimension drawings.
 
 Four 2.2 mm diameter mounting holes are reserved at the four corners of the SoM; when the product is used in a vibration environment, fixing screws can be installed to improve the reliability of product connection. You may refer to the development board design for implementation. On the carrier board, use M2 surface-mount nuts with a length of 2mm. The mounting screws used between the SoM and the carrier board should be M2 screws with a length of 4mm. Please refer to the following illustration for specifications of the surface-mount nuts:
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078716_1e6f0af0_47b4_422a_9aad_76eb5904701a.png)
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078822_3e5dd64c_1902_4d51_98cf_59110491b443.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078716_1e6f0af0_47b4_422a_9aad_76eb5904701a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702078822_3e5dd64c_1902_4d51_98cf_59110491b443.png)
 
 ### 2.3 Performance Parameter
 
@@ -190,15 +190,15 @@ Four 2.2 mm diameter mounting holes are reserved at the four corners of the SoM;
 
 #### 2.5.1 FET1126B-C SoM Pin Schematic
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079009_74efca88_eee2_453b_97d4_a687bff3206f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079009_74efca88_eee2_453b_97d4_a687bff3206f.png)
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079159_e2f94cb3_6cca_4313_bd15_6259e94f7602.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079159_e2f94cb3_6cca_4313_bd15_6259e94f7602.png)
 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079253_634488a3_cb7e_4f02_91c2_8c0565c9aa65.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079253_634488a3_cb7e_4f02_91c2_8c0565c9aa65.png)
 
 #### 2.5.2 FET1126B-C SoM Pin Function Description
 
@@ -230,7 +230,7 @@ For various functional expansion requirements, please refer to the user document
 The FET1126B-C SoM integrates power, reset monitoring, and storage circuits, requiring only minimal external circuitry. A complete minimum system can be powered and run with a single 5V supply.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079385_014cf450_db8d_4ff9_aa8f_7bc0960f9009.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702079385_014cf450_db8d_4ff9_aa8f_7bc0960f9009.png)
 
 Refer to “Appendix VI. Minimum System Diagram” However, in most cases, it is recommended to connect some external devices—such as a debugging serial port and a port for flashing images—in addition to the minimal system. Otherwise, you can not check whether the system has booted. After completing these steps, you can then add the required functions based on the SoM's default interface definition provided by Forlinx.
 
@@ -243,10 +243,10 @@ For the design of the SoM's peripheral circuits, please refer to Section 3.5, "O
 The Forlinx OK1126B-C development board features board-to-board connectors and is compatible with multiple RV1126-series System on Modules (SoMs). Consequently, the PCB silkscreen and this document may use the general designation OK1126Bx-C to refer to this compatible CPU series family. The primary interfaces of the board are illustrated in the figure below.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084903_364c7cfe_ca53_4e3c_82a0_e9271eee6a0f.png)**Front**
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084903_364c7cfe_ca53_4e3c_82a0_e9271eee6a0f.png)**Front**
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702085074_a9b67f8c_c6e5_49ef_a14b_3e1e5f03dc01.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702085074_a9b67f8c_c6e5_49ef_a14b_3e1e5f03dc01.png)
 
 Back
 
@@ -255,7 +255,7 @@ Back
 OK1126Bx-C Development Board Dimension Diagram: 
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081360_05885b8a_19b0_4063_afc3_ed393f1cb988.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081360_05885b8a_19b0_4063_afc3_ed393f1cb988.png)
 
 PCB: 120mm×75mm
 
@@ -326,13 +326,13 @@ As shown in the figure, the development board is powered by a 5V DC power supply
 FET\_VCC\_3V3 ensures that the SoM is powered up before the carrier board, preventing latch‑up effects that could damage the CPU. SOC\_PWREN serves as the enable control pin for the carrier‑board power rail that must remain continuously powered during sleep (AOV/AOA) scenarios.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081451_6ba026ad_1163_4957_ba96_8de397723264.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081451_6ba026ad_1163_4957_ba96_8de397723264.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081553_3ade3def_1f23_43cc_8ade_ed55339973c0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081553_3ade3def_1f23_43cc_8ade_ed55339973c0.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081636_485630e4_90be_4d1d_8e1a_44799af8a94c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081636_485630e4_90be_4d1d_8e1a_44799af8a94c.png)
 
 **Note:**
 
@@ -343,7 +343,7 @@ FET\_VCC\_3V3 ensures that the SoM is powered up before the carrier board, preve
 K1 on the development board is the CPU reset button. Pressing it will reset the CPU.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081714_c3b5588a_9064_485a_a19f_14f8085c1ccf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081714_c3b5588a_9064_485a_a19f_14f8085c1ccf.png)
 
 #### 3.5.3 Boot Configuration
 
@@ -360,7 +360,7 @@ TF Card Burning: First, prepare a TF card with the appropriate burn files. Inser
  For detailed burning procedures, please refer to the Software User Manual.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081791_bf6d3567_4627_4de7_b9c5_ed92d0f1b479.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081791_bf6d3567_4627_4de7_b9c5_ed92d0f1b479.png)
 
 **Note: The SARADC0\_IN7\_BOOT signal must not be used for any other purpose.**
 
@@ -369,14 +369,14 @@ TF Card Burning: First, prepare a TF card with the appropriate burn files. Inser
 The development board supports 7 ADC channels, which are routed out via a 2.54mm‑pitch pin header P7. Among these, SARADC0\_IN0 is pulled up to 1.8V through a 10kΩ resistor on the SoM.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081907_459458bb_bc2f_4d76_a396_41d1e2f1d531.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081907_459458bb_bc2f_4d76_a396_41d1e2f1d531.png)
 
 #### 3.5.5 Debugging Serial Port
 
 A debug UART is routed out from the development board via a USB Type‑C interface. After installing the CH342 driver on your computer, connecting the P6 port to the PC will enable debugging.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081986_c39aafed_df7a_481d_8617_7b0207f072b0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702081986_c39aafed_df7a_481d_8617_7b0207f072b0.png)
 
 **Note: To facilitate debugging later, please ensure that the debugging serial port is led out when designing your own carrier board.**
 
@@ -385,14 +385,14 @@ A debug UART is routed out from the development board via a USB Type‑C interfa
 An RTC device is connected externally via I2C4. Power to the RTC is designed to be compatible between VCC\_3V3 and a backup coin cell battery (through D6), ensuring that the RTC remains powered after the main board is turned off. The RX8010SJ chip is used in the default design. Button battery: CR2032.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082109_bfc21793_2abc_41c5_9c76_2ef860e9faef.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082109_bfc21793_2abc_41c5_9c76_2ef860e9faef.png)
 
 #### 3.5.7 TF Card
 
 The TF card on the development board is connected to the SDMMC0 channel on the CPU and supports system boot and flashing. The VCC\_3V3\_SD power supply for the TF card must be regulated; please refer to the carrier board circuit diagram.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082283_cb99d1cc_83c3_44ac_bfef_8135670e1db0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082283_cb99d1cc_83c3_44ac_bfef_8135670e1db0.png)
 
 **Note:**
 
@@ -409,7 +409,7 @@ The TF card on the development board is connected to the SDMMC0 channel on the C
 A USB 2.0 port on the carrier board is connected through the USB 2.0 section of the USB-A dual-socket P3, with a current limit of 0.5 A.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082443_1e9a3c8e_5491_42d7_8c0b_a0f6d62a8db8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082443_1e9a3c8e_5491_42d7_8c0b_a0f6d62a8db8.png)
 
 **Note:**
 
@@ -437,10 +437,10 @@ After the SoM has fully booted, the host/device mode can be toggled via switch S
 To use USB 3.0 functionality, set S1 to ON and insert the USB device into socket P21.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082562_a6fc961f_5595_4bca_96bc_47a4afcc7408.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082562_a6fc961f_5595_4bca_96bc_47a4afcc7408.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082829_31a4afcd_44e9_470d_a984_d06b418d4f01.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082829_31a4afcd_44e9_470d_a984_d06b418d4f01.png)
 
 **Note:**
 
@@ -459,14 +459,14 @@ To use USB 3.0 functionality, set S1 to ON and insert the USB device into socket
 The SoM supports a 4‑lane MIPI DSI interface, with a maximum data rate of 1.5 Gbps per lane and support for resolutions up to 1920 × 1080 @ 60 Hz. The development board features a universal LCD display interface through a 0.5 mm pitch, 30‑pin FPC connector (P20), compatible with Forlinx MIPI capacitive touch screens. Note: The MIPI‑DSI and LCD screen interfaces are mutually exclusive (only one can be used at a time)..
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082960_8acb371c_d9dc_4710_a7c2_0ea199ac15ec.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702082960_8acb371c_d9dc_4710_a7c2_0ea199ac15ec.png)
 
 #### 3.5.11 LCD
 
 The development board features an LCD interface supporting parallel 24‑bit RGB mode, with a maximum output resolution of 1920 × 1080 @ 60 Hz. The interface is routed out through a 25×2, 2.54 mm pitch pin header (P1). Using an adapter board provided by Forlinx, it can be converted to a 0.5 mm pitch, 54‑pin FPC connector, allowing connection to capacitive touch screens of various specifications produced by Forlinx.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083049_52aabc04_4979_40ee_827f_0ff5f4301c6b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083049_52aabc04_4979_40ee_827f_0ff5f4301c6b.png)
 
 #### 3.5.12 MIPI CSI
 
@@ -475,10 +475,10 @@ The development board supports two 4‑lane MIPI CSI interfaces, both compliant 
 The MIPI CSI functionality is routed out via 30‑pin FPC connectors P8 and P9, which are powered by an independent power supply and are compatible with the OS04A10 camera module.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083222_a1b60c8b_94a0_404f_940f_482d107689cb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083222_a1b60c8b_94a0_404f_940f_482d107689cb.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083385_b679a706_babd_4200_a519_b74f1abb6655.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083385_b679a706_babd_4200_a519_b74f1abb6655.png)
 
 **Note: When the MIPI CSI interface is required to operate in AOV/AOA sleep modes, the related power rails for this interface must remain powered during sleep (must not be shut down).**
 
@@ -487,7 +487,7 @@ The MIPI CSI functionality is routed out via 30‑pin FPC connectors P8 and P9, 
 The development board supports one 100 Mbps Ethernet port, provided by the CPU’s integrated FEPHY and routed out via an RJ45 connector (model: FC62115BNL), which includes a built‑in isolation transformer.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083500_ceae5908_2182_4b7b_a36d_52eacf9017ea.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083500_ceae5908_2182_4b7b_a36d_52eacf9017ea.png)
 
 **Note:**
 
@@ -503,7 +503,7 @@ The development board supports one 100 Mbps Ethernet port, provided by the CPU�
 The development board supports a native 1000M Ethernet port. This is implemented using the SoM’s RGMII interface in conjunction with the MAE0621A-Q3C PHY chip, and is routed through the standard RJ45 connector P14, which integrates a network transformer, for connection to external network devices.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083753_473ac31d_2e6c_4237_b6a9_f8e499951e86.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702083753_473ac31d_2e6c_4237_b6a9_f8e499951e86.png)
 
 **Note:**
 
@@ -516,10 +516,10 @@ One DSM audio signal is routed out from the development board through an RC low�
 A board‑mounted microphone is provided for convenient debugging, supporting monophonic audio recording.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084241_cbe16094_adcf_4264_b22b_5e6253eee439.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084241_cbe16094_adcf_4264_b22b_5e6253eee439.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084366_8e6b4524_ee3b_441f_865a_30b0495baa02.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084366_8e6b4524_ee3b_441f_865a_30b0495baa02.png)
 
 **Note:**
 
@@ -533,7 +533,7 @@ The development board features an onboard WiFi \& Bluetooth combo module, model 
 P16 is an SMA interface for antenna connection. Please use a 2.4GHz\&5GHz dual-band antenna.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084458_95845a3d_e3a5_42aa_b045_c6fe3b6c68bd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084458_95845a3d_e3a5_42aa_b045_c6fe3b6c68bd.png)
 
 **Note:**
 
@@ -544,7 +544,7 @@ P16 is an SMA interface for antenna connection. Please use a 2.4GHz\&5GHz dual-b
 A 40-pin header (P16) is reserved on the carrier board that is compatible with the Raspberry Pi 40-pin definition. Each pin is equipped with ESD protection.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084546_20459776_f339_4dbb_b42d_f6b517aafcdb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084546_20459776_f339_4dbb_b42d_f6b517aafcdb.png)
 
 **Note: This interface includes GPIOs that can operate normally during sleep (AOV/AOA) scenarios, such as GPIO0\_B2.**
 
@@ -553,7 +553,7 @@ A 40-pin header (P16) is reserved on the carrier board that is compatible with t
 A physical WAKE UP button is reserved on the carrier board to enable physical wake-up from sleep mode.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084641_27d0c11d_3a53_49fe_9953_9e93f046e4a1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702084641_27d0c11d_3a53_49fe_9953_9e93f046e4a1.png)
 
 **Note: This pin must use a GPIO with sleep-preservation. For details on sleep‑immune GPIOs, refer to the Pin Multiplexing Table.**
 
@@ -562,17 +562,17 @@ A physical WAKE UP button is reserved on the carrier board to enable physical wa
 SoM connector: surface-mount, 0.5mm pitch, 80P, male, 1.23mm height, with locating posts.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1720491382901_967cde92_0cba_4f50_92a1_268e5054bc56.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1720491382901_967cde92_0cba_4f50_92a1_268e5054bc56.png)
 
 Carrier board connector: surface-mount, 0.5mm pitch, 80P, female socket, 1.85mm height, with locating posts.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1720491383191_86a04112_c603_433d_9128_6262b9d3697e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1720491383191_86a04112_c603_433d_9128_6262b9d3697e.png)
 
 SoM connector location map:
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702087283_9c55831a_6a94_48f6_a77a_1eb0790a5b5d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702087283_9c55831a_6a94_48f6_a77a_1eb0790a5b5d.png)
 
 ## 5\. OK1126Bx-C Development Board Power Consumption Table
 
@@ -619,31 +619,31 @@ During SoM design, power-on startup is supported as long as the 5V main power of
 Note: The reset button must not include a pull‑up resistor in its design.
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090436_7f5908a7_8b97_4c93_b247_80b27b080cc3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090436_7f5908a7_8b97_4c93_b247_80b27b080cc3.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090534_312ea010_55c9_425b_adf3_e20eb8c6abc2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090534_312ea010_55c9_425b_adf3_e20eb8c6abc2.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090620_93ec018b_745c_4305_afd6_8649dc2488cf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090620_93ec018b_745c_4305_afd6_8649dc2488cf.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090709_0485916b_24a9_49fb_b3f5_42cbd215d052.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090709_0485916b_24a9_49fb_b3f5_42cbd215d052.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090784_92a074ea_bfd0_4651_9743_4b8ff2b14f97.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090784_92a074ea_bfd0_4651_9743_4b8ff2b14f97.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090877_5a1e77cc_5521_4760_b306_92baddbe463b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090877_5a1e77cc_5521_4760_b306_92baddbe463b.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090963_5f9713aa_3b8f_4b1c_a98f_bee51be05adf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702090963_5f9713aa_3b8f_4b1c_a98f_bee51be05adf.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702091062_bb3d7430_01e7_4569_a15d_75e26565f76f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702091062_bb3d7430_01e7_4569_a15d_75e26565f76f.png)
 
 
-![Image](https://www.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702091177_6e93945f_8c7f_4f09_b18c_0e1a648681e9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok1126bx-c/OK1126B-C_User_Hardware_Manual/1784702091177_6e93945f_8c7f_4f09_b18c_0e1a648681e9.png)
 
 ## 7\. User Hardware Design Guide
 

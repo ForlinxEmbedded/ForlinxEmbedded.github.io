@@ -89,7 +89,7 @@ jobs:
         key: ${{ secrets.SERVER_SSH_KEY }}
         port: 22000
         source: "./_temp_upload/*"
-        target: "/home/forlinx/www/docs_assets/images" 
+        target: "/home/forlinx_assets/docs_assets/images"
         strip_components: 1
 
     # 🌟 7️⃣ 源码回推：将修改了完美链接的纯文本 Markdown 文件提交回仓库，并带上防死循环标识 [skip ci]
