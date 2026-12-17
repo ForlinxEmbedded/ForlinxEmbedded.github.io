@@ -55,6 +55,16 @@ HARDWARE
    ok3588j-up5-hardware-manual-en
 
 
+Demo Manuals
+-------------
+
+.. toctree::
+   :caption: Demo Manuals
+   :maxdepth: 2
+
+   
+
+
 SOFTWARE
 ---------
 .. toctree::
