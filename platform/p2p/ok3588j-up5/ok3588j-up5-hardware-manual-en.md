@@ -62,23 +62,23 @@ Target Applications:
 
 **RK3588 Application Processor Block Diagram**
 
-![](1797407063528-0.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-0.png)
 
 ## 2. FET3588-UP5 SoM
 
 ### 2.1 FET3588-UP5 SoM Appearance
 
-![](1797407063528-1.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-1.png)
 
 **Front View**
 
-![](1797407063528-2.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-2.png)
 
 **Rear View**
 
 ### 2.2 FET3588-UP5 SoM Dimensions
 
-![](1797407063528-3.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-3.png)
 
 Unit: mm
 
@@ -211,13 +211,13 @@ See the appendix for the connector dimension drawing.
 
 #### 2.5.1 FET3588x-UP5 SoM Pin Layout
 
-![](1797407063528-4.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-4.png)
 
-![](1797407063528-5.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-5.png)
 
-![](1797407063528-6.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-6.png)
 
-![](1797407063528-7.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-7.png)
 
 #### 2.5.2 FET3588x-UP5 SoM Pin Function Descriptions
 
@@ -787,7 +787,7 @@ See the appendix for the connector dimension drawing.
 
 The FET3588x-UP5 SoM integrates power supply, reset monitoring, and storage circuitry. A minimal system requires only a 12 V power supply, as shown in the schematic below:
 
-![](1797407063528-8.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-8.png)
 
 The minimal-system schematic is referenced in Appendix 4. For startup verification and debugging, it is recommended to provide a debug UART and firmware flashing port. Add other peripherals as required, following the default SoM interface definitions.
 
@@ -799,7 +799,7 @@ For applications subject to vibration, secure the carrier board heatsink at the 
 
 See the assembly drawing below.
 
-  ![](1797407063528-9.png)
+  ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-9.png)
 
 This design passed vibration testing specified in GB-T2423.10-2019 under the following conditions:
 
@@ -821,17 +821,17 @@ The OK3588-UP5 development board consists of the FET3588-UP5 SoM and OK-x-UP5 ca
 
 The main interfaces are shown in the following figures:
 
-![](1797407063528-10.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-10.png)
 
 **Front View**
 
-![](1797407063528-11.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-11.png)
 
 **Bottom View**
 
 ### 3.2 OK3588-UP5 Development Board Dimensions
 
-![](1797407063528-12.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-12.png)
 
 PCB dimensions: 190 mm × 130 mm.
 
@@ -842,7 +842,7 @@ Power supply: 12 V DC.
 
 The OK3588-UP5 carrier board provides two heatsink mounting holes, each 3.2 mm in diameter. Install a heatsink as required by the operating conditions, with an electrically insulating thermal silicone pad between the heatsink and the SoM. The Forlinx heatsink measures 39 mm × 39 mm × 23 mm; see the drawing below for details:
 
-![](1797407063528-13.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-13.png)
 
 ### 3.3 Carrier Board Naming Convention
 
@@ -905,7 +905,7 @@ A - B - C + D E F : G - H
 
 The development board is powered by a 12 V adapter connected to the DC050 socket. Slide switch S2 controls the board power; follow the direction indicated on the carrier board silkscreen. A TVS diode downstream of S2 provides ESD protection, F10 provides overcurrent protection, and D3 and F10 provide reverse-polarity protection. VCC12V_DCIN supplies the FET3588 SoM and the carrier board peripherals.
 
-![](1797407063528-14.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-14.png)
 
 DC-DC converter U62 steps VCC12V_DCIN down to VCC_5V for the carrier board peripherals.
 
@@ -915,19 +915,19 @@ After the SoM starts from the 12 V supply, EXTP_EN goes high to enable U62, whic
 
 **Note: EXTP_EN is a 3.3 V signal with a 1 kΩ pull-up. If the connected enable input requires greater drive capability, add a buffer or logic gate to ensure proper power-on sequencing.**
 
-![](1797407063528-15.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-15.png)
 
 U39 generates VCC_5V_USB, the dedicated supply for the USB interfaces and hub.
 
-![](1797407063528-16.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-16.png)
 
 DC-DC converter U40 generates VCC_3V3 from VCC_5V to power the corresponding development board devices.
 
-![](1797407063528-17.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-17.png)
 
 LDO regulators U41, U65, and U66 generate VCC_1V8 from VCC_3V3 for the corresponding development board devices.
 
-![](1797407063528-18.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-18.png)
 
 DC-DC converter U42 generates VCC5V_S from VCC12V_DCIN to power the display interface.
 
@@ -935,7 +935,7 @@ After the SoM starts from the 12 V supply, STANDBY goes high to enable U42, whic
 
 **Note: STANDBY is a 3.3 V signal that remains active during sleep, allowing the carrier board display interface to remain powered.**
 
-![](1797407063528-19.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-19.png)
 
 **Note:**
 
@@ -947,11 +947,11 @@ After the SoM starts from the 12 V supply, STANDBY goes high to enable U42, whic
 
 The nRESET signal is the SoM reset input. A push button is provided for debugging.
 
-![](1797407063528-20.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-20.png)
 
 The PWRON_L signal is the SoM power control input. A push button is provided for debugging.
 
-![](1797407063528-21.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-21.png)
 
 #### 3.5.3 Boot Configuration
 
@@ -983,11 +983,11 @@ The RK3588 uses BOOT_SARADC_IN0 (pin 139) to select the boot sequence. Different
 
 BOOT_SARADC_IN0 has a 10 kΩ pull-up on the SoM, so eMMC is the default boot device. Add a pull-down resistor on the carrier board to select an alternative boot sequence. With the LEVEL1 configuration, the OK3588-UP5 enters Maskrom mode when the tactile button connects FORCE_USBLOAD to GND.
 
-![](1797407063528-22.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-22.png)
 
 Pull LRADC to ground to enter Recovery mode. The SoM has a 10 kΩ pull-up to 1.8 V. On the OK3576-UP5, the key array is connected in parallel; adjust the number of keys and the voltage divider ratios to support multiple key inputs. The recommended difference between any two key values is greater than ±35, corresponding to a center voltage difference greater than 123 mV. See the following figure:
 
-![](1797407063528-23.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-23.png)
 
 **Note:**
 
@@ -1003,9 +1003,9 @@ GPIO0_A4 (pin 86, default function: SDMMC_DET) selects the SDMMC or JTAG functio
 
 The RK3588 multiplexes Arm JTAG and SDMMC functions using SDMMC_DET. Configure this pin before power-on; otherwise, the required JTAG or SDMMC signals may be unavailable during debugging or boot.
 
-![](1797407063528-24.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-24.png)
 
-![](1797407063528-25.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-25.png)
 
 - High level: The corresponding I/O pins operate in Arm JTAG mode.
 
@@ -1035,13 +1035,13 @@ The ARM JTAG interface is described in the table below:
 | JTAG_TMS_M0/M1 | SWD mode data input/output |
 
 The JTAG connection method and standard connector pin definition are shown below:
-![](1797407063528-26.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-26.png)
 
 By default, the FET3588 uses UART2_TX_M0_DEBUG (pin 80) and UART2_RX_M0_DEBUG (pin 79) for debug UART. If these signals are routed through a connector, add a 100 Ω series resistor and a TVS diode near the connector.
 
 The OK3588 development board provides a USB-to-UART bridge with a USB Type-C connector for debugging. Connect P10 of the OK3588-C to a PC using a USB Type-A to USB Type-C cable and install the XR21V1414 driver. The following schematic illustrates the circuit:
 
-![](1797407063528-27.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-27.png)
 
 **Note:**
 
@@ -1053,25 +1053,25 @@ The OK3588 development board provides a USB-to-UART bridge with a USB Type-C con
 
 I2C I/O expander U3 provides additional enable and reset signals on the carrier board, as shown in the schematic below:
 
-![](1797407063528-28.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-28.png)
 
 #### 3.5.7 SARADC Interface
 
 The OK3588-UP5 exposes SARADC_VIN4/VIN5/VIN6 via P2. R13 is a variable resistor. Connect SARADC_VIN4/VIN5/VIN6 to pins 3, 5, and 6 of P2 to read the voltage change through the ADC when variable resistor R371 is adjusted. See the schematic below:
 
-![](1797407063528-29.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-29.png)
 
 #### 3.5.8 Fan Interface
 
 The OK3588-UP5 provides a fan power connector, as shown below:
 
-![](1797407063528-30.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-30.png)
 
 #### 3.5.9 TF Card Interface
 
 P5 is the carrier board TF (microSD) card interface. It supports system boot and image flashing. The SoM supplies power to the TF card.
 
-![](1797407063528-31.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-31.png)
 
 **Note:**
 
@@ -1081,19 +1081,19 @@ P5 is the carrier board TF (microSD) card interface. It supports system boot and
 
 The OK3588-UP5 includes an external RTC on the carrier board for accurate timekeeping and reduced power consumption.
 
-![](1797407063528-32.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-32.png)
 
 #### 3.5.11 Ethernet Circuit
 
 The carrier board provides two 10/100/1000 Mbps Ethernet interfaces via RJ45.
 
-![](1797407063528-33.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-33.png)
 
-![](1797407063528-34.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-34.png)
 
-![](1797407063528-35.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-35.png)
 
-![](1797407063528-36.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-36.png)
 
 **Note:**
 
@@ -1125,7 +1125,7 @@ The OK3588-UP5 supports two RS485 interfaces.
 
 The RS485 transceiver chips U27/U28 are TDH341S485H, with isolation withstand voltage up to 5000 VDC, bus ESD protection up to 15 kV (HBM) and >25 kV/µs transient immunity. The OK3576-UP5 carrier board is also compatible with a higher-level multi-stage surge and burst protection circuit, as shown below:
 
-![](1797407063528-37.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-37.png)
 
 #### 3.5.13 CAN Interface
 
@@ -1157,36 +1157,36 @@ For board-to-board connections, consider adding series resistors (22–100 Ω, s
 
 The OK3588-UP5 development board supports one CAN interface using an isolated CAN transceiver, with isolation withstand voltage up to 5000 VDC, bus ESD protection up to 15 kV (HBM) and >25 kV/µs transient immunity. The OK3588-UP5 carrier board is also compatible with a higher-level multi-stage surge and burst protection circuit, as shown below:
 
-![](1797407063528-38.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-38.png)
 
 #### 3.5.14 Audio Circuit
 
 The OK3588 integrates I2S audio codec U43, which supports microphone input, headphone output, and a 1 W, 8 Ω speaker output.
 
-![](1797407063528-39.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-39.png)
 
 #### 3.5.15 4G and 5G Interface
 
 The OK3588-UP5 integrates an M.2 Key-B interface compatible with 4G and 5G modules. Since 4G and 5G modules have different supply voltages, toggle S2 to select the corresponding supply voltage.
 
-![](1797407063528-40.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-40.png)
 
 #### 3.5.16 USB 2.0 and USB 3.0 Circuits
 
 The RK3588 integrates two USB 3.0 OTG controllers (each with an embedded USB 2.0 OTG controller, shown in green below), one USB 3.0 host controller, and two USB 2.0 host controllers.
 
 The internal multiplexing diagram of these controllers and PHYs is shown below:
-![](1797407063528-41.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-41.png)
 
 The USB 3.0 OTG0 controller supports SuperSpeed, High-Speed, Full-Speed, and Low-Speed operation. Its embedded USB 2.0 signals use the USB 2.0 OTG PHY, as highlighted in the figure.
 
 **Note: Only TYPEC0_OTG_DM and TYPEC0_OTG_DP support firmware download on the RK3588. Retain this interface and connect TYPEC0_USB20_VBUSDET.**
 
-![](1797407063528-42.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-42.png)
 
 The USB 3.0 SS signals (5 Gbps) are multiplexed with DP 1.4 using a USB/DP Combo PHY; the signals are shown in the red box in the figure below.
 
-![](1797407063528-43.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-43.png)
 
 Because the USB 3.0 and USB 2.0 OTG interfaces share a controller, both must operate in the same mode (host or device). Mixed modes are not supported.
 
@@ -1196,43 +1196,43 @@ The USB 3.0/DP 1.4 combo PHY supports lane swapping (SWAP) and the following fiv
 
 - Configuration 1: Type-C, 4 lanes (with DP function)
 
-![](1797407063528-44.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-44.png)
 
 - Configuration 2: USB 2.0 OTG + DP, 4 lanes (Swap OFF)
 
-![](1797407063528-45.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-45.png)
 
 - Configuration 3: USB 2.0 OTG + DP, 4 lanes (Swap ON)
 
-![](1797407063528-46.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-46.png)
 
 - Configuration 4: USB 3.0 OTG0 + DP, 2 lanes (Swap OFF)
 
-![](1797407063528-47.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-47.png)
 
 - Configuration 5: USB 3.0 OTG + DP, 2 lanes (Swap ON)
 
-![](1797407063528-48.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-48.png)
 
 By default, the OK3588-UP5 provides two 4-lane USB Type-C interfaces with DP functionality, as shown in the schematic below:
 
-![](1797407063528-49.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-49.png)
 
-![](1797407063528-50.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-50.png)
 
 The USB 3.0 host controller has no embedded USB 2.0 host controller. Combine it with USB 2.0 host controller 1 (Configuration 1) or controller 0 (Configuration 2) to implement a standard USB 3.0 host interface.
 
 - Configuration 1: USB 3.0 HOST2 + USB 2.0 HOST1
 
-![](1797407063528-51.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-51.png)
 
 - Configuration 2: USB 3.0 HOST2 + USB 2.0 HOST0
 
-![](1797407063528-52.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-52.png)
 
 The USB 2.0 host controller uses the USB 2.0 HOST0 PHY. The corresponding signals are highlighted below:
 
-![](1797407063528-53.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-53.png)
 
 **Note:**
 
@@ -1274,19 +1274,19 @@ The RK3588 integrates three SATA 3.0 controllers that share PIPE PHY0/1/2 with P
 - SATA transfer rates of 1.5, 3.0, and 6.0 Gb/s
 - eSATA support
 
-![](1797407063528-54.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-54.png)
 
 The SATA0 controller uses PIPE_PHY0 (shared with the PCIe3.0x1_2 controller).
 
-![](1797407063528-55.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-55.png)
 
 The SATA1 controller uses PIPE_PHY1 (shared with the PCIe3.0x1_0 controller).
 
-![](1797407063528-56.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-56.png)
 
 The SATA2 controller uses PIPE_PHY2 (shared with the PCIe3.0x1_1 controller and the USB30 HOST2 controller).
 
-![](1797407063528-57.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-57.png)
 
 The SATA0/1/2 controllers provide the following control signals:
 
@@ -1324,7 +1324,7 @@ It also integrates three single-lane PCIe 2.0 combo PHYs: PCIe 2.0/SATA 3.0 PHY0
 
 The following diagram shows the controller-to-PHY mapping:
 
-![](1797407063528-58.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-58.png)
 
 - Controller 0(4L) Lane0 can only be combined with PCIe 3.0 PHY0 Lane0;
 - Controller 1(2L) Lane0 can only be combined with PCIe 3.0 PHY1 Lane0;
@@ -1403,39 +1403,39 @@ The RK3588 supports combinations of PCIe modes, with up to five modes active sim
 
 The figure below shows the various PCIe combination modes of the RK3588:
 
-![](1797407063528-59.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-59.png)
 
 PCIE20_REFCLKP/N supports both input and output modes. By default, it supplies the reference clock to the EP device.
-![](1797407063528-60.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-60.png)
 
 PCIE30_REF_CLKP/N supports only input:
 
 - An HCSL-level clock input must be provided
 - The clock must meet PCIe 3.0 or higher requirements
 - RK3588 PCIe 3.0 x4 RC mode, compatible with PCIe 3.0 x2 RC and x1 RC modes. The reference clock path is shown below:
-![](1797407063528-61.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-61.png)
 - When two RK3588 devices are cascaded, the EP is another RK3588. Use the same reference clock path and cross-connect TX and RX data lanes.
-![](1797407063528-62.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-62.png)
 - RK3588 PCIe 3.0 x4-lane EP mode, compatible with PCIe 3.0 x2 EP and x1 EP modes. The reference clock path is shown below:
-![](1797407063528-63.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-63.png)
 
 **Default OK3588-UP5 Development Board Configuration**
 
 PCIe 3.0 PHY0 ×2 lanes + PCIe 3.0 PHY1 ×2 lanes; PCIe 2.0/SATA 3.0 PHY0 ×1 lane + PCIe 2.0/SATA 3.0 PHY1 ×1 lane
 
-![](1797407063528-64.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-64.png)
 
 **Note: CLK0_CON_P/N, CLK1_CON_P/N, PCIE_A_CLK_P/N, and PCIE_B_CLK_P/N are generated by clock chip U22, as shown below.**
 
-![](1797407063528-65.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-65.png)
 
 PCIe 2.0/SATA 3.0 PHY0 x1Lane + PCIe 2.0/SATA 3.0 PHY1 x1Lane
 
-![](1797407063528-66.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-66.png)
 
 PCIe 2.0/SATA 3.0/USB 3.0 PHY2 x1Lane
 
-![](1797407063528-67.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-67.png)
 
 **Note:**
 
@@ -1483,7 +1483,7 @@ PCIe 2.0/SATA 3.0/USB 3.0 PHY2 x1Lane
 
 - **The correspondence between the PCIE30_CLKREQn, PCIE30_WAKEn, PCIE30_PERSTn and PCIE30X4_BUTTON_RSTN control signals and the controllers is shown below:**
 
-    ![](1797407063528-68.png)
+    ![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-68.png)
 
 - **PCIE30_CLKREQn and PCIE30_WAKEn must use function pins and cannot be replaced by GPIO; note: when selecting, they must all be _M0, _M1 or _M2, not one _M0 and one _M1.**
 
@@ -1532,7 +1532,7 @@ The RK3588 provides three types of video input interfaces: MIPI RX, CIF, and HDM
 
 The RK3588 provides two MIPI D-PHY CSI RX interfaces compliant with MIPI v1.2, with a maximum data rate of 2.5 Gbps per lane. The FET3588-UP5 pin distribution is shown below:
 
-![](1797407063528-69.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-69.png)
 
 **MIPI D-PHY CSI0 RX Operating Modes**
 
@@ -1574,15 +1574,15 @@ The RK3588 has two MIPI D-PHY/C-PHY CSI RX Combo PHYs.
 
 The OK3588 is configured for D-PHY by default; the signal pins are shown below. If C-PHY configuration is needed, see the pin multiplexing table for available pin assignments.
 
-![](1797407063528-70.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-70.png)
 
-![](1797407063528-71.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-71.png)
 
 **D-PHY and C-PHY Configuration**
 
 Both RK3588 D-PHY/C-PHY combo PHYs support RX and TX. The CPU pin assignments are shown below:
-![](1797407063528-72.png)  
-![](1797407063528-73.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-72.png)  
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-73.png)
 
 - Combo PHY0: Configure both TX and RX as DPHY0 or both as CPHY0. Mixed D-PHY/C-PHY operation is not supported.
 - Combo PHY1: Configure both TX and RX as DPHY1 or both as CPHY1. Mixed D-PHY/C-PHY operation is not supported.
@@ -1607,9 +1607,9 @@ Both RK3588 D-PHY/C-PHY combo PHYs support RX and TX. The CPU pin assignments ar
 
 By default, the OK3588-UP5 provides four camera interfaces: MIPI_DPHY0_RX (4 lanes), MIPI CSI0 (2 + 2 lanes), and MIPI CSI1 (2 lanes). The schematic is shown below:
 
-![](1797407063528-74.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-74.png)
 
-![](1797407063528-75.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-75.png)
 
 **Note:**
 
@@ -1742,23 +1742,23 @@ The RK3588 supports HDMI 2.0 RX and is backward compatible with HDMI 1.4b. Suppo
 
 The HDMI RX TMDS signals are shown below. Retain the 2.2 Ω resistor near the HDMI RX connector to improve ESD and surge immunity.
 
-![](1797407063528-76.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-76.png)
 
 HDMI_RX_HPDOUT is the HDMI RX controller function multiplexed onto a general-purpose GPIO; its level follows the voltage of its power domain. For the specific pins and levels that can be multiplexed, see the pin multiplexing table.
 
 The HDMI RX controller does not support hardware detection of source insertion or removal. Detection is implemented in software using the following circuit:
 
-![](1797407063528-77.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-77.png)
 
 When HDMI_RX_DET_L goes low, HDMI_RX_HPDOUT goes high and Q6 turns on. VCC5V_HDMIRX_PORT then supplies 5 V to HDMI_RX_HPD_PORT to complete the handshake with the source.
 
-![](1797407063528-78.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-78.png)
 
 HDMI_RX_CEC is the HDMI controller CEC function multiplexed onto a general-purpose GPIO. For available pin assignments, see the pin multiplexing table. Its level follows the voltage of its power domain; if the power domain supply voltage changes, the supply of the pull-up resistor in the peripheral circuit must be adjusted accordingly.
 
 The OK3588-UP5 selects HDMI_RX_CEC_M2 as the CEC signal; this pin is at 3.3 V. To prevent reverse current injection, an isolation circuit must be added. Q7 is 2SK3018 by default; if another model is used, its junction capacitance must be equivalent. Excessive junction capacitance will not only affect operation but also fail certification. The reference schematic is shown below:
 
-![](1797407063528-79.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-79.png)
 
 HDMI_RX DDC_SCL/DDC_SDA are the I2C/DDC bus of the HDMI RX controller multiplexed onto general-purpose GPIOs. For available I/O pin assignments, see the pin multiplexing table. Their level follows the voltage of the power domain; if the power domain supply voltage changes, the supply of the pull-up resistors in the peripheral circuit must be adjusted accordingly.
 
@@ -1766,7 +1766,7 @@ DDC_SCL/DDC_SDA require 5 V signal levels, which the RK3588 I/O does not support
 
 Use the default pull-up resistor values unless a change has been verified.
 
-![](1797407063528-80.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-80.png)
 
 **Note:**
 
@@ -1789,7 +1789,7 @@ The RK3588 VOP controller provides four output ports for DP0/DP1/HDMI0/eDP0/HDMI
 The controller supports up to four independent displays (for example, 4K + 4K + 4K + 2K). In 8K mode, only 8K + 4K + 2K is supported; the 8K output combines Post Process0 and Post Process1.
 
 **VOP and Video Output Interface Routing**
-![](1797407063528-81.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-81.png)
 
 ##### 3.5.20.1 HDMI 2.1/eDP TX Interface
 
@@ -1801,9 +1801,9 @@ The HDMI/eDP TX Combo PHY supports the following two modes:
 
 - eDP TX mode: Up to 4K @ 60 Hz; RGB and YUV422 (up to 10-bit).
 
-![](1797407063528-82.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-82.png)
 
-![](1797407063528-83.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-83.png)
 
 - **HDMI 2.1 TX Mode**
 
@@ -1820,7 +1820,7 @@ The following circuit uses HDMI TX0 as an example. HDMI TX1 uses the same design
 
 **Retain Q17, Q18, Q19, and Q20 even if only HDMI 2.0 and earlier modes are required. These transistors must remain off when the device is unpowered. HDMI CTS Test ID 7-3 (TMDS Voff) requires the unpowered DUT Voff voltage to remain within AVcc ±10 mV.**
 
-![](1797407063528-84.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-84.png)
 
 FRL mode embeds the clock in the data lanes and recovers it at the sink, whereas traditional TMDS uses a dedicated clock lane.
 
@@ -1837,18 +1837,18 @@ The table below shows the relationship between FRL rate and number of lanes:
 
 ARC/eARC is supported; audio data is decoded internally in the RK3588 through the HDMI_TX_SBD_P/HDMI_TX_SBD_N signals.
 
-![](1797407063528-85.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-85.png)
 
 HDMI_TX0_HPD is the HDMI TX controller multiplexed onto a general-purpose GPIO; its level follows the voltage of its power domain. If the power domain supply voltage changes, the supply of the pull-up resistor in the peripheral circuit must be adjusted accordingly.
 
 HDMI_TX0_CEC is the HDMI controller CEC function multiplexed onto a general-purpose GPIO; its level follows the voltage of its power domain. If the power domain supply voltage changes, the supply of the pull-up resistor in the peripheral circuit must be adjusted accordingly.
 
 CEC uses a 3.3 V signal level. When 3.3 V is applied to the CEC pin through a 27 kΩ resistor, the leakage current must not exceed 1.8 µA.
-![](1797407063528-86.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-86.png)
 
 Voltage applied to an unpowered RK3588 I/O domain can cause leakage current. For example, a connected and powered HDMI sink (TV or monitor) may drive CEC current into an unpowered RK3588, exceeding 1.8 µA. Add an external isolation circuit, retain the 27 kΩ value of R158, and use the reference 2SK3018 transistor (Q15) or an equivalent device with matching junction capacitance. Excessive capacitance can impair operation and cause certification failure.
 
-![](1797407063528-87.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-87.png)
 
 HDMI_TX0/1 DDC_SCL/DDC_SDA are the I2C/DDC bus of the HDMI TX0/1 controller multiplexed onto general-purpose GPIOs; their level follows the voltage of the power domain. If the power domain supply voltage changes, the supply of the pull-up resistors in the peripheral circuit must be adjusted accordingly.
 
@@ -1860,7 +1860,7 @@ The D11 diode must not be removed; it prevents leakage from the sink to VCC_5V0.
 
 Retain the 1 kΩ series resistor between the SDA level-shifting MOS transistor gate and the supply, and the 100 pF capacitor between its gate and source. These components improve timing.
 
-![](1797407063528-88.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-88.png)
 
 Maintain the voltage at pin 18 of the HDMI connector within 4.8–5.3 V. Retain the 1 µF decoupling capacitor and place it close to the connector pin.
 
@@ -1900,7 +1900,7 @@ eDP TX0 is shown as an example; eDP TX1 is the same as eDP TX0.
 
 A 100 nF AC coupling capacitor must be connected in series on each of eDP_TX0_D0P/D0N, eDP_TX0_D1P/D1N, eDP_TX0_D2P/D2N and eDP_TX0_D3P/D3N. 0201 package is recommended for AC coupling capacitors for lower ESR and ESL and reduced trace impedance variation; during layout, place them close to the FET3588-UP5 pins.
 
-![](1797407063528-89.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-89.png)
 
 **Note:**
 
@@ -1921,7 +1921,7 @@ The RK3588 has two MIPI D-PHY/C-PHY Combo PHY TXs:
 - D-PHY v1.2: lanes 0/1/2/3, maximum data rate of 2.5 Gbps.
 - C-PHY v1.1: trios 0/1/2, each comprising three lines (A/B/C), with a maximum data rate of 5.7 Gbps per trio (2.5 Gsps).
 
-![](1797407063528-90.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-90.png)
 
 **D-PHY and C-PHY Configuration**
 
@@ -1946,7 +1946,7 @@ The RK3588 has two MIPI D-PHY/C-PHY Combo PHY TXs:
 
 The OK3588-UP5 is configured by default with 2 MIPI_DSI interfaces: MIPI_DPHY0_TX_D[3:0] x4Lane and MIPI_DPHY1_TX_D[3:0] x4Lane. The following schematic illustrates the circuit:
 
-![](1797407063528-91.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-91.png)
 
 **Note:**
 
@@ -2068,17 +2068,17 @@ The data mapping of the BT1120 output interface is shown below; YC Swap is suppo
 
 ### 4.1 SoM Pin Layout
 
-![](1797407063528-92.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-92.png)
 
 ### 4.2 Package Design
 
 The SoM uses an LGA package; units are in mm. For the package design, refer to the figure below:
 
-![](1797407063528-93.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-93.png)
 
 ### 4.3 Stencil Design
 
-![](1797407063528-94.png)
+![Image](https://www.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528-94.png)
 
 **Note: This product requires a stepped solder paste stencil. To ensure soldering yield, follow the "UP5 Series Core Board Mass Production Operation Guide".**
 
