@@ -52,7 +52,7 @@ HARDWARE
    :caption: HARDWARE
    :maxdepth: 2
 
-   ok3588-up5-hardware-manual-en
+   ok3588j-up5-hardware-manual-en
 
 
 SOFTWARE
