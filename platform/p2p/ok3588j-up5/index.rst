@@ -62,6 +62,11 @@ Demo Manuals
    :caption: Demo Manuals
    :maxdepth: 2
 
+   linuxrt-test-case-manual-en.md
+   mqtt-test-case-manual-en.md
+   c-demo-case-manual-en.md
+   igh-ethercat-master-development-case-manual-en.md
+
    
 
 
