@@ -1,4 +1,4 @@
-# IgH EtherCAT Master Development Manual
+#    IgH EtherCAT Master Development Manual
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
