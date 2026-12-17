@@ -60,6 +60,8 @@ jobs:
 
     # 5️⃣ 启动 Python 图床分离引擎（智能 1:1 镜像物理分拣）
     - name: Process changed Markdown files
+      env:
+        IMAGE_BASE_SHA: ${{ github.event.before }}
       shell: bash
       run: |
           if [[ -z "$CHANGED_MD_FILES" ]]; then

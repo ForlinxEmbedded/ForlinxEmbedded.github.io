@@ -173,7 +173,7 @@ Plate making process: 1.6mm thickness, 10-layer immersion gold PCB.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_User_Hardware_Manual/1773213052222_a40d1c2c_ab68_428e_bb49_5bb37f69289e.png)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_User_Hardware_Manual/1773213052344_8a0795b1_a03c_4d02_8c7e_1eb4e6875f63.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_User_Hardware_Manual/1773213052344_8a0795b1_a03c_4d02_8c7e_1eb4e6875f63.bmp)
 
 #### 2.5.2 FET3562J-UP4 SoM Pin Function Description
 

@@ -350,7 +350,7 @@ Power Voltage: DC 12V
 
 The OK3568x-UP4 carrier board is equipped with two mounting holes for heat sinks (3.2 mm in diameter). You may choose to install a heat sink according to the on-site environment. Please add a insulating thermal pad between the contact surface of the heat sink and the SoM. Recommended heat sink: 38mm × 38mm × 10mm. See below for details.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3568j-up4/OK3568-UP4_User_Hardware_Manual/a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3568j-up4/OK3568-UP4_User_Hardware_Manual/a.bmp)
 
 ### 3.3 Naming Rules
 
