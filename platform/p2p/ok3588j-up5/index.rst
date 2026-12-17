@@ -65,6 +65,12 @@ Demo Manuals
    mqtt-test-case-manual-en.md
    c-demo-case-manual-en.md
    igh-ethercat-master-development-case-manual-en.md
+   shell-demo-case-manual-en.md
+   linuxrt-test-case-manual-en.md
+   npu-development-case-manual-en.md
+   push-pull-streaming-test-case-manual-en.md
+   python-demo-case-manual-en.md
+   rockit-streaming-media-development-manual-en.md
 
    
 
