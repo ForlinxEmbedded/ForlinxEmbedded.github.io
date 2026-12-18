@@ -111,13 +111,13 @@ You can also set macros to control the sys file interface through a C program, t
 Source code for the GPIO output experiment:
 
 ```plain
-//包含头文件
+//Include the header file
 #include <stdlib.h>  
 #include <stdio.h>  
 #include <string.h>
 #include <unistd.h>
 #include <fcntl.h>  //define O_WRONLY and O_RDONLY 
-//下面将sys下的文件定义成宏
+//Define the files under sys as macros below
 #define SYSFS_GPIO_EXPORT           "/sys/class/gpio/export"		//To define the notification system, it is necessary to export the file of the GPIO pin number of the control.			 
 #define SYSFS_GPIO_RST_PIN_VAL      "104"   										//Define the pin encoding.
 #define SYSFS_GPIO_RST_DIR          "/sys/class/gpio/gpio104/direction"		//Define a file for the input/output direction.
@@ -228,7 +228,7 @@ int main(int argc,char **argv)
 		printf("open sys/gpio/class/gpio/export\r\n");
 		  write(fd, SYSFS_GPIO_RST_PIN_VAL ,sizeof(SYSFS_GPIO_RST_PIN_VAL)); 			//echo 101 > export
 			close(fd); 
-			 //设置端口方向/sys/class/gpio/gpio137# echo out > direction
+			 //Set the port direction/sys/class/gpio/gpio137# echo out > direction
 			fd = open(SYSFS_GPIO_RST_DIR, O_WRONLY);
 			if(fd == -1)
 				{

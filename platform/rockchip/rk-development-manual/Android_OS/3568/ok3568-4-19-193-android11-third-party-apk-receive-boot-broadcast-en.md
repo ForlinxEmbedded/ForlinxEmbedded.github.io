@@ -112,7 +112,7 @@ BroadcastReceiver mWallpaperChangedReceiver  = new BroadcastReceiver() {
         String action = intent.getAction();
         if (action.equals("android.intent.action.BOOT_COMPLETED")) {
             Slog.d("WindowManager", "android.intent.action.BOOT_COMPLETED");
-            //这里添加想要让第三方apk要干的话
+            //Add the actions to be performed by the third-party APK here
             Intent selfIntent = new Intent(context, ReplaceIconActivity.class);
             selfIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             mContext.startActivity(selfIntent);
@@ -139,7 +139,7 @@ public class StartSelfReceiver extends BroadcastReceiver {
     @Override
     public void onReceive(Context context, Intent intent) {
         String action = intent.getAction();
-        //Android设备开机时会发送一条开机广播："android.intent.action.BOOT_COMPLETED"
+        //When an Android device boots, it sends a boot broadcast:"android.intent.action.BOOT_COMPLETED"
         if (Intent.ACTION_BOOT_COMPLETED.equals(action)) {
             Log.d("TEST", "OK3568 receive boot broadcast+++++++++++++++++++++++++++");
         }

@@ -10,8 +10,7 @@ The drivers and utilities used for the components are subject to the copyrights 
 
 ## Webcam Stream: Pull then Push to Virtual Machine
 
-1. vi /etc/network/interfaces  
-   ![](image-20240426165656-bkh5bn3.png)
+1. vi /etc/network/interfaces
 
 2. Execute at the board gst-launch-1.0 rtspsrc location=rtsp://admin:haikang1105@192.168.1.45:554/test ! udpsink host=172.16.0.173 port=8554 sync=false push the video stream to the virtual machine.  
 

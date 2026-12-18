@@ -35,9 +35,9 @@ The wiring is simple; just enable `uart3` in the device tree. The L76 module doe
 After building and flashing the kernel, the `/dev/ttyS3` node is generated. Measure the module power supply: `GPS_STANDBHY` 2.2 V, `GPS_NRESET` 2.7 V, `V_BCKP` 3.3 V; the power supply is basically normal.
 
 ```shell
-# 设定端口波特率，L76-L底层驱动默认是9600通信
+# Set the port baud rate，L76-LDefaultis9600
 stty -F /dev/ttyS3 ispeed 9600 ospeed 9600 cs8
-# 查看串口接收的 NMEA 原始数据，如果cat /dev/ttyS3什么数据都没有回头检查上述供电以及设备树
+# View raw NMEA data received by the serial port，cat /dev/ttyS3datadoes not containCheckanddevice
 cat /dev/ttyS3
 ```
 
@@ -336,12 +336,12 @@ Therefore, use the checksum calculation tool to calculate the checksum for 11520
 Solution: send a PMTK command to the serial port once each time the device powers on.
 
 ```shell
-#默认上电L76-L的驱动是9600波特率，因此先在串口以9600波特率发送指令。
-#驱动收到后再把波特率切成115200即可收星
+#The L76-L driver uses 9600 baud by default, so first send commands through the serial port at 9600 baud.
+#After the driver receives it, switch the baud rate to 115200 to receive satellite data
 echo "\$PMTK251,115200*1F\n\r" > /dev/ttyS3
 stty -F /dev/ttyS3 115200
 
-#如果不确定自己发给驱动的字符串是什么，可以先发给控制台打印出来
+#If unsure which string is being sent to the driver, send it to the console for display first
 echo "\$PMTK251,115200*1F\n\r" > /dev/ttyFIQ0
 ```
 

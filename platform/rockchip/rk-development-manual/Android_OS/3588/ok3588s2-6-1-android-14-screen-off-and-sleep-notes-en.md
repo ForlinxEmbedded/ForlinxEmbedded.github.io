@@ -54,9 +54,9 @@ Use the Forlinx OK3588 and OK3588S2 Android 14 SDK (`OK3588s2-android14-source/`
 **Solution:** Set the screen-off timeout in milliseconds.
 
 ```bash
-adb shell settings put system screen_off_timeout 60000        # 60 秒熄屏
-adb shell settings put system screen_off_timeout 2147483647   # 永不熄屏
-adb shell svc power stayon true                               # 充电时不熄屏
+adb shell settings put system screen_off_timeout 60000        # 60 seconds
+adb shell settings put system screen_off_timeout 2147483647   # Never turn off the screen
+adb shell svc power stayon true                               # Keep the screen on while charging
 ```
 
 Change the factory default in `device/rockchip/rk3588/overlay/frameworks/base/packages/SettingsProvider/res/values/defaults.xml`:
@@ -97,7 +97,7 @@ When the CPU must keep running in the background:
 ```java
 PowerManager.WakeLock wl = getSystemService(PowerManager.class)
         .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "jaka:run");
-wl.acquire(10 * 60 * 1000L);   // 一定带超时，用完 release
+wl.acquire(10 * 60 * 1000L);   // Always use a timeout and call release when finished
 ```
 
 ### 2.4 Conditions for the System to Enter Sleep
@@ -138,13 +138,13 @@ final boolean needWakeLockSuspendBlocker = ((mWakeLockSummary & WAKE_LOCK_CPU) !
 Controlled through DeviceConfig and applied immediately at runtime:
 
 ```bash
-# 查看（返回 null 表示使用默认：开启、10 分钟）
+# Check (null means default: enabled, 10 minutes)
 adb shell cmd device_config get attention_manager_service keep_screen_on_enabled
 
-# 关闭
+# Disable
 adb shell cmd device_config put attention_manager_service keep_screen_on_enabled false
 
-# 恢复默认（开启）
+# Restore default (enabled)
 adb shell cmd device_config delete attention_manager_service keep_screen_on_enabled
 ```
 
@@ -166,7 +166,7 @@ adb shell cmd device_config put attention_manager_service keep_screen_on_for_mil
 To disable it by default in the firmware, modify `ScreenUndimDetector.java`:
 
 ```java
-private static final boolean DEFAULT_KEEP_SCREEN_ON_ENABLED = false;   // 原为 true
+private static final boolean DEFAULT_KEEP_SCREEN_ON_ENABLED = false;   // Originally true
 ```
 
 ## Summary

@@ -38,7 +38,7 @@ index 71a1964210..ab37d34772 100644
 @@ -320,6 +320,19 @@ public final class TelephonyPermissions {
              return true;
          }
-+			//这里对包名为com.example.myapplication的apk进行授权
++			//Herepackage nameascom.example.myapplicationgrant permissions to the APK
 +     if (callingPackage != null && callingPackage.equals("com.example.myapplication")) {
 +         Log.d(LOG_TAG, "com.example.myapplication permission check of "+message);
 +         return true;
@@ -53,21 +53,21 @@ index 71a1964210..ab37d34772 100644
 ### 2.2 Calling Method in the App
 
 ```java
-// 获取IMEI号
+// GetIMEI
 TelephonyManager telephonyManager = getSystemService(TelephonyManager.class);
 if (telephonyManager != null) {
     String imei = telephonyManager.getImei();
-    // 使用IMEI号进行操作
+    // UseIMEIperform operations
     Log.d("OK3568", "start100:::::I have read imei: " + imei);
 }
 
-// 获取ICCID
-// 方法1
+// GetICCID
+// Method 1
 TelephonyManager telephonyManager = getSystemService(TelephonyManager.class);
 String iccid = telephonyManager.getSimSerialNumber();
 Log.d("OK3568", "start300:::::I have read iccid: " + iccid);
 
-// 方法2
+// Method 2
 String iccid = getICCID(this);
 Log.d("OK3568", "start300:::::I have read iccid: " + iccid);
 
@@ -90,7 +90,7 @@ if (iccid == null || iccid.length() < 20) {
     }
     List<SubscriptionInfo> sis = sm.getActiveSubscriptionInfoList();
     if (sis.size() >= 1) {
-        SubscriptionInfo si1 = sis.get(0); // 卡一
+        SubscriptionInfo si1 = sis.get(0); // SIM card 1
         iccid = si1.getIccId();
     }
 }

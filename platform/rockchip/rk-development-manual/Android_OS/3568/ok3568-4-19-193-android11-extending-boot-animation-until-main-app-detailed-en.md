@@ -38,7 +38,7 @@ public class FallbackHome extends Activity {
 
     private final Runnable mProgressTimeoutRunnable = () -> {
         //AGS add start
-        //不显示任何内容，如果是黑色衔接，直接改这里就足够了，如果不是则需要 2，3步骤内容的修改
+        //Display nothing. For a black transition, changing this is sufficient; otherwise, also apply changes from steps 2 and 3.
         /*  View v = getLayoutInflater().inflate(
                 R.layout.fallback_home_finishing_boot, null);
         setContentView(v);
@@ -104,7 +104,7 @@ implements Watchdog.Monitor, WindowManagerPolicy.WindowManagerFuncs {
                 }
             }
                 //AGS add start
-                //播放完开机动画后不退出开机动画,注释掉如下代码即可。
+                //Do not exit the boot animation after playback,Comment out the following code。
                 /*
             if (!mBootAnimationStopped) {
                 Trace.asyncTraceBegin(TRACE_TAG_WINDOW_MANAGER, "Stop bootanim", 0);
@@ -192,7 +192,7 @@ public final class ActivityRecord extends WindowToken implements WindowManagerSe
         //AGS add start
         if (isHomeIntent(intent) && shortComponentName != null && !shortComponentName.contains("FallbackHome")) {
             SystemProperties.set("service.bootanim.exit", "1");
-            //这里就是将上面注掉的代码copy过来
+            //Copy the code commented out above here
             try {
                 IBinder surfaceFlinger = ServiceManager.getService("SurfaceFlinger");
                 if (surfaceFlinger != null) {

@@ -57,7 +57,7 @@ private void adjustStatusBarLocked(boolean forceHideHomeRecentsButtons,
                   + " isSecure=" + isSecure() + " force=" + forceHideHomeRecentsButtons
                   +  " --> flags=0x" + Integer.toHexString(flags));
         }
-        //清除禁用标志
+        //Clear the disable flag
         mStatusBarManager.disable(flags);
     }
 }

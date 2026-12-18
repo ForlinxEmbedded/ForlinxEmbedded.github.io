@@ -80,7 +80,7 @@ index f3dd99fa3d..30f17bac0f 100644
 +
 +        if ("com.android.launcher3".equals(currentPackage) || "android".equals(currentPackage)) {
 +            Slog.d(TAG, "ensureDefaultLauncherSet: Setting com.android.js.webview as default launcher");
-+						 //这里添加一下包名
++						 //Add the package name here
 +            ComponentName defaultLauncher = new ComponentName("com.android.xxx.xxxx",
 +                    "com.android.xxx.xxxx.MainActivity");
 +            ArrayList<ResolveInfo> homeActivities = new ArrayList<ResolveInfo>();

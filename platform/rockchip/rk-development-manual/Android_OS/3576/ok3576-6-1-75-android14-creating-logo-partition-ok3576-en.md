@@ -84,8 +84,8 @@ cat logo.bmp > logo.img && truncate -s %512 logo.img && cat logo_kernel.bmp >> l
 (2) Transfer `boot.img` to the `/data` directory of the development board.
 
 ```plain
-adb devices				//检查adb设备是否识别到
-adb root				//获取root权限
+adb devices				//Check whether the ADB device is detected
+adb root				//Get root permission
 ```
 
 (3) Obtain privileges through the board's debug serial port, then enter the `/data` directory and write `boot.img` to the logo partition.
@@ -103,8 +103,8 @@ No `logo.img` is generated during the image build, so place the packaged `logo.i
 > `mkimage.sh`
 
 ```plain
-su													//串口获取权限
-dd if=logo.img of=/dev/block/by-name/logo			//将logo.img写入logo分区
+su													//Get serial-port permissions
+dd if=logo.img of=/dev/block/by-name/logo			//Write logo.img to the logo partition
 ```
 
 After confirming the script is modified correctly and the required `logo.img` is stored in the `kernel-6.1` directory of the source path, you can run the build and packaging command. Finally, flash the packaged `update.img` to the development board to verify the boot logo.

@@ -38,7 +38,7 @@ For example, if you want the effect of modifying the system variable to rotate t
 Source path: `packages/apps/Settings/res/values/strings.xml`
 
 ```xml
-//旋转选项名称以及说明
+//Names and descriptions for rotation options
 <string name="screen_rotate_title">Screen rotate</string>
 <string name="screen_rotate_summary">Control screen orientation</string>
 ```
@@ -46,15 +46,15 @@ Source path: `packages/apps/Settings/res/values/strings.xml`
 Source path: `packages/apps/Settings/res/values-zh-rCN/strings.xml`
 
 ```xml
-//中文词条同上
-<string name="screen_rotate_title">屏幕旋转</string>
-<string name="screen_rotate_summary">控制屏幕方向</string>
+//Use the same Chinese entry as above
+<string name="screen_rotate_title">Screen rotation</string>
+<string name="screen_rotate_summary">Control the screen orientation</string>
 ```
 
 Source path: `packages/apps/Settings/res/values/arrays.xml`
 
 ```xml
-//添加菜单选项，translatable="false"的话中文的词条就不用配了
+//Add menu options，translatable="false"Chinese string entries do not need to be configured
 <string-array name="screen_rotate_entries">
   <item>0</item>
   <item>90</item>
@@ -73,7 +73,7 @@ Source path: `packages/apps/Settings/res/values/arrays.xml`
 Source path: `packages/apps/Settings/res/values-zh-rCN/arrays.xml`
 
 ```xml
-//中文词条同上
+//Use the same Chinese entry as above
 <string-array name="screen_rotate_entries">
   <item>0</item>
   <item>90</item>
@@ -90,15 +90,15 @@ index 811911b3d..312c00b04 100644
 --- a/apps/Settings/res/values-zh-rCN/arrays.xml
 +++ b/apps/Settings/res/values-zh-rCN/arrays.xml
 @@ -48,6 +48,14 @@
-     <item msgid="6258291104689105723">"10 分钟"</item>
-     <item msgid="6231662826434607130">"30 分钟"</item>
+     <item msgid="6258291104689105723">"10 minutes"</item>
+     <item msgid="6231662826434607130">"30 minutes"</item>
    </string-array>
 +    <!-- added by -->
 +    <string-array name="dream_screen_rotation_entries">
-+    <item>"不旋转"</item>
-+    <item>"旋转90度"</item>
-+    <item>"旋转180度"</item>
-+    <item>"旋转270度"</item>
++    <item>"No rotation"</item>
++    <item>"Rotate 90 degrees"</item>
++    <item>"Rotate 180 degrees"</item>
++    <item>"Rotate 270 degrees"</item>
 +  </string-array>
 +
      <!-- no translation found for dark_ui_scheduler_preference_titles:0 (7465697698048662118) -->
@@ -109,17 +109,17 @@ index f93320c0a..fee4dd51e 100644
 --- a/apps/Settings/res/values-zh-rCN/strings.xml
 +++ b/apps/Settings/res/values-zh-rCN/strings.xml
 @@ -1253,6 +1253,11 @@
-     <string name="screen_timeout" msgid="7709947617767439410">"屏幕超时"</string>
-     <string name="screen_timeout_title" msgid="785134393520893049">"屏幕关闭"</string>
-     <string name="screen_timeout_summary" msgid="5558778019594643427">"闲置 <xliff:g id="TIMEOUT_DESCRIPTION">%1$s</xliff:g>后"</string>
+     <string name="screen_timeout" msgid="7709947617767439410">"Screen timeout"</string>
+     <string name="screen_timeout_title" msgid="785134393520893049">"Turn off screen"</string>
+     <string name="screen_timeout_summary" msgid="5558778019594643427">"After <xliff:g id="TIMEOUT_DESCRIPTION">%1$s</xliff:g> of inactivity"</string>
 +    <!-- added by forlinx -->
-+    <!-- <string name="screen_rotation" msgid="7709947617767439409">"旋转屏幕"</string> -->
-+    <string name="screen_rotation_title" msgid="785134393520893048">"屏幕角度旋转"</string>
-+    <string name="screen_rotation_summary" msgid="5558778019594643426">"当前角度为 <xliff:g id="SCREEN_ROTATION_DESCRIPTION">%1$s</xliff:g>度"</string>
++    <!-- <string name="screen_rotation" msgid="7709947617767439409">"Rotate screen"</string> -->
++    <string name="screen_rotation_title" msgid="785134393520893048">"Screen rotation"</string>
++    <string name="screen_rotation_summary" msgid="5558778019594643426">"Current angle: <xliff:g id="SCREEN_ROTATION_DESCRIPTION">%1$s</xliff:g> degrees"</string>
 +
-     <string name="wallpaper_settings_title" msgid="5635129851136006383">"壁纸"</string>
-     <string name="style_and_wallpaper_settings_title" msgid="7580575814098427579">"样式和壁纸"</string>
-     <string name="wallpaper_settings_summary_default" msgid="7569803705735001813">"默认"</string>
+     <string name="wallpaper_settings_title" msgid="5635129851136006383">"Wallpaper"</string>
+     <string name="style_and_wallpaper_settings_title" msgid="7580575814098427579">"Styles and Wallpapers"</string>
+     <string name="wallpaper_settings_summary_default" msgid="7569803705735001813">"Default"</string>
 diff --git a/apps/Settings/res/values/arrays.xml b/apps/Settings/res/values/arrays.xml
 index 035feed6e..3d2e35421 100644
 --- a/apps/Settings/res/values/arrays.xml
@@ -191,7 +191,7 @@ Source path: `packages/apps/Settings/res/xml/display_settings.xml`
   android:title="@string/accelerometer_title"
   settings:keywords="@string/keywords_auto_rotate" settings:controller="com.android.settings.display.AutoRotatePreferenceController" />
 
-<--新添加的，用第一点加的词条填充菜单-->
+<--NewAdd，usestring entrypopulate the menu-->
   <ListPreference
     android:key="screen_rotate"
     android:title="@string/screen_rotate_title"
@@ -442,7 +442,7 @@ public class ScreenRotationPreferenceController extends AbstractPreferenceContro
 
             SystemProperties.set("persist.vendor.orientation", valueString);
             updateRotationPreferenceDescription((ScreenRotationListPreference) preference, value);
-            //点击后设备会重启
+            // of inactivitydevice
             Runtime.getRuntime().exec("sync");
             Runtime.getRuntime().exec("reboot");
             } catch (NumberFormatException e) {
@@ -499,7 +499,7 @@ public class ScreenRotationPreferenceController extends AbstractPreferenceContro
 #### Touch and Rotation
 
 ```diff
-//触摸随屏幕旋转patch
+//// Rotate touch with the screen rotation patch
 diff --git a/native/services/inputflinger/reader/mapper/TouchInputMapper.cpp b/native/services/inputflinger/reader/mapper/TouchInputMapper.cpp
 index 99a572a5f..e0d77e192 100644
 --- a/native/services/inputflinger/reader/mapper/TouchInputMapper.cpp
@@ -613,7 +613,7 @@ index 99a572a5f..e0d77e192 100644
  }
  
  const TouchInputMapper::VirtualKey* TouchInputMapper::findVirtualKeyHit(int32_t x, int32_t y) {
-//屏幕旋转patch
+//Screen rotationpatch
 diff --git a/native/services/surfaceflinger/SurfaceFlinger.cpp b/native/services/surfaceflinger/SurfaceFlinger.cpp
 old mode 100755
 new mode 100644
@@ -689,15 +689,15 @@ commit 1a0014d3f90650e18f45629e6f2448f9a2fafd1a
 Author: huhj <huhj1996@163.com>
 Date:   Tue Sep 12 14:33:58 2023 +0800
 
-    安卓11增加屏幕旋转角度UI
+    // Android 11: Add the screen-rotation-angle UI
 
 diff --git a/apps/Settings/res/values-zh-rCN/arrays.xml b/apps/Settings/res/values-zh-rCN/arrays.xml
 index 811911b3d..2a14f66b4 100644
 --- a/apps/Settings/res/values-zh-rCN/arrays.xml
 +++ b/apps/Settings/res/values-zh-rCN/arrays.xml
 @@ -38,6 +38,14 @@
-     <item msgid="1955784331962974678">"10 分钟"</item>
-     <item msgid="5578717731965793584">"30 分钟"</item>
+     <item msgid="1955784331962974678">"10 minutes"</item>
+     <item msgid="5578717731965793584">"30 minutes"</item>
    </string-array>
 +    <!-- added by forlinx. -->
 +  <string-array name="screen_rotate_entries">
@@ -708,23 +708,23 @@ index 811911b3d..2a14f66b4 100644
 +  </string-array>
 +
    <string-array name="dream_timeout_entries">
-     <item msgid="1999412608953538363">"永不"</item>
-     <item msgid="5533979945668138276">"15 秒"</item>
+     <item msgid="1999412608953538363">"Never"</item>
+     <item msgid="5533979945668138276">"15 seconds"</item>
 diff --git a/apps/Settings/res/values-zh-rCN/strings.xml b/apps/Settings/res/values-zh-rCN/strings.xml
 index f93320c0a..5ed5e56cf 100644
 --- a/apps/Settings/res/values-zh-rCN/strings.xml
 +++ b/apps/Settings/res/values-zh-rCN/strings.xml
 @@ -1253,6 +1253,10 @@
-     <string name="screen_timeout" msgid="7709947617767439410">"屏幕超时"</string>
-     <string name="screen_timeout_title" msgid="785134393520893049">"屏幕关闭"</string>
-     <string name="screen_timeout_summary" msgid="5558778019594643427">"闲置 <xliff:g id="TIMEOUT_DESCRIPTION">%1$s</xliff:g>后"</string>
+     <string name="screen_timeout" msgid="7709947617767439410">"Screen timeout"</string>
+     <string name="screen_timeout_title" msgid="785134393520893049">"Turn off screen"</string>
+     <string name="screen_timeout_summary" msgid="5558778019594643427">"After <xliff:g id="TIMEOUT_DESCRIPTION">%1$s</xliff:g> of inactivity"</string>
 +    <!-- added by forlinx. -->
-+    <string name="screen_rotate_title">屏幕旋转</string>
-+    <string name="screen_rotate_summary">控制屏幕方向</string>
++    <string name="screen_rotate_title">Screen rotation</string>
++    <string name="screen_rotate_summary">Control the screen orientation</string>
 +
-     <string name="wallpaper_settings_title" msgid="5635129851136006383">"壁纸"</string>
-     <string name="style_and_wallpaper_settings_title" msgid="7580575814098427579">"样式和壁纸"</string>
-     <string name="wallpaper_settings_summary_default" msgid="7569803705735001813">"默认"</string>
+     <string name="wallpaper_settings_title" msgid="5635129851136006383">"Wallpaper"</string>
+     <string name="style_and_wallpaper_settings_title" msgid="7580575814098427579">"Styles and Wallpapers"</string>
+     <string name="wallpaper_settings_summary_default" msgid="7569803705735001813">"Default"</string>
 diff --git a/apps/Settings/res/values/arrays.xml b/apps/Settings/res/values/arrays.xml
 index 035feed6e..9b3819b79 100644
 --- a/apps/Settings/res/values/arrays.xml
@@ -901,12 +901,12 @@ Build for method 1 (entries):
 
 ```shell
 source build/envsetup.sh;lunch ok3568_r-userdebug;make Settings
-把生成的out/target/product/ok3568_r/system_ext/priv-app/Settings替换板子里的Settings即可
+out/target/product/ok3568_r/system_ext/priv-app/SettingsReplace Settings on the board
 ```
 
 Build for method 2 (entries):
 
 ```shell
-//整编
+//full build
 source build/envsetup.sh;lunch ok3568_r-userdebug;./build.sh -UKAup
 ```

@@ -71,7 +71,7 @@ This guide provides detailed steps for installing Android Studio and building a 
 ### After Downloading, Place the Package in the Following Path Without Extracting It
 
 ```plain
-C:\Users\用户\.gradle\wrapper\dists\gradle-6.1.1-all\cfmwm155h49vnt3hynmlrsdst
+C:\Users\User\.gradle\wrapper\dists\gradle-6.1.1-all\cfmwm155h49vnt3hynmlrsdst
 ```
 
 ![Gradle package path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-installing-android-studio-guide-en/1731744937932_3425c260_e943_4615_9c39_2aa16cde7e06.png)
@@ -96,5 +96,5 @@ After configuring, sync again.
 Delete the Gradle package in the following path and sync again.
 
 ```plain
-C:\Users\用户\.gradle\wrapper\dists\gradle-6.1.1-all
+C:\Users\User\.gradle\wrapper\dists\gradle-6.1.1-all
 ```

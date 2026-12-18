@@ -49,11 +49,11 @@ Wed Oct 23 14:00:06 2024  0.000000 seconds
 ### 3.2 Creating the /dev/misc/rtc Node and Linking It to /dev/rtc0
 
 ```shell
-1.  /dev下没有misc目录，先创建目录
+1.  /devunderdoes not containmiscdirectory，Createdirectory
 ok3568_r:/dev # mkdir misc
-2.  尝试软链接
+2.  Create a symbolic link
 ok3568_r:/ # ln -s /dev/rtc0 /dev/misc/rtc
-3.  尝试使用hwclock命令
+3.  Try usinghwclockcommand
 ok3568_r:/ # date
 Wed Oct 23 13:56:22 CST 2024
 ok3568_r:/ # hwclock -w

@@ -25,7 +25,7 @@ Symptom: some customers only want to set the default screen rotation angle witho
 If the screen does not fill the display after rotation, disable the other VP interfaces and keep only the VP interface required by your screen (for example, to rotate only the MIPI screen, turn off HDMI).
 
 ```diff
-#旋转显示
+#Rotate display
 diff --git a/rockchip/rk356x/BoardConfig.mk b/rockchip/rk356x/BoardConfig.mk
 index e2773c1..68dcf62 100644
 --- a/rockchip/rk356x/BoardConfig.mk
@@ -40,7 +40,7 @@ index e2773c1..68dcf62 100644
  # Disable emulator for "make dist" until there is a 64-bit qemu kernel
  BUILD_EMULATOR := false
 
-#旋转触摸
+#Rotate touch
 diff --git a/frameworks/native/services/inputflinger/reader/mapper/TouchInputMapper.cpp b/frameworks/native/services/inputflinger/reader/mapper/TouchInputMapper.cpp
 index 99a572a5fd..5f5f207bdf 100644
 --- a/frameworks/native/services/inputflinger/reader/mapper/TouchInputMapper.cpp

@@ -29,29 +29,29 @@ Connect one USB port and one headphone jack to the development board respectivel
 ### 1.1 USB Ring Mic Information
 
 ```typescript
-品牌：bothlent（鱼亮科技）
+Brand:bothlent（）
 
-型号：BLS_BH6080_6MEMS_C_R
+Model:BLS_BH6080_6MEMS_C_R
 
-尺寸信息：85mm 直径 限高10mm 安装孔孔径 2.2mm
+Dimensions:85mm diameter maximum height10mm mounting-hole diameter 2.2mm
 
-MIC数量：板载6个MEMS 模拟硅MIC
+Microphone count:on-board6MEMS MIC
 
-MIC信噪比：SNR 65dB
+Microphone SNR:SNR 65dB
 
-MIC灵敏度：-32db 一致性正负2db
+Microphone sensitivity:-32db 2db
 
-唤醒距离：3～5m
+Wake-up distance:3～5m
 
-识别距离：3～5m
+Recognition distance:3～5m
 
-工作温度：-20°C~70°C
+Operating temperature:-20°C~70°C
 
-声源定位：6mic水平360度 (精度±15°)
+Sound-source localization:6michorizontal360 degrees ( degrees±15°)
 
-支持AEC功能、 拾音波束 (6mic支持3波束) 、 DNN降噪算法
+Supports AEC, sound pickup beams (3 beams with 6 microphones), and DNN noise reduction
 
-功耗要求：5V 80Ma (max)
+Power requirement:5V 80Ma (max)
 ```
 
 ## 2. Adding Kernel Configuration

@@ -221,11 +221,11 @@ index 7c0f41973..8da15fce2 100644
 We can verify whether the service has run by checking whether the shell commands above were executed.
 
 ```shell
-#sdk根目录下执行以下命令
+#sdkdirectoryunderwithundercommand
 source build/envsetup.sh;lunch 17
 mmm system/sepolicy
-# mmm system/sepolicy没报错的话就整编有报错的话解决avc的权限问题
-# 解决完后整编
+# mmm system/sepolicyerrorfull buildhaveerroravcpermissions
+# After resolving the issuefull build
 ./build.sh -UKAup
 ```
 
@@ -236,9 +236,9 @@ We can verify whether the service has run by checking whether the shell commands
 [OK3568 4.19.193 Android 11 Some Tools Not Found When a Binary Service Is in the Vendor Partition](https://forlinx-book.yuque.com/rh74yu/rkword/yus1mrd3xxc3fgil)
 
 ```shell
-#一般情况下可以通过logcat |grep Forlinx或dmesg |grep Forlinx来查看有没有myshell.sh中的打印
-#若有些平台修改了打印等级可能看不到，还可以通过以下串口的波特率来检查是否运行成功
-#默认/dev/ttyS3的波特率为9600，若运行成功则为115200
+# situationyou can uselogcat |grep Forlinxdmesg |grep ForlinxViewwhethermyshell.shinPrint
+#ifhaveplatformModifyPrintlevelmay not be visible，you can also usewithunderCheckissuccessful
+#Default/dev/ttyS3as9600，ifsuccessfulas115200
 1|ok3568_r:/ # stty -F /dev/ttyS3
 speed 115200 baud; line = 0;
 hupcl clocal

@@ -23,7 +23,7 @@ The routing table in Android 11 has a `main` table, so automatic updating can be
 ## 2. Applying the Patch
 
 ```diff
-0001_system_netd.patch 修改main 表优先级到9999， 作用：eth1 wlan0 访问内网
+0001_system_netd.patch Modifymain priorityto9999， use：eth1 wlan0 internal network
 diff --git a/server/RouteController.cpp b/server/RouteController.cpp
 old mode 100644
 new mode 100755
@@ -47,7 +47,7 @@ index 3ea5766..01be629
 +                        0, 0, IIF_NONE, OIF_NONE, INVALID_UID, INVALID_UID);
  }
 
-0002_frameworks_base_services.patch CS 不去teardown 分数低网络
+0002_frameworks_base_services.patch CS notteardown scorelownetwork
 diff --git a/services/core/java/com/android/server/ConnectivityService.java b/services/core/java/com/android/server/ConnectivityService.java
 index eb925c3..5bf6d08 100644
 --- a/services/core/java/com/android/server/ConnectivityService.java
@@ -117,7 +117,7 @@ index eb925c3..5bf6d08 100644
 	 
 	 
 
-如果网络还是存在断开，可试着打下面补丁
+If the network is still disconnected, try the patch below
 --- a/services/core/java/com/android/server/ConnectivityService.java
 +++ b/services/core/java/com/android/server/ConnectivityService.java
 @@ -2929,7 +2928,7 @@ public class ConnectivityService extends IConnectivityManager.Stub
@@ -140,7 +140,7 @@ index eb925c3..5bf6d08 100644
              if (null != event.mNewNetwork) {
                  notifyNetworkAvailable(event.mNewNetwork, event.mRequest);
                  
- 0003_frameworks_base_packages.patch  解决wifi ICON 显示不没网问题
+ 0003_frameworks_base_packages.patch  Fix the Wi-Fi icon incorrectly showing no network
  diff --git a/packages/SettingsLib/src/com/android/settingslib/wifi/WifiStatusTracker.java b/packages/SettingsLib/src/com/android/settingslib/wifi/WifiStatusTracker.java
 index 44c920c..38007a8 100644
 --- a/packages/SettingsLib/src/com/android/settingslib/wifi/WifiStatusTracker.java
@@ -180,7 +180,7 @@ index 3a45691..33ecdae 100644
          notifyListenersIfNecessary();
      }
  
-0004_frameworks_opt_Network_Score_Preferences_setup 如果想配制4G> WIFI > ETH， 可以调整分数，分数高作为外网，分数低作为内网
+0004_frameworks_opt_Network_Score_Preferences_setup 4G> WIFI > ETH， withscore，scorehighasexternal network，scorelowasinternal network
 cd 11/frameworks/opt/telephony$ git diff .
 diff --git a/src/java/com/android/internal/telephony/dataconnection/TelephonyNetworkFactory.java b/src/java/com/android/internal/telephony/dataconnection/TelephonyNetworkFactory.java
 index eff4340..282dd75 100644

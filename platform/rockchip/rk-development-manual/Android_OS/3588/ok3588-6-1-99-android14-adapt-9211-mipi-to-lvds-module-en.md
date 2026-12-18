@@ -112,10 +112,10 @@ The driver does not adapt to all panel parameters. You need to modify the driver
 /******************* Lvds Output Config ********************/
 // typedef enum LT9211_LVDSPORT_ENUM
 // {
-#define     LVDS_1PORT  0					//单路宏定义
-#define     LVDS_2PORT  1					//双路宏定义
+#define     LVDS_1PORT  0					//single-channel
+#define     LVDS_2PORT  1					//Dual-channel macro
 // }LT9211_LVDSPORT_ENUM;
-#define LVDS_PORTNUM 0						//选择是双路还是单路，0是单路，1是双路
+#define LVDS_PORTNUM 0						//Select single or dual channel: 0 for single, 1 for dual
 
 // typedef enum LT9211_LVDSMODE_ENUM
 // {
@@ -129,21 +129,21 @@ The driver does not adapt to all panel parameters. You need to modify the driver
 #define     VESA  0
 #define     JEIDA 1
 // }LT9211_LVDSDATAFORMAT_ENUM;
-#define LVDS_DATAFORMAT 0					//选择是VESA格式传输还是JEIDA格式传输，0是VESA，1是JEIDA
+#define LVDS_DATAFORMAT 0					//Select VESA or JEIDA data format: 0 for VESA, 1 for JEIDA
 
 // typedef enum LT9211_LVDSCOLORDEPTH_ENUM
 // {
 #define     DEPTH_6BIT  0
 #define     DEPTH_8BIT  1
 // }LT9211_LVDSCOLORDEPTH_ENUM;
-#define LVDS_COLORDEPTH 1					//选择位深，0是6位，1是8位
+#define LVDS_COLORDEPTH 1					//Select bit depth: 0 for 6-bit, 1 for 8-bit
 
 //#define LVDS_2PORT_SWAP
 /******************* Lvds Output Config ********************/
 
 
-////目前驱动中给出了一些屏参结构体的示例，根据需要可以添加自己的屏参结构体，并修改306行与307行传入的屏参结
-构体
+////The current driverprovides examples of panel-parameter structures，you can add your own panel-parameter structure as needed，and modify lines 306 and 307 to pass the desired panel parameters
+structure
 
 //hfp, hs, hbp, hact, htotal, vfp, vs, vbp, vact, vtotal, pixclk
 // static struct video_timing video_640x480_60Hz     = {8, 96, 40, 640, 800, 33, 2, 10, 480, 525, 25000};

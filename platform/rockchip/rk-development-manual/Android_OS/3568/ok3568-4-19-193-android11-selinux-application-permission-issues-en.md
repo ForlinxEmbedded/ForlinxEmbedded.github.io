@@ -83,7 +83,7 @@ Select the `vendor_init.te` file under the `device/rockchip/common/sepolicy/` pa
 
 ```plain
 forlinx@ubuntu:~/3568/OK3568-android11-source$ vi device/rockchip/common/sepolicy/vendor/vendor_init.te
-添加：
+Add:
 allow vendor_init system_data_file:dir { setattr };
 allow vendor_init system_prop:file { read };
 allow vendor_init default_prop:file { read };
@@ -93,7 +93,7 @@ Similarly, referring to the message in section 2.1, modify the `shell.te` file:
 
 ```plain
 forlinx@ubuntu:~/3568/OK3568-android11-source$ vi device/rockchip/common/sepolicy/vendor/shell.te
-添加：
+Add:
 allow shell adbd_prop:file { open getattr map };
 ```
 

@@ -79,11 +79,11 @@ UserState (0):
 inputMap: inputId -> TvInputState
 com.example.partnersupportsampletvinput/.SampleTvInputService/HW3: info: TvInputInfo{id=com.example.partnersupportsampletvinput/.SampleTvInputService/HW3, pkg=com.example.partnersupportsampletvinput, service=com.example.partnersupportsampletvinput.SampleTvInputService}; state: 0
 com.example.partnersupportsampletvinput/.SampleTvInputService/HW0: info: TvInputInfo{id=com.example.partnersupportsampletvinput/.SampleTvInputService/HW0, pkg=com.example.partnersupportsampletvinput, service=com.example.partnersupportsampletvinput.SampleTvInputService}; state: 0
-#上面我们可以看到有两个ID，一个是com.example.partnersupportsampletvinput/.SampleTvInputService/HW0以及com.example.partnersupportsampletvinput/.SampleTvInputService/HW3
+#abovewe can seethere are twoID，iscom.example.partnersupportsampletvinput/.SampleTvInputService/HW0andcom.example.partnersupportsampletvinput/.SampleTvInputService/HW3
 ......
 0: Connection{ mHardwareInfo: TvInputHardwareInfo {id=0, type=9, audio_type=0, audio_addr=null, hdmi_port=1, cable_connection_status=0}, mInfo: TvInputInfo{id=com.example.partnersupportsampletvinput/.SampleTvInputService/HW0, pkg=com.example.partnersupportsampletvinput, service=com.example.partnersupportsampletvinput.SampleTvInputService}, mCallback: android.media.tv.ITvInputHardwareCallbackStubProxy@990caac, mConfigs: [TvStreamConfig {mStreamId=1;mType=1;mGeneration=2}, TvStreamConfig {mStreamId=2;mType=1;mGeneration=2}], mCallingUid: 1000, mResolvedUserId: 0, mResourceClientProfile: android.media.tv.tunerresourcemanager.ResourceClientProfile@d6ee375 }
 3: Connection{ mHardwareInfo: TvInputHardwareInfo {id=3, type=2, audio_type=0, audio_addr=null, cable_connection_status=0}, mInfo: TvInputInfo{id=com.example.partnersupportsampletvinput/.SampleTvInputService/HW3, pkg=com.example.partnersupportsampletvinput, service=com.example.partnersupportsampletvinput.SampleTvInputService}, mCallback: android.media.tv.ITvInputHardwareCallbackStubProxy@302af0a, mConfigs: [TvStreamConfig 
-#这里我们可以看到HW0这个源的type=9，hdmi_port=1；HW3的type=2
+#Herewe can seeHW0sourcetype=9，hdmi_port=1；HW3type=2
 ```
 
 So we query the source code at: `frameworks/base/media/java/android/media/tv/TvInputInfo.java`

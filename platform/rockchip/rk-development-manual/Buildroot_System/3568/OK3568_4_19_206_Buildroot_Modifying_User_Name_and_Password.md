@@ -100,7 +100,7 @@ video:x:28:
 audio:x:29:
 tape:x:32:
 www-data:x:33:
-//节选
+//Excerpt
 ```
 
 Save and exit.

@@ -35,7 +35,7 @@ The Android 14 SDK for the 3588S2 adds a default screen density of 167. With non
 ## 3. Temporary Verification Method
 
 ```plain
-ok3588s2_c:/ # wm density 167 可以改dpi接口的比例，选择一个合适于自己的方法。
+ok3588s2_c:/ # wm density 167 You can change the DPI scaling ratio and select a suitable value.
 ```
 
 ## 4. Modification Method

@@ -48,7 +48,7 @@ Video Port0: ACTIVE
     Cluster0-win0: ACTIVE
         win_id: 0
         format: XB24 little-endian (0x34324258)[AFBC] SDR[0] color_space[0] glb_alpha[0xff]
-        rotate: xmirror: 0 ymirror: 0 rotate_90: 0 rotate_270: 1   //旋转状态
+        rotate: xmirror: 0 ymirror: 0 rotate_90: 0 rotate_270: 1   //rotation state
         csc: y2r[0] r2y[0] csc mode[0]
         zpos: 0
         src: pos[422, 58] rect[436 x 1164]

@@ -33,19 +33,19 @@ DeviceVector Engine::getDevicesForStrategyInt(legacy_strategy strategy,
 ## Solution:
 
 ```c
-case STRATEGY_MEDIA: {    // 在音频输出选择部分，始终优先选择扬声器 
-        // 首先获取可用扬声器设备  
+case STRATEGY_MEDIA: {    // In the audio-output selection section, always prefer the speaker 
+        // First get the available speaker device  
         DeviceVector speakerDevices = availableOutputDevices.getDevicesFromType(AUDIO_DEVICE_OUT_SPEAKER);  
 
-        // 如果扬声器设备可用，则将其设为默认输出  
-        /*判断取得的 speakerDevices 是否为空；
-          如果不为空，则清楚当前的设备列表（devices.clear();），
-          并将扬声器设备添加到 devices 列表中（devices.add(speakerDevices);）。
+        // If the speaker is available, use it as the default output  
+        /*Check whether speakerDevices is empty；
+          If it is not empty, clear the current device list（devices.clear();），
+          and add the speaker device to the devices list（devices.add(speakerDevices);）。
         */
-        ///强制为耳机输出
+        ///Force output to headphones
         if (!speakerDevices.isEmpty()) {  
-            devices.clear();  // 清除当前选择的设备  
-            devices.add(speakerDevices);  // 将扬声器设备添加到输出设备列表  
+            devices.clear();  // Clear the currently selected device  
+            devices.add(speakerDevices);  // Add the speaker device to the output-device list  
         }  
 
 
@@ -107,8 +107,8 @@ case STRATEGY_MEDIA: {    // 在音频输出选择部分，始终优先选择扬
 //         // STRATEGY_ENFORCED_AUDIBLE, AUDIO_DEVICE_NONE otherwise
 //         devices.add(devices2);
 
-            //处理 HDMI 系统音频模式：
-            //如果处于 HDMI 系统音频模式，则从设备列表中移除扬声器设备。
+            //Handle HDMI system-audio mode:
+            //If HDMI system-audio mode is active, remove the speaker device from the device list.
 //         // If hdmi system audio mode is on, remove speaker out of output list.
 //         if ((strategy == STRATEGY_MEDIA) &&
 //             (getForceUse(AUDIO_POLICY_FORCE_FOR_HDMI_SYSTEM_AUDIO) ==
@@ -216,20 +216,20 @@ index da114b3974..401982f0bf 100644
 -        // device is DEVICE_OUT_SPEAKER if we come from case STRATEGY_SONIFICATION or
 -        // STRATEGY_ENFORCED_AUDIBLE, AUDIO_DEVICE_NONE otherwise
 -        devices.add(devices2);
-+         // 强制将音频输出到耳机和喇叭 
++         // Force audio output to both headphones and speakers 
 +        DeviceVector headsetDevices = availableOutputDevices.getDevicesFromType(AUDIO_DEVICE_OUT_WIRED_HEADSET);  
 +        DeviceVector speakerDevices = availableOutputDevices.getDevicesFromType(AUDIO_DEVICE_OUT_SPEAKER);  
-+       //优先选择耳机设备，如果耳机可用则使用耳机，否则使用喇叭 
++       //Prefer the headset device; use the headset if available, otherwise use the speaker 
 +       if (!headsetDevices.isEmpty()) {  
-+            // 若有耳机则使用耳机 
-+            devices.clear();  // 清除当前选择的设备  
-+            devices.add(headsetDevices);  // erji设备添加到输出设备列表
++            // Use headphones if they are available 
++            devices.clear();  // Clear the currently selected device  
++            devices.add(headsetDevices);  // Headset device added to the output-device list
 +            
 +        } 
 +        else {  
-+            //否则使用喇叭 
-+            devices.clear();  // 清除当前选择的设备  
-+            devices.add(speakerDevices);  // erji设备添加到输出设备列表
++            //otherwise use the speaker 
++            devices.clear();  // Clear the currently selected device  
++            devices.add(speakerDevices);  // Headset device added to the output-device list
 +        }
 +       
 +       

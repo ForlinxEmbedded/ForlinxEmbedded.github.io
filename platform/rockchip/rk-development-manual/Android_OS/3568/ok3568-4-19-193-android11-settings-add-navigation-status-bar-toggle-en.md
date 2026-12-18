@@ -43,7 +43,7 @@ Source path: `packages/apps/Settings/res/values/strings.xml`
 Source path: `packages/apps/Settings/res/values-zh-rCN/strings.xml`
 
 ```xml
-<string name="hide_navigation">隐藏导航栏</string>
+<string name="hide_navigation">Hide navigation bar</string>
 ```
 
 Source path: `packages/apps/Settings/res/values/strings.xml`
@@ -97,9 +97,9 @@ PreferenceControllerMixin, Preference.OnPreferenceChangeListener {
 
     private static final boolean DEBUG = true;
 
-    private static final String KEY_HIDE_NAVIGATION = "hide_navigation"; //按钮键值
+    private static final String KEY_HIDE_NAVIGATION = "hide_navigation"; //Button key
 
-    public static final String ACTION_HIDE_NAVIGATION = "action.ACTION_HIDE_NAVIGATION"; //广播，用于实现导航栏隐藏和显示功能；
+    public static final String ACTION_HIDE_NAVIGATION = "action.ACTION_HIDE_NAVIGATION"; //broadcast used to hide or show the navigation bar;
 
 
     public HideNavigationPreferenceController(Context context) {
@@ -117,7 +117,7 @@ PreferenceControllerMixin, Preference.OnPreferenceChangeListener {
     }
 
     @Override
-    public void updateState(Preference preference) {  //当进入设置->显示界面时，获取导航栏状态，然后更新按钮状态
+    public void updateState(Preference preference) {  //When entering Settings > Display, get the navigation-bar state and update the button
         int value = Settings.Global.getInt(
             mContext.getContentResolver(), Settings.Global.SYSTEM_HIDE_NAVIGATION, 0);
         ((SwitchPreference) preference).setChecked(value != 0);
@@ -125,7 +125,7 @@ PreferenceControllerMixin, Preference.OnPreferenceChangeListener {
     }
 
     @Override
-    public boolean onPreferenceChange(Preference preference, Object newValue) { //点击按钮时，响应函数
+    public boolean onPreferenceChange(Preference preference, Object newValue) { //Response function when the button is clicked
         boolean value = (Boolean) newValue;
 
         if(DEBUG) {
@@ -133,10 +133,10 @@ PreferenceControllerMixin, Preference.OnPreferenceChangeListener {
         }
         Log.d(TAG, "onPreferenceChange, value is " + value);
         Settings.Global.putInt(
-            mContext.getContentResolver(), Settings.Global.SYSTEM_HIDE_NAVIGATION, value ? 1 : 0); //保存设置的导航栏状态；
+            mContext.getContentResolver(), Settings.Global.SYSTEM_HIDE_NAVIGATION, value ? 1 : 0); //Save the navigation-bar state.
 
 
-        Intent intent = new Intent(ACTION_HIDE_NAVIGATION); //发送广播，实现导航栏隐藏和显示功能
+        Intent intent = new Intent(ACTION_HIDE_NAVIGATION); //Send a broadcast to hide or show the navigation bar
         mContext.sendBroadcast(intent);
         return true;
     }
@@ -296,7 +296,7 @@ message GlobalSettingsProto {
 Update the variable just created:
 
 ```shell
-#sdk根目录下输入
+#Run from the SDK root directory
 make update-api
 ```
 
@@ -313,7 +313,7 @@ Source path: `frameworks/base/packages/SystemUI/src/com/android/systemui/statusb
  
 +    private static final String ACTION_HIDE_NAVIGATION = "action.ACTION_HIDE_NAVIGATION";
  
-//注册广播
+//Register broadcast
     @VisibleForTesting
     protected void registerBroadcastReceiver() {
         IntentFilter filter = new IntentFilter();
@@ -324,16 +324,16 @@ Source path: `frameworks/base/packages/SystemUI/src/com/android/systemui/statusb
         mBroadcastDispatcher.registerReceiver(mBroadcastReceiver, filter, null, UserHandle.ALL);
     }
  
-//接收广播
+//Receive broadcast
 @@ -2805,6 +2871,10 @@ public class StatusBar extends SystemUI implements DemoMode,
     private final BroadcastReceiver mBroadcastReceiver = new BroadcastReceiver() {
  
              else if (DevicePolicyManager.ACTION_SHOW_DEVICE_MONITORING_DIALOG.equals(action)) {
                  mQSPanel.showDeviceMonitoringDialog();
              }
-+           else if(ACTION_HIDE_NAVIGATION.equals(action)) {    //接收广播
++           else if(ACTION_HIDE_NAVIGATION.equals(action)) {    //Receive broadcast
 +                mHandler.removeMessages(MSG_HIDE_NAVIGATION_STATUS);
-+                mHandler.sendEmptyMessageDelayed(MSG_HIDE_NAVIGATION_STATUS, 350); //使用Handler来延时执行隐藏和显示功能，防止反复快速点击导航栏按钮导致异常；
++                mHandler.sendEmptyMessageDelayed(MSG_HIDE_NAVIGATION_STATUS, 350); //Use Handler to delay hiding and showing the navigation bar，prevent errors caused by repeatedly tapping the navigation-bar button；
 +            }
          }
 ```
@@ -341,7 +341,7 @@ Source path: `frameworks/base/packages/SystemUI/src/com/android/systemui/statusb
 After receiving `MSG_HIDE_NAVIGATION_STATUS`, execute the **setNavigationStatus** function.
 
 ```diff
-//接收MSG_HIDE_NAVIGATION_STATUS
+//Receive MSG_HIDE_NAVIGATION_STATUS
 @@ -1974,6 +2037,9 @@ public class StatusBar extends SystemUI implements DemoMode,
     protected class H extends Handler {
         @Override
@@ -377,11 +377,11 @@ The `setNavigationStatus` function is defined below. It reads the value of the g
         boolean hideNavStatus = Settings.Global.getInt(mContext.getContentResolver(),Settings.Global.SYSTEM_HIDE_NAVIGATION,0) != 0;
         if (!mHideNavStatus && !hideNavStatus){
             Log.d(TAG,"====== show Navigation ======");
-	    mPhoneStatusBarWindow.setVisibility(View.VISIBLE);//显示状态栏
+	    mPhoneStatusBarWindow.setVisibility(View.VISIBLE);//Show status bar
             NavigationBarView mNavigationBarView = mNavigationBarController.getDefaultNavigationBarView();
  
             if (mNavigationBarView == null)
-                mNavigationBarController.createNavigationBars(true,null);//显示导航栏
+                mNavigationBarController.createNavigationBars(true,null);//Show navigation bar
 			
             mHideNavStatus = true;
         }
@@ -390,11 +390,11 @@ The `setNavigationStatus` function is defined below. It reads the value of the g
     private void hideNavigation() {
         if (mHideNavStatus){
             Log.d(TAG,"====== hide Navigation ======");
-	    mPhoneStatusBarWindow.setVisibility(View.GONE);//隐藏状态栏
+	    mPhoneStatusBarWindow.setVisibility(View.GONE);//Hide status bar
             NavigationBarView mNavigationBarView = mNavigationBarController.getDefaultNavigationBarView();
  
             if (mNavigationBarView != null)
-                mNavigationBarController.hideNavigationBar();//隐藏导航栏
+                mNavigationBarController.hideNavigationBar();//Hide navigation bar
  
             mHideNavStatus = false;
         }
@@ -429,7 +429,7 @@ Finally, a check is also needed during initialization.
 +            Log.d(TAG, "====== Navigation ====== " + e);
 +        }
 +
-+	    setNavigationStatus();  开机设置导航栏状态
++	    setNavigationStatus();  Set navigation-bar state at boot
  
         if (ENABLE_LOCKSCREEN_WALLPAPER && mWallpaperSupported) {
             mLockscreenWallpaper = mLockscreenWallpaperLazy.get();

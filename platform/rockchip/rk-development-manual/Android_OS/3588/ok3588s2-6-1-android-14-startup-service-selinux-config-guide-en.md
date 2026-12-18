@@ -260,7 +260,7 @@ Perform a full build to generate the image.
 
 ```bash
 source build/envsetup.sh
-lunch     //选对应的平台
+lunch     //Select the corresponding platform
 ./build.sh -Aup
 ```
 
@@ -296,7 +296,7 @@ Expected results:
 ```latex
 getenforce: Enforcing
 /dev/ttyS9: crw-rw---- system system
-SELinux 类型: u:object_r:serial_device:s0
+SELinux type: u:object_r:serial_device:s0
 ```
 
 ### 3.3 Checking the Log

@@ -83,9 +83,9 @@ find: ‘out/target/product/ok3568_r/symbols/apex/com.android.art.debug/com.andr
 Read excludes: 4ms
 Traversed tree: 11140ms
 forlinx@forlinx:~/work/sdk/rockchip/ok3568/OK3568-android11-source$ ls -ll |grep android
--rw-rw-r--   1 forlinx forlinx   818861 10月 22 10:15 android.iml
--rw-rw-r--   1 forlinx forlinx    16569 10月 22 10:15 android.ipr
--rw-rw-r--   1 forlinx forlinx     2067 10月 22 09:49 android.iws
+-rw-rw-r--   1 forlinx forlinx   818861 10 22 10:15 android.iml
+-rw-rw-r--   1 forlinx forlinx    16569 10 22 10:15 android.ipr
+-rw-rw-r--   1 forlinx forlinx     2067 10 22 09:49 android.iws
 ```
 
 ## 3. Importing into Android Studio

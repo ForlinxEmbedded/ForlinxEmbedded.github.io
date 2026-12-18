@@ -42,7 +42,7 @@ index 8d2363b6e8..e30c033210 100644
                      grant = GRANT_INSTALL;
                  } else if (bp.isRuntime()) {
 -                    if (origPermissions.hasInstallPermission(bp.getName())
-+                    if (pkg.getPackageName().contains("应用包名")){
++                    if (pkg.getPackageName().contains("application package name")){
 +                        grant = GRANT_INSTALL;
 +                    }
 +                    else if (origPermissions.hasInstallPermission(bp.getName())
@@ -71,7 +71,7 @@ index 8d2363b6e8..e30c033210 100644
 ### 1.1 Command-Line Test
 
 ```shell
-console:/ # dumpsys package "应用包名"
+console:/ # dumpsys package "application package name"
 ...
     requested permissions:
       android.permission.INTERNET

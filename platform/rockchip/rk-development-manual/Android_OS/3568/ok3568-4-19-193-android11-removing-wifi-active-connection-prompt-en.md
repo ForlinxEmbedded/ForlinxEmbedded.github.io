@@ -41,7 +41,7 @@ private void autoSystemDefaultConnectWifi(Context context, String
         class broadcastReceiver extends BroadcastReceiver {
             @Override
             public void onReceive(Context context, Intent intent) {
-                Toast.makeText(context, "⽹络连接成功",
+                Toast.makeText(context, "⽹successful",
                                Toast.LENGTH_SHORT).show();
             }
         }
@@ -113,14 +113,14 @@ public static void autoConnectWifi(Context context, String ssid,
         ConnectivityManager.NetworkCallback() {
             @Override
             public void onAvailable(@NonNull Network network) {
-                // ⽹络可⽤时的处理逻辑
-                Toast.makeText(context, "⽹络可⽤",
+                // ⽹⽤
+                Toast.makeText(context, "⽹⽤",
                                Toast.LENGTH_SHORT).show();
             }
             @Override
             public void onUnavailable() {
-                // ⽹络不可⽤时的处理逻辑
-                Toast.makeText(context, "⽹络不可⽤",
+                // ⽹not⽤
+                Toast.makeText(context, "⽹not⽤",
                                Toast.LENGTH_SHORT).show();
             }
         };

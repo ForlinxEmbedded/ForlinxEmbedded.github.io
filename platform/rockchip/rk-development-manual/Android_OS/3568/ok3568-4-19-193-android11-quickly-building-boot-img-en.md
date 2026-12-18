@@ -103,6 +103,6 @@ Output path: `OK3568-android11-source/kernel/boot.img`. You can flash `boot.img`
 ```powershell
 #PC
 adb root && adb remount && adb push boot.img /data/ && adb shell
-#命令行
+# Command line
 cat /data/boot.img > /dev/block/by-name/boot;sync;reboot
 ```

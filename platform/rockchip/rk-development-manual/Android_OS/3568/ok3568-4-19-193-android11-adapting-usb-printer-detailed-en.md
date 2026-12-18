@@ -49,6 +49,6 @@ After a full build and flash, connect the printer and check whether the node is 
 Not all printers can be printed with the method below. If it does not work, the app layer needs to call the standard USB interface to operate; the system and lower layers support it.
 
 ```shell
-#客户可以root的话让他加root，/dev/usb/lp0节点要在.rc里加权限
+#If customer access is rooted, add root permission，/dev/usb/lp0The node requires permission in the .rc file
 cp /sdcard/img_src.pdf /dev/usb/lp0
 ```

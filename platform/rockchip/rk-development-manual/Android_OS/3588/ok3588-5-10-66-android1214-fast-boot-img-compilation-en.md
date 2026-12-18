@@ -153,6 +153,6 @@ The output path is `OK3588-android-source/kernel-5.10/boot.img`. You can flash `
 ```shell
 #PC
 adb root && adb remount && adb push boot.img /data/ && adb shell
-#命令行
+# Command line
 cat /data/boot.img > /dev/block/by-name/boot;sync;reboot
 ```

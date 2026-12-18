@@ -42,7 +42,7 @@ Source path: `OK3568-android11-source/hardware/rockchip/camera/etc/camera/camera
 <sensor.baseGainFactor value="0,1"/> <!-- HAL may override this value from CMC for RAW sensors -->
 <sensor.blackLevelPattern value="0,0,0,0"/>
 <sensor.maxAnalogSensitivity value="2400"/> <!-- HAL may override this value from CMC for RAW sensors -->
-<!-- !!!!!修改下面这个值即可 -->
+<!-- !!!!!Modify the value below -->
 <sensor.orientation value="180"/>
 ```
 

@@ -23,7 +23,7 @@ This guide describes how to remove the "Tablet starting normally..." prompt at b
 Source path: `packages/apps/Settings/res/layout/fallback_home_finishing_boot.xml`
 
 ```xml
-android:text=“@android:string/android_start_title” 就是"平板电脑正常启动"的提示语
+android:text=“@android:string/android_start_title” is"Tablet starts normally"prompt
 <FrameLayout
   xmlns:android="http://schemas.android.com/apk/res/android"
   android:layout_width="match_parent"

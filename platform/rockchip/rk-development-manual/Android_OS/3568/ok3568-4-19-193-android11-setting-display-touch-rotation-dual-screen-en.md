@@ -100,7 +100,7 @@ index 99a572a5fd..951c3cd525 100644
      if (viewportChanged) {
          mViewport = *newViewport;
  
-+        // 只处理主屏
++        // Only process the primary display
 +        if (mViewport.type == ViewportType::VIEWPORT_INTERNAL) {
 +            char property_data[128];
 +            property_get("ro.surface_flinger.primary_display_orientation", property_data, "");

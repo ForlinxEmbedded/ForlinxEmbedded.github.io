@@ -22,7 +22,7 @@ In the default Android 11 system image, mounting an EXT4-format hard disk fails.
 
 ## 2. Symptom
 
-1. Opening the USB drive in the UI shows that it needs formatting. ![](assets/1-20250626090442-bj9bnat.jpg)
+1. Opening the USB drive in the UI shows that it needs formatting.
 ![USB drive needs formatting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-mounting-ext4-hard-disk-en/1750902524374_100b2577_ccbf_46ac_8fd3_05be87cb54af.jpeg)
 
 2. Checking related information with logcat
@@ -238,16 +238,16 @@ ok3568_r:/ #
 Use `setenforce 0` to change the SELinux permission from Enforcing to Permissive (the default is Enforcing).
 
 ```plain
-具体的SElinux信息可在网上寻找
-SELinux模式
-enforcing模式：selinux强制执行访问控制规则，此模式为默认模式。
+You can find more details about SELinux online
+SELinux
+Enforcing mode:selinuxenforces access-control rules and is the default mode。
 
-permissive模式：selinux加载策略处于活动状态，但不强制执行访问控制规则，记录访问违规。
+Permissive mode:selinuxloads policies and logs violations but does not enforce access-control rules。
 
-disable模式：完全关闭selinux，不拒绝任何selinux违规，不予记录。
+disable：Completely disable SELinux; do not reject or log any SELinux violations.
 ```
 
-Unplug and replug the USB drive to test whether it mounts successfully. ![](assets/2-20250626093816-yywzh93.jpg)
+Unplug and replug the USB drive to test whether it mounts successfully.
 ![USB drive mounted successfully](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-mounting-ext4-hard-disk-en/1750902619348_c054100d_46c1_4a53_9bf3_36a40d5de793.jpeg)
 
 It mounts successfully and read/write operations work normally.

@@ -81,6 +81,6 @@ Output path: `OK3576-android14-source/kernel-6.1/boot.img`. You can flash `boot.
 ```shell
 #PC
 adb root && adb remount && adb push boot.img /data/ && adb shell
-#命令行
+# Command line
 cat /data/boot.img > /dev/block/by-name/boot;sync;reboot
 ```

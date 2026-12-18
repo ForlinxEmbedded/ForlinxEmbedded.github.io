@@ -51,9 +51,9 @@ index 430af5d..618d315 100644
 ## 3. Reading and Writing the System Property from the Command Line
 
 ```powershell
-#读
+#Read
 getprop persist.sys.source.version
-#写
+#Write
 setprop persist.sys.source.version R6
 ```
 
@@ -62,8 +62,8 @@ setprop persist.sys.source.version R6
 ```java
 import android.os.SystemProperties;
 
-//读
+//Read
 String ForlinxVer = SystemProperties.get("persist.forlinx.source.ver","");
-//写
+//Write
 SystemProperties.set("persist.forlinx.source.ver", "R6");
 ```

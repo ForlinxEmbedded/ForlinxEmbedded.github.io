@@ -55,10 +55,10 @@ unrecognized command line option ‘-Wimplicit-fallthrough=3
 
 The schematic is shown below.
 
-![Module schematic](https://tc-cdn.flowus.cn/oss/1914776b-b370-40f9-b2d7-e8cdc9d61964/image.png?time=1749259800&token=4867f068f475ff508b6abb7719d22178dbcda1ceff6c3373a8a792fd3cc1e949&role=sharePaid)
+![Module schematic](7d78a265-0afa-4004-9069-ccf6986ba3cf.png)
 
 ```xml
-    sdio_pwrseq: sdio-pwrseq {
+     sdio_pwrseq: sdio-pwrseq {
         compatible = "mmc-pwrseq-simple";
         clocks = <&rk809 1>;
         clock-names = "ext_clock";
@@ -72,14 +72,14 @@ The schematic is shown below.
          * - PDN (power down when low)
          */
         post-power-on-delay-ms = <200>;
-        //这里高电平触发的话这里写电平有效，反之同理
+        // Set the corresponding level active state if triggered by high level, and vice versa
         reset-gpios = <&gpio3 RK_PD4 GPIO_ACTIVE_LOW>;
     };
 
     wireless_wlan: wireless-wlan {
             compatible = "wlan-platdata";
             rockchip,grf = <&grf>;
-            wifi_chip_type = "ap6256";//这里写啥都行，RK框架不以这个来加载wifi固件
+            wifi_chip_type = "ap6256";// Any value is acceptable here, the RK framework does not use this to load the Wi-Fi firmware
             pinctrl-names = "default";
             pinctrl-0 = <&wifi_host_wake_irq>;
             WIFI,host_wake_irq = <&gpio0 RK_PD4 GPIO_ACTIVE_HIGH>;
@@ -90,14 +90,14 @@ The schematic is shown below.
 After the configuration is complete and the boot image is flashed, under normal conditions `/sys/bus/sdio/devices/` should show that the SDIO card was detected successfully. If it fails, check the hardware and device tree configuration. After the card is detected, record the VID and PID for system integration.
 
 ```shell
-#扫卡成功识别到设备
+# Device recognized successfully after SDIO card enumeration
 console:/sys/bus/sdio/devices # ls
 mmc3:0001:1
-#查询当前module的vid:pid
-console:cat /sys/bus/sdio/devices/mmc3\:0001\:1/uevent                                 <
+# Query the VID:PID of the current module
+console:cat /sys/bus/sdio/devices/mmc3\:0001\:1/uevent                                 
 DRIVER=wlan_sdio
 SDIO_CLASS=00
-#查询当前vid:pid，等等要根据vid和pid来insmod
+# Retrieve the current VID:PID value, we will perform the insmod operation later based on this VID and PID
 SDIO_ID=02DF:9159
 MODALIAS=sdio:c00v02DFd9159
 ```
@@ -210,7 +210,7 @@ PRODUCT_COPY_FILES += \
 WifiFirmwareFile := $(shell ls $(CUR_PATH)/wifi/firmware)
 PRODUCT_COPY_FILES += \
         $(foreach file, $(WifiFirmwareFile), $(CUR_PATH)/wifi/firmware/$(file):$(TARGET_COPY_OUT_VENDOR)/etc/firmware/$(file))
-#预置一下am510的配置文件
+# Pre-configure the am510 configuration file
 NxpFirmwareFile := $(shell ls $(CUR_PATH)/wifi/nxp)
 PRODUCT_COPY_FILES += \
         $(foreach file, $(NxpFirmwareFile), $(CUR_PATH)/wifi/nxp/$(file):$(TARGET_COPY_OUT_VENDOR)/firmware/nxp/$(file))
@@ -225,15 +225,13 @@ Rename this file to `wifi_mod_para_iw416.conf` and place it under `vendor/rockch
 
 ```makefile
 
-...
-
 SDIW612={
-cfg80211_wext=0xf   //指定使用的内核 API 类型，在这里是 cfg80211，对应的值为 0xf
-wfd_name=p2p     //指定 WiFi Direct（P2P）的名称
-max_vir_bss=1    //指定最大的虚拟基础设施数目
-cal_data_cfg=none  //指定校准数据的配置方式，这里设置为 none 表示没有校准数据配置
-drv_mode=7     //指定驱动模式，在这里设置为 7，具体的含义需要参考厂商的文档来确定
-fw_name=nxp/sduart_nw61x_v1.bin.se  //指定固件的名称,用于驱动该 WiFi 模块
+cfg80211_wext=0xf   //Specifies the type of kernel API to use. The value 0xf here corresponds to cfg80211
+wfd_name=p2p     //Specifies the name of WiFi Direct (P2P)
+max_vir_bss=1    //Specifies the maximum number of virtual infrastructure BSS
+cal_data_cfg=none  //Specifies the configuration method of calibration data. Setting it to none here means no calibration data configuration is required
+drv_mode=7     //Specifies the driver mode. The value is set to 7 here, and its specific definition should be confirmed by referring to the manufacturer's official documentation
+fw_name=nxp/sduart_nw61x_v1.bin.se  //Specifies the name of the firmware, which is used to drive the corresponding Wi-Fi module
 }
 
 SD8997 = {
@@ -259,7 +257,6 @@ SD8997 = {
 #	cal_data_cfg=nxp/WlanCalData_ext_8997_QFN_TB.conf
 #	drv_mode=7
 #}
-...
 ```
 
 It mainly records some configuration of the NXP chip used in the module. Our AM510 uses the iw416 IC, so find the corresponding configuration and modify it:

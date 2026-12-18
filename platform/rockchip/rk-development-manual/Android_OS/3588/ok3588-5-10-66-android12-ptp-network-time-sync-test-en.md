@@ -76,7 +76,7 @@ index 6dc06d53e..e88625441 100644
 ```
 
 ```shell
-#添加好后可以看看复用
+#After adding it, verify the pin multiplexing
 cat /sys/kernel/debug/pinctrl/pinctrl-rockchip-pinctrl/pinmux-pins 
 ```
 
@@ -88,12 +88,12 @@ Push `ptp4l` from the attachment to the file system of both boards via ADB, and 
 
 ```shell
 #Android
-#设备A
+#Device A
 ptp4l -i eth0 -m -H -s -f /data/ptp4l.conf
-#设备B
+#Device B
 ptp4l -i eth0 -m -H -f /data/ptp4l.conf
 
-#透过log可以查看当前对时delay
+#Use the log to view the current time-synchronization delay
 console:/ #
 tp4l -i eth0 -m -H -s -f /data/ptp4l.conf                                     <
 ptp4l[1732.602]: selected /dev/ptp0 as PTP clock

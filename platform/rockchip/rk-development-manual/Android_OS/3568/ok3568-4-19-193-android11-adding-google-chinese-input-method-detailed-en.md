@@ -145,13 +145,13 @@ Cause: the APK's library version is incorrect. Download an `armeabiv7a` library 
 ### 5.2 How to Obtain the Related Libraries and OAT Files If Only the APK Is Available
 
 ```powershell
-#先用adb安装apk
+# First install the APK via ADB
 adb install GooglePY.apk
 
-#用ime命令获取输入法包名
+# Use the ime command to get the package name of the input method
 ok3568_r:/ # ime list -s
 com.google.android.inputmethod.pinyin/.PinyinIME
 
-#随后用pm命令即可找到该包名相关的库和oat文件
+# Then use the pm path command to locate the libraries and oat files associated with this package
 ok3568_r:/ # pm path com.google.android.inputmethod.pinyin
 ```

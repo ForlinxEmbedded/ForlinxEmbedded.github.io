@@ -25,15 +25,15 @@ Solution for the issue where the camera fails to open when the app is reopened a
 With rk3588, after starting the camera app, repeatedly hotplugging the UVC camera has a probability of failing to release resources, causing subsequent opens to fail. There is no relevant reference online, and the fundamental resource-release error interface has not been found. As shown below:
 
 ```shell
-#复现后，lsof可以查看当前正在占用某节点的进程，如果释放资源失败会显示deleted状态
+#After reproducing the issue, lsof shows which process is using a node; if the resource cannot be released, it appears as deleted
 130|ok3588_c:/ # lsof |grep /dev/video59
 provider@2.4-ex   449 cameraserv    9u      CHR              81,59       0t0        480 /dev/video59 (deleted)
 provider@2.4-ex   449 cameraserv   36u      CHR              81,60       0t0        654 /dev/video59 (deleted)
 provider@2.4-ex   449 cameraserv   63u      CHR              81,73       0t0        659 /dev/video59 (deleted)
 ok3588_c:/ # kill 449
-#正常情况如下
-ok3588_c:/ # lsof |grep /dev/video59（未打开app）
-1|ok3588_c:/ # lsof |grep /dev/video59（打开app）
+#Normal output:
+ok3588_c:/ # lsof |grep /dev/video59（application closed）
+1|ok3588_c:/ # lsof |grep /dev/video59（application open）
 provider@2.4-ex  8453 cameraserv    9u      CHR              81,74       0t0        664 /dev/video59
 ```
 

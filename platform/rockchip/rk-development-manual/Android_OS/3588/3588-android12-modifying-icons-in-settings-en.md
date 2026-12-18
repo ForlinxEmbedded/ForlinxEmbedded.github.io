@@ -26,7 +26,7 @@ You can first search for the text to locate the relevant string file.
 
 ```plain
 source build/envsetup.sh
-resgrep "以太网0"
+resgrep "Ethernet 0"
 ```
 
 ## Locating the Icon Resource

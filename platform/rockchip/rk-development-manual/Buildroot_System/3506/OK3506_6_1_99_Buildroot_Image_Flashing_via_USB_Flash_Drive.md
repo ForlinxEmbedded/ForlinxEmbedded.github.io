@@ -159,8 +159,8 @@ index 54cbcf9c1..0b7ce5563 100644
      if (fd_dest < 0) {
 @@ -317,7 +352,7 @@ static int WriteIDBlock(PBYTE lpIDBlock, DWORD dwSectorNum, char *dest_path)
          //debug for 3308
-         //256 为128k 的起始位置
-         //每256k 备份一份
+         //256 is the starting position for 128 KB
+         //Back up one copy every 256 KB
 -        lseek64(fd_dest, (i * 512)*SECTOR_SIZE, SEEK_SET);
 +        lseek64(fd_dest, (i * 1024)*SECTOR_SIZE, SEEK_SET);
          if (write(fd_dest, lpIDBlock, dwSectorNum * SECTOR_SIZE) != dwSectorNum * SECTOR_SIZE) {

@@ -23,7 +23,7 @@ This guide describes how to enable WPA3 hotspots on the Haihua CM358.
 Solution: to support a WPA3-encrypted hotspot, the `host_mlme=1` parameter must be added when running `insmod`, so it is integrated in the framework.
 
 ```diff
-framework目录下：
+Under the framework directory:
 diff --git a/opt/net/wifi/libwifi_hal/wifi_hal_common.cpp b/opt/net/wifi/libwifi_hal/wifi_hal_common.cpp
 index 69f3ed3e2..5852d789a 100755
 --- a/opt/net/wifi/libwifi_hal/wifi_hal_common.cpp

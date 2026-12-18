@@ -38,23 +38,10 @@ Source path: `packages/apps/Launcher3/res/xml/default_workspace_5x5.xml`
 
 ```xml
 ......
-<favorites xmlns:launcher="http://schemas.android.com/apk/res-auto/com.android.launcher3">: 这是 XML 文件的根元素，表示这是一个用于定义收藏夹（favorites，即主屏幕上的图标）的文件。 xmlns:launcher 定义了一个命名空间，用于引用 Launcher3 自定义的属性。
-  <!-- ... -->: XML 注释，用于提供代码说明。
-  <resolve ...>: 这是一个关键的元素，用于定义一个应用图标或快捷方式。它尝试解析（resolve）一个特定的 intent，然后根据解析结果创建一个相应的图标。
-    launcher:container="-101": 表示该图标位于热座（Hotseat）区域，也就是屏幕底部的固定应用栏。 负数 container 值是用于区分热座和主屏幕页面
-    launcher:screen="0"、launcher:screen="1" 等: 表示该图标位于热座的哪个位置（从左到右）。 在热座里，可以理解为第几个应用.
-    launcher:x="0"、launcher:x="1" 等: 在热座里，x 坐标定义了这个应用在hotseat上的索引。
-    launcher:y="0": 表示该图标位于热座的哪一行（通常热座只有一行，所以 y 坐标为 0）。
-    launcher:screen="0" (主屏幕)， launcher:x="0"、launcher:y="-1": 在主屏幕上，表示图标所在的屏幕页数 (screen) 和坐标 (x 和 y)。 由于是 5x5 布局,可以理解为把屏幕分为了5行5列，这里面的x和y都表示网格坐标. 由于y是-1，所以可以理解为在最下面一栏，紧贴着hotseat上方。
-    <favorite launcher:uri="...">: 定义了一个特定的 intent URI，用于启动相应的应用或执行相应的操作。
-      launcher:uri="#Intent;action=android.intent.action.DIAL;end": 表示启动拨号应用。
-      launcher:uri="tel:123": 表示启动拨号应用并拨打号码 123。
-      launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MESSAGING;end": 表示启动短信应用。
-      launcher:uri="http://www.example.com/": 表示启动浏览器并打开 www.example.com 网站。
-      launcher:uri="#Intent;action=android.media.action.STILL_IMAGE_CAMERA;end": 表示启动相机应用。
-      launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_GALLERY;end": 表示启动相册应用。
-      launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MARKET;end": 表示启动应用商店。
-      ......
+<favorites ...>: Root element for Launcher3 favorites; launcher attributes define icons and shortcuts.<!-- XML comment describing the nearby launcher configuration. --><resolve ...>: Defines an application icon or shortcut by resolving a specific Intent and creating the matching icon.launcher:container="-101": Place this icon in the Hotseat area at the bottom of the screen. Negative container values distinguish the Hotseat from home-screen pages.Home-screen launcher-grid entry; adjust the screen and x/y coordinates to position the icon.    launcher:x="0"、launcher:x="1" etc.: ，x usehotseat。
+    launcher:y="0":  indicates （have，with y as 0）。
+Home-screen launcher-grid entry; adjust the screen and x/y coordinates to position the icon.    <favorite launcher:uri="...">:  intent URI，used forbootuse。
+launcher:uri="#Intent;action=android.intent.action.DIAL;end": Launch the dialer.launcher:uri="tel:123": Launch the dialer and call 123.launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MESSAGING;end": Launch the Messaging application.launcher:uri="http://www.example.com/": Launch the browser and open www.example.com.launcher:uri="#Intent;action=android.media.action.STILL_IMAGE_CAMERA;end": Launch the camera application.launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_GALLERY;end": Launch the Gallery application.launcher:uri="#Intent;action=android.intent.action.MAIN;category=android.intent.category.APP_MARKET;end": Launch the application store.      ......
 ```
 
 So the solution is simple: just remove the descriptions of these APKs.
@@ -77,7 +64,7 @@ index 31376e1d5e..9398deae9d 100644
  
 -    <!-- Hotseat (We use the screen as the position of the item in the hotseat) -->
 -    <!-- Messaging, [All Apps], Dialer -->
-+    <!-- 移除所有图标 -->
++    <!-- Remove all icons -->
  
 -    <resolve
 -        launcher:container="-101"
@@ -150,7 +137,7 @@ index bf3c62c77d..9398deae9d 100644
 -        <favorite launcher:uri="tel:123" />
 -        <favorite launcher:uri="#Intent;action=android.intent.action.CALL_BUTTON;end" />
 -    </resolve>
-+    <!-- 移除所有图标 -->
++    <!-- Remove all icons -->
  
 -    <resolve
 -        launcher:container="-101"
@@ -230,7 +217,7 @@ index ccdde2ca80..9398deae9d 100644
 -        <favorite launcher:uri="tel:123" />
 -        <favorite launcher:uri="#Intent;action=android.intent.action.CALL_BUTTON;end" />
 -    </resolve>
-+    <!-- 移除所有图标 -->
++    <!-- Remove all icons -->
  
 -    <resolve
 -        launcher:container="-101"
@@ -338,7 +325,7 @@ index fde482e7c4..73b9755411 100644
      private static boolean mIsEinkProduct = Utilities.isEinkProduct();
      private final String[] EINK_BLACKLIST = new String[] {
          "org.chromium.webview_shell",
-         //不需要的包名往这里写就行
+         //notrequiredWrite the package names here
 +        "android.rk.RockVideoPlayer",
 +        "acr.browser.barebones",
 +        "com.android.music",

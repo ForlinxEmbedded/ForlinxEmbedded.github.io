@@ -158,9 +158,9 @@ index 45ab36e..e73f0da 100755
 Applications performing `open`/`read`/`write` on the nodes will report AVC errors. However, GMS disables SELinux directly; for GMS, please add security policies yourself, which will not be described here.
 
 ```diff
-修改/OK3568-android11-source/device/rockchip/common/BoardConfig.mk文件
-BOARD_SELINUX_ENFORCING ?= false 表示关闭selinux模式
-BOARD_SELINUX_ENFORCING ?= true  表示开启selinux模式
+Modify /OK3568-android11-source/device/rockchip/common/BoardConfig.mk
+BOARD_SELINUX_ENFORCING ?= false Disable SELinux mode
+BOARD_SELINUX_ENFORCING ?= true  Enable SELinux mode
 ```
 
 After adding, compile and flash.

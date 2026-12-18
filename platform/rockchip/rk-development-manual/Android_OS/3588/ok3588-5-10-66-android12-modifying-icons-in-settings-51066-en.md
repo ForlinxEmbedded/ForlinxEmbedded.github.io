@@ -28,7 +28,7 @@ You can first search for the text to find the relevant string file.
 
 ```plain
 source build/envsetup.sh
-resgrep "以太网0"
+resgrep "Ethernet 0"
 ```
 
 The text location is shown below.

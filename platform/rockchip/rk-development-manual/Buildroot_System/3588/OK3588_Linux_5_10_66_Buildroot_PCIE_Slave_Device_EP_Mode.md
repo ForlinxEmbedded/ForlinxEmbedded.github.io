@@ -79,7 +79,7 @@ Replace the file in u-boot under the update package after entering the patch.
 The method of using patches to fix files under rkbin is somewhat cumbersome; you can directly replace the source code files:
 
 ```plain
-Rockchip_PCIE_EP_Stardard_Card_20231215\patch-kernel5.10\linux_base\源码目录\rkbin
+Rockchip_PCIE_EP_Stardard_Card_20231215\patch-kernel5.10\linux_base\source directory\rkbin
 ```
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/OK3588_Linux_5_10_66_Buildroot_PCIE_Slave_Device_EP_Mode/1731632829033_fe4096ce_35cb_4ae4_ac8e_68ca473da81d.png)
@@ -288,7 +288,7 @@ index 6dc06d53e..1848560bb 100644
 +                       reg = <0x0 0x3c000000 0x0 0x00400000>;
 +               };
 +               bar2_region: bar2-region@40000000 {
-+                       reg = <0x0 0x40000000 0x0 0x04000000>;// # Bar大小配置：0x04000000Bytes
++                       reg = <0x0 0x40000000 0x0 0x04000000>;// # BAR size configuration：0x04000000Bytes
                 };
  
                 /* Reserve 256MB memory for hdmirx-controller@fdee0000 */
@@ -353,7 +353,7 @@ After downloading the resources, copy the entire resource package to any directo
 Main modifications are as follows:
 
 ```bash
-## build_ep.sh 文件
+## build_ep.sh
 #/bin/sh!
 
 EP_CROSS_COMPILE=/home/forlinx/aarch64-buildroot-linux-gnu_sdk-buildroot/bin/aarch64-linux-		//Configure the toolchain
@@ -365,7 +365,7 @@ make -f ep.mk CROSS_COMPILE=${EP_CROSS_COMPILE} MEM_CONFIG=${EP_MEM_CONFIG} $1
 ```
 
 ```bash
-## build_rc.sh 文件
+## build_rc.sh
 #/bin/sh!
 
 #RC_ARCH=x86

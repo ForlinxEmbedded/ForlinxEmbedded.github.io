@@ -49,7 +49,7 @@ OK3576-C only needs to modify `apns-full-conf.xml`.
 Add the following before `</apns>` in `vendor/rockchip/common/phone/etc/apns-full-conf.xml`:
 
 ```xml
-  <apn carrier="中国移动物联网 (CMIOT)"
+  <apn carrier="China Mobile IoT (CMIOT)"
       mcc="460"
       mnc="24"
       apn="CMIOT"
@@ -72,7 +72,7 @@ Expected result:
 
 ```latex
 46024
-中国移动
+China Mobile
 ```
 
 #### Querying the Android APN Database
@@ -85,7 +85,7 @@ adb shell content query --uri content://telephony/carriers --projection name,num
 Expected result:
 
 ```latex
-name=中国移动物联网 (CMIOT), numeric=46024, mcc=460, mnc=24, apn=CMIOT
+name=China Mobile IoT (CMIOT), numeric=46024, mcc=460, mnc=24, apn=CMIOT
 ```
 
 If the device does not support `--where`:

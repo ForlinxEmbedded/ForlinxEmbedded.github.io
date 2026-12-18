@@ -38,7 +38,7 @@ The setting method in the APK is as follows:
 import android.content.ContentResolver;
 import android.provider.Settings;
 ContentResolver contentResolver = this.getContentResolver();
-//def_net_ethx_staticinfo用于储存eth1的静态ip信息，格式为：ip、mask长度、gateway、dns1、dns2
+//def_net_ethx_staticinfoStores the static IP information for eth1 in the format:ip、mask degrees、gateway、dns1、dns2
 Settings.Global.putString(contentResolver, "def_net_ethx_staticinfo", "192.168.1.66,24,192.168.1.1,8.8.8.8,8.8.4.4");
 ```
 

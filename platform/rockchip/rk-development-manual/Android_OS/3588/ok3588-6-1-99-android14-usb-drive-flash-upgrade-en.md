@@ -58,7 +58,7 @@ if (usb_config != usb_state) {
 
     ui->SetEnableFastbootdLogo(fastboot);
 
-    auto ret = fastboot ? StartFastboot(device, args) : start_recovery(device, args, &rksdboot);    //进入recovery
+    auto ret = fastboot ? StartFastboot(device, args) : start_recovery(device, args, &rksdboot);    //enterrecovery
 
     if (ret == Device::KEY_INTERRUPTED) {
       ret = action.exchange(ret);
@@ -80,7 +80,7 @@ ui->SetBackground(RecoveryUI::INSTALLING_UPDATE);
     ui->Print("start USB upgrade...\\n");
 
     if (bUpdateIDBlock)
-    bRet= do_rk_firmware_upgrade(pFwPath,(void *)handle_upgrade_callback,(void *)handle_upgrade_progress_callback);   //更新固件的api
+    bRet= do_rk_firmware_upgrade(pFwPath,(void *)handle_upgrade_callback,(void *)handle_upgrade_progress_callback);   //Firmware update API
     else
     bRet = do_rk_partition_upgrade(pFwPath,(void *)handle_upgrade_callback,(void *)handle_upgrade_progress_callback);
     ui->SetProgressType(RecoveryUI::EMPTY);
@@ -115,9 +115,9 @@ scanning bus usb@fc840000 for devices... 1 USB Device(s) found
 scanning bus usb@fc880000 for devices... 1 USB Device(s) found
 scanning bus usb@fc8c0000 for devices... 2 USB Device(s) found
 scanning bus usb@fc400000 for devices... 1 USB Device(s) found
-       scanning usb for storage devices... 1 Storage Device(s) found          //扫描USB存储设备
+       scanning usb for storage devices... 1 Storage Device(s) found          //Scan USB storage devices
 Scanning usb 0 ...                                      
-=== Booting from usb 0 ===                      //从 usb 0设备启动
+=== Booting from usb 0 ===                      //Boot from USB device 0
 Minidump: init...
 RESC: 'boot', blk@0x0001f600
 ```

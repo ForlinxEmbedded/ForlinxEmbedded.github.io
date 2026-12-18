@@ -30,11 +30,11 @@ forlinx@ubuntu18:~/3568-anroid/OK3568-android11-source/frameworks/base/core/res/
 Approximately lines 2422 to 2426.
 
 ```plain
-2422     <!-- Whether safe headphone volume is enabled or not (country specific). -->		//安全音量功能
-2423     <bool name="config_safe_media_volume_enabled">false</bool>					//将bool值的true改成false
+2422     <!-- Whether safe headphone volume is enabled or not (country specific). -->		//safe-volume feature
+2423     <bool name="config_safe_media_volume_enabled">false</bool>					//Change the Boolean value from true to false
 2424
-2425     <!-- Whether safe headphone volume warning dialog is disabled on Vol+ (operator specific). -->		//安全音量对话框
-2426     <bool name="config_safe_media_disable_on_volume_up">false</bool>		//将bool值的true改成false
+2425     <!-- Whether safe headphone volume warning dialog is disabled on Vol+ (operator specific). -->		//safe-volume dialog
+2426     <bool name="config_safe_media_disable_on_volume_up">false</bool>		//Change the Boolean value from true to false
 ```
 
 The result after modification is shown below.

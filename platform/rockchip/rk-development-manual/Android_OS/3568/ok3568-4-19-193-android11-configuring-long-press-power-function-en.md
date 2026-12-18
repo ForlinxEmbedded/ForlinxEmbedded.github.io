@@ -71,7 +71,7 @@ index d966f36bec..276d83e951 100755
      static final int LONG_PRESS_POWER_SHUT_OFF_NO_CONFIRM = 3;
      static final int LONG_PRESS_POWER_GO_TO_VOICE_ASSIST = 4;
      static final int LONG_PRESS_POWER_ASSISTANT = 5; // Settings.Secure.ASSISTANT
-+    static final int LONG_PRESS_POWER_REBOOT =6; //reboot		//定义了键值6
++    static final int LONG_PRESS_POWER_REBOOT =6; //reboot		//6
 
      // must match: config_veryLongPresOnPowerBehavior in config.xml
      static final int VERY_LONG_PRESS_POWER_NOTHING = 0;
@@ -79,7 +79,7 @@ index d966f36bec..276d83e951 100755
                  final int powerKeyDeviceId = Integer.MIN_VALUE;
                  launchAssistAction(null, powerKeyDeviceId);
                  break;
-+            case LONG_PRESS_POWER_REBOOT:		//对于重启选项的描述
++            case LONG_PRESS_POWER_REBOOT:		//
 +                mPowerKeyHandled = true;
 +                performHapticFeedback(HapticFeedbackConstants.LONG_PRESS, false,
 +                        "Power - Long Press - reboot");
@@ -93,7 +93,7 @@ index d966f36bec..276d83e951 100755
              case LONG_PRESS_POWER_ASSISTANT:
                  return "LONG_PRESS_POWER_ASSISTANT";
 +            case LONG_PRESS_POWER_REBOOT:
-+                return "LONG_PRESS_POWER_REBOOT";			//返回打印信息，调试用
++                return "LONG_PRESS_POWER_REBOOT";			//Return diagnostic text for debugging
              default:
                  return Integer.toString(behavior);
          }

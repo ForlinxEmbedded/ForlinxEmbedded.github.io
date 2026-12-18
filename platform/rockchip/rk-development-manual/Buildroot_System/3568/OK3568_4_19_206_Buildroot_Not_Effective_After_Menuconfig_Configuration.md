@@ -102,7 +102,7 @@ source/buildroot/output/OK3568/.rockchipconfig Config.in
 < BR2_CCACHE_USE_BASEDIR=y
 ---
 > # BR2_CCACHE is not set
-Found old config, override it? (y/n): n   //选no
+Found old config, override it? (y/n): n   //select no
 2024-08-02T13:50:23 >>>   Finalizing target directory
 2024-08-02T13:50:25 >>>   Sanitizing RPATH in target tree
 2024-08-02T13:50:41 >>>   Copying overlay board/rockchip/common/base

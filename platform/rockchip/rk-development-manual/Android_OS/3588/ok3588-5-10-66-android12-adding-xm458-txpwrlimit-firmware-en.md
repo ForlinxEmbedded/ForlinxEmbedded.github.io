@@ -135,7 +135,7 @@ ok3588_c:/ #
 ```shell
 ok3588_c:/ # insmod /vendor/lib/modules/mlan.ko
 ok3588_c:/ # insmod /vendor/lib/modules/moal.ko drv_mode=1 sta_name=wlan cal_data_cfg=none ps_mode=2 auto_ds=2 cfg80211_wext=0xf txpwrlimit_cfg=txpwrlimit.bin  fw_name=pcieuart9098_combo_v1.bin
-ok3588_c:/ # dmesg | grep txpwrlimit.bin    //打印如下说明txpwrlimit固件加载进去了
+ok3588_c:/ # dmesg | grep txpwrlimit.bin    //The following output shows that the txpwrlimit firmware was loaded
 [   72.902932] Download txpwrlimit_cfg=txpwrlimit.bin
 [   72.963172] Download txpwrlimit_cfg=txpwrlimit.bin
 ```
@@ -252,7 +252,7 @@ index 0000000000..e73ef69a49
 ### 3.3 Verifying Whether Firmware Loading Takes Effect
 
 ```shell
-ok3588_c:/ # dmesg | grep txpwrlimit.bin    //打印如下说明txpwrlimit固件加载进去了
+ok3588_c:/ # dmesg | grep txpwrlimit.bin    //The following output shows that the txpwrlimit firmware was loaded
 [   72.902932] Download txpwrlimit_cfg=txpwrlimit.bin
 [   72.963172] Download txpwrlimit_cfg=txpwrlimit.bin
 ```

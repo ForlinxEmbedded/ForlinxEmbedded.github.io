@@ -39,7 +39,7 @@ sudo apt update;sudo apt install cmake
 Building Android libraries requires the NDK environment. The default script uses `android-ndk-r10d`. The download path for the r10d NDK can be found in `build/android/ndk_links.md` under the source directory.
 
 ```shell
-#下载r11的ndk
+#Download the R11 NDK
 wget https://dl.google.com/android/repository/android-ndk-r11-linux-x86_64.zip
 mkdir ndk_r11
 unzip android-ndk-r11-linux-x86_64.zip -d ./ndk_r11/
@@ -55,7 +55,7 @@ Modify the `ANDROID_NDK` variable path in `env_setup.sh`.
 #################################################
 
 NDK_SEARCH_PATH=(
-    #我的ndk在这个路径
+    #My NDK is in this path
 +    /mnt/mpp/ndk_r11/
     ~/work/android/ndk/
 )
@@ -91,7 +91,7 @@ C++ does not support out-of-order initialization. To initialize at declaration t
 Solution:
 
 ```diff
-修改default_ref_cfg的初始化赋值为顺序初始化
+Change default_ref_cfg initialization to sequential initialization
 
 // static const MppEncRefCfgImpl default_ref_cfg = {
 //     .name               = module_name,
@@ -146,7 +146,7 @@ Most likely a value is missing from the initializer inside the structure braces,
 Solution:
 
 ```c
-//MppEncRefCfgImpl_t定义如下
+//MppEncRefCfgImpl_tunder
 typedef struct MppEncRefCfgImpl_t {
     const char          *name;
     RK_S32              ready;
@@ -168,7 +168,7 @@ typedef struct MppEncRefCfgImpl_t {
 ```
 
 ```c
-//报错地方我们只初始化了11个变量因此再补一个
+//At the error locationonly 11 variables were initialized, so add one more
 static const MppEncRefCfgImpl default_ref_cfg = {
     module_name,    // .name
     1,              // .ready
@@ -235,23 +235,23 @@ Makefile    mpi_dec_mt_test      mpi_dec_nt_test     mpi_enc_mt_test  mpi_rc2_te
 ## 4. Testing
 
 ```shell
-mpi_enc_test 的命令参数中，图像宽度（w）图像高度（h），码流类型（t）为强制要求参数，
-其他参数如输入文件（i），输出文件（o），编码帧数（n）等为可选参数。
-如果没有指定输入文件，mpi_enc_test会生成默认彩条图像进行编码。
-以编码/sdcard 下的 soccer_720x480_30fps.yuv 文件 10 帧为例，对 demo 和输出进行说明。
+mpi_enc_test command parameters:， degrees（w）high degrees（h），stream type（t）are required，
+Other parameters, such as input file (i), output file (o), and encoded frame count (n), are optional.
+If no input file is specified，mpi_enc_testgenerate a default color-bar image for encoding。
+For encoding/sdcard under soccer_720x480_30fps.yuv file 10 as an example, describe the demo and output.
 
-运行的命令为：
+The command is:
 mpi_enc_test -w 720 -h 480 -t 7 -i /sdcard/soccer_720x480_30fps.yuv -o /sdcard/out.h264 -n 10
 
-mpi_dec_test 的命令参数中，输入文件（i），码流类型（t）为强制要求的参数，其他参数如输出文件（o），图像宽度（w）图像高度（h），
-解码帧数（n）等为可选参数，影响不大。
-后面的打印显示了 MPP 库支持的 coding 格式，支持 MPEG2/4，H.263/4/5，VP8/9 的解码，id 后的数字为格式对应的-t 项后的参数值。
-参数值来源于 OMX 的定义，HEVC 和 AVS 的格式参数值与其他的格式参数值区别较大，需要留意。
-然后以/sdcard/下的 tennis200.h264 解码 10 帧为例，对 demo 和输出进行说明。
+mpi_dec_test command parameters:，inputfile（i），stream type（t）asrequiredparameters，Other parametersoutputfile（o）， degrees（w）high degrees（h），
+Decoded frame count（n）etc.is optional，has little effect。
+The following output shows MPP supports coding format，supports MPEG2/4，H.263/4/5，VP8/9 decode，id  of inactivitynumberasformat-t  of inactivityparameters。
+parametersis derived from OMX ，HEVC and AVS formatparametersformatparametersdiffers substantially，requires attention。
+ of inactivitywith/sdcard/under tennis200.h264 decode 10 as an example, describe the demo and output.
 
-运行的命令为：
+The command is:
 mpi_dec_test -t 7 -i /sdcard/tennis200.h264 -n 10
--t 7 表示是 H.264 码流，-i 表示输入文件，-n 10 表示解码 10 帧
+-t 7  indicates is H.264 ，-i  indicates inputfile，-n 10  indicates decode 10 
 ```
 
 ## 5. Problems Encountered

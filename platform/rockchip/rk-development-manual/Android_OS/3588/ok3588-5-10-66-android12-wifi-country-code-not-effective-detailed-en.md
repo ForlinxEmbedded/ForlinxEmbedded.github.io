@@ -34,7 +34,7 @@ Put `regulatory.dh` and `regulatory.db.p7s` directly under `/lib/firmware/`; the
 
 ```shell
  openssl asn1parse -out tmp.hex -i -inform PEM < wens.x509.pem
- hexdump -v -e '1/1 "0x%02x, "' tmp.hex | sed 's/, $//' > sforshee.hex(PS: 检查尾部数据是否全,  sforshee.hex修正内容，删掉多余0x)   
+ hexdump -v -e '1/1 "0x%02x, "' tmp.hex | sed 's/, $//' > sforshee.hex(PS: Check whether the trailing data is complete,  sforshee.hexCorrected content with extra 0x values removed)   
 ```
 
 ## 5. Replace the Content of `sforshee.hex` in the Kernel Source at `net/wireless/certs/`

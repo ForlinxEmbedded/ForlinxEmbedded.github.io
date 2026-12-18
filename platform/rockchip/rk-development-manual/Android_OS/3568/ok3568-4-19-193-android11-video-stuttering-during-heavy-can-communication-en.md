@@ -60,7 +60,7 @@ index f878e354d7..4efd1df7cf 100644
 ### 4.1 Checking Which Core a Process Is Currently Running On
 
 ```shell
- #中间的数字即代表当前被绑定的核心
+ #The number identifies the CPU core currently bound
  ok3568_r:/ # ps -eo pid,psr,comm |grep -w '3'
      3   0 [rcu_gp]
     26   3 [cpuhp/3]

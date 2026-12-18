@@ -123,8 +123,8 @@ On a test board with root debug privileges, set the time conditions required by 
 
 ```bash
 adb root
-adb shell settings put global auto_time 0      //关闭自动对时
-adb shell date -u 010100001970.00    //设置系统时钟为1970/01/01
+adb shell settings put global auto_time 0      //Disable automatic time synchronization
+adb shell date -u 010100001970.00    //Set the system clock to1970/01/01
 ```
 
 Connect to the original problem hotspot, or a test hotspot with a DHCP lease of `157680000` seconds, and check:

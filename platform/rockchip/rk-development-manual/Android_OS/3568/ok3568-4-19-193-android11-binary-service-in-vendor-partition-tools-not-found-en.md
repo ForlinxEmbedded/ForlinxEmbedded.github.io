@@ -54,9 +54,9 @@ cc_binary {
 ### 3.1 If Source Code Is Available, Modify the Source Code
 
 ```shell
-调⽤前可以先导⼊system的path，如：
+Before calling it, you can first add the system path, for example:
 system("export PATH=$PATH:/system/bin; pm install vendor/bin/app-debug.apk");
-注意：system函数实现是fork⼦进程，不能单独执⾏export再执⾏pm install，⼀定要连⼀起执⾏；
+Note: the system function forks a child process. Do not run export and pm install separately; run them together.
 ```
 
 ### 3.2 If No Source Code Is Available, Use Symbolic Links

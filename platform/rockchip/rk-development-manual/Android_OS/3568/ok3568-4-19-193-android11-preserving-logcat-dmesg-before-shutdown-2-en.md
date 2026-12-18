@@ -42,10 +42,10 @@ ramoops {
 
 ```shell
 130|root@rk3399:/sys/fs/pstore # ls
-dmesg-ramoops-0   上次内核panic后保存的log。
-pmsg-ramoops-0    上次用户空间的log，android的log。
-ftrace-ramoops-0    打印某个时间段内的function trace。
-console-ramoops-0  last_log 上次启动的kernel log，但只保存了优先级比默认log level 高的
+dmesg-ramoops-0   Log saved after the previous kernel panic.
+pmsg-ramoops-0    Log from the previous userspace session and Android log.
+ftrace-ramoops-0    Print the function trace for a specific time period.
+console-ramoops-0  last_log Kernel log from the previous boot; only messages with priority higher than the default log level are retained
 log。
 ```
 
@@ -54,7 +54,7 @@ log。
 ```shell
 cat dmesg-ramoops-0
 cat console-ramoops-0
-logcat -L （pmsg-ramoops-0） 通过logcat 取出来并解析pull out by logcat and parse
+logcat -L （pmsg-ramoops-0） Extract and parse it with logcat
 #logcat -L /sys/fs/pstore/pmsg-ramoops-0 > /sdcard/logcat_last_crash.log
 #adb pull logcat_last_crash.log ./
 cat ftrace-ramoops-0

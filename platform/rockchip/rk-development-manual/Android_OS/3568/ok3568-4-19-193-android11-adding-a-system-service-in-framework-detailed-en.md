@@ -288,9 +288,9 @@ Source path: `framework/base/Android.bp`
 ## 8. Building
 
 ```shell
-#更新current.txt
+#Update current.txt
 make update-api
-#安卓镜像并打包或整编（具体看平台命令）
+#Build and package the Android image（depending on the platform command）
 ./build.sh -Aup
 ```
 
@@ -365,9 +365,9 @@ Cause: only `framework.jar` was pushed, so the app call failed and the `setNavig
 Solution: build Android or perform a full build and flash.
 
 ```shell
-#编译安卓
+#Build Android
 ./build.sh -Aup
-#命令行验证
+#Command-line verification
 console:/ # service list |grep forlinx
 59      forlinx_test: [android.os.ITestManager]
 ```

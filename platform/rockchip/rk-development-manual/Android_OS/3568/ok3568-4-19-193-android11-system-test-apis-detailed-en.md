@@ -37,7 +37,7 @@ CPU part        : 0xd05
 CPU revision    : 0
 
 Hardware        : Forlinx OK3568-C Board
-#这个是我们要的
+#This is the one we need
 Serial          : b101b2ed7a776de1
 ```
 
@@ -45,29 +45,29 @@ Serial          : b101b2ed7a776de1
 public static String getCPUSerial() {
             String str = "", strCPU = "", cpuAddress = "0000000000000000";
             try {
-                //读取CPU信息
+                //Read the CPU information
                 Process pp = Runtime.getRuntime().exec("cat /proc/cpuinfo");
                 InputStreamReader ir = new InputStreamReader(pp.getInputStream());
                 LineNumberReader input = new LineNumberReader(ir);
-                //查找CPU序列号
+                //Find the CPU serial number
                 for (int i = 1; i < 100; i++) {
                     str = input.readLine();
                     if (str != null) {
-                        //查找到序列号所在行
+                        //Find the line containing the serial number
                         if (str.indexOf("Serial") > -1) {
-                            //提取序列号
+                            //Extractserial number
                             strCPU = str.substring(str.indexOf(":") + 1, str.length());
-                            //去空格
+                            //Remove whitespace
                             cpuAddress = strCPU.trim();
                             break;
                         }
                     }else{
-                        //文件结尾
+                        //file
                         break;
                     }
                 }
             } catch (IOException ex) {
-                //赋予默认值
+                //AssignDefault
                 ex.printStackTrace();
             }
             return cpuAddress;
@@ -95,7 +95,7 @@ Note: **on Android 11, reflection access to hidden APIs is restricted**, so afte
 <uses-permission android:name="android.permission.MAINLINE_NETWORK_STACK"
   tools:ignore="ProtectedPermissions" />
 
-12的客户自行添加一下：android:sharedUserId="android.uid.system"
+12The customer canAddunder：android:sharedUserId="android.uid.system"
 ```
 
 ```java
@@ -111,7 +111,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;   
      /**
-     * 设置以太网静态态获取IP
+     * SetwithstaticGetIP
      */  
     @Override
     public boolean setStaticIpConfig(String iFace, String mEthIpAddress, String mEthNetmask, String mEthGateway, 
@@ -128,17 +128,17 @@ import java.util.Map;
         
         try {
             Class<?> ethernetManagerCls = Class.forName("android.net.EthernetManager");
-            //获取EthernetManager实例
+            //Get the EthernetManager instance
             Object ethManager = mContext.getSystemService("ethernet");
-            //创建StaticIpConfiguration
+            //CreateStaticIpConfiguration
             Object staticIpConfiguration = newStaticIpConfiguration(mEthIpAddress, mEthNetmask, mEthGateway, mEthdns1, mEthdns2);
-            //创建IpConfiguration
+            //Create IpConfiguration
             Object ipConfiguration = newIpConfiguration(staticIpConfiguration);
-            //获取EthernetManager的setConfiguration()
+            //Get EthernetManager.setConfiguration()
             Method setConfigurationMethod = ethernetManagerCls.getDeclaredMethod("setConfiguration", String.class, ipConfiguration.getClass());
-            //保存静态ip设置
+            //Save static IP settings
             saveIpSettings(mContext, mEthIpAddress, mEthNetmask, mEthGateway, mEthdns1, mEthdns2);
-            //设置静态IP
+            //SetstaticIP
             setConfigurationMethod.invoke(ethManager, iFace, ipConfiguration);
             return true;
         } catch (Exception e) {
@@ -148,7 +148,7 @@ import java.util.Map;
     }
 
     /**
-     * 获取长度
+     * Get the length
      */
     private static int getPrefixLength(String mask) {
         String[] strs = mask.split("\\.");
@@ -161,7 +161,7 @@ import java.util.Map;
         return count * 8;
     }
 
-    //掩码转整数
+    //Convert the subnet mask to an integer
     public static int maskStr2InetMask(String maskStr) {
         StringBuffer buffer ;
         String str;
@@ -193,23 +193,23 @@ import java.util.Map;
     }
 
     /**
-     * 获取StaticIpConfiguration实例
+     * GetStaticIpConfiguration
      */
     private static Object newStaticIpConfiguration(String address, String mask, String gate, String dns1, String dns2) throws Exception {
         Class<?> staticIpConfigurationCls = Class.forName("android.net.StaticIpConfiguration");
-        //实例化StaticIpConfiguration
+        //Instantiate StaticIpConfiguration
         Object staticIpConfiguration = staticIpConfigurationCls.newInstance();
         Field ipAddress = staticIpConfigurationCls.getField("ipAddress");
         Field gateway = staticIpConfigurationCls.getField("gateway");
         Field domains = staticIpConfigurationCls.getField("domains");
         Field dnsServers = staticIpConfigurationCls.getField("dnsServers");
-        //设置ipAddress
+        //Set ipAddress
         ipAddress.set(staticIpConfiguration, newLinkAddress(address, mask));
-        //设置网关
+        //Set the gateway
         gateway.set(staticIpConfiguration, InetAddress.getByName(gate));
-        //设置掩码
+        //Set the subnet mask
         domains.set(staticIpConfiguration, mask);
-        //设置dns
+        //Set DNS
         ArrayList<InetAddress> dnsList = (ArrayList<InetAddress>) dnsServers.get(staticIpConfiguration);
         dnsList.add(InetAddress.getByName(dns1));
         if (!dns2.isEmpty()) {
@@ -219,7 +219,7 @@ import java.util.Map;
     }
 
     /**
-     * 获取LinkAddress实例
+     * Get the LinkAddress instance
      */
     private static Object newLinkAddress(String address, String mask) throws Exception {
         Class<?> linkAddressCls = Class.forName("android.net.LinkAddress");
@@ -228,27 +228,27 @@ import java.util.Map;
     }
 
     /**
-     * 获取IpConfiguration实例
+     * Get the IpConfiguration instance
      */
     private static Object newIpConfiguration(Object staticIpConfiguration) throws Exception {
         Class<?> ipConfigurationCls = Class.forName("android.net.IpConfiguration");
         Object ipConfiguration = ipConfigurationCls.newInstance();
-        //设置StaticIpConfiguration
+        //Set StaticIpConfiguration
         Field staticIpConfigurationField = ipConfigurationCls.getField("staticIpConfiguration");
         staticIpConfigurationField.set(ipConfiguration, staticIpConfiguration);
-        //获取ipAssignment、proxySettings的枚举值
+        //Get the enum values for ipAssignment and proxySettings
         Map<String, Object> ipConfigurationEnum = getIpConfigurationEnum(ipConfigurationCls);
-        //设置ipAssignment
+        //Set ipAssignment
         Field ipAssignment = ipConfigurationCls.getField("ipAssignment");
         ipAssignment.set(ipConfiguration, ipConfigurationEnum.get("IpAssignment.STATIC"));
-        //设置proxySettings
+        //Set proxySettings
         Field proxySettings = ipConfigurationCls.getField("proxySettings");
         proxySettings.set(ipConfiguration, ipConfigurationEnum.get("ProxySettings.STATIC"));
         return ipConfiguration;
     }
 
         /**
-     * 获取IpConfiguration的枚举值
+     * Get the IpConfiguration enum value
      */
     private static Map<String, Object> getIpConfigurationEnum(Class<?> ipConfigurationCls) {
         Map<String, Object> enumMap = new HashMap<>();
@@ -264,7 +264,7 @@ import java.util.Map;
     }
 
         /**
-     * 保存静态ip设置
+     * Save static IP settings
      */
     private static void saveIpSettings(Context context, String address, String mask, String gate, String dns1, String dns2) {
         ContentResolver contentResolver = context.getContentResolver();
@@ -291,7 +291,7 @@ tools:ignore="ProtectedPermissions" />
 
 ```java
     /**
-     * 设置以太网动态获取IP
+     * Configure Ethernet to obtain an IP dynamically
      */
     @Override
     public boolean setDynamicIpConfig(String iFace) {
@@ -300,22 +300,22 @@ tools:ignore="ProtectedPermissions" />
         }
         try {
             Class<?> ethernetManagerCls = Class.forName("android.net.EthernetManager");
-            //获取EthernetManager实例
+            //Get the EthernetManager instance
             Object ethManager = mContext.getSystemService("ethernet");
-            //创建IpConfiguration
+            //Create IpConfiguration
             Class<?> ipConfigurationCls = Class.forName("android.net.IpConfiguration");
             Object ipConfiguration = ipConfigurationCls.newInstance();
-            //获取ipAssignment、proxySettings的枚举值
+            //Get the enum values for ipAssignment and proxySettings
             Map<String, Object> ipConfigurationEnum = getIpConfigurationEnum(ipConfigurationCls);
-            //设置ipAssignment
+            //Set ipAssignment
             Field ipAssignment = ipConfigurationCls.getField("ipAssignment");
             ipAssignment.set(ipConfiguration, ipConfigurationEnum.get("IpAssignment.DHCP"));
-            //设置proxySettings
+            //Set proxySettings
             Field proxySettings = ipConfigurationCls.getField("proxySettings");
             proxySettings.set(ipConfiguration, ipConfigurationEnum.get("ProxySettings.NONE"));
-            //获取EthernetManager的setConfiguration()
+            //Get EthernetManager.setConfiguration()
             Method setConfigurationMethod = ethernetManagerCls.getDeclaredMethod("setConfiguration", String.class, ipConfiguration.getClass());
-            //设置动态IP
+            //Configure dynamic IP
             setConfigurationMethod.invoke(ethManager, iFace, ipConfiguration);
             return true;
         } catch (Exception e) {
@@ -330,12 +330,12 @@ tools:ignore="ProtectedPermissions" />
 ```java
 import java.io.DataOutputStream;
 import java.io.IOException;
-/*一般情况当Runtime.getRuntime().exec("su");后
-* Runtime.getRuntime().exec("ifconfig eth0 192.168.1.222");即可生效。
-* 无效时可以试试下面的方法，
-* 前提是系统已经为了你的shell命令的执行为你的app配置了足够的权限，例如root以及selinux
+/*After the usual Runtime.getRuntime().exec("su") call
+* Runtime.getRuntime().exec("ifconfig eth0 192.168.1.222");the change takes effect.
+* If this does not work, try the method below.
+* The system must grant your app sufficient permissions to execute shell commands, such as root and SELinux
 */
-// 1、不需要返回值
+// 1、No return value required
 public static void forlinxShellExec(String cmd){
 try {
     Process suProcess = Runtime.getRuntime().exec("su");
@@ -349,7 +349,7 @@ try {
         e.printStackTrace();
     }
 }
-// 2、需要返回值
+// 2、Return value required
 public static String getCPUSerial() {
     String str = "", strCPU = "", cpuAddress = "0000000000000000";
     try {

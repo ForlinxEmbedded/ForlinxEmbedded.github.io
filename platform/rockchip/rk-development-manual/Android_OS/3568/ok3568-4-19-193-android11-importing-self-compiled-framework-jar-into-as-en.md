@@ -158,5 +158,5 @@ The cause is that an APK with the same name (a debug version) is already install
 Solution: uninstall the APK with the same name, then install again.
 
 ```shell
-adb uninstall 包名
+adb uninstall package name
 ```

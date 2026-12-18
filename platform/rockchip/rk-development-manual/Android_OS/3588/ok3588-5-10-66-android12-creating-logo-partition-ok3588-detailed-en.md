@@ -70,8 +70,8 @@ Transfer `logo.img` to the development board via a USB drive, TF card, or other 
 (1) Connect the host and the board's `typec0` port with a USB Type-C cable, and run the following commands in sequence to check and obtain root privileges.
 
 ```shell
-adb devices				//检查adb设备是否识别到
-adb root				//获取root权限
+adb devices				//Check whether the ADB device is detected
+adb root				//Get root permission
 ```
 
 (2) Transfer `boot.img` to the `/data` directory of the development board.
@@ -83,8 +83,8 @@ adb push logo.img /data
 (3) Obtain privileges through the board's debug serial port, then enter the `/data` directory and write `boot.img` to the logo partition.
 
 ```shell
-su													//串口获取权限
-dd if=logo.img of=/dev/block/by-name/logo			//将logo.img写入logo分区
+su													//Get serial-port permissions
+dd if=logo.img of=/dev/block/by-name/logo			//Write logo.img to the logo partition
 ```
 
 Reboot for verification.

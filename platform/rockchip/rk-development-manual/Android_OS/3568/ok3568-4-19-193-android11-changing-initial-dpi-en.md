@@ -23,10 +23,10 @@ This guide describes how to change the initial DPI.
 ## 1. Viewing and Changing the Screen Density via the Command Line
 
 ```shell
-#查看当前屏幕密度
+#Check the current screen density
 console:/ # wm density
 Physical density: 320
-#修改屏幕密度
+#Change the screen density
 wm density 160
 ```
 

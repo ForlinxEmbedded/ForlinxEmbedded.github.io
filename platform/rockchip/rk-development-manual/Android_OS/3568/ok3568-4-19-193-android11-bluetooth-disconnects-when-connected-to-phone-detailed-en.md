@@ -73,45 +73,30 @@ Simply set the current Bluetooth to slave mode. The SoC in the source code defau
 ## 3. Purposes of Different Profiles
 
 ```objectivec
-A2DP (Advanced Audio Distribution Profile): 用于高质量音频流传输，如立体声音乐。
-profile_supported_a2dp: 表示媒体音频输出端，也叫source端。（案例：MP3播放器）
-profile_supported_a2dp_sink: 表示媒体音频输入端，也叫sink端。 （案例：音箱）
+A2DP (Advanced Audio Distribution Profile): Provides support for this Bluetooth profile.
+profile_supported_a2dp: Enables support for this Bluetooth profile.profile_supported_a2dp_sink: Enables support for this Bluetooth profile.
+HFP (Hands-Free Profile): Provides support for this Bluetooth profile.
+profile_supported_hs_hfp: Enables support for this Bluetooth profile.profile_supported_hfpclient: Enables support for this Bluetooth profile.profile_supported_hfp_incallservice: Enables support for this Bluetooth profile.
+HID (Human Interface Device Profile): Provides support for this Bluetooth profile.
+profile_supported_hid_host: Enables support for this Bluetooth profile.profile_supported_hid_device: Enables support for this Bluetooth profile.
+OPP (Object Push Profile): Provides support for this Bluetooth profile.
+profile_supported_opp: Enables support for this Bluetooth profile.
+PAN (Personal Area Networking Profile): Provides support for this Bluetooth profile.
+profile_supported_pan: Enables support for this Bluetooth profile.
+PBAP (Phone Book Access Profile): Provides support for this Bluetooth profile.
+profile_supported_pbap: Enables support for this Bluetooth profile.profile_supported_pbapclient: Enables support for this Bluetooth profile.pbap_include_photos_in_vcard: vCardin。
+pbap_use_profile_for_owner_vcard: UsePBAPconfigurefileashavevCard。
 
-HFP (Hands-Free Profile): 用于车载免提电话系统。
-profile_supported_hs_hfp: 支持HFP作为免提设备。
-profile_supported_hfpclient: 支持作为HFP客户端。
-profile_supported_hfp_incallservice: 支持HFP的通话服务。
+GATT (Generic Attribute Profile): Provides support for this Bluetooth profile.
+profile_supported_gatt: Enables support for this Bluetooth profile.
+MAP (Message Access Profile): Provides support for this Bluetooth profile.
+profile_supported_map: Supports the MAP profile。
+profile_supported_mapmce: Enables support for this Bluetooth profile.
+profile_supported_avrcp_controller: Enables support for this Bluetooth profile.    profile_supported_avrcp_target: Supports use asAVRCP the target。
+profile_supported_avrcp_controller: Supports use asAVRCP the controller。
 
-HID (Human Interface Device Profile): 用于无线键盘、鼠标等输入设备。
-profile_supported_hid_host: 支持作为HID的主机。
-profile_supported_hid_device: 支持作为HID的设备。
-
-OPP (Object Push Profile): 用于在蓝牙设备之间传输文件。
-profile_supported_opp: 支持OPP配置文件。
-
-PAN (Personal Area Networking Profile): 用于建立蓝牙个人区域网络。
-profile_supported_pan: 支持PAN配置文件。
-
-PBAP (Phone Book Access Profile): 用于访问和交换电话簿信息。
-profile_supported_pbap: 支持PBAP配置文件。
-profile_supported_pbapclient: 支持作为PBAP客户端。
-pbap_include_photos_in_vcard: 在vCard中包含照片。
-pbap_use_profile_for_owner_vcard: 使用PBAP配置文件为所有者vCard。
-
-GATT (Generic Attribute Profile): 是低功耗蓝牙（BLE）的核心配置文件，用于在设备之间传输少量数据。
-profile_supported_gatt: 支持GATT配置文件。
-
-MAP (Message Access Profile): 用于访问和交换短信（SMS）和其他消息。
-profile_supported_map: 支持MAP配置文件。
-profile_supported_mapmce: 支持MAP消息中心实体（MCE）。
-
-AVRCP (Audio/Video Remote Control Profile): 表示音乐视频控制协议。（案例：遥控端 ） 使用场景：Android平板做为一个音响的功能使用（已经移植 BT 的 a2dp sink 的功能），现在需要加上平板控制手机的声音播放，暂停，音量大小等功能，这时平板就需要用到profile_supported_avrcp_controller协议，并且配置为true.
-    profile_supported_avrcp_target: 支持作为AVRCP的目标。
-profile_supported_avrcp_controller: 支持作为AVRCP的控制器。
-
-SAP (Sim Access Profile): 用于远程访问SIM卡上的信息。
-profile_supported_sap: 支持SAP配置文件。
-```
+SAP (Sim Access Profile): used to access information on a remote SIM card。
+profile_supported_sap: Enables support for this Bluetooth profile.```
 
 ## 4. Dynamically Switching Between Master and Slave
 

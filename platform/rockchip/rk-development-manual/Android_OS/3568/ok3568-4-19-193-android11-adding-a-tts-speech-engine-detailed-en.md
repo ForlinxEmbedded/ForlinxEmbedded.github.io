@@ -40,9 +40,9 @@ Third-party TTS engine APK: [Baidu Netdisk](https://pan.baidu.com/share/init?sur
 - `com.iflytek.tts`: older iFlytek speech synthesis, does not support systems above 7.0, size 9 MB
 
 ```shell
-#设置tts_default_synth为当前使用的语音引擎包名
+# Set tts_default_synth to the package name of the currently used speech engine
 adb shell settings put secure tts_default_synth "com.iflytek.speechcloud"
-adb install -r 科大讯飞语音引擎apk
+adb install -r iFlytek Speech Engine APK
 ```
 
 ## 2. Testing in Android Studio
@@ -68,7 +68,7 @@ adb install -r 科大讯飞语音引擎apk
     android:id="@+id/et_input"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:hint="文本输入" />
+    android:hint="Text Input" />
 
   <Button
     android:id="@+id/btn_speech"
@@ -116,22 +116,23 @@ protected void onCreate(Bundle savedInstanceState) {
  
 private void init() {
     textToSpeech = new TextToSpeech(this, this);
-    //设置语言
+    // Set the target language for TTS
     int result = textToSpeech.setLanguage(Locale.ENGLISH);
     if (result != TextToSpeech.LANG_COUNTRY_AVAILABLE
             && result != TextToSpeech.LANG_AVAILABLE) {
-        Toast.makeText(TTSActivity.this, "TTS暂时不支持这种语音的朗读！",
+        Toast.makeText(TTSActivity.this, "The TTS engine does not support reading this language for now!",
                 Toast.LENGTH_SHORT).show();
     }
-    //设置音调，值越大声音越尖（女生），值越小则变成男声,1.0是常规
+    // Set the voice pitch: a higher value results in a sharper (female-like) voice,
+    // a lower value produces a deeper (male-like) voice, 1.0 is the standard pitch
     textToSpeech.setPitch(1.0f);
-    //设置语速，1.0为正常语速
+    // Set the speech rate: 1.0 represents the normal speaking speed
     textToSpeech.setSpeechRate(0.9f);
-    //speech按钮监听事件
+    // Set click listener for the speech button
     speechBtn.setOnClickListener(new View.OnClickListener() {
         @Override
         public void onClick(View v) {
-            //播放
+            // Play the input text via TTS
             textToSpeech.speak(inputEt.getText().toString(),
                     TextToSpeech.QUEUE_ADD, null);
         }
@@ -140,7 +141,7 @@ private void init() {
  
 @Override
 public void onInit(int status) {
-    //初始化成功
+    // TTS initialization completed successfully
     if (status == TextToSpeech.SUCCESS) {
         Log.d(TAG, "init success");
     } else {
@@ -151,10 +152,11 @@ public void onInit(int status) {
 @Override
 protected void onDestroy() {
     super.onDestroy();
-    //中断当前话语
+    // Interrupt the ongoing TTS utterance
     textToSpeech.stop();
-    //释放资源
+    // Release all TTS engine resources
     textToSpeech.shutdown();
+
 }
     }
 ```

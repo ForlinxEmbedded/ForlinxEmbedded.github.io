@@ -96,8 +96,6 @@ index ff53a9dbf..0a72d2854 100644
         /* Clear DONE and ERROR interrupts */
 ```
 
-![](attachment:0821cb4a-fcef-4f7e-8b10-c6cfb184f22c:66985e8c48b677aa12d18646dd4349f6_compress.jpg)
-
 **III. Testing Procedure**
 
 The waveform of ddc-i2c can be viewed by disconnecting and opening it with the following command
@@ -107,4 +105,4 @@ echo off >  /sys/class/drm/card0-HDMI-1/status
 echo on >  /sys/class/drm/card0-HDMI-1/status
 ```
 
-![](66985e8c48b677aa12d18646dd4349f6_compress.jpg)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/OK3588_Linux_5_10_209_Buildroot_HDMI_DDC_I2C_Rate_Modification/1753865858570_4d045dae_72cf_4240_a200_70cf0370c93d.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/OK3588_Linux_5_10_209_Buildroot_HDMI_DDC_I2C_Rate_Modification/1753865858570_4d045dae_72cf_4240_a200_70cf0370c93d.jpeg)
