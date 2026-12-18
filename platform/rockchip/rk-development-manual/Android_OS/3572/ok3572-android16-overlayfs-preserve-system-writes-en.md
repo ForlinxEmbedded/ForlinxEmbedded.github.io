@@ -25,15 +25,15 @@ After the modification, the overlay dm node is created normally and changes to t
 ## Problem Description
 
 ```bash
-# 写入文件
+# Write to the file
 ok3572_c:/ # echo 123 > /system/123
 ok3572_c:/ # cat  /system/123
 123
 
-# 重启设备
+# Restart the device
 PS D:\software\platform-tools> .\adb reboot
 
-# 重启后查看，文件消失
+# Check after reboot, the files are gone.
 ok3572_c:/ $ cat  /system/123
 cat: /system/123: No such file or directory
 ```
@@ -83,17 +83,17 @@ After the modification, rebuild the full firmware and flash it to the developmen
 ## Verification
 
 ```bash
-# 1. adb shell 进入设备，写入测试文件到 /system
+# 1. adb shell Access the device and write the test file to /system
 PS D:\software\platform-tools> .\adb shell
 ok3572_c:/ # echo 123 > /system/123
 ok3572_c:/ # cat  /system/123
 123
 
-# 2. 退出并重启设备
+# 2. Log out and restart the device
 ok3572_c:/ # exit
 PS D:\software\platform-tools> .\adb reboot
 
-# 3. 重启完成后再次进入 shell 校验文件
+# 3. Once the restart is complete, return to the shell to verify the files
 PS D:\software\platform-tools> .\adb shell
 ok3572_c:/ $ cat  /system/123
 123
