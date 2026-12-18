@@ -6,4 +6,4 @@ AMP System Manuals
    :maxdepth: 2
    :caption: AMP System
 
-   ok3506-s-amp-support-for-winbond-nand-en
+   ok3506-s-amp-supporting-winbond-nand-en

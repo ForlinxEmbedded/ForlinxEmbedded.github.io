@@ -1,4 +1,4 @@
-# OK3506-S AMP Support for Winbond NAND
+# OK3506-S AMP Supporting Winbond NAND
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
@@ -18,35 +18,33 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 ## Overview
 
-This guide explains how to add Winbond NAND support to the OK3506 AMP system.
+This guide describes how to enable Winbond NAND support in the AMP system on the OK3506.
 
 ## Background
 
-+  The current 3506 replaces the Winbond nand, Linux6.1.99 R4 supports this nand by default, but AMP does not, and the following steps need to be changed manually.
+- The current OK3506 uses a Winbond NAND. Linux 6.1.99 R4 supports this NAND by default, but AMP does not, so the following manual changes are required.
 
-## **Procedure**
-
-### Hit patch
+## 1. Applying the Patches
 
 [3506-amp-r1-to-r2-patch.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1785924529706-cc53870b-5b77-4639-bb8a-b138340c0f37.zip)
 
-Depression file, with two patch files, hit 0001 and then 0002 and patch. They're all applied under source in source code directory
+Extract the archive. It contains two patch files: apply 0001 first and then 0002. Both patches are applied under `source` in the source code directory.
 
-Check if there's a problem with the patch file before you use it
+Check the patch files for problems before using them.
 
 ```powershell
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply --check 0001-OK3506_AMP_R1-to-R2.patch
 ```
 
-If there's no problem, there's nothing out there
+If there is no problem, there is no output.
 
-![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AMP_System/ok3506-s-amp-support-for-winbond-nand-en/1785924726121_1ef09380_9cd1_411a_9013_c2239e165ce0.png)
+![No output when the patch check passes](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924726121-1ef09380-9cd1-411a-9013-c2239e165ce0.png)
 
-If there's a problem, there's an error message
+If there is a problem, an error message is displayed.
 
-![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AMP_System/ok3506-s-amp-support-for-winbond-nand-en/1785924757901_0b152bbe_3fdc_4716_9d12_9b913a03878d.png)
+![Error message when the patch check fails](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924757901-0b152bbe-3fdc-4716-9d12-9b913a03878d.png)
 
-The problem is that after the 0001 patch, 0001 patch, 0002 will not be misreported
+The error above occurs because patch 0001 was not applied. After applying patch 0001, patch 0002 will not report an error.
 
 ```powershell
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply 0001-OK3506_AMP_R1-to-R2.patch
@@ -55,13 +53,13 @@ forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply 0001-OK3506_AM
 warning: 1 line adds whitespace errors.
 ```
 
-![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AMP_System/ok3506-s-amp-support-for-winbond-nand-en/1785924822541_093d026c_b46d_4543_9af7_14679b029d2f.png)
+![Patch application result](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924822541-093d026c-b46d-4543-9af7-14679b029d2f.png)
 
 ```powershell
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply --check 0002-OK3506_AMP_ROOTFS.patch
 ```
 
-### Replace uboot.img and MiniLoaderAll.bin
+## 2. Replacing uboot.img and MiniLoaderAll.bin
 
 [u-boot.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/45201767/1785462247993-b7f463ec-b6db-47a7-8d13-a6336a9654cb.rar)
 
@@ -73,7 +71,7 @@ forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/u-boot$ cp /mnt/hgfs/shar
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/u-boot$ cp /mnt/hgfs/share/3506-amp/MiniLoaderAll.bin ./
 ```
 
-### Copy rk3506_usbplug_v1.04.bin
+## 3. Copying rk3506_usbplug_v1.04.bin
 
 [rkbin.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/45201767/1785462401449-6b1fdf61-b200-4b61-922f-4a842f5dab01.rar)
 
@@ -83,15 +81,13 @@ forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/rkbin/bin/rk35$ cp /mnt/h
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/rkbin/bin/rk35$ cp /mnt/hgfs/share/3506-amp/rk3506_usbplug_v1.04.bin ./
 ```
 
-### Build the Source Code
+## 4. Building the Source Code
 
-⚠️** Note: The nand, 256 and 512 configurations for China and Wang Hong are not consistent with file system and need to select the corresponding configuration file to compile.**
+> **Note:** Winbond and Macronix NAND devices use different file systems for the 256 MB and 512 MB configurations, so you must select the corresponding configuration file for compilation.
 
-**256: Select OK3506-S_linux_nand_rtt_defconfig**
-
-**512: Select OK3506-S_linux_nand_rtt_512M_defconfig**
-
-**nand for the rest of the plant, 256 or 512 configuration, select OK3506-S_linux_nand_rtt_defconfig.**
+- **256 MB:** Select `OK3506-S_linux_nand_rtt_defconfig`
+- **512 MB:** Select `OK3506-S_linux_nand_rtt_512M_defconfig`
+- **For NAND from other manufacturers, whether 256 MB or 512 MB, simply select `OK3506-S_linux_nand_rtt_defconfig`.**
 
 ```powershell
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ ./build.sh chip
@@ -125,4 +121,4 @@ Using last kernel version(6.1)
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ 
 ```
 
-Configure complete compilation after completion, use the compiled update.img for flash.
+After the configuration is complete, perform a full build and flash using the generated `update.img`.
