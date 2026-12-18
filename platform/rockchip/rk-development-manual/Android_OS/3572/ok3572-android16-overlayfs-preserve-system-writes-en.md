@@ -76,7 +76,7 @@ system/core/fs_mgr/fs_mgr_overlayfs_control.cpp:910:
   +        init({device});
 ```
 
-![Modified code](https://cdn.nlark.com/yuque/0/2026/png/60826624/1795146146784-a72e978f-06f1-4682-b1fd-0235ff475927.png)
+![Modified code](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3572/ok3572-android16-overlayfs-preserve-system-writes-en/1795146146784_a72e978f_06f1_4682_b1fd_0235ff475927.png)
 
 After the modification, rebuild the full firmware and flash it to the development board. For build operations, refer to [04_Android System Build](https://forlinx-book.yuque.com/rh74yu/ok3572/gtng47hmlo17077u).
 

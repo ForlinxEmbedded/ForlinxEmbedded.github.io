@@ -24,7 +24,7 @@ This guide describes how to resolve the issue where the USB OTG interface on the
 
 Some customers find that when testing the "3.18 USB OTG Interface Test" section of the development manual and selecting file transfer on the development board, the PC fails to recognize the device.
 
-![PC fails to recognize the USB OTG device](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822861978-99a1d831-d70a-4ffc-9a6e-7f3e1e88e2d3.png)
+![PC fails to recognize the USB OTG device](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822861978_99a1d831_d70a_4ffc_9a6e_7f3e1e88e2d3.png)
 
 This guide describes how to resolve this situation.
 
@@ -32,28 +32,28 @@ This guide describes how to resolve this situation.
 
 Right-click and select Update driver.
 
-![Selecting Update driver](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862145-0b7aeab5-35a8-476d-9887-d5c25540587d.png)
+![Selecting Update driver](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862145_0b7aeab5_35a8_476d_9887_d5c25540587d.png)
 
 Select Browse my computer for drivers.
 
-![Browsing the computer for drivers](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862276-31866c42-d3a7-4cf2-99df-5a35978abb01.png)
+![Browsing the computer for drivers](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862276_31866c42_d3a7_4cf2_99df_5a35978abb01.png)
 
 On the page that appears, select Portable Devices.
 
-![Selecting Portable Devices](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862353-30256139-d227-4214-81c7-e3db6707df50.png)
+![Selecting Portable Devices](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862353_30256139_d227_4214_81c7_e3db6707df50.png)
 
 Select Let me pick from a list of available drivers on my computer.
 
-![Picking from the driver list](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862531-7f4e09aa-4995-4eef-8f60-ba6f815874c3.png)
+![Picking from the driver list](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862531_7f4e09aa_4995_4eef_8f60_ba6f815874c3.png)
 
 Select MTP USB Device, then double-click it or click Next.
 
-![Selecting the MTP USB device driver](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862623-4d357b45-d4a9-42cd-8042-86ea9c334e99.png)
+![Selecting the MTP USB device driver](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862623_4d357b45_d4a9_42cd_8042_86ea9c334e99.png)
 
 The installation succeeds.
 
-![Driver installation complete](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862781-f80966ee-e7ea-48ea-b051-650829358442.png)
+![Driver installation complete](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862781_f80966ee_e7ea_48ea_b051_650829358442.png)
 
 The device can now be recognized.
 
-![Device recognized by the PC](https://cdn.nlark.com/yuque/0/2026/png/49293577/1787822862891-23106758-53f7-402f-beaa-a86115058c44.png)
+![Device recognized by the PC](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3562/ok3562-6-1-141-android14-usb-otg-file-transfer-issue-en/1787822862891_23106758_53f7_402f_beaa_a86115058c44.png)
