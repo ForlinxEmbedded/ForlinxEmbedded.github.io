@@ -130,7 +130,7 @@ public class NewAlarmHelper {
 }
 ```
 
-![Generating a signed APK in Android Studio](https://img-blog.csdnimg.cn/20201117141139460.gif)
+![Generating a signed APK in Android Studio](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-importing-self-compiled-framework-jar-into-as-en/20201117141139460.gif)
 
 The APK is generated at `project/app/release/app-release.apk`.
 

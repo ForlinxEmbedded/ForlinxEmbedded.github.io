@@ -24,7 +24,7 @@ This guide describes how to remove the prompt for actively connecting to Wi-Fi.
 
 The dialog asks: "Allow the system to connect to the suggested WLAN network?"
 
-![Suggested WLAN network dialog](https://cdn.nlark.com/yuque/0/2024/png/45447432/1731747360035-00dd18d3-e206-4b45-af44-bd421630df06.png)
+![Suggested WLAN network dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-wifi-active-connection-prompt-en/1731747360035_00dd18d3_e206_4b45_af44_bd421630df06.png)
 
 ### Application Code
 
@@ -97,7 +97,7 @@ After adding, you can test with the application code in Android Studio.
 
 In addition, after the customer connects to a specified Wi-Fi network, clicking to connect again prompts whether to connect; this needs to be changed to automatic connection. The dialog is shown below.
 
-![Auto-connect confirmation dialog](https://cdn.nlark.com/yuque/0/2024/png/45447432/1731747360403-a07e7d92-24cc-488f-abf7-9081895db6d2.png)
+![Auto-connect confirmation dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-wifi-active-connection-prompt-en/1731747360403_a07e7d92_24cc_488f_abf7_9081895db6d2.png)
 
 ### Application Code
 

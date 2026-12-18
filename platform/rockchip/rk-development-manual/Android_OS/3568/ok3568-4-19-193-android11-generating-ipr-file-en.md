@@ -92,4 +92,4 @@ forlinx@forlinx:~/work/sdk/rockchip/ok3568/OK3568-android11-source$ ls -ll |grep
 
 File -> Open the newly generated IPR file. The import time varies depending on PC performance.
 
-![Importing the IPR file in Android Studio](https://cdn.nlark.com/yuque/0/2025/png/45447432/1761102564702-ed11f419-786b-44e0-903c-24ac9a11fcd5.png)
+![Importing the IPR file in Android Studio](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-generating-ipr-file-en/1761102564702_ed11f419_786b_44e0_903c_24ac9a11fcd5.png)

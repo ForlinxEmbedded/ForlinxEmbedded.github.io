@@ -24,7 +24,7 @@ This guide describes how to resolve the issue where some tools cannot be found w
 
 The customer executes `system("pm install vendor/bin/app-debug.apk")` in the auto-start program `/vendor/bin/setupService`. The corresponding `app-debug.apk` file already exists under `/vendor/bin/`.
 
-![Symptom screenshot](https://cdn.nlark.com/yuque/0/2025/png/45447432/1751513928884-e9c1590b-5c9a-4ec6-baf7-0eeb7d702698.png)
+![Symptom screenshot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-binary-service-in-vendor-partition-tools-not-found-en/1751513928884_e9c1590b_5c9a_4ec6_baf7_0eeb7d702698.png)
 
 ## 2. Cause
 

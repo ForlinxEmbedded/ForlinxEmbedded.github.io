@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## 1. Hiding Desktop Icons
 
 ### 1.1 Requirement
-![Desktop icons](https://cdn.nlark.com/yuque/0/2025/png/45447432/1751943239768-d0bd5609-94fb-490b-b024-95d4ab8a226e.png)
+![Desktop icons](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-hiding-desktop-workspace-icons-en/1751943239768_d0bd5609_94fb_490b_b024_95d4ab8a226e.png)
 
 Hide the four icons on the right and the gallery APK below (hide only, do not delete), as well as the Google search bar. To hide the Google search bar, refer to the following link:
 
@@ -308,14 +308,14 @@ index ccdde2ca80..9398deae9d 100644
 Building Launcher3 alone and verifying fails; a full build is required for verification.
 
 The result is as follows:
-![Result](https://cdn.nlark.com/yuque/0/2025/png/45447432/1751943374864-63f51ec9-4cd2-403c-a698-06b054d6bdec.png)
+![Result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-hiding-desktop-workspace-icons-en/1751943374864_63f51ec9_4cd2_403c_a698_06b054d6bdec.png)
 
 ## 2. Hiding Workspace Icons
 
 ### 2.1 Requirement
 
 Hide some of the APKs in the red boxes in the figure.
-![Workspace icons](https://cdn.nlark.com/yuque/0/2025/png/45447432/1751943395613-24bf49a0-e66a-405c-af84-f00791414d3b.png)
+![Workspace icons](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-hiding-desktop-workspace-icons-en/1751943395613_24bf49a0_e66a_405c_af84_f00791414d3b.png)
 
 ### 2.2 Solution
 

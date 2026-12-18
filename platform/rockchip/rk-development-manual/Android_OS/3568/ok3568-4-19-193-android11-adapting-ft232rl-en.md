@@ -25,7 +25,7 @@ Adapting the FT232RL module.
 ### Kernel Configuration and Compilation
 
 If `/dev/ttyUSB0` does not exist in the system, first make sure the module is enabled in the kernel source. Select the following configuration in the configuration interface, or add it directly in the `defconfig` file.
-![Kernel configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1778812136786-50f598a1-9fce-41bc-8e76-72c5bf28fa4f.png)
+![Kernel configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-ft232rl-en/1778812136786_50f598a1_9fce_41bc_8e76_72c5bf28fa4f.png)
 
 ```plain
 CONFIG_USB_SERIAL_FTDI_SIO=y
@@ -46,9 +46,9 @@ Check the physical connection
 lsusb
 ```
 
-![Checking the connection](https://cdn.nlark.com/yuque/0/2026/png/58711201/1778812563698-33cd8f38-32d5-485f-8a6a-3d31ddd31337.png)
+![Checking the connection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-ft232rl-en/1778812563698_33cd8f38_32d5_485f_8a6a_3d31ddd31337.png)
 
 Confirm that ID `0403:6001` appears. If it does not, replace the cable with one that supports data transfer or check the OTG mode.
 
 `ttyUSB0` can be found under `/dev`.
-![ttyUSB0 node](https://cdn.nlark.com/yuque/0/2026/png/58711201/1791947971856-f547dabd-04a5-4929-b840-0b62485bfa72.png)
+![ttyUSB0 node](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-ft232rl-en/1791947971856_f547dabd_04a5_4929_b840_0b62485bfa72.png)

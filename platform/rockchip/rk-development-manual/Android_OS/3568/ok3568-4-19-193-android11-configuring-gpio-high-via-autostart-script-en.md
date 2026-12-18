@@ -81,7 +81,7 @@ allow gpio sysfs:file { write open };
 ```
 
 The above permissions only apply to configuring pin output. If you add other functions to the auto-start script, commands may be blocked by SELinux. You can refer to the figure below and add the permissions in the `gpio.te` file above.
-![Adding SELinux permissions](https://cdn.nlark.com/yuque/0/2025/png/45471259/1745473015035-bdebc5d7-2990-4ecd-963d-8b379de91a20.png)
+![Adding SELinux permissions](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-configuring-gpio-high-via-autostart-script-en/1745473015035_bdebc5d7_2990_4ecd_963d_8b379de91a20.png)
 
 Some permissions may not be allowed by SELinux and require further research. This section only briefly describes the auto-start script configuration process.
 
@@ -160,4 +160,4 @@ After flashing the new full-build image, in the OK3568 Android system you can us
 console:/ # cat /sys/kernel/debug/gpio
 ```
 
-![Verification result](https://cdn.nlark.com/yuque/0/2025/png/45471259/1745473820374-f2b99912-ae5b-425a-b019-9e93f884ca8b.png)
+![Verification result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-configuring-gpio-high-via-autostart-script-en/1745473820374_f2b99912_ae5b_425a_b019_9e93f884ca8b.png)

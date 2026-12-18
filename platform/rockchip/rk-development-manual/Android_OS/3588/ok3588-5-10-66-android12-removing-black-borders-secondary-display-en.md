@@ -25,7 +25,7 @@ This guide describes how to fix black borders on the secondary display in the OK
 With the OK3588 Android system and multi-display mirroring, a 1024x600 (aspect ratio 1.7067) MIPI screen is the primary display and a 1080p (aspect ratio 1.7778) HDMI screen is the secondary display. Because the aspect ratios differ, the secondary display image is scaled according to the primary display's aspect ratio, resulting in black borders.
 
 Black border phenomenon:
-![Black borders](https://cdn.nlark.com/yuque/0/2025/png/45471242/1756548360130-55b38851-ad81-4db3-98f0-b5ec7bda9a30.png)
+![Black borders](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-removing-black-borders-secondary-display-en/1756548360130_55b38851_ad81_4db3_98f0_b5ec7bda9a30.png)
 
 ## Modification Method
 
@@ -38,7 +38,7 @@ setprop persist.sys.rotation.efull true
 After setting, reboot and observe whether the black borders on the secondary display are fixed.
 
 No black borders:
-![No black borders](https://cdn.nlark.com/yuque/0/2025/png/45471242/1756549153704-e53ce477-e75d-4bec-8c96-56ba01f2443a.png)
+![No black borders](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-removing-black-borders-secondary-display-en/1756549153704_e53ce477_e75d_4bec_8c96_56ba01f2443a.png)
 
 After confirming the modification works, in the source SDK directory, modify the file at the following path and rebuild:
 

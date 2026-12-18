@@ -90,4 +90,4 @@ index 3ab2543071..303e8a1e49 100644
 ```
 
 ## 2. Verification Result
-![Verification result](https://cdn.nlark.com/yuque/0/2026/png/71051063/1791598012359-3fc3edcc-7edb-4ffe-807c-bb315261ecd8.png)
+![Verification result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-android11-changing-default-keyboard-input-language-en/1791598012359_3fc3edcc_7edb_4ffe_807c_bb315261ecd8.png)

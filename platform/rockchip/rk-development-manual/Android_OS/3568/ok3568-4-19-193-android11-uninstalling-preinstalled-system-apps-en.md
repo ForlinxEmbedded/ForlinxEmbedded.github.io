@@ -26,18 +26,18 @@ This guide applies mainly to the OKT3568-C platform running the Android 11 opera
 
 Delete the `dogdog` folder under `/OK3568-android11-source/packages/apps/`.
 
-![Deleting the dogdog folder](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719540615719-7774422c-a192-4d4a-827a-f66f3fccc879.png)
+![Deleting the dogdog folder](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-uninstalling-preinstalled-system-apps-en/1719540615719_7774422c_a192_4d4a_827a_f66f3fccc879.png)
 
 ### 2. Deleting the Installation Configuration
 
 Modify `/OK3568-android11-source/device/rockchip/rk356x/ok3568_r/ok3568_r.mk` and delete `dogdog \`.
 
-![Deleting the configuration entry](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719540616045-a8e03b0b-4e39-49a4-9b5b-53a6779ad8ce.png)
+![Deleting the configuration entry](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-uninstalling-preinstalled-system-apps-en/1719540616045_a8e03b0b_4e39_49a4_9b5b_53a6779ad8ce.png)
 
 ### 3. Deleting Intermediate Build Files
 
 Delete the corresponding folder under `/OK3568-android11-source/out/target/product/ok3568_r/system/priv-app/`.
 
-![Deleting intermediate files](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719540616347-51aa8d01-5e0b-4d59-9779-ec5d4d8e3a7b.png)
+![Deleting intermediate files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-uninstalling-preinstalled-system-apps-en/1719540616347_51aa8d01_5e0b_4d59_9779_ec5d4d8e3a7b.png)
 
 Perform a full build again to generate `update.img`.

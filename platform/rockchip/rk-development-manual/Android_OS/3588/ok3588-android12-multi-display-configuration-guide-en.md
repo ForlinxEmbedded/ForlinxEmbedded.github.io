@@ -289,7 +289,7 @@ After modification, run `./forlinx.sh all` for a full build. The compiled images
 
 ## Scenario 3: HDMI Primary Screen + MIPI/EDP Dual Secondary Screens (MIPI Rotation)
 
-![Scenario 3: HDMI primary with MIPI and EDP dual secondary screens](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790733076908-05fc9902-dfa5-48ff-9569-6155602c7bf3.png)
+![Scenario 3: HDMI primary with MIPI and EDP dual secondary screens](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-android12-multi-display-configuration-guide-en/1790733076908_05fc9902_dfa5_48ff_9569_6155602c7bf3.png)
 
 The suffix X in `persist.sys.rotation.einit-X` is the **display port number. When three screens are enabled and connected in the device tree, the MIPI display port number is 2, so you need to modify the `property_contexts` and `device.mk` files.**
 
@@ -305,4 +305,4 @@ getprop persist.sys.rotation.einit-2
 
 Actual serial console output from the customer:
 
-![Actual serial console output](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790739937117-3f187bb2-8bc9-4193-976e-b1ea79757f46.png)
+![Actual serial console output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-android12-multi-display-configuration-guide-en/1790739937117_3f187bb2_8bc9_4193_976e_b1ea79757f46.png)

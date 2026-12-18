@@ -28,7 +28,7 @@ Related links:
 Related materials: [L76.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45447432/1784094753556-7e88f28e-1bde-4b9b-9341-f52454864c3c.zip)
 
 ## 1. Driver Loading
-![Wiring](https://cdn.nlark.com/yuque/0/2024/png/45447432/1719041611425-dd43fa89-b624-4215-be63-bf29ebaf47f4.png)
+![Wiring](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-gnss-module-l76-l-detailed-en/1719041611425_dd43fa89_b624_4215_be63_bf29ebaf47f4.png)
 
 The wiring is simple; just enable `uart3` in the device tree. The L76 module does not need a SIM card.
 
@@ -154,7 +154,7 @@ index a535a2a..03b395b 100644
 Related APK: [GPS Test_1.6.5_APKPure.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45447432/1784094866979-efac2d2d-ce7d-4088-ac66-b8067fb2aeba.zip)
 
 Put the antenna outside a window, or move the platform to an open area, open the `GPS_TEST` APK, and confirm that GNSS Status shows 3D Fix. If GNSS Status always shows No Fixed, check whether any system configuration was missed. If the signal is weak, replace the antenna or contact Quectel.
-![GNSS status](https://cdn.nlark.com/yuque/0/2024/png/45447432/1719041611515-89675717-5c26-4bdc-aa20-598086585b86.png)
+![GNSS status](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-gnss-module-l76-l-detailed-en/1719041611515_89675717_5c26_4bdc_aa20_598086585b86.png)
 
 ## 4. Patch Integration
 
@@ -331,7 +331,7 @@ According to section 2.3.15 of the manual, to change the baud rate you need to s
 Checksum tool: [GNSS checksum calculation tool.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45447432/1784095026682-d1c01212-496d-415a-937a-ea4053338768.zip)
 
 Therefore, use the checksum calculation tool to calculate the checksum for 115200, which is `1F`.
-![Checksum calculation](https://cdn.nlark.com/yuque/0/2024/png/45447432/1719041611612-41bf1407-fa0a-46da-b624-e8a515df6921.png)
+![Checksum calculation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-gnss-module-l76-l-detailed-en/1719041611612_41bf1407_fa0a_46da_b624_e8a515df6921.png)
 
 Solution: send a PMTK command to the serial port once each time the device powers on.
 
@@ -350,7 +350,7 @@ echo "\$PMTK251,115200*1F\n\r" > /dev/ttyFIQ0
 Related manual: [Quectel_LG77L(C)&Lx0&Lx6&LC86L_Series_GNSS_Protocol_Specification_V2.2.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2026/pdf/45447432/1784094944821-ce2b6b12-22d0-4a3c-9a55-c405a16a30a8.pdf)
 
 According to section 2.3.12 of the manual, to change the positioning interval you need to send a command to the serial port in the format `PMTK220,baudrate*checksum`. The manual states that if the baud rate increases, the positioning interval should also be shortened as much as possible to ensure complete data output.
-![Positioning interval](https://cdn.nlark.com/yuque/0/2024/png/45447432/1719041611691-0fefeb1e-e3c3-40e7-9c57-9398f401ff89.png)
+![Positioning interval](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-gnss-module-l76-l-detailed-en/1719041611691_0fefeb1e_e3c3_40e7_9c57_9398f401ff89.png)
 
 Solution: send a PMTK command to the serial port once each time the device powers on.
 

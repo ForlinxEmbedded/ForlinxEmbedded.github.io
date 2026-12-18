@@ -362,8 +362,8 @@ Pass only when all of the following conditions are met:
 
 Test attachments:
 
-![Test attachment 1](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260928164928078.png)
+![Test attachment 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-6-1-android-14-startup-service-selinux-config-guide-en/20260928164928078.png)
 
-![Test attachment 2](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260928165457964.png)
+![Test attachment 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-6-1-android-14-startup-service-selinux-config-guide-en/20260928165457964.png)
 
-![Test attachment 3](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260928165605981.png)
+![Test attachment 3](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-6-1-android-14-startup-service-selinux-config-guide-en/20260928165605981.png)

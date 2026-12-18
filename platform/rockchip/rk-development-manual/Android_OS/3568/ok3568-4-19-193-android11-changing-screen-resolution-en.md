@@ -42,4 +42,4 @@ Reset the screen resolution:
 console:/ $ wm size reset
 ```
 
-![Screen resolution modification result](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719473976655-eac608f7-065c-43b7-a3a4-bbfcb4d03cb7.png)
+![Screen resolution modification result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-screen-resolution-en/1719473976655_eac608f7_065c_43b7_a3a4_bbfcb4d03cb7.png)

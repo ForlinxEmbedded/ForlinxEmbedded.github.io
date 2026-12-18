@@ -25,7 +25,7 @@ By configuring `config.xml`, modify the function implemented by long-pressing th
 `source/frameworks/base/core/res/res/values/config.xml`
 
 At approximately line 921, modify the number in the red box in the figure below.
-![config.xml setting](https://cdn.nlark.com/yuque/0/2025/png/46863139/1738812242536-889a310d-1ab6-42b5-ade3-07b55c9fc28e.png)
+![config.xml setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-configuring-long-press-power-function-en/1738812242536_889a310d_1ab6_42b5_ade3_07b55c9fc28e.png)
 
 Each option corresponds to the following effect. For example, the current configuration implements powering off the development board when the power button is pressed.
 

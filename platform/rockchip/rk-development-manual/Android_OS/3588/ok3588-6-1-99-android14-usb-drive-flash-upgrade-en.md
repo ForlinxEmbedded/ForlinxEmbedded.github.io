@@ -202,7 +202,7 @@ librkupdate_IDBlock Preparing...
 
 The screen during flashing is shown below.
 
-![Screen displayed during USB flashing](https://cdn.nlark.com/yuque/0/2026/jpeg/34340616/1772267851500-2046d809-0eb9-484f-a032-97b90ea092eb.jpeg)
+![Screen displayed during USB flashing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-usb-drive-flash-upgrade-en/1772267851500_2046d809_0eb9_484f_a032_97b90ea092eb.jpeg)
 
 A completion message is displayed after flashing.
 
@@ -236,4 +236,4 @@ enter sdboot_get_usb_device_path !
 
 The screen after flashing completes is shown below.
 
-![Screen displayed after flashing completes](https://cdn.nlark.com/yuque/0/2026/jpeg/34340616/1772267874634-2407a4a1-3b45-4042-a425-f3c5e011267d.jpeg)
+![Screen displayed after flashing completes](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-usb-drive-flash-upgrade-en/1772267874634_2407a4a1_3b45_4042_a425_f3c5e011267d.jpeg)

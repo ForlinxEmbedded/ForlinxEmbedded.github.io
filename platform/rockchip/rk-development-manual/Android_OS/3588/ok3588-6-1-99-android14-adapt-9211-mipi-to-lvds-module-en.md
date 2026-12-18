@@ -24,15 +24,15 @@ OK3588 6.1.99 Android 14: adapting the 9211 MIPI-to-LVDS module.
 
 Copy `lt9211.c` to the `kernel-6.1/drivers/gpu/drm/bridge` directory and modify the `Makefile` in that directory by adding `obj-y += lt9211.o` as the last line.
 
-![Adding the lt9211 driver to the Makefile](https://cdn.nlark.com/yuque/0/2025/png/27963280/1763967657500-55b754e4-917c-474f-ba91-187af715fb9d.png)
+![Adding the lt9211 driver to the Makefile](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-adapt-9211-mipi-to-lvds-module-en/1763967657500_55b754e4_917c_474f_ba91_187af715fb9d.png)
 
 The following command shows that the OK3588 Android 14 kernel configuration file is composed of `rockchip_defconfig`, `android-14.config`, and `OK3588-C-Android.config`, which serve as chip-level configuration, operating system configuration, and board configuration respectively.
 
-![Kernel configuration file composition](https://cdn.nlark.com/yuque/0/2025/png/27963280/1764122847551-cd13a4ce-3ae3-4381-9714-7f272258a069.png)
+![Kernel configuration file composition](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-adapt-9211-mipi-to-lvds-module-en/1764122847551_cd13a4ce_3ae3_4381_9714_7f272258a069.png)
 
 Modify `kernel-6.1/kernel/configs/OK3588-C-Android.config` by adding the following code: `CONFIG_TOUCHSCREEN_GOODIX=y`.
 
-![Adding the touchscreen configuration](https://cdn.nlark.com/yuque/0/2025/png/27963280/1763967881639-96dbb6f0-939c-4485-812f-fb8badeeaab1.png)
+![Adding the touchscreen configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-adapt-9211-mipi-to-lvds-module-en/1763967881639_96dbb6f0_939c_4485_812f_fb8badeeaab1.png)
 
 ## 2. Modifying the Device Tree File
 
@@ -42,9 +42,9 @@ Taking mipi0 as an example:
 
 Comment out the original node and add the reset and IRQ node definitions:
 
-![Commenting out the original node and adding reset and IRQ nodes](https://cdn.nlark.com/yuque/0/2025/png/27963280/1763972011429-e9991765-59db-47dc-873a-dfe36f25058c.png)
+![Commenting out the original node and adding reset and IRQ nodes](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-adapt-9211-mipi-to-lvds-module-en/1763972011429_e9991765_59db_47dc_873a_dfe36f25058c.png)
 
-![Modified device tree node](https://cdn.nlark.com/yuque/0/2025/png/27963280/1763972037560-e1eef0ee-2b4d-46b8-8444-d057af6b2b03.png)
+![Modified device tree node](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-adapt-9211-mipi-to-lvds-module-en/1763972037560_e1eef0ee_2b4d_46b8_8444_d057af6b2b03.png)
 
 ```bash
 gt911_dsi1_gpio:gt911-dsi0-gpio {
@@ -83,7 +83,7 @@ lt9211: lt9211@2d {
 
 Modify the DSI node according to the LVDS panel parameters.
 
-![Modifying the DSI node for LVDS panel parameters](https://cdn.nlark.com/yuque/0/2025/png/27963280/1763971787841-514d78e9-2c28-47c7-a006-76d015a2439d.png)
+![Modifying the DSI node for LVDS panel parameters](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-6-1-99-android14-adapt-9211-mipi-to-lvds-module-en/1763971787841_514d78e9_2c28_47c7_a006_76d015a2439d.png)
 
 ```bash
 disp_timings0: display-timings {
