@@ -53,6 +53,7 @@ HARDWARE
    :maxdepth: 2
 
    ok3588j-up5-hardware-manual-en
+   ok3588j-up5-hardware-design-guide-en
 
 
 Demo Manuals
