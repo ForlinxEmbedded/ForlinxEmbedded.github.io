@@ -231,9 +231,9 @@ Output files:
 | `data/rul_result.txt` | `inference_rknn_rul_plot/adapted` | Initial capacity and RUL in cycles |
 | `data/capacity_plot.png` | `inference_rknn_rul_plot` | Ground truth versus prediction plot at 300 DPI |
 
-![Battery capacity prediction output](https://cdn.nlark.com/yuque/0/2026/png/67652719/1796795561394-854c6aa3-ea7c-4777-8601-97a7d138988e.png)
+![Battery capacity prediction output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-desktop-22-04-lstm-battery-life-prediction-en/1796795561394_854c6aa3_ea7c_4777_8601_97a7d138988e.png)
 
-![Battery capacity curve plot](https://cdn.nlark.com/yuque/0/2026/png/67652719/1796795606835-07b023e1-09be-4708-8e3e-55aff03927ef.png)
+![Battery capacity curve plot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-desktop-22-04-lstm-battery-life-prediction-en/1796795606835_07b023e1_09be_4708_8e3e_55aff03927ef.png)
 
 ## 4. Summary
 

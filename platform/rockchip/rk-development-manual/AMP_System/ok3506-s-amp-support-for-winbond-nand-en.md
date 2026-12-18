@@ -40,11 +40,11 @@ forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply --check 0001-O
 
 If there's no problem, there's nothing out there
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924726121-1ef09380-9cd1-411a-9013-c2239e165ce0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AMP_System/ok3506-s-amp-support-for-winbond-nand-en/1785924726121_1ef09380_9cd1_411a_9013_c2239e165ce0.png)
 
 If there's a problem, there's an error message
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924757901-0b152bbe-3fdc-4716-9d12-9b913a03878d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AMP_System/ok3506-s-amp-support-for-winbond-nand-en/1785924757901_0b152bbe_3fdc_4716_9d12_9b913a03878d.png)
 
 The problem is that after the 0001 patch, 0001 patch, 0002 will not be misreported
 
@@ -55,7 +55,7 @@ forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply 0001-OK3506_AM
 warning: 1 line adds whitespace errors.
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924822541-093d026c-b46d-4543-9af7-14679b029d2f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AMP_System/ok3506-s-amp-support-for-winbond-nand-en/1785924822541_093d026c_b46d_4543_9af7_14679b029d2f.png)
 
 ```powershell
 forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply --check 0002-OK3506_AMP_ROOTFS.patch

@@ -293,11 +293,11 @@ Network yolov8n/yolov8n: 100% | 3125 | FPS: 624.29 | ETA: 00:00:00
 
 Refer to the Hailo documentation: [https://hailo.ai/developer-zone/documentation/](https://hailo.ai/developer-zone/documentation/).
 
-![Hailo accelerator utilization documentation](https://cdn.nlark.com/yuque/0/2025/png/45535139/1762154669661-6c569d41-07fa-46a1-b161-5b5bd35801b2.png)
+![Hailo accelerator utilization documentation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-209-forlinx-desktop-22-04-hailo-8-ai-accelerator-integration-en/1762154669661_6c569d41_07fa_46a1_b161_5b5bd35801b2.png)
 
 The returned columns are described below.
 
-![Meanings of the utilization output columns](https://cdn.nlark.com/yuque/0/2025/png/45535139/1762154680011-85eab493-eb5c-4b38-a901-54f8a8ca93fc.png)
+![Meanings of the utilization output columns](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-209-forlinx-desktop-22-04-hailo-8-ai-accelerator-integration-en/1762154680011_85eab493_eb5c_4b38_a901_54f8a8ca93fc.png)
 
 ## 6. Attachments
 

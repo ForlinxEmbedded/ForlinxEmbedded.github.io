@@ -24,7 +24,7 @@ Note: This model was validated on OK3588 with Ubuntu 22.04 and Python 3.10.12.
 
 1. Copy `rknn-multi-threaded-nosigmoid.zip` (see the attachment `3588-ubuntu22.04-yolov5-demo.zip`) to any directory on the development board and extract it.
 
-   ![Extracting the YOLOv5 demo package on the development board](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734746572849-dfcdf378-b7f3-4b2c-8132-da24d8131715.png)
+   ![Extracting the YOLOv5 demo package on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/1734746572849_dfcdf378_b7f3_4b2c_8132_da24d8131715.png)
 
 2. Install vsftpd.
 
@@ -48,7 +48,7 @@ Note: This model was validated on OK3588 with Ubuntu 22.04 and Python 3.10.12.
 
    Search for `write_enable=YES` and remove the leading `#`. You can then connect to the development board over FTP.
 
-   ![Enabling FTP write access in vsftpd.conf](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734746691756-98a18862-ccd5-4d11-b787-edd0554be635.png)
+   ![Enabling FTP write access in vsftpd.conf](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/1734746691756_98a18862_ccd5_4d11_b787_edd0554be635.png)
 
 3. Install the OpenCV libraries.
 
@@ -64,7 +64,7 @@ Note: This model was validated on OK3588 with Ubuntu 22.04 and Python 3.10.12.
 
 5. Copy `rknn_toolkit_lite2-1.5.0-cp310-cp310-linux_aarch64.whl` to any directory on the development board (see the attachment at the end of this guide).
 
-   ![RKNN Toolkit Lite2 wheel file on the development board](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734746785003-c24920c6-ef57-4a65-8bd8-45d0aba35fe5.png)
+   ![RKNN Toolkit Lite2 wheel file on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/1734746785003_c24920c6_ef57_4a65_8bd8_45d0aba35fe5.png)
 
    Switch to the `forlinx` user and run:
 
@@ -92,7 +92,7 @@ Note: This model was validated on OK3588 with Ubuntu 22.04 and Python 3.10.12.
    sudo vi main.py
    ```
 
-   ![Editing main.py for the video source](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734746971447-06a0f367-67b3-4d7b-8337-6c80298d56ee.png)
+   ![Editing main.py for the video source](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/1734746971447_06a0f367_67b3_4d7b_8337_6c80298d56ee.png)
 
    In `cap = cv2.VideoCapture('XXXXXXXXXX')`, `XXXXXXXXXX` can be either the path to the video to be inferred or the camera node.
 
@@ -104,7 +104,7 @@ Note: This model was validated on OK3588 with Ubuntu 22.04 and Python 3.10.12.
 
    Inference then starts. You can increase the frame rate by changing the number of threads.
 
-   ![YOLOv5 inference result on the development board](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734747036810-8539cdb3-5297-49a9-a5c7-128d83aa10ba.png)
+   ![YOLOv5 inference result on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/1734747036810_8539cdb3_5297_49a9_a5c7_128d83aa10ba.png)
 
    In `TPEs=X`, changing the value of `X` changes the number of threads and increases the frame rate.
 

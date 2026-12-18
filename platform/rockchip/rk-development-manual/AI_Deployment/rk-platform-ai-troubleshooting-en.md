@@ -36,7 +36,7 @@ If you have an AI-related question, check this document first. If it is not cove
 
    Rockchip NPU support for RK3572 starts at version 1.0.4. RK3572 is currently in the alpha stage, and the factory source code does not include the Runtime libraries required to run models. Consult your Forlinx sales engineer to obtain `RK1820_RK1828_AI_SDK_V1.1.0`. Otherwise, RK3572 models cannot be converted. Support will be added to the source code in a later release. Currently, RK3572 supports CNN models only. VLM and LLM models have not been validated.
 
-   ![RK3572 model support status](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794880799234-fbdfdc7b-8a20-4997-951f-93b1b0552730.png)
+   ![RK3572 model support status](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794880799234_fbdfdc7b_8a20_4997_951f_93b1b0552730.png)
 
 ### Q: Model Deployment
 
@@ -50,7 +50,7 @@ Reference:
 
 For other vision models, refer to the Rockchip examples in `rknn-model-zoo`.
 
-![Rockchip examples in rknn-model-zoo](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789983237381-1a0ff932-a243-407a-9cb8-1dbf69545bed.png)
+![Rockchip examples in rknn-model-zoo](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1789983237381_1a0ff932_a243_407a_9cb8_1dbf69545bed.png)
 
 If the Rockchip examples do not cover your model, and you have sufficient development experience, you can refer to the RK manual for model conversion, performance analysis, and deployment debugging. For details, see the `rknn-toolkit2` and `rknn-toolkit3` documentation.
 
@@ -62,7 +62,7 @@ Link:
 
 You only need to clone the `rknn-llm` repository and build the corresponding demo.
 
-![VLM and LLM demos in rknn-llm](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789983847028-86e21de5-a0e5-4e10-baba-3ca496b10f19.png)
+![VLM and LLM demos in rknn-llm](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1789983847028_86e21de5_a0e5_4e10_baba_3ca496b10f19.png)
 
 The left side shows the VLM demo and the middle shows the LLM demo.
 
@@ -70,7 +70,7 @@ For 182x models, you can quantize them according to the RK manual or download th
 
 **Note: Because RKNN3 is updated frequently, only the latest model version is kept on the cloud drive.**
 
-![RKNN3 model versions on the cloud drive](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794971854876-d3c7825c-06e7-42f7-a9e4-d6c5331a835d.png)
+![RKNN3 model versions on the cloud drive](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794971854876_d3c7825c_06e7_42f7_a9e4_d6c5331a835d.png)
 
 Tests show that a v1.2.0 model cannot be deployed on a 182x device running v1.1.0. We recommend that customers use the model version that matches their own converted SDK.
 
@@ -82,7 +82,7 @@ Build and run the demo in `rknn3-model-zoo`.
 
 For details, refer to [RK1820 and RK1828 AI Accelerator Development Guide](https://forlinx-book.yuque.com/rh74yu/rk18xx/qtrtzd2odvt4fp55#eRqj9).
 
-![Running the RKNN3 model zoo demo](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790038080523-3f6423d8-0e41-45da-8374-f878c80ed670.png)
+![Running the RKNN3 model zoo demo](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1790038080523_3f6423d8_0e41_45da_8374_f878c80ed670.png)
 
 ### Q: Overview of RK Platform Git Repositories
 
@@ -147,7 +147,7 @@ export LD_LIBRARY_PATH=./lib
 
 ### Q: What Are the Differences Between the Supported YOLO Models?
 
-![Comparison of supported YOLO models](https://cdn.nlark.com/yuque/0/2026/png/60079601/1793179052595-17aa8a11-851f-4266-b4e8-43c91b10c579.png)
+![Comparison of supported YOLO models](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1793179052595_17aa8a11_851f_4266_b4e8_43c91b10c579.png)
 
 There is little difference in application. Actual training performance is more directly related to the dataset. If you have no special requirements, choosing YOLOv8 based on inference frame rate is acceptable.
 
@@ -155,27 +155,27 @@ There is little difference in application. Actual training performance is more d
 
 The error looks like this:
 
-![RK3572 conversion error](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794276482319-07da6e95-d5d7-4894-a9a4-97b8eea198c6.png)
+![RK3572 conversion error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794276482319_07da6e95_d5d7_4894_a9a4_97b8eea198c6.png)
 
 The reason is that RK3572 and the 182x AI accelerator use the same NPU architecture, which differs from the NPU2 architecture used by RK3576 and RK3588. Their Runtime libraries are also different. You must switch to RKNN3.
 
-![Switching to RKNN3 for RK3572](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794276593837-109b5491-9c4a-4ffe-8b84-05b6ab0dcfa3.png)
+![Switching to RKNN3 for RK3572](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794276593837_109b5491_9c4a_4ffe_8b84_05b6ab0dcfa3.png)
 
 ### Q: CNN Inference on RK1828 Uses Less Than 12.5% NPU Utilization
 
 The RK1828 NPU has eight cores, with an average of 12.5% per core. For CNN models, only single-core execution is recommended. With multiple cores, PCIe bandwidth becomes a bottleneck. According to test data, eight cores only increase the inference frame rate by about four times, so the accelerator performance is not fully utilized. We recommend running multiple models with multiple threads to increase the overall inference frame rate at the application level.
 
-![RK1828 CNN inference utilization](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794817887623-13907711-6d02-4f39-a33e-b484b9f9de46.png)
+![RK1828 CNN inference utilization](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794817887623_13907711_6d02_4f39_a33e_b484b9f9de46.png)
 
-![RK1828 multi-core inference performance](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794817909801-845bee36-0881-4648-9c3f-1c337177b846.png)
+![RK1828 multi-core inference performance](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794817909801_845bee36_0881_4648_9c3f_1c337177b846.png)
 
-![RK1828 multi-model multi-thread performance](https://cdn.nlark.com/yuque/0/2026/png/60079601/1794817998928-38d6f714-d200-4f6c-8046-b357f89dc4a1.png)
+![RK1828 multi-model multi-thread performance](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1794817998928_38d6f714_d200_4f6c_8046_b357f89dc4a1.png)
 
 ## Development Board
 
 ### Q: Computing Power of RK Platform Boards
 
-![Computing power of RK platform boards](https://cdn.nlark.com/yuque/0/2026/png/60079601/1793173987795-537c0276-0dcc-469c-8105-855676f0a5a3.png)
+![Computing power of RK platform boards](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1793173987795_537c0276_0dcc_469c_8105_855676f0a5a3.png)
 
 ### Q: Inference Frame Rates of Models on Different Boards
 
@@ -199,26 +199,26 @@ Reference:
 
 Insert the AI accelerator into a PCIe-to-M.2 adapter board.
 
-![RK182x accelerator inserted into a PCIe-to-M.2 adapter](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789982250495-611e471d-c5da-4b59-b74f-7ef007d8010c.png)
+![RK182x accelerator inserted into a PCIe-to-M.2 adapter](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1789982250495_611e471d_c5da_4b59_b74f_7ef007d8010c.png)
 
 Connect the power cable to the other end and use a 12 V, 3 A power adapter.
 
-![Powering the RK182x accelerator with a 12 V 3 A adapter](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789982293776-9c1d72b7-1d9c-4e4c-a5ed-ca33f95d841e.png)
+![Powering the RK182x accelerator with a 12 V 3 A adapter](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1789982293776_9c1d72b7_1d9c_4e4c_a5ed_ca33f95d841e.png)
 
 Insert the whole assembly into the development board. Make sure both the accelerator and the development board are powered off while inserting.
 
-![Inserting the accelerator assembly into the development board](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790057460772-8bd93588-2dc0-4714-a7d3-c6828d574f4f.png)
+![Inserting the accelerator assembly into the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1790057460772_8bd93588_2dc0_4714_a7d3_c6828d574f4f.png)
 
 For software adaptation, refer to [https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8](https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8).
 
 The AI accelerator driver must be built by porting the build script into the corresponding system source tree.
 
-![Porting the driver build script into the system source tree](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790060396023-27c8e5e4-4d64-44fe-aaca-08d07f3eb706.png)
+![Porting the driver build script into the system source tree](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1790060396023_27c8e5e4_4d64_44fe_aaca_08d07f3eb706.png)
 
 Obtain the build script from your Forlinx sales engineer. Its location is shown below.
 
-![Location of the driver build script](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790061299974-776d5421-d12e-4662-8248-757185ad76a6.png)
+![Location of the driver build script](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1790061299974_776d5421_d12e_4662_8248_757185ad76a6.png)
 
 ### Q: RK1828 Operating Temperature Range: 0 to 85 °C
 
-![RK1828 operating temperature range](https://cdn.nlark.com/yuque/0/2026/png/60079601/1787723087576-aba7c001-0f24-4927-98d1-65b019996bad.png)
+![RK1828 operating temperature range](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/rk-platform-ai-troubleshooting-en/1787723087576_aba7c001_0f24_4927_98d1_65b019996bad.png)

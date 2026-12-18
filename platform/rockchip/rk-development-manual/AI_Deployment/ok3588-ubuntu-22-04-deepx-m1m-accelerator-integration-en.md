@@ -38,9 +38,9 @@ DeepX website: [https://deepx.ai/products/dx-m1m/](https://deepx.ai/products/dx-
 
 The DXNN SDK is a complete software development platform covering the full workflow from AI model compilation and optimization to edge deployment and inference. It has two core parts: the AI model compilation environment on the left and the AI model runtime environment on the right. The compilation environment converts trained AI models into the proprietary `.dxnn` format for the DEEPX NPU. The runtime environment runs `.dxnn` models on the actual NPU hardware and integrates them into applications.
 
-![DXNN SDK architecture](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790564733091-705d319f-a966-4b88-b24e-161f76cec130.png)
+![DXNN SDK architecture](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790564733091_705d319f_a966_4b88_b24e_161f76cec130.png)
 
-![DXNN SDK workflow](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790564721869-ccdd5d7f-6aa5-46db-b7fd-3e8b71237bf5.png)
+![DXNN SDK workflow](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790564721869_ccdd5d7f_6aa5_46db_b7fd_3e8b71237bf5.png)
 
 As shown in the architecture above, adapting the DEEPX AI accelerator requires two environments: an AI compilation environment running on a PC and an AI runtime environment running on the SoM. The tools used in these two environments are described below.
 
@@ -126,7 +126,7 @@ Then open [http://localhost:8080](http://localhost:8080) in a browser.
 
 [https://developer.deepx.ai/modelzoo/](https://developer.deepx.ai/modelzoo/)
 
-![DX-ModelZoo website](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790574568843-8df7bfd3-ceac-41be-9916-d8b88e82e7d5.png)
+![DX-ModelZoo website](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790574568843_8df7bfd3_ceac_41be_9916_d8b88e82e7d5.png)
 
 ## Setting Up the Board Environment
 
@@ -265,7 +265,7 @@ forlinx@ok3588:/userdata/dx_app$ ./bin/mobilenetv2_async -m ./models/MobileNetV2
 
 Running result:
 
-![MobileNetV2 inference result on the development board](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790575046144-a4f727c8-da4e-4d7c-b8d7-c2da3f235f91.png)
+![MobileNetV2 inference result on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790575046144_a4f727c8_da4e_4d7c_b8d7_c2da3f235f91.png)
 
 ### YOLOv5-s Deployment Example
 
@@ -299,7 +299,7 @@ forlinx@ok3588:/userdata/dx_app$ ./bin/yolov5s_async -m ./models/YOLOV5S-1.dxnn 
 
 Running result:
 
-![YOLOv5-s inference result on the development board](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790575088319-34908092-c589-4dea-a203-f1e67660b72e.png)
+![YOLOv5-s inference result on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790575088319_34908092_c589_4dea_a203_f1e67660b72e.png)
 
 ### YOLOv5-s-face Deployment Example
 
@@ -333,7 +333,7 @@ forlinx@ok3588:/userdata/dx_app$ ./bin/yolov5s_face_async -m ./models/YOLOV5S_Fa
 
 Running result:
 
-![YOLOv5-s-face inference result on the development board](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790575635065-30c651ca-e0de-48c5-9303-20cf5ce2622f.png)
+![YOLOv5-s-face inference result on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790575635065_30c651ca_e0de_48c5_9303_20cf5ce2622f.png)
 
 ## Developing and Deploying a Custom Model
 
@@ -347,7 +347,7 @@ Converting to the DXNN format required by DeepX needs two files: the ONNX model 
 
 Change `rknn` to `onnx` in the model conversion script.
 
-![Changing the export format from RKNN to ONNX](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790576142189-77ac8909-e145-4e76-90c4-78736658109a.png)
+![Changing the export format from RKNN to ONNX](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790576142189_77ac8909_e145_4e76_90c4_78736658109a.png)
 
 ```python
 from ultralytics import YOLO
@@ -363,9 +363,9 @@ Download the JSON file directly from DX-ModelZoo: [https://developer.deepx.ai/mo
 
 Find the JSON file for the corresponding YOLOv8n model and download it.
 
-![Finding the YOLOv8n JSON file in DX-ModelZoo](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790576360466-b371d892-ff92-49e2-adde-80b3cc641fd0.png)
+![Finding the YOLOv8n JSON file in DX-ModelZoo](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790576360466_b371d892_ff92_49e2_adde_80b3cc641fd0.png)
 
-![Downloading the YOLOv8n JSON file](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790576373296-426ded29-63d4-4703-b8fa-ea4f43695ce1.png)
+![Downloading the YOLOv8n JSON file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790576373296_426ded29_63d4_4703_b8fa_ea4f43695ce1.png)
 
 Move the ONNX and JSON files to the corresponding directories. The rest of the conversion process is the same as in section 5. Port the converted DXNN file to the development board.
 
@@ -389,6 +389,6 @@ After the build succeeds, load the model and run inference.
 ./bin/yolov8n_async -m /home/forlinx/yolov8n.dxnn -i ./1.jpg
 ```
 
-![YOLOv8n inference result on the development board](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790576727760-9fb8cc12-5736-4717-b4a9-f54da3b59670.png)
+![YOLOv8n inference result on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3588-ubuntu-22-04-deepx-m1m-accelerator-integration-en/1790576727760_9fb8cc12_5736_4717_b4a9_f54da3b59670.png)
 
 Reference document: [OK3588+DEEPX Development Manual.docx](https://forlinx-book.yuque.com/attachments/yuque/0/2026/docx/60079601/1790577609738-2754eba6-f069-4e22-a160-70621dae79b0.docx)

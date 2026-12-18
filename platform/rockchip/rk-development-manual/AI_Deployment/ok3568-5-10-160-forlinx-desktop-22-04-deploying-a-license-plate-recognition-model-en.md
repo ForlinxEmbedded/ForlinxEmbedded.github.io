@@ -72,7 +72,7 @@ Open-source license plate dataset: [CCPD dataset](https://gitcode.com/gh_mirrors
 
 The CCPD2019 dataset contains approximately 300,000 images. This guide selects only part of the CCPD2020 new energy license plate dataset for training and testing: [yolov8_license_plate.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/67652719/1784101692013-f6acfb83-a0c3-44fb-a288-b69b5f0da5c1.zip). The archive contains an annotated dataset with 320 training images and 120 validation images.
 
-![Annotated license plate dataset](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784102216471-eb0e6706-48b8-473e-8c4e-aadef0c2bcb4.png)
+![Annotated license plate dataset](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784102216471_eb0e6706_48b8_473e_8c4e_aadef0c2bcb4.png)
 
 Create the dataset directories. The `images` directory stores dataset images, and the `labels` directory stores image annotation files.
 
@@ -85,17 +85,17 @@ pip install labelimg # Install LabelImg
 labelimg # Start LabelImg
 ```
 
-![LabelImg annotation tool](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784101489982-8ddb0138-da30-476c-9257-39def8464943.png)
+![LabelImg annotation tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784101489982_8ddb0138_da30_476c_9257_39def8464943.png)
 
 Annotate the dataset. Shortcuts: `W` to draw a bounding box, `D` for the next image, and `Space` to save.
 
-![Dataset annotation in LabelImg](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784084836935-26582cbb-18fc-4b00-8286-b1014219514b.png)
+![Dataset annotation in LabelImg](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784084836935_26582cbb_18fc_4b00_8286_b1014219514b.png)
 
 ### 1.3 YOLO Model Training
 
 Create the following directories in the YOLO source tree and move the annotated dataset into the source tree.
 
-![Dataset directories in the YOLO source tree](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784102064139-ee9507b5-e020-42c9-a9c2-6f3b2cbe6e41.png)
+![Dataset directories in the YOLO source tree](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784102064139_ee9507b5_e020_42c9_a9c2_6f3b2cbe6e41.png)
 
 Add a configuration file under `ultralytics-8.3.163\ultralytics\cfg\datasets\`. You can copy an existing configuration file and rename it, or directly add [license_plate.yaml](https://forlinx-book.yuque.com/attachments/yuque/0/2026/yaml/67652719/1784102536468-411c6317-db2f-43fe-ac84-1ec88149c903.yaml).
 
@@ -131,11 +131,11 @@ if __name__ == "__main__":
 
 Run the script and wait for training to finish.
 
-![YOLO training progress](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784103511132-88a6041e-2479-42e5-981e-1aeb1d8371ba.png)
+![YOLO training progress](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784103511132_88a6041e_2479_42e5_981e_1aeb1d8371ba.png)
 
 The trained model file is generated after training completes.
 
-![Trained YOLO model file](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784103554940-03b52fd1-a7fe-40f0-86d3-e987b57e0103.png)
+![Trained YOLO model file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784103554940_03b52fd1_a7fe_40f0_86d3_e987b57e0103.png)
 
 ### 1.4 YOLO Model Validation
 
@@ -160,17 +160,17 @@ for result in results:
 
 Run the script to perform model inference.
 
-![Real-time YOLO inference result](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784103863145-bf2c3abb-fcef-48d0-a0ff-2ce86c20ac1c.png)
+![Real-time YOLO inference result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784103863145_bf2c3abb_fcef_48d0_a0ff_2ce86c20ac1c.png)
 
 An alternative YOLO detection script is provided: [yolov8-test.py](https://forlinx-book.yuque.com/attachments/yuque/0/2026/py/67652719/1784105785568-83f53958-bfae-48b1-8d62-0d425ebfff80.py).
 
 Install the `pyside6` library before using this script.
 
-![Installing the pyside6 library](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784105960471-a0f67842-3ec9-4300-b6ed-df073136cb2b.png)
+![Installing the pyside6 library](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784105960471_a0f67842_3ec9_4300_b6ed_df073136cb2b.png)
 
 Running result:
 
-![YOLO detection script running result](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784105766338-4aee13df-f9d5-4f6d-8967-82ac98d6feda.png)
+![YOLO detection script running result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784105766338_4aee13df_f9d5_4f6d_8967_82ac98d6feda.png)
 
 ## 2. CRNN Model
 
@@ -178,7 +178,7 @@ CRNN source code: [https://github.com/we0091234/crnn_plate_recognition](https://
 
 The source tree structure is shown below.
 
-![CRNN source tree structure](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784191773270-929e86b7-9ba4-40fd-9160-6bf72145ae73.png)
+![CRNN source tree structure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784191773270_929e86b7_9ba4_40fd_9160_6bf72145ae73.png)
 
 The `datasets` directory stores the annotation text files for the images, and `output` is the output directory for the final model.
 
@@ -195,25 +195,25 @@ python plateLabel.py --image_path your/val/img/path/ --label_file datasets/val.t
 
 The license plate images use the naming format `plate_number_index`, for example `沪KR9888_0001.jpg`.
 
-![License plate image naming format](https://cdn.nlark.com/yuque/0/2026/jpeg/67652719/1784193870501-715dda0f-d770-40a2-ac0e-6bf745b22f34.jpeg)
+![License plate image naming format](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784193870501_715dda0f_d770_40a2_ac0e_6bf745b22f34.png)
 
 After annotation, the generated annotation files can be found in the `datasets` directory under the root directory.
 
-![Generated CRNN annotation files](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784194021933-b39ca886-8e3d-4484-af4f-c713bf90419c.png)
+![Generated CRNN annotation files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784194021933_b39ca886_8e3d_4484_af4f_c713bf90419c.png)
 
 The dataset in this guide uses the `plate.jpg` naming format, so `plateLabel.py` is modified as shown below to change the way license plate characters are extracted.
 
-![Modification to plateLabel.py](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784250377403-46296b2c-2572-4354-88ea-d3b5a29558da.png)
+![Modification to plateLabel.py](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784250377403_46296b2c_2572_4354_88ea_d3b5a29558da.png)
 
 The annotation file format is shown below.
 
-![CRNN annotation file format](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784250458224-73138fe0-fade-4343-8930-d44aad6e237b.png)
+![CRNN annotation file format](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784250458224_73138fe0_fade_4343_8930_d44aad6e237b.png)
 
 ### 2.2 Model Training
 
 After annotation, find and add the corresponding configuration in `lib/config/360CC_config.yaml`.
 
-![CRNN configuration in 360CC_config.yaml](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784250684544-3ba8fa3d-5a76-415a-a606-fe8a4a9700aa.png)
+![CRNN configuration in 360CC_config.yaml](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784250684544_3ba8fa3d_5a76_415a_a606_fe8a4a9700aa.png)
 
 Train the model.
 
@@ -225,9 +225,9 @@ The training results can be viewed in the `output` directory.
 
 ### 2.3 CRNN Model Validation
 
-![CRNN model validation result 1](https://cdn.nlark.com/yuque/0/2026/jpeg/67652719/1784254093840-d88727d9-6e71-4bf4-a0de-d8d714424c96.jpeg)
+![CRNN model validation result 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784254093840_d88727d9_6e71_4bf4_a0de_d8d714424c96.png)
 
-![CRNN model validation result 2](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784254063379-fc1a4512-70a0-48c9-882a-0f53ee98e278.png)
+![CRNN model validation result 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784254063379_fc1a4512_70a0_48c9_882a_0f53ee98e278.png)
 
 Export the ONNX model.
 
@@ -237,7 +237,7 @@ python export.py --weights saved_model/best.pth --save_path saved_model/best.onn
 
 If no GPU is available, modify the following part of `export.py`.
 
-![Modification to export.py for systems without a GPU](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784259388205-d368bdbd-54b9-4bf8-92a8-b64a5e90ccee.png)
+![Modification to export.py for systems without a GPU](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784259388205_d368bdbd_54b9_4bf8_92a8_b64a5e90ccee.png)
 
 ### 2.4 License Plate Color Model Training
 
@@ -305,7 +305,7 @@ Run the script.
 python pt2onnx.py
 ```
 
-![YOLO model conversion result](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784274431311-de058656-74bf-4fcb-be5d-961437a61f8e.png)
+![YOLO model conversion result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784274431311_de058656_74bf_4fcb_be5d_961437a61f8e.png)
 
 ### 3.3 RKNN Model Conversion
 
@@ -334,7 +334,7 @@ python convert.py ../model/best.onnx rk3568 i8 ../model/best.rknn
 
 The model location is shown below.
 
-![Converted RKNN model file location](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784277665501-c830ec2f-a9ae-4abe-9999-c39e7eeee4d9.png)
+![Converted RKNN model file location](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784277665501_c830ec2f_a9ae_4abe_9999_c39e7eeee4d9.png)
 
 A generic conversion script for other ONNX models is provided below. Place it in the same directory as the model to be converted. Placing it directly in the `rknn_model_zoo` directory is recommended.
 
@@ -387,7 +387,7 @@ After configuration, run the script. The converted model file is found in the ge
 python onnx2rknn.py
 ```
 
-![Generic ONNX-to-RKNN conversion result](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784277703802-ed82bcbd-ee15-4caf-8447-eb611a59b366.png)
+![Generic ONNX-to-RKNN conversion result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784277703802_ed82bcbd_ee15_4caf_8447_eb611a59b366.png)
 
 ### 3.4 YOLO Model Deployment
 
@@ -420,7 +420,7 @@ Note: 'if you want to use opencv to read or save jpg files, use the '-j' option 
 
 The generated demo files are located in the `install` directory.
 
-![Generated YOLOv8 demo files](https://cdn.nlark.com/yuque/0/2026/png/60079601/1793779256432-7720b9e0-a5a5-4269-845e-1e829ae28808.png)
+![Generated YOLOv8 demo files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1793779256432_7720b9e0_a5a5_4269_845e_1e829ae28808.png)
 
 Copy the entire demo directory to the development board.
 
@@ -438,7 +438,7 @@ export LD_LIBRARY_PATH=./lib
 
 The converted image `out.png` is generated.
 
-![YOLOv8 demo inference output](https://cdn.nlark.com/yuque/0/2026/png/60079601/1793779590850-517852b6-e44b-4158-a040-93ecfebf3e7e.png)
+![YOLOv8 demo inference output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1793779590850_517852b6_e44b_4158_a040_93ecfebf3e7e.png)
 
 ## 4. On-Board Model Deployment Validation
 
@@ -496,7 +496,7 @@ Connect the USB camera and LVDS display, and then run `./main`.
 
 Note: The display must be unlocked when the command is executed.
 
-![On-board license plate recognition test result](https://cdn.nlark.com/yuque/0/2026/png/67652719/1784190580314-c28469d6-13a2-43c4-8f78-f587fd3e9677.png)
+![On-board license plate recognition test result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784190580314_c28469d6_13a2_43c4_8f78_f587fd3e9677.png)
 
 ## 5. On-Board Video Stream Inference with YOLOv8
 
@@ -516,6 +516,6 @@ After setup, modify the camera node and model path in `main_camera_fps_v8.py`. B
 python3 main_camera_fps_v8.py
 ```
 
-![On-board real-time video stream inference result](https://cdn.nlark.com/yuque/0/2026/png/60079601/1788225958305-058f041d-4efb-4dac-8a2a-53865e38c098.png)
+![On-board real-time video stream inference result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1788225958305_058f041d_4efb_4dac_8a2a_53865e38c098.png)
 
 The inference output is normal.

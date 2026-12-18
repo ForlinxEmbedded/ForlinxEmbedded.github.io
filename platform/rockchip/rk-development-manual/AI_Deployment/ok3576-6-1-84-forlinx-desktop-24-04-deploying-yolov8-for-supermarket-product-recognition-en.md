@@ -31,7 +31,7 @@ Materials: Object recognition demo
 
 The key to object recognition is training a high-accuracy model. Model accuracy mainly depends on the quality of the dataset and the quality of its annotations, which together determine the upper limit of recognition performance. The objects that can be recognized are also determined by the dataset. To recognize books, collect book images and annotate their positions. To recognize mobile phones, collect phone images and annotate the phone positions in the images. If an image contains multiple target objects, such as a book and a mobile phone at the same time, all of them must be annotated. In theory, there is no upper limit to the number of recognizable categories. As long as the dataset is rich enough, the model can recognize as many categories as are annotated. The categories recognized by the supermarket recognition model in this guide are shown below.
 
-![Product categories recognized by the supermarket recognition model](https://cdn.nlark.com/yuque/0/2026/png/67652719/1794984335398-15fcebc8-5bbf-436b-b982-a0e9a544a731.png)
+![Product categories recognized by the supermarket recognition model](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3576-6-1-84-forlinx-desktop-24-04-deploying-yolov8-for-supermarket-product-recognition-en/1794984335398_15fcebc8_5bbf_436b_b982_a0e9a544a731.png)
 
 The main porting steps are environment setup, dataset collection, dataset annotation, model training, and model conversion.
 
@@ -85,7 +85,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 Modify the camera node and model path in the demo main program.
 
-![Camera node and model path settings in main_camera_fps_v8.py](https://cdn.nlark.com/yuque/0/2026/png/67652719/1794988191785-583b7508-60c9-4d70-936f-559ff3872240.png)
+![Camera node and model path settings in main_camera_fps_v8.py](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3576-6-1-84-forlinx-desktop-24-04-deploying-yolov8-for-supermarket-product-recognition-en/1794988191785_583b7508_60c9_4d70_936f_559ff3872240.png)
 
 Copy the attached demo to the development board and run the following commands in order.
 
@@ -105,11 +105,11 @@ QT_QPA_PLATFORM=xcb QT_XCB_GL_INTEGRATION=none python3 main_camera_fps_v8.py
 
 Running result:
 
-![Supermarket product recognition demo running result](https://cdn.nlark.com/yuque/0/2026/png/67652719/1794988700647-5172b2c3-e738-446e-8e2d-4ffa56e7f35c.png)
+![Supermarket product recognition demo running result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3576-6-1-84-forlinx-desktop-24-04-deploying-yolov8-for-supermarket-product-recognition-en/1794988700647_5172b2c3_e738_446e_8e2d_4ffa56e7f35c.png)
 
 The average frame rate is approximately 25 fps.
 
-![Average frame rate of the demo](https://cdn.nlark.com/yuque/0/2026/png/67652719/1794988744588-41441498-bd1c-4601-9488-25044a1bb60f.png)
+![Average frame rate of the demo](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3576-6-1-84-forlinx-desktop-24-04-deploying-yolov8-for-supermarket-product-recognition-en/1794988744588_41441498_bd1c_4601_9488_25044a1bb60f.png)
 
 This demonstration uses the OK3576. Other Rockchip platforms can also be used. Because a model file is bound to a specific platform, the model must be converted again. Change the `-t` parameter to the target platform, regenerate the RKNN model, and replace the file in the demo to use it on another platform.
 
