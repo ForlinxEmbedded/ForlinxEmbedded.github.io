@@ -26,7 +26,7 @@ OK3588S2 Android 14 supports not only USB adb but also network adb, which can be
 2. Enter the developer options on the development board.
 3. Enable wireless debugging.
 
-![Enabling wireless debugging](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794193689571-8544e120-740d-472f-947a-dcfb5a7f49dc.png)
+![Enabling wireless debugging](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-using-network-adb-en/1794193689571_8544e120_740d_472f_947a_dcfb5a7f49dc.png)
 
 ## Wired Network Adb
 
@@ -38,15 +38,15 @@ For manual execution, you still need to start with USB adb or the debug serial p
 
 #### Effective Only in the Current Session
 
-![Setting effective only in the current session](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794194626883-7cb48b72-c51e-4dcd-bd66-0d32b9d321f9.png)
+![Setting effective only in the current session](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-using-network-adb-en/1794194626883_7cb48b72_c51e_4dcd_bd66_0d32b9d321f9.png)
 
 #### Persistent Effect
 
 Write the `persist` property to `/data/property`. After a reboot, `adbd` listens on port 5555 at boot, so you can connect directly over Ethernet without plugging in USB again.
 
-![Writing the persist property](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794194149801-229aa973-5e0e-4e4c-9f77-0e11ff34487d.png)
+![Writing the persist property](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-using-network-adb-en/1794194149801_229aa973_5e0e_4e4c_9f77_0e11ff34487d.png)
 
-![Persist property takes effect after reboot](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794194857693-8828b80d-394a-43cc-8f57-602af83c98f6.png)
+![Persist property takes effect after reboot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-using-network-adb-en/1794194857693_8828b80d_394a_43cc_8f57_602af83c98f6.png)
 
 ### Adding to the Default Configuration
 

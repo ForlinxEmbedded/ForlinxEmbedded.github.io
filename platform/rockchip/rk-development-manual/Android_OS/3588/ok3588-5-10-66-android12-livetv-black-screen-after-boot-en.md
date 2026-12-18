@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## 1. Symptom
 
 A PC inputs a signal to the 3588 RX through an HDMI cable, effectively using the 3588 as a secondary display. If LiveTV is opened shortly after the system screen appears, the screen goes black; if you wait a few tens of seconds before opening LiveTV, the PC image appears.
-![Black screen](https://cdn.nlark.com/yuque/0/2025/png/45447432/1744026626228-fe526b55-c2e1-40c6-86ca-bf91ddb8992e.png)
+![Black screen](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-livetv-black-screen-after-boot-en/1744026626228_fe526b55_c2e1_40c6_86ca_bf91ddb8992e.png)
 
 Related logs are as follows:
 

@@ -36,7 +36,7 @@ public boolean hasNavigationBar() {
 The `hasNavigationBar()` function determines whether to display a navigation bar based on the screen width and height. Returning `false` means the function is not returned and that part of the code is not executed.
 
 Open `frameworks/base/packages/SystemUI/src/com/android/systemui/statusbar/phone/StatusBar.java`:
-![StatusBar.java](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719474007597-92efec61-ebb2-4d73-b2ec-d6da4c537570.png)
+![StatusBar.java](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bottom-navigation-bar-en/1719474007597_92efec61_ebb2_4d73_b2ec_d6da4c537570.png)
 
 Comment out this section (it loads the navigation bar).
 

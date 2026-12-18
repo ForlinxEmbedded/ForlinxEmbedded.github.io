@@ -24,7 +24,7 @@ This guide provides a solution for video stuttering when the CAN bus handles hea
 
 The customer's device plays videos smoothly under normal conditions. However, once a charging gun is plugged in, video playback becomes severely choppy, and it recovers immediately when the charging gun is unplugged.
 
-![Scenario screenshot](https://cdn.nlark.com/yuque/0/2025/png/45447432/1760510528842-ff18ce5a-669e-47f0-b474-b9d7928e2e32.png)
+![Scenario screenshot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-video-stuttering-during-heavy-can-communication-en/1760510528842_ff18ce5a_669e_47f0_b474_b9d7928e2e32.png)
 
 ```shell
 console:/ # cat /proc/interrupts |grep can

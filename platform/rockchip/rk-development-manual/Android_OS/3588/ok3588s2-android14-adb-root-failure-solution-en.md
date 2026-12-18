@@ -22,7 +22,7 @@ OK3588S2 Android 14: adb root fails; set it from the app.
 
 ## Symptom
 
-![adb root failure symptom](https://cdn.nlark.com/yuque/0/2026/png/45535139/1792140444540-74d4387e-1479-4d8b-b520-695d51911d12.png)
+![adb root failure symptom](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-adb-root-failure-solution-en/1792140444540_74d4387e_1479_4d8b_b520_695d51911d12.png)
 
 On Android 14, when you log in with `adb shell`, you may find that many apps lack permissions, or the system has a read-only partition so files cannot be copied.
 
@@ -34,12 +34,12 @@ On the PC, use a tool such as AnLink to control the development board and enter 
 
 The system settings are as follows by default.
 
-![Default system settings in DisplayHwConfig](https://cdn.nlark.com/yuque/0/2026/png/45535139/1792140601556-77f7c478-3d18-40d8-8de3-a157553704b7.png)
+![Default system settings in DisplayHwConfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-adb-root-failure-solution-en/1792140601556_77f7c478_3d18_40d8_8de3_a157553704b7.png)
 
 Select all three options.
 
-![All three options selected](https://cdn.nlark.com/yuque/0/2026/png/45535139/1792140615445-ad945253-177a-444a-a220-273a425fb1fc.png)
+![All three options selected](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-adb-root-failure-solution-en/1792140615445_ad945253_177a_444a_a220_273a425fb1fc.png)
 
 Files can now be transferred normally.
 
-![Normal file transfer after setting](https://cdn.nlark.com/yuque/0/2026/png/45535139/1792140683455-b20e1633-64e2-4a0b-9959-7ab9604c04ce.png)
+![Normal file transfer after setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-adb-root-failure-solution-en/1792140683455_b20e1633_64e2_4a0b_9959_7ab9604c04ce.png)

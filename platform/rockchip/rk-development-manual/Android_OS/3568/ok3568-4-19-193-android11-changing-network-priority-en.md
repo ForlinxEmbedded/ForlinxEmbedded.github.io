@@ -22,24 +22,24 @@ This guide applies mainly to the OKT3568-C platform running the Android 11 opera
 
 ## Changing Network Priority
 
-![Network score definition](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391320470-fb40d647-115f-4669-8269-e3b712eb4264.png)
+![Network score definition](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-network-priority-en/1719391320470_fb40d647_115f_4669_8269_e3b712eb4264.png)
 
 ```java
 private final static int NETWORK_SCORE = 15;
 ```
 
-![Ethernet transport configuration](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391320731-87e9a883-3e57-4c96-adc9-e7c2cef73d8b.png)
+![Ethernet transport configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-network-priority-en/1719391320731_87e9a883_3e57_4c96_adc9_e7c2cef73d8b.png)
 
 ```java
 new TransportInfo(ConnectivityManager.TYPE_ETHERNET, 15));
 ```
 
-![Network score return](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391320950-eb955f27-d60e-4def-8a40-b96f1d6179eb.png)
+![Network score return](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-network-priority-en/1719391320950_eb955f27_d60e_4def_8a40_b96f1d6179eb.png)
 
 ```java
 return NETWORK_SCORE;
 ```
 
-![Priority modification](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391321184-fbe9252d-a549-4df5-9c3e-942afdfb66f9.png)
+![Priority modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-network-priority-en/1719391321184_fbe9252d_a549_4df5_9c3e_942afdfb66f9.png)
 
 The modified priority is: Wi-Fi > 4G > Ethernet.

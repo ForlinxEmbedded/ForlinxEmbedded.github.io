@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 The customer wants ADB and ACM to be compatible; that is, after connecting a single Type-C cable to the PC, ADB is available and a virtual serial device is also created, as shown below.
 
-![ADB and ACM working together](https://cdn.nlark.com/yuque/0/2025/png/45447432/1757052582364-2a65add5-9c9b-44fd-9920-971114223f19.png)
+![ADB and ACM working together](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-acm-and-adb-compatibility-en/1757052582364_2a65add5_9c9b_44fd_9920_971114223f19.png)
 
 Both ADB and ACM are purely software features. On the hardware side, this can be achieved as long as the USB controller can switch to the device hardware state.
 
@@ -169,4 +169,4 @@ After adding, compile and flash.
 
 After flashing, insert a Type-C cable into the OTG port on the development board. The PC will recognize it as a virtual serial port and also support ADB screen mirroring.
 
-![Result of virtual serial port and ADB](https://cdn.nlark.com/yuque/0/2025/png/45447432/1757053087282-a4d26b10-fbd1-4bf8-a19d-c423d5e2f8e9.png)
+![Result of virtual serial port and ADB](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-acm-and-adb-compatibility-en/1757053087282_a4d26b10_fbd1_4bf8_a19d_c423d5e2f8e9.png)

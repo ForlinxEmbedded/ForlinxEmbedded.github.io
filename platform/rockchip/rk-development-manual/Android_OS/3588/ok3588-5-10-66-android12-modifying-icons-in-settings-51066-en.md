@@ -22,7 +22,7 @@ This guide provides a method to modify the icons in Settings.
 
 The icons in Settings are shown below, using Network as an example.
 
-![Settings icons with Network as an example](https://cdn.nlark.com/yuque/0/2026/png/45411062/1769823368421-15a83992-6870-49cb-bc7e-496abe51b008.png)
+![Settings icons with Network as an example](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-modifying-icons-in-settings-51066-en/1769823368421_15a83992_6870_49cb_bc7e_496abe51b008.png)
 
 You can first search for the text to find the relevant string file.
 
@@ -33,7 +33,7 @@ resgrep "以太网0"
 
 The text location is shown below.
 
-![Location of the text in the string file](https://cdn.nlark.com/yuque/0/2026/png/45411062/1769823904334-8f4fdbd2-f1ae-4925-a0b4-9f2f70c39090.png)
+![Location of the text in the string file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-modifying-icons-in-settings-51066-en/1769823904334_8f4fdbd2_f1ae_4925_a0b4_9f2f70c39090.png)
 
 Search to find where the title file is referenced.
 
@@ -41,13 +41,13 @@ Search to find where the title file is referenced.
 resgrep "ethernet_settings_title"
 ```
 
-![Location where the title file is referenced](https://cdn.nlark.com/yuque/0/2026/png/45411062/1769824621392-4c7468a7-72ae-4f36-bf4e-b079efc43890.png)
+![Location where the title file is referenced](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-modifying-icons-in-settings-51066-en/1769824621392_4c7468a7_72ae_4f36_bf4e_b079efc43890.png)
 
 You can look for the relevant XML. The one found here is `./packages/apps/Settings/res/xml/network_and_internet.xml`.
 
 The relevant icon is located as shown below.
 
-![Icon definition in the network settings XML](https://cdn.nlark.com/yuque/0/2026/png/45411062/1769824830139-e6674e7b-68e3-4910-937f-46e2922ac1ff.png)
+![Icon definition in the network settings XML](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-modifying-icons-in-settings-51066-en/1769824830139_e6674e7b_68e3_4910_937f_46e2922ac1ff.png)
 
 ```plain
 vi packages/apps/Settings/res/drawable/ic_ethernet.xml
@@ -74,4 +74,4 @@ For converting SVG to XML, see the Android Studio conversion in [this Forlinx gu
 
 The final result is shown below.
 
-![Final result of the modified Settings icon](https://cdn.nlark.com/yuque/0/2026/png/45411062/1769825369754-05ef1792-50c6-4ccb-a678-dfc188bcbf47.png)
+![Final result of the modified Settings icon](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-modifying-icons-in-settings-51066-en/1769825369754_05ef1792_50c6_4ccb_a678_dfc188bcbf47.png)

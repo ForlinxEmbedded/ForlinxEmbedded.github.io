@@ -25,4 +25,4 @@ This guide applies mainly to the OKT3568-C platform running Android 11. Other pl
 Set the status bar height to 0.
 
 Open `frameworks/base/core/res/res/values/dimens.xml` and set `status_bar_height` to `0dp`.
-![dimens.xml](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719474011663-039bf620-ea0b-4792-a679-151a81890ccf.png)
+![dimens.xml](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bottom-status-bar-en/1719474011663_039bf620_ea0b_4792_a679_151a81890ccf.png)

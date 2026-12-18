@@ -47,11 +47,11 @@ After adding it, the `getprop` command cannot retrieve it. Checking the boot log
 ```
 
 This is a permission issue. In `system/core/init/property_service.cpp`, permissions are checked when loading `/vendor/build.prop`.
-![Permission error](https://cdn.nlark.com/yuque/0/2025/png/45387297/1758867040862-b705ff3b-07c1-452c-b0b0-b887fb52660e.png)
+![Permission error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adding-system-properties-en/1758867040862_b705ff3b_07c1_452c_b0b0_b887fb52660e.png)
 
-![Property contexts](https://cdn.nlark.com/yuque/0/2025/png/45387297/1758867159230-4f587920-cc23-41c5-b5db-923d5fc94c20.png)
+![Property contexts](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adding-system-properties-en/1758867159230_4f587920_cc23_41c5_b5db_923d5fc94c20.png)
 
-![Property check](https://cdn.nlark.com/yuque/0/2025/png/45387297/1758867131646-9acdeee0-aeb0-4ec6-acdd-ab0277f6c904.png)
+![Property check](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adding-system-properties-en/1758867131646_9acdeee0_aeb0_4ec6_acdd_ab0277f6c904.png)
 
 Therefore, set the relevant information for the system property in `device/rockchip/common/sepolicy/private/property_contexts`.
 

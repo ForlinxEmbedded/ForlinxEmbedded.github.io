@@ -110,7 +110,7 @@ tinycap /sdcard/rec_uac_v1.wav -D 0 -d 0 -c 8 -r 16000 -b 16 -p 1024 -n 3
 
 Recording result file: 6 channels of mic + one loopback channel.
 
-![Recording result](https://cdn.nlark.com/yuque/0/2024/png/45447432/1734921279331-d3730c5f-1d04-4631-a3e6-22ffc97dc921.png)
+![Recording result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-uac-debugging-and-testing-en/1734921279331_d3730c5f_1d04_4631_a3e6_22ffc97dc921.png)
 
 ### 3.4 APK Test
 

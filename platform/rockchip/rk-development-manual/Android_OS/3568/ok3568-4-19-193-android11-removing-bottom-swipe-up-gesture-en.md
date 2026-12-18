@@ -83,8 +83,8 @@ index a684b9d7fb..52646c3b15 100644
 
 Add the above modifications to the source code.
 
-![Modification 1](https://cdn.nlark.com/yuque/0/2025/png/47472596/1759217403661-f0096028-1ac7-4baa-92ab-9b0b957a1ded.png)
+![Modification 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bottom-swipe-up-gesture-en/1759217403661_f0096028_1ac7_4baa_92ab_9b0b957a1ded.png)
 
-![Modification 2](https://cdn.nlark.com/yuque/0/2025/png/47472596/1759217511829-5f3659d3-7a84-4b79-a8f5-6a590bba606f.png)
+![Modification 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bottom-swipe-up-gesture-en/1759217511829_5f3659d3_7a84_4b79_a8f5_6a590bba606f.png)
 
-![Modification 3](https://cdn.nlark.com/yuque/0/2025/png/47472596/1759217556320-226dc120-6754-4d74-82e5-5a00ffd8b6b4.png)
+![Modification 3](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bottom-swipe-up-gesture-en/1759217556320_226dc120_6754_4d74_82e5_5a00ffd8b6b4.png)

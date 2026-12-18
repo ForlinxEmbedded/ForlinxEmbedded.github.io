@@ -31,7 +31,7 @@ The Android boot animation is the `bootanimation.zip` file, which contains two p
 The `partX` (0-100) folders store images with the same resolution as the screen, named with increasing numbers.
 
 ⚠️ Note: the selected images need to have their bit depth set. Currently, testing with a high bit depth (32-bit) shows that the screen may remain blank after configuration. The default animation images use an 8-bit depth.
-![partX folder](https://cdn.nlark.com/yuque/0/2024/png/45447432/1731744315628-22335df6-4aed-407e-9f19-e26546529ecc.png)
+![partX folder](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-boot-animation-detailed-en/1731744315628_22335df6_4aed_407e_9f19_e26546529ecc.png)
 
 ### 1.2 desc.txt File
 
@@ -86,7 +86,7 @@ and plays that.
 ## 2. Compressing the Folder into a bootanimation.zip File (Either Method Works)
 
 ### 2.1 Compression Method for Windows
-![Compressing the folder](https://cdn.nlark.com/yuque/0/2024/png/45447432/1731744315806-e4aabb61-f66f-4191-96a4-a9f19ca94375.png)
+![Compressing the folder](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-boot-animation-detailed-en/1731744315806_e4aabb61_f66f_4191_96a4_a9f19ca94375.png)
 
 When compressing into `bootanimation.zip`, select both `part0` and `desc.txt` and right-click to create the ZIP file. Otherwise, an extra folder will be added after extraction. Double-click `bootanimation.zip` to make sure it contains only `part0` and `desc.txt`. Note that the compression level must be set to **0 - Store only**; otherwise the system cannot parse it.
 

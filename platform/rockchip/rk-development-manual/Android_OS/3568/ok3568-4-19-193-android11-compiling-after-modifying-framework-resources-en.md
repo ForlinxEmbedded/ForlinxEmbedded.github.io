@@ -36,13 +36,13 @@ Link: [Convertio - File Converter](https://convertio.co/zh/)
 
 After generating `ic_add_printer.svg` here, you need to open Android Studio and generate the corresponding `ic_add_printer.xml` from the SVG.
 
-![Generating SVG in Android Studio](https://cdn.nlark.com/yuque/0/2025/png/45447432/1750492967030-014451b3-c3c3-4ad0-a4f7-cbf42c2fa165.png)
+![Generating SVG in Android Studio](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-compiling-after-modifying-framework-resources-en/1750492967030_014451b3_c3c3_4ad0_a4f7_cbf42c2fa165.png)
 
-![SVG import result](https://cdn.nlark.com/yuque/0/2025/png/45447432/1750492974992-20b10d35-4e04-45e8-bf95-2b867129579f.png)
+![SVG import result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-compiling-after-modifying-framework-resources-en/1750492974992_20b10d35_4e04_45e8_bf95_2b867129579f.png)
 
-![Generated XML file](https://cdn.nlark.com/yuque/0/2025/png/45447432/1750492983270-971be7a6-e79e-46b0-8683-7ff276431060.png)
+![Generated XML file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-compiling-after-modifying-framework-resources-en/1750492983270_971be7a6_e79e_46b0_8683_7ff276431060.png)
 
-![XML preview](https://cdn.nlark.com/yuque/0/2025/png/45447432/1750492987881-99571a7a-f2c9-4f65-bfe4-623c4dbb5901.png)
+![XML preview](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-compiling-after-modifying-framework-resources-en/1750492987881_99571a7a_f2c9_4f65_bfe4_623c4dbb5901.png)
 
 After generation, preset this XML under `frameworks/base/core/res/res/drawable`, and then reference it in the layout where it is needed.
 

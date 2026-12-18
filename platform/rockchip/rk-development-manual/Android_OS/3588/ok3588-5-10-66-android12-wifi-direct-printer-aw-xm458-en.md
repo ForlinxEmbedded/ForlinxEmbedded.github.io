@@ -49,7 +49,7 @@ After correcting according to the method above, rebuild the source, flash, and v
 ## Verification
 
 After modification and flashing, a `p2p0` node appears.
-![p2p0 node](https://cdn.nlark.com/yuque/0/2025/png/45444988/1764640146652-ae1daff6-9187-4aa6-965e-acefe0f49846.png)
+![p2p0 node](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-wifi-direct-printer-aw-xm458-en/1764640146652_ae1daff6_9187_4aa6_965e_acefe0f49846.png)
 
 After entering the system, the Wi-Fi Direct option can be found in the Wi-Fi interface, and if there is a printer it can be found by searching.
-![Wi-Fi Direct](https://cdn.nlark.com/yuque/0/2025/png/45444988/1764640267556-2568c917-3f24-433c-a4a4-195fdd43a026.png)
+![Wi-Fi Direct](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-wifi-direct-printer-aw-xm458-en/1764640267556_2568c917_3f24_433c_a4a4_195fdd43a026.png)

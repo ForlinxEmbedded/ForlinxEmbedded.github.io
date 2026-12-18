@@ -110,7 +110,7 @@ For related preset principles, refer to the following link:
 
 Source path: `vendor/rockchip/common/wifi/wifi.mk`
 
-![wifi.mk configuration](https://cdn.nlark.com/yuque/0/2025/png/45447432/1749261289285-c3aed394-8454-49b1-8d22-9d5df36768f1.png)
+![wifi.mk configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-sdio-wifi-am510-en/1749261289285_c3aed394_8454_49b1_8d22_9d5df36768f1.png)
 
 `BOARD_VENDOR_KERNEL_MODULES`: this variable provides the complete list of kernel modules used for the vendor image. Modules listed in this variable are copied into the vendor image's `/lib/modules/` and appear under `/vendor/lib/modules` after being loaded in Android (as required above). The following is a kernel module configuration example:
 

@@ -105,7 +105,7 @@ Run `make installclean` and rebuild for the changes to take effect.
 ## Errors During Compilation
 
 ### Error 1:
-![Compilation error 1](https://cdn.nlark.com/yuque/0/2025/png/45201767/1741829133390-8f074dbc-56b6-4904-b213-9ef772178c1e.png)
+![Compilation error 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-resolving-customer-app-permission-issues-en/1741829133390_8f074dbc_56b6_4904_b213_9ef772178c1e.png)
 
 ```text
 libsepol.report_failure: neverallow on line 892 of system/sepolicy/public/domain.te (or line 12741 of policy.conf) violated by allow vendor_init system_data_file:dir { setattr };
@@ -152,7 +152,7 @@ full_treble_only(`
 ```
 
 ### Error 2:
-![Compilation error 2](https://cdn.nlark.com/yuque/0/2025/png/45201767/1741830432993-d0b87a00-718b-4413-b8a9-ffc064f40c43.png)
+![Compilation error 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-resolving-customer-app-permission-issues-en/1741830432993_d0b87a00_718b_4413_b8a9_ffc064f40c43.png)
 
 ```text
 Files system/sepolicy/prebuilts/api/30.0/public/domain.te and system/sepolicy/public/domain.te differ

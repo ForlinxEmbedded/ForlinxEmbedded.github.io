@@ -24,7 +24,7 @@ This guide resolves the issue where an app is not fully displayed on the screen 
 
 On the 3588S2, some resolutions have a probability that an app is not displayed completely, with white or black backgrounds on both sides, as shown below.
 
-![Incomplete app display with white or black borders](https://cdn.nlark.com/yuque/0/2026/png/34340616/1774940386386-46e5ee1e-9c09-402a-9187-1d7c307a0419.png)
+![Incomplete app display with white or black borders](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-6-1-99-android14-incomplete-app-display-6199-en/1774940386386_46e5ee1e_9c09_402a_9187_1d7c307a0419.png)
 
 For example, there are white borders on both sides and it does not adapt automatically.
 

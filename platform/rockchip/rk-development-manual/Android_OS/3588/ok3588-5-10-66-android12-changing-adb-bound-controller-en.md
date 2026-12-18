@@ -19,9 +19,9 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## 1. Modifications as Follows
 
 Modify `device/rockchip/rk3588/ok3588_c/rk3588_c.mk` as follows:
-![Modification](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260427171510246.png)![Modification](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260427171522313.png)
+![Modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-changing-adb-bound-controller-en/20260427171510246.png)![Modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-changing-adb-bound-controller-en/20260427171522313.png)
 
 ## 2. Test as Follows
 ![Test](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260506102000595.png)
 
-![Test](https://typroa-xua.oss-cn-beijing.aliyuncs.com/Img/20260506101925895.png)
+![Test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588-5-10-66-android12-changing-adb-bound-controller-en/20260506101925895.png)

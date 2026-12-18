@@ -42,4 +42,4 @@ Reset the pixel density:
 console:/ $ wm density reset
 ```
 
-![Pixel density modification result](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719473971415-462da95a-9863-498d-90b8-3c4644cfa22b.png)
+![Pixel density modification result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-pixel-density-en/1719473971415_462da95a_9863_498d_90b8_3c4644cfa22b.png)

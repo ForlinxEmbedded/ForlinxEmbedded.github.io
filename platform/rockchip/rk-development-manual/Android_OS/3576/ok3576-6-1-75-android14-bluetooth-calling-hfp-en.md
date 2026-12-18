@@ -23,12 +23,12 @@ This guide describes how to support Bluetooth calling on OK3576 Android 14.
 ## Environment
 
 OK3576 Android 14 + Redmi Buds 4 Pro, connected to WiFi, tested with QQ voice calls.
-![Test environment](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775787808142-4611525a-e4e1-44c4-aa5d-42bb8eeb12b8.png)
+![Test environment](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775787808142_4611525a_e4e1_44c4_aa5d_42bb8eeb12b8.png)
 
 ## How to Port
 
 HFP Bluetooth calling essentially mounts the WiFi module as a sound card, so the module used must support audio lines such as SAI and PCM. Here, AW-CM358S is used with SAI2.
-![Module](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776138967147-a9786f2d-8fc4-4f61-83b3-2cdba63c87dc.png)
+![Module](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776138967147_a9786f2d_8fc4_4f61_83b3_2cdba63c87dc.png)
 
 **Linux Kernel Modification**
 
@@ -118,29 +118,29 @@ File path
 hardware/broadcom/libbt/include/vnd_rksdk.txt
 ```
 
-![Audio format configuration](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775789347745-3c313983-37aa-4d48-8a62-fab6235d9568.png)
+![Audio format configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775789347745_3c313983_37aa_4d48_8a62_fab6235d9568.png)
 
 Configure to use hardware PCM, with both the sync mode and clock set to 0.
 
 **Debugging process:**
 
 Initially both were configured as 1. During investigation, we found that `SCO_PCM_IF_CLOCK_MODE` configures the master/slave role of the Bluetooth module. We use slave, but found that the Bluetooth chip was acting as master, which caused a configuration problem.
-![Clock mode issue](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776144432008-c2bef608-31e8-4718-84bd-27297ee777f2.png)
+![Clock mode issue](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776144432008_c2bef608_31e8_4718_84bd_27297ee777f2.png)
 
 We found that both playback and recording had incorrect audio, with problems on both ends; the mic had the greater impact, and basically no sound could be heard. Here, be sure to keep the configuration consistent with the master/slave configuration elsewhere; generally these two should be configured the same.
-![Audio issue](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776146902585-0747137f-d1fc-411e-b5d7-e17ace92d21c.png)
+![Audio issue](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776146902585_0747137f_d1fc_411e_b5d7_e17ace92d21c.png)
 
 In the device tree we configured `dsp_a`.
-![Device tree dsp_a](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776146598138-e801f834-fc12-49b2-8726-a2122b23fb0c.png)
+![Device tree dsp_a](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776146598138_e801f834_fc12_49b2_8726_a2122b23fb0c.png)
 
 Note which data mode you are using. Here we followed RK's configuration and used `dsp_a`, but the manufacturer recommended `i2s` for better compatibility. However, our test with `dsp_a` produced sound already, so we did not use `i2s`.
-![Data mode](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776240155159-ffa38c28-4497-4562-87b7-0bc187a878e3.png)
+![Data mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776240155159_ffa38c28_4497_4562_87b7_0bc187a878e3.png)
 
 Note to configure short frame mode.
-![Short frame mode](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776232575380-cf39811b-18b4-4b4c-8bf7-1bab6cb4b064.png)
+![Short frame mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776232575380_cf39811b_18b4_4b4c_8bf7_1bab6cb4b064.png)
 
 This is the sclk output; no modification was made here and the default value of 2 is used. You can measure it on the hardware with an oscilloscope as 1.024 MHz.
-![sclk output](https://cdn.nlark.com/yuque/0/2026/png/27181473/1776232629952-d7451b00-29ff-4b5b-9477-6cf7cc9b23c1.png)
+![sclk output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1776232629952_d7451b00_29ff_4b5b_9477_6cf7cc9b23c1.png)
 
 (3) Set PCM RK3576 as master
 
@@ -150,7 +150,7 @@ File path:
 packages/modules/Bluetooth/system/device/include/esco_parameters.h
 ```
 
-![PCM master setting](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775797774339-69b3f99d-5189-492c-8065-6aeef47b2a1e.png)
+![PCM master setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775797774339_69b3f99d_5189_492c_8065_6aeef47b2a1e.png)
 
 (4) Set Wideband Speech Transmission
 
@@ -160,10 +160,10 @@ File path
 packages/modules/Bluetooth/system/internal_include/bt_target.h
 ```
 
-![Wideband speech setting](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775797716897-486503f5-22fc-4c9f-8811-a785ee5fbd8a.png)
+![Wideband speech setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775797716897_486503f5_22fc_4c9f_8811_a785ee5fbd8a.png)
 
 Configure this as `FALSE` to enable wideband speech; whether this is supported is information obtained from the manufacturer.
-![Wideband speech config](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775797846718-4920772f-7d19-4ed2-95fe-36ae709a78e0.png)
+![Wideband speech config](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775797846718_4920772f_7d19_4ed2_95fe_36ae709a78e0.png)
 
 (5) Add the OK3576 master configuration to the Bluetooth config file
 
@@ -232,38 +232,38 @@ index d42d538e63..fc9789dd3c 100644
 ## 4. How to Use
 
 1. Connect WiFi and Bluetooth
-![Connecting WiFi and Bluetooth](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775798482068-68262b21-27e9-4fb7-8fd7-f2b5ddf1bb79.png)
+![Connecting WiFi and Bluetooth](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775798482068_68262b21_27e9_4fb7_8fd7_f2b5ddf1bb79.png)
 
 2. Install QQ, log in to the QQ interface, and make a call
-![QQ call](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775798753138-a76ca6d9-ff06-45cf-abac-5e030384589f.png)
+![QQ call](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775798753138_a76ca6d9_ff06_45cf_abac_5e030384589f.png)
 
 3. Make a call with a phone to check the test result
 
 4. Bluetooth Recording
 
 You need to install `Recorder.apk`, then, with a Bluetooth headset connected, enter Settings.
-![Recorder settings](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799098274-c02e313a-ab56-43fc-9c6a-cbdfc66b13be.png)
+![Recorder settings](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799098274_c02e313a_ab56_43fc_9c6a_cbdfc66b13be.png)
 
 Recording configuration
-![Recording configuration](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799116604-be28fb16-837d-4bcb-9d17-7547697aab55.png)
+![Recording configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799116604_be28fb16_837d_4bcb_9d17_7547697aab55.png)
 
 Select the Bluetooth mic
-![Bluetooth mic](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799132209-e9cfe7b5-de5d-4904-86b2-d5010ffcf794.png)
+![Bluetooth mic](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799132209_e9cfe7b5_de5d_4904_86b2_d5010ffcf794.png)
 
 Configure the recording format and sample rate; there is no need to copy to one channel. Allow Bluetooth mic recording.
-![Recording format](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799694646-86054c38-8baf-431c-a0d1-18c4249e200b.png)
+![Recording format](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799694646_86054c38_8baf_431c_a0d1_18c4249e200b.png)
 
 Return to the main interface to record
-![Recording](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799154909-1419f1da-3169-4dc9-8a88-76a7bec111d0.png)
+![Recording](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799154909_1419f1da_3169_4dc9_8a88_76a7bec111d0.png)
 
 View the recording result
-![Recording result](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799812177-c986d71f-4618-48fd-8639-730bad0bafd8.png)
+![Recording result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799812177_c986d71f_4618_48fd_8639_730bad0bafd8.png)
 
 Select Play Recording
-![Play recording](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799719382-3399c35a-b131-4260-b749-346e1f4ddfb2.png)
+![Play recording](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799719382_3399c35a_b131_4260_b749_346e1f4ddfb2.png)
 
 Configure the playback format
-![Playback format](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775799856707-457e79e3-0643-4a2c-bddd-a1b5393f310e.png)
+![Playback format](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775799856707_457e79e3_0643_4a2c_bddd_a1b5393f310e.png)
 
 ## 5. Attachments
 
@@ -274,7 +274,7 @@ Recorder APK: [record.rar](https://forlinx-book.yuque.com/attachments/yuque/0/20
 ## 6. Some Information Found
 
 (1) `SCO_PCM_ROUTING = 0`
-![SCO_PCM_ROUTING](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775791730718-4ba1969c-4bce-426b-a558-8f7f3b583497.png)
+![SCO_PCM_ROUTING](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775791730718_4ba1969c_4bce_426b_a558_8f7f3b583497.png)
 
 - `0` PCM Routing: BT chip <-> PCM interface <-> Codec/DSP
 - `1` HCI Routing: BT chip -> HCI -> Bluetooth stack -> Audio HAL -> ALSA -> Codec
@@ -283,10 +283,10 @@ Recorder APK: [record.rar](https://forlinx-book.yuque.com/attachments/yuque/0/20
 (2) `SCO_PCM_IF_SYNC_MODE = 0`
 
 The PCM sync mode.
-![SCO_PCM_IF_SYNC_MODE](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775792637882-e7b2d508-b994-435f-95d4-5ab4be124e51.png)
+![SCO_PCM_IF_SYNC_MODE](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775792637882_e7b2d508_b994_435f_95d4_5ab4be124e51.png)
 
 (3) `SCO_PCM_IF_CLOCK_MODE = 0`
-![SCO_PCM_IF_CLOCK_MODE](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775792693088-5c6a3f20-0d1f-46e4-867e-8c6cacfd2c54.png)
+![SCO_PCM_IF_CLOCK_MODE](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775792693088_5c6a3f20_0d1f_46e4_867e_8c6cacfd2c54.png)
 
 Select slave mode here, because OK3576 provides the clock: SoC -> provides BCLK + FS.
 
@@ -297,6 +297,6 @@ Supporting 16K calls: [Rockchip Android 11.0 16k wbs msbc HFP PCM Voice Call Sup
 Bluetooth calling: [Bluetooth Calling Based on RK3568 - CSDN blog](https://blog.csdn.net/weixin_48629355/article/details/140335485)
 
 An important point here: music goes through UART, while calls go through PCM.
-![Music and call paths](https://cdn.nlark.com/yuque/0/2026/png/27181473/1775805372937-33468038-eeae-4559-b0e6-9f2b3a104579.png)
+![Music and call paths](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-bluetooth-calling-hfp-en/1775805372937_33468038_eeae_4559_b0e6_9f2b3a104579.png)
 
 RK materials: [Android11 Bluetooth Calling.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45205328/1779272513519-640febe1-8551-48bb-9902-a82405f63c96.zip)

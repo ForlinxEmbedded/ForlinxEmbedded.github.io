@@ -42,15 +42,15 @@ Flash the `update.img` image file for verification.
 ## 2. Verification Results
 
 ### Non-Uninstallable App
-![Non-uninstallable app](https://cdn.nlark.com/yuque/0/2025/png/45534390/1759047575177-2caa7dcf-8d37-4d61-b7dc-50a8dfd28272.png)
+![Non-uninstallable app](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-three-ways-to-preinstall-apps-en/1759047575177_2caa7dcf_8d37_4d61_b7dc_50a8dfd28272.png)
 
 ### Permanently Uninstallable App
-![Permanently uninstallable app](https://cdn.nlark.com/yuque/0/2025/png/45534390/1759047673069-0fb0e1d1-4f6a-40d2-a1a6-34534db3ca81.png)
+![Permanently uninstallable app](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-three-ways-to-preinstall-apps-en/1759047673069_0fb0e1d1_4f6a_40d2_a1a6_34534db3ca81.png)
 
 ### App Restored After Factory Reset
 
 For an app that is restored after a factory reset, after uninstalling the app, go to Settings > System > Advanced > Reset options > Erase all data (factory reset); the app is automatically restored to its preinstalled state.
-![App restored after factory reset](https://cdn.nlark.com/yuque/0/2025/png/45534390/1759048073123-af077bf4-9ebf-4d2f-90e0-137cf1fa1231.png)
+![App restored after factory reset](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-three-ways-to-preinstall-apps-en/1759048073123_af077bf4_9ebf_4d2f_90e0_137cf1fa1231.png)
 
 ## 3. Appendix
 

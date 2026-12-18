@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## Obtaining Root Access on Android
 
 Reference materials and test program location:
-![Reference materials](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719540620510-a28023d0-8ad1-47c7-878c-beec7299af09.png)
+![Reference materials](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-obtaining-root-access-en/1719540620510_a28023d0_8ad1_47c7_878c_beec7299af09.png)
 
 ## 1. Build the Userdebug Version
 

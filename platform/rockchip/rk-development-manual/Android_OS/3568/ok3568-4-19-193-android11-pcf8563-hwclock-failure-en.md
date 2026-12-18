@@ -24,9 +24,9 @@ This guide resolves the issue where `pcf8563 hwclock` reads fail when a customer
 
 The `pcf8563` driver is registered, but `hwclock` reads fail.
 
-![Driver registration status](https://cdn.nlark.com/yuque/0/2025/png/45447432/1740641581289-2c945bb3-9f66-48a4-8264-cf0f1f076319.png)
+![Driver registration status](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-pcf8563-hwclock-failure-en/1740641581289_2c945bb3_9f66_48a4_8264_cf0f1f076319.png)
 
-![hwclock read failure](https://cdn.nlark.com/yuque/0/2025/png/45447432/1740641690446-1a1d7b3e-f33a-4fda-9051-a8e51a708cab.png)
+![hwclock read failure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-pcf8563-hwclock-failure-en/1740641690446_1a1d7b3e_f33a_4fda_9051_a8e51a708cab.png)
 
 ## 2. Cause
 

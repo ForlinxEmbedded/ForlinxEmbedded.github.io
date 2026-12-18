@@ -129,7 +129,7 @@ Find the uniqueId of the secondary screen in the system:
 adb shell dumpsys display | grep -E "DisplayDeviceInfo"
 ```
 
-![Display information](https://cdn.nlark.com/yuque/0/2026/png/49293577/1785914961811-1d0afd6e-37e8-4b73-830c-219ffaef12d9.png)
+![Display information](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-setting-display-touch-rotation-dual-screen-en/1785914961811_1d0afd6e_37e8_4b73_830c_219ffaef12d9.png)
 
 Note that the preceding "HDMI screen" can be ignored; HDMI was not enabled in this test, and this is a source-code description issue. Just focus on the resolution. The secondary screen is 1024x600, so it is the MIPI screen, and its uniqueId in the system is `local:1`.
 

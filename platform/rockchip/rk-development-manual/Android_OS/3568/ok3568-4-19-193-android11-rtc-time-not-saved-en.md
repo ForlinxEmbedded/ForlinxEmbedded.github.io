@@ -33,21 +33,21 @@ After checking with `i2cdetect` and `dmesg`, we can confirm:
 
 However, `hwclock -w` still fails to write the time to the hardware RTC.
 
-![RTC detection result](https://cdn.nlark.com/yuque/0/2026/png/58711201/1775896673471-f1a354f9-e9ba-475e-8e91-db2d39a9b1eb.png)
+![RTC detection result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-rtc-time-not-saved-en/1775896673471_f1a354f9_e9ba_475e_8e91_db2d39a9b1eb.png)
 
-![RTC driver registration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1775896692459-77ab6ec4-93ef-4b55-b9b8-9604029d10e4.png)
+![RTC driver registration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-rtc-time-not-saved-en/1775896692459_77ab6ec4_93ef_4b55_b9b8_9604029d10e4.png)
 
 From the `dmesg` output, it indicates that the hardware clock cannot be read.
 
 Set a software time and then use `hwclock -w` to save it to hardware; it reports that the file cannot be found.
 
-![hwclock write error](https://cdn.nlark.com/yuque/0/2026/png/58711201/1775896724679-e1f51d0c-5207-4ee7-abdf-58aa869bb506.png)
+![hwclock write error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-rtc-time-not-saved-en/1775896724679_e1f51d0c_5207_4ee7_abdf_58aa869bb506.png)
 
 The cause is that the `hwclock` tool looks for the old path `/dev/misc/rtc` by default, while the RTC device node actually generated in the system is `/dev/rtc0`. The path mismatch prevents reading and writing the hardware time.
 
 Therefore, you need to create a symbolic link. Note that you must first run `hwclock -w` once to store the time into the RTC; otherwise, a direct symbolic link will still fail after the board reboots.
 
-![Creating the RTC symbolic link](https://cdn.nlark.com/yuque/0/2026/png/58711201/1775896749603-0ad7c191-1406-42a2-a96f-92126e1c4e22.png)
+![Creating the RTC symbolic link](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-rtc-time-not-saved-en/1775896749603_0ad7c191_1406_42a2_a96f_92126e1c4e22.png)
 
 This way, the software time can be saved to the hardware RTC chip.
 

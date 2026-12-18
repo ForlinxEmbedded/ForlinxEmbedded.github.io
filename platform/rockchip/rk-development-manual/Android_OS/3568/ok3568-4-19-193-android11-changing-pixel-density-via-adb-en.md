@@ -42,4 +42,4 @@ Enter the following commands in turn to change the screen density and then test 
 
 After making the changes, perform a display test.
 
-![Display test result after density change](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719473981552-b880f4c6-0151-4f88-8d9d-dade4fbe08fe.png)
+![Display test result after density change](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-changing-pixel-density-via-adb-en/1719473981552_b880f4c6_0151_4f88_8d9d_dade4fbe08fe.png)

@@ -27,14 +27,14 @@ Set environment variables with commands during the U-Boot shell phase.
 Add `isolcpus=5 nohz_full=5` to the original `bootargs` environment variable.
 
 Here, CPU core 5 is isolated. Check CPU information with `cat /proc/cpuinfo`; you can confirm big/little cores from the `cpu part` field. Core 5 is selected here; `d08` refers to A72, so a big core is isolated.
-![CPU info](https://cdn.nlark.com/yuque/0/2025/png/43555823/1759199934892-f473e941-0ccd-4274-9aa5-bf8e8bbb8fa1.png)
+![CPU info](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-android14-binding-can-interrupts-to-cpu-core-en/1759199934892_f473e941_0ccd_4274_9aa5_bf8e8bbb8fa1.png)
 
 ## Binding Interrupt Affinity
 
 Interrupts are bound to core 0 by default. Use `cat /proc/interrupts` to find the interrupt number corresponding to CAN (you can also see that interrupts occur on core 0). Bind the corresponding interrupt to the isolated CPU. You can first check the affinity with `cat /proc/irq/57/smp_affinity`; the default result is `FF`, but after setting the U-Boot environment variable to isolate the core, the result changes to `DF`, binary `1101 1111`, showing that core 5 is no longer used by default. Then run `echo 20 | tee /proc/irq/57/smp_affinity` to modify this attribute so that the CAN interrupt uses core 5 by default (`20` in binary is `0010 0000`).
-![Interrupt affinity](https://cdn.nlark.com/yuque/0/2025/png/43555823/1759199935239-3687a03e-b3a3-4aca-8f72-ba62725c5573.png)
+![Interrupt affinity](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-android14-binding-can-interrupts-to-cpu-core-en/1759199935239_3687a03e_b3a3_4aca_8f72_ba62725c5573.png)
 
 ## Binding Process Affinity
 
 Use `ps` to find the PID of the corresponding process, then bind the process to the isolated CPU with `taskset -p 20 8716`. As shown in the figure below, after execution, the process affinity changes from `df` to `20`.
-![Process affinity](https://cdn.nlark.com/yuque/0/2025/png/43555823/1759199935464-2579cfa9-c1c2-4a7f-bd59-e5b66518f902.png)
+![Process affinity](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-android14-binding-can-interrupts-to-cpu-core-en/1759199935464_2579cfa9_c1c2_4a7f_bd59_e5b66518f902.png)

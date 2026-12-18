@@ -32,7 +32,7 @@ echo 1 > /sys/class/gpio/gpio104/value
 ```
 
 ### Controlling GPIO from an Android App
-![App GPIO control](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391228530-4b55dd0d-66b7-48ce-89eb-f57e3de18a73.png)![App GPIO control](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391228742-705df0cb-6fdc-4d54-a2d5-e92fa6469774.png)![App GPIO control](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391228980-361f8713-f771-4788-9e39-44adeea76bb7.png)
+![App GPIO control](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-calling-gpio-from-app-en/1719391228530_4b55dd0d_66b7_48ce_89eb_f57e3de18a73.png)![App GPIO control](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-calling-gpio-from-app-en/1719391228742_705df0cb_6fdc_4d54_a2d5_e92fa6469774.png)![App GPIO control](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-calling-gpio-from-app-en/1719391228980_361f8713_f771_4788_9e39_44adeea76bb7.png)
 
 ### App Layer
 
@@ -43,7 +43,7 @@ echo 1 > /sys/class/gpio/gpio104/value
 - `system_app`: has both the Android platform signature and system permissions.
 
 By adding the Android platform signature, an app becomes a `platform_app`. By adding `android:sharedUserId="android.uid.system"` to a `platform_app`, it becomes a `system_app`.
-![sharedUserId setting](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391229195-73a25c15-61a9-4432-af0e-ad345b730944.png)
+![sharedUserId setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-calling-gpio-from-app-en/1719391229195_73a25c15_61a9_4432_af0e_ad345b730944.png)
 
 ### Android Source Layer
 
@@ -61,7 +61,7 @@ Rule format:
 allow  source_type  target_type:access_type { permission };
 ```
 
-![SELinux log](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391229386-9841cc4d-b987-41c3-b0e7-623cf0de2b41.png)
+![SELinux log](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-calling-gpio-from-app-en/1719391229386_9841cc4d_b987_41c3_b0e7_623cf0de2b41.png)
 
 Where should the rule file be added?
 
@@ -70,7 +70,7 @@ Where should the rule file be added?
 - `/OK3568-android11-source/device/rockchip/common/sepolicy/vendor/system_app.te` corresponds to `system_app`
 
 After adding the rule files, a full build may report errors indicating that some files are `neverallow`; add `-system_app` to the list.
-![neverallow error](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719391229571-a1369a5e-f631-429b-aca9-9bea72730dcd.png)
+![neverallow error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-calling-gpio-from-app-en/1719391229571_a1369a5e_f631_429b_aca9_9bea72730dcd.png)
 
 Some files report that two files have inconsistent content; perform a copy/overwrite:
 

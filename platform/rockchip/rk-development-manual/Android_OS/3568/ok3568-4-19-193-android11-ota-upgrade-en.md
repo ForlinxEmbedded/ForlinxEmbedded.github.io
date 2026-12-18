@@ -32,15 +32,15 @@ lunch ok3568_r-userdebug
 
 Among the compiled images there is a file named `ok3568_r-ota-eng.forlinx.zip`.
 
-![Compiled OTA package](https://cdn.nlark.com/yuque/0/2024/png/45681532/1733886651981-7640487e-7b0c-49aa-bad6-68cad686d80a.png)
+![Compiled OTA package](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-ota-upgrade-en/1733886651981_7640487e_7b0c_49aa_bad6_68cad686d80a.png)
 
 Rename it to `update.zip`, copy it to a USB drive, and after the board boots normally, insert the USB drive. The system will prompt that an upgrade file has been detected and ask whether to upgrade.
 
-![Upgrade detection prompt](https://cdn.nlark.com/yuque/0/2024/png/45681532/1733886758874-bf985e7e-6dd0-4fd2-939f-8637856ceeaf.png)
+![Upgrade detection prompt](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-ota-upgrade-en/1733886758874_bf985e7e_6dd0_4fd2_939f_8637856ceeaf.png)
 
 After the upgrade completes, the system asks whether to delete the upgrade package.
 
-![Prompt to delete the upgrade package](https://cdn.nlark.com/yuque/0/2024/png/45681532/1733886770161-540879ca-a110-4916-9b7c-b11df1e05259.png)
+![Prompt to delete the upgrade package](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-ota-upgrade-en/1733886770161_540879ca_a110_4916_9b7c_b11df1e05259.png)
 
 ## 2. Incremental Package Upgrade
 
@@ -52,7 +52,7 @@ You can use it to create an incremental upgrade package.
 ./build/tools/releasetools/ota_from_target_files -v --block -i IMAGE/OK3568_R_USERDEBUG_OK3568-C-ANDROID__20231013.1353/IMAGES/ok3568_r-target_files-eng.forlinx.zip -p out/host/linux-x86/ -k build/target/product/security/testkey IMAGE/OK3568_R_USERDEBUG_OK3568-C-ANDROID__20231013.1353/IMAGES/ok3568_r-target_files-eng.forlinx.zip 1.0.2.zip
 ```
 
-![Incremental package material](https://cdn.nlark.com/yuque/0/2024/png/45681532/1733886963011-807a6eae-8f6b-4fa2-a65f-64609b08f9ff.png)
+![Incremental package material](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-ota-upgrade-en/1733886963011_807a6eae_8f6b_4fa2_a65f_64609b08f9ff.png)
 
 > **Note:** If the development environment uses an older version, the package may not be created; you need to update the Java version:
 >

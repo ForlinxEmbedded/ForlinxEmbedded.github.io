@@ -38,6 +38,6 @@ Approximately lines 2422 to 2426.
 ```
 
 The result after modification is shown below.
-![Modified configuration](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725502334499-f280b798-42ff-46d3-92ed-712650e39e7b.png)
+![Modified configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-maximum-headphone-audio-limit-detailed-en/1725502334499_f280b798_42ff_46d3_92ed_712650e39e7b.png)
 
 Save and exit, perform a full build, and flash the generated `update.img` to the development board.

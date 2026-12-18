@@ -28,7 +28,7 @@ Add a configuration option in `device/rockchip/rk3576/ok3576_c/BoardConfig.mk`. 
 BOARD_WITH_SPECIAL_PARTITIONS := test:125M
 ```
 
-![Configuration option](https://cdn.nlark.com/yuque/0/2025/png/43555360/1765193467968-9df2df57-06a3-4cf5-ad40-a4396fb59b38.png)
+![Configuration option](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3576/ok3576-6-1-75-android14-adding-custom-partition-ok3576-en/1765193467968_9df2df57_06a3_4cf5_ad40_a4396fb59b38.png)
 
 ## Rebuilding the Image
 
