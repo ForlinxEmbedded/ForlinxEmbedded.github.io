@@ -35,11 +35,11 @@ The source configuration stage can follow the steps below, or you can directly a
 ./build.sh kconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946305003-fde0d1f3-0332-4249-9791-ed02b5f030ac.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946305003_fde0d1f3_0332_4249_9791_ed02b5f030ac.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946270809-613f54ec-57c0-47d0-adc8-385cfc0e0335.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946270809_613f54ec_57c0_47d0_adc8_385cfc0e0335.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946288958-2cb8a051-3acc-4f31-a394-4dd800d1e4e2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946288958_2cb8a051_3acc_4f31_a394_4dd800d1e4e2.png)
 
 After saving, you can check whether the modification was successful.
 
@@ -145,7 +145,7 @@ config SCM
 
 Device Drivers ---> Network device support ---> Senscomm wireless support (mac80211 stack)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946236762-27d8885f-2d43-4f0d-b292-dbce767db0ad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946236762_27d8885f_2d43_4f0d_b292_dbce767db0ad.png)
 
 `[*] Senscomm devices` corresponds to `CONFIG_WLAN_VENDOR_SENSCOMM=y`.
 
@@ -271,7 +271,7 @@ root@ok3588-buildroot:/# insmod /lib/modules/5.10.209/kernel/drivers/net/wireles
 
 After loading, the `wlan0` node can be seen.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791882579194-227a1c34-651f-4923-8cea-e7c26729190d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791882579194_227a1c34_651f_4923_8cea_e7c26729190d.png)
 
 ## Testing
 
@@ -304,7 +304,7 @@ adding dns 114.114.114.114
 Finshed!
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791882883767-53fbc148-a1c6-45e6-b131-6bb092a1afdc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791882883767_53fbc148_a1c6_45e6_b131_6bb092a1afdc.png)
 
 AP
 
@@ -336,17 +336,17 @@ uap0: STA e6:7b:0e:cf:b6:b1 WPA: group key handshake completed (WPA)
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792027084728-a401fc79-3c71-4fa1-bb82-7b33f4e5c674.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792027084728_a401fc79_3c71_4fa1_bb82_7b33f4e5c674.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792027075126-30ae8d9b-9133-4d95-a8bb-8960a5b49ea9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792027075126_30ae8d9b_9133_4d95_a8bb_8960a5b49ea9.png)
 
 ### Bluetooth Test
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946181030-809d8b65-3353-4f48-b6d6-756187f09c2a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946181030_809d8b65_3353_4f48_b6d6_756187f09c2a.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946158665-b5cad3ca-8e85-431d-aabb-ac93e8c403ad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946158665_b5cad3ca_8e85_431d_aabb_ac93e8c403ad.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791946202089-b9f367a1-f84b-46de-a29a-5796bd74b77b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1791946202089_b9f367a1_f84b_46de_a29a_5796bd74b77b.png)
 
 File transfer
 
@@ -356,18 +356,18 @@ Modify the script
 vi /etc/init.d/S98Bluez_init
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792029201354-cfc515a3-784c-4545-b1e8-397e687fdc82.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792029201354_cfc515a3_784c_4545_b1e8_397e687fdc82.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/jpeg/60826624/1792031398011-811b3a97-af5d-4bd5-833e-a37ed79544d6.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792031398011_811b3a97_af5d_4bd5_833e_a37ed79544d6.jpeg)
 
-![](https://cdn.nlark.com/yuque/0/2026/jpeg/60826624/1792031405356-054a1be3-23c7-4747-9451-98ebc08af6c9.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792031405356_054a1be3_23c7_4747_9451_98ebc08af6c9.jpeg)
 
 Active mode
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792031865335-545184a0-c98f-4cec-b47f-39320541fc03.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792031865335_545184a0_c98f_4cec_b47f_39320541fc03.png)
 
 Transferring files from the board to the phone
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792033028987-2023bc5b-8597-461f-98bc-d026cb479732.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792033028987_2023bc5b_8597_461f_98bc_d026cb479732.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792033163533-5cd175d8-e02b-43d9-9b55-74647ee568bc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-scm2625-wifi-module-en/1792033163533_5cd175d8_e02b_43d9_9b55_74647ee568bc.png)

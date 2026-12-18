@@ -31,9 +31,9 @@ This function adaptation is based on the OK3562 5.10.198 Buildroot R2 image and 
 
 OK3562 needs the following additional configuration on top of that article.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1762148134255-8bb68a42-d8a9-4a8f-b97c-b507786b3e4b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-communication-via-usb-virtual-network-adapter-en/1762148134255_8bb68a42_d8a9_4a8f_b97c_b507786b3e4b.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1762148146203-1c237b91-e403-4cb7-9db1-d5ba0d89c1e1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-communication-via-usb-virtual-network-adapter-en/1762148146203_1c237b91_e403_4cb7_9db1_d5ba0d89c1e1.png)
 
 OK3588 does not require device tree modification; just check the same configuration in `menuconfig`.
 
@@ -77,18 +77,18 @@ The address of TypeC1 is: `/sys/kernel/debug/usb/fc400000.usb/mode`
 
 OK3588 side:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1762149149694-ff364975-b56a-4604-a1c2-02bf1e0addc1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-communication-via-usb-virtual-network-adapter-en/1762149149694_ff364975_b56a_4604_a1c2_02bf1e0addc1.png)
 
 OK3562 side:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1762149158384-d077bf76-daa3-4c21-a0d3-8f8756ca800c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-communication-via-usb-virtual-network-adapter-en/1762149158384_d077bf76_daa3_4c21_a0d3_8f8756ca800c.png)
 
 ### 3.2 OK3588 as Device, OK3562 as Host
 
 OK3588 side:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1762148874323-750becc8-27d1-4f12-85ca-0fec6919c019.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-communication-via-usb-virtual-network-adapter-en/1762148874323_750becc8_27d1_4f12_85ca_0fec6919c019.png)
 
 OK3562 side:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1762148902333-844fd1cb-2bc3-4f16-927f-ed2d989c95b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-communication-via-usb-virtual-network-adapter-en/1762148902333_844fd1cb_2bc3_4f16_927f_ed2d989c95b9.png)

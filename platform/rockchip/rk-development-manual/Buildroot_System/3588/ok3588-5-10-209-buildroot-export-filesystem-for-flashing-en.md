@@ -51,25 +51,25 @@ Prepare a TF card of 64 GB or larger (depending on the image size) and format it
 
 Copy `ntfs-3g`, `update.sh`, and `Image_pack_tools` to the TF card.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787710804344-9a550154-49a2-4118-a889-1933c61fa93d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787710804344_9a550154_49a2_4118_a889_1933c61fa93d.png)
 
 Unpack the entire update package.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787726638178-3e9e1baf-e21e-4d5d-927b-655af0106837.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787726638178_3e9e1baf_e21e_4d5d_927b_655af0106837.png)
 
 Copy the three files `MiniLoaderAll.bin`, `package-file`, and `parameter.txt` from `Output/Android` to the `Image_pack_tools` folder.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787710753897-4de43554-eed6-4a73-8357-a5030d4ce1cd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787710753897_4de43554_eed6_4a73_8357_a5030d4ce1cd.png)
 
 Copy `misc.img`, `oem.img`, `recovery.img`, and `uboot.img` from `Output/Android/Image` to the `Image_pack_tools` folder.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787710777079-35454fe5-ae74-448a-94d4-143def5b11bb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787710777079_35454fe5_ae74_448a_94d4_143def5b11bb.png)
 
 If you modified the kernel image yourself, copy your generated `boot.img` to `Image_pack_tools` (if not, copy the unpacked `boot.img` to `Image_pack_tools`).
 
 After copying, the files in `Image_pack_tools` are as follows:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787711027077-e9eaccc2-954b-4075-876b-eaf2c6e571bd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787711027077_e9eaccc2_954b_4075_876b_eaf2c6e571bd.png)
 
 ## 2. On the Board: Entering the Recovery System and Copying the Export Partition Image
 
@@ -87,7 +87,7 @@ root@ok3588-recovery:/# chmod 777 update.sh
 root@ok3588-recovery:/# ./update.sh
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787725736647-10a8726a-44ab-4ecc-bb68-44a7ccd6c4d3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787725736647_10a8726a_44ab_4ecc_bb68_44a7ccd6c4d3.png)
 
 After copying, the blue LED of the SoM changes from constantly on to a heartbeat pattern.
 
@@ -137,17 +137,17 @@ forlinx@ubuntu:~/test$ cd Image_pack_tools
 forlinx@ubuntu:~/test/Image_pack_tools$ ls
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787725699903-a0cabfb7-96b4-4169-8827-db4478964cad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787725699903_a0cabfb7_96b4_4169_8827_db4478964cad.png)
 
 ```bash
 forlinx@ubuntu:~/test/Image_pack_tools$ ./rk3588-mkupdate.sh# run rk3588-mkupdate.sh
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787725663204-3a4bf0e7-9e46-4d8b-ae86-91c93fb6c088.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787725663204_3a4bf0e7_9e46_4d8b_ae86_91c93fb6c088.png)
 
 Finally, `update.img` is generated under `Image_pack_tools/Image`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787724066529-629f1ad3-067f-4472-ae7f-618df8ef6a95.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-export-filesystem-for-flashing-en/1787724066529_629f1ad3_067f_4472_ae7f_618df8ef6a95.png)
 
 Flash the generated image to the development board to confirm whether it is consistent.
 

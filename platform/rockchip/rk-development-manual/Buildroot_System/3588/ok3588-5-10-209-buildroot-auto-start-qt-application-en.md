@@ -43,7 +43,7 @@ root@ok3588-buildroot:/# reboot
 
 Moving the mouse produces the error shown below.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45411062/1761815468451-14335c7a-f005-48f2-b728-10d0243e9467.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-auto-start-qt-application-en/1761815468451_14335c7a_f005_48f2_b728_10d0243e9467.png)
 
 ## 2. Solution
 
@@ -85,6 +85,6 @@ Disable Weston.
 root@ok3588-buildroot:/# vi /etc/init.d/S49weston
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45411062/1761816694286-02241146-db5e-4d03-beb3-158732e92eb0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-auto-start-qt-application-en/1761816694286_02241146_db5e_4d03_beb3_158732e92eb0.png)
 
 After running `sync` and rebooting, the mouse moves normally.

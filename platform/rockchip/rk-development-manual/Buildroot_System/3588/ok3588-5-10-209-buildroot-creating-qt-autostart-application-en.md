@@ -35,31 +35,31 @@ forlinx@ubuntu:~/qtcreator-4.7.0/bin$ ./qtcreator &
 
 Create a new project.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240691534-4373a4d5-9d2f-4e2a-958d-d451ab7f68a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240691534_4373a4d5_9d2f_4e2a_958d_d451ab7f68a4.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240676489-732e1eef-e143-4027-966d-6f949208c121.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240676489_732e1eef_e143_4027_966d_6f949208c121.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240655906-6a0f10db-b202-4759-8e61-8ad51334ff9d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240655906_6a0f10db_b202_4759_8e61_8ad51334ff9d.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240634287-0b299d57-f12b-4266-bead-28a13cb0daf5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240634287_0b299d57_f12b_4266_bead_28a13cb0daf5.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240614750-05a5a532-01a5-47a7-ac61-725a056bbddf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240614750_05a5a532_01a5_47a7_ac61_725a056bbddf.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240594606-8b2849e9-3dff-44cb-8004-9a0c06b102ca.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240594606_8b2849e9_3dff_44cb_8004_9a0c06b102ca.png)
 
 After finishing, a project file named `qt_test` is generated.
 
 At this point, the code in `mainwindow.cpp` and `main.cpp` generates a blank screen. If it is only for debugging, no modification is needed.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240571599-2033fa79-59ae-4e2a-98b5-dcf240031a18.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240571599_2033fa79_59ae_4e2a_98b5_dcf240031a18.png)
 
 Then follow the image order and select Build -> Run qmake -> Build All.
 
 A binary file can then be generated.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240553894-12c8f01a-23e4-43a8-bc8b-86b2790ffa1c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240553894_12c8f01a_23e4_43a8_bc8b_86b2790ffa1c.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240527441-377fef70-165c-460f-8efb-f21d86b7a952.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240527441_377fef70_165c_460f_8efb_f21d86b7a952.png)
 
 Transfer the `qt_test` file to the development board.
 
@@ -95,7 +95,7 @@ Select Build -> Run qmake -> Build All.
 
 Generated example:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240500860-dfc2b53e-5852-4763-9b43-d5875d5734e4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240500860_dfc2b53e_5852_4763_9b43_d5875d5734e4.png)
 
 ## Displaying with the wayland-egl Plugin
 
@@ -132,13 +132,13 @@ Before actually rebooting, you can test in the terminal to see whether a blank w
 /etc/init.d/S99aotu.sh
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240717330-9bbf13b5-b9c0-4998-84bc-ea9e7c45701d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240717330_9bbf13b5_b9c0_4998_84bc_ea9e7c45701d.png)
 
 A pop-up window proves the test is normal. At this point you can run `reboot` to check whether it auto-starts at boot; normally it matches the image above.
 
 **Tip:** If it crashes on startup, remove the `&` background symbol from the script and run the script directly to see the console error.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240744039-2622c982-922f-4e0c-9d14-83c53c4210fc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240744039_2622c982_922f_4e0c_9d14_83c53c4210fc.png)
 
 According to the terminal, the available plugin types are:
 
@@ -160,7 +160,7 @@ export QT_QPA_PLATFORM=eglfs
 
 Based on the above `wayland-egl`, if you only change `QT_QPA_PLATFORM=eglfs`, the following error occurs:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240763442-acfb2afb-f6ba-40c0-960d-15d7ad487700.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240763442_acfb2afb_f6ba_40c0_960d_15d7ad487700.png)
 
 With multiple display connectors, EGLFS tries to set the hardware cursor on all screens; for some output interfaces with no screen connected, the hardware cursor API call returns a -14 error. Do not let EGLFS iterate over all connectors; specify only the HDMI you actually connected. Modify the `kms.conf` file.
 
@@ -202,11 +202,11 @@ export QT_QPA_EGLFS_KMS_CONFIG="/root/kms.conf"  # add the file
 
 At this point, the Qt application starts normally.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240782431-15b367e9-2263-409e-96fe-587d7a779943.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240782431_15b367e9_2263_409e_96fe_587d7a779943.png)
 
 When testing with a connected mouse, an error occurs.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240806325-ac79eaa8-48ea-4a5a-8cbf-38bb25cb85c9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240806325_ac79eaa8_48ea_4a5a_8cbf_38bb25cb85c9.png)
 
 This is because Weston was not disabled.
 
@@ -218,11 +218,11 @@ Modify the file.
 vi /etc/init.d/S49weston
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240832155-fcff5759-417d-479f-8f3e-944f409a5757.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240832155_fcff5759_417d_479f_8f3e_944f409a5757.png)
 
 If you test the mouse again, there will be no error and it runs normally.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240851844-28b95035-2d57-467b-a61f-5a645028efba.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240851844_28b95035_2d57_467b_a61f_5a645028efba.png)
 
 ## Device Tree Rotation Not Taking Effect
 
@@ -234,7 +234,7 @@ If you test the mouse again, there will be no error and it runs normally.
 
 1. Check the `event` corresponding to the touch screen.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240872070-f4ddcef2-faf8-492b-aa85-089a9ff3b3c9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240872070_f4ddcef2_faf8_492b_aa85_089a9ff3b3c9.png)
 
 2. Modify the `kms.conf` file and add the `inputs` configuration to prevent touch coordinates from not rotating after the screen rotates.
 
@@ -287,7 +287,7 @@ export QT_QPA_EVDEV_TOUCHSCREEN_TRANSFORM=270
 
 Test result after reboot:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240906190-8499bc0c-9548-42f3-a2e4-02318a7c87ec.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-qt-autostart-application-en/1790240906190_8499bc0c_9548_42f3_a2e4_02318a7c87ec.png)
 
 ## Important
 

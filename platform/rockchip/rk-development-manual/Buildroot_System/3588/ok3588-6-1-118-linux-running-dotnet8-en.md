@@ -40,13 +40,13 @@ Target packages  --->
             [*] icu
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1796108047063-a9cf3c34-a76b-42f2-a5cc-cc1ffcd0e646.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-6-1-118-linux-running-dotnet8-en/1796108047063_a9cf3c34_a76b_42f2_a5cc_cc1ffcd0e646.png)
 
 You can see that the current OK3588 SDK configuration already supports and enables ICU by default, and it is forcibly enabled.
 
 Checking on the board, OK3588 Linux 6.1.118 supports ICU by default and all dependent library files are present.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1796107724118-0c2acd6d-47ad-43e8-aefa-5cbec4d5aded.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-6-1-118-linux-running-dotnet8-en/1796107724118_0c2acd6d_47ad_43e8_aefa_5cbec4d5aded.png)
 
 ## Board Deployment
 
@@ -56,7 +56,7 @@ Checking on the board, OK3588 Linux 6.1.118 supports ICU by default and all depe
 
 Transfer it to the board, create a `dotnet` directory, and extract it.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1796107691715-e7c2b507-e222-4248-b409-69d91a2dbca3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-6-1-118-linux-running-dotnet8-en/1796107691715_e7c2b507_e222_4248_b409_69d91a2dbca3.png)
 
 2. Add environment variables.
 
@@ -75,7 +75,7 @@ root@OK3588-C-buildroot:~/dotnet# source ~/.bashrc
 root@OK3588-C-buildroot:~/dotnet# dotnet --info
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1796107600167-348ba343-e90d-4d8f-9fbd-c91a4a31dca4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-6-1-118-linux-running-dotnet8-en/1796107600167_348ba343_e90d_4d8f_9fbd_c91a4a31dca4.png)
 
 ## Testing
 
@@ -88,7 +88,7 @@ root@OK3588-C-buildroot:~/dotnet# mkdir -p $XDG_RUNTIME_DIR
 root@OK3588-C-buildroot:~/dotnet# dotnet new console -o hwapp
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1796107090194-0ea0187c-606c-4911-9f13-113a302ec827.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-6-1-118-linux-running-dotnet8-en/1796107090194_0ea0187c_606c_4911_9f13_113a302ec827.png)
 
 2. Run the sample program to view the result. If `Hello, World!` appears, the addition is complete.
 
@@ -106,7 +106,7 @@ root@OK3588-C-buildroot:~/dotnet/hwapp#
 
 ## Common Errors
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1796107298560-e0a72eb6-c0f3-4896-8770-cfdb19083f88.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-6-1-118-linux-running-dotnet8-en/1796107298560_e0a72eb6_c0f3_4896_8770_cfdb19083f88.png)
 
 Cause: On first run, .NET tries to create a named mutex called `NuGet-Migrations` to prevent multiple processes from migrating configuration simultaneously. However, the Buildroot system may lack the necessary directory structure or permissions, causing creation to fail.
 

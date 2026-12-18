@@ -96,15 +96,15 @@ index 486d12589..735a06a76 100644
 
 The LAN8720 has two clock modes: REF_CLK In Mode and REF_CLK Out Mode. The clock mode of the PHY chip is determined by its nINTSEL pin, so you must confirm which clock mode the schematic is designed for in order to control this pin's level. Also note that the device tree must be modified so that the MAC clock mode matches.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43555823/1769847900967-f147261a-40c4-4efc-a271-a0bbd8956b20.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-lan8720-en/1769847900967_f147261a_40c4_4efc_a271_a0bbd8956b20.png)
 
 In CLKin mode, an external crystal provides a 50 MHz clock to both the MAC and the PHY.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43555823/1769847912641-cbc26585-7a88-4a09-99c6-0910fc6848fc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-lan8720-en/1769847912641_cbc26585_7a88_4a09_99c6_0910fc6848fc.png)
 
 In CLKout mode, the PHY uses a 25 MHz crystal, multiplies it to 50 MHz, and provides it to the MAC.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43555823/1769847921668-3a809cb8-8788-4977-b4e0-677b3ef4a33d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-lan8720-en/1769847921668_3a809cb8_8788_4977_b4e0_677b3ef4a33d.png)
 
 ### Reset
 

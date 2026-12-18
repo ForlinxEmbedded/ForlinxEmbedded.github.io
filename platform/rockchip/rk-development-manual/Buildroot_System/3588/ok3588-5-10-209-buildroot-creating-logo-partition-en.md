@@ -69,7 +69,7 @@ Check the link related to the logo partition. If it cannot be found, check wheth
 ls -l /dev/block/by-name/logo
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1794449872196-c4784728-1e3c-4c20-9d1b-c7feb687d7cd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-logo-partition-en/1794449872196_c4784728_1e3c_4c20_9d1b_c7feb687d7cd.png)
 
 ```bash
 
@@ -99,13 +99,13 @@ root@ok3588-buildroot:/#
 
 The correct logo output format:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1794532013927-26ff08b9-1487-44b8-9f91-601dbf1ca673.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-logo-partition-en/1794532013927_26ff08b9_1487_44b8_9f91_601dbf1ca673.png)
 
 The example image resolution is 480x272 (the resolution can differ), with a bit depth of 24 (the bit depth must be the same).
 
 Incorrect output:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1794529560260-d931d9b0-6f7c-426b-98b8-ad310f017ad7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-logo-partition-en/1794529560260_d931d9b0_6f7c_426b_98b8_ad310f017ad7.png)
 
 Note: the following command can be used to convert the image format (optional):
 
@@ -156,4 +156,4 @@ root@ok3588-buildroot:/logo# reboot
 
 Example operation:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1794532183472-9524b44d-5dbe-4cbc-b188-c6e4823e7b2f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-creating-logo-partition-en/1794532183472_9524b44d_5dbe_4cbc_b188_c6e4823e7b2f.png)
