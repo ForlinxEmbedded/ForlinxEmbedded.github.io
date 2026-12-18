@@ -1,4 +1,4 @@
-# OK3568 4.19.193 Android 11 5G Module Disconnects After Successful Boot Dial-up
+# OK3568 4.19.193 Android 11 5G Module Disconnects After Successful Boot Dial-Up
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

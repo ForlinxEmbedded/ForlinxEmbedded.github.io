@@ -1,33 +1,36 @@
-# OK3588 Android 12: Adding the TX Power Limit Firmware for the XM458 Wi-Fi Module
+# OK3588 5.10.66 Android 12 Adding TX Power Limit Firmware for the XM458 Wi-Fi Module
 
-Document classification: □ Top secret □ Secret □ Internal information ■ Open
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
 ## Copyright
 
-The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co., Ltd. Without the written permission of our company, no organizations or individuals have the right to copy, distribute, or reproduce any part of this manual in any form, and violators will be held legally responsible.
-Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.
-The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
 
-## **Overview**
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
 
-This document addresses the issue where the XM458 module fails to meet the transmit frequency and sensitivity specifications in its datasheet.
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
-## **Application Scope**
+## Revision History
 
-This document uses Android 12.0 as an example. The same procedure applies to other systems and can be used as a reference.
-
-## **Revision History**
-
-| **Date** | **Document Version** | **Changes** |
-| --- | --- | --- |
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
 | 27/03/2025 | V1.0 | Initial release |
 
-## **Introduction**
+## Overview
 
-RF Power refers to the power level of the electromagnetic wave used in RF signal transmission. It indicates the transmit or receive power when a wireless device sends or receives a signal. When adjusting the RF Power level, you must comply with the applicable regulations and set it appropriately for the specific device and network requirements. Excessively high RF Power may cause interference or violate regulations, while excessively low RF Power may limit the signal coverage or prevent normal data transmission. Therefore, RF Power adjustment in a wireless network requires proper planning and configuration.
+This guide resolves the issue where the transmit frequency and sensitivity of the XM458 module do not meet the parameters stated in its datasheet.
 
-## 1. Building the XM458 TX Power Limit Firmware
-System: Android 12.0 (the same principle applies to other systems)
+## Applicable Scope
+
+This guide uses Android 12.0 as an example. Other systems follow the same principle and can use this as a reference.
+
+## Introduction
+
+RF Power (radio frequency power) refers to the power level of the electromagnetic waves used in RF signal transmission. It indicates the transmit power or receive power when a wireless device sends or receives signals. When adjusting the RF Power level, relevant laws and regulations must be observed and settings must be made reasonably according to the specific device and network requirements. Excessively high RF Power may cause interference or violate regulations, while excessively low RF Power may limit signal coverage or prevent normal data transmission. Therefore, RF Power adjustment for wireless networks requires reasonable planning and configuration.
+
+## 1. Building the XM458 Txpwrlimit Firmware
+
+System: Android 12.0 (other systems follow the same principle)
 
 Module: AW-XM458
 
@@ -35,19 +38,21 @@ Driver version: PCIE-Wi-Fi-UART-BT-88W9098-mxm6x17423.p6
 
 Firmware version: pcieuart9098_combo_v1.bin (PCIE-Wi-Fi-UART-BT-88W9098-mxm6x17423.p6)
 
-### 1.1 Obtaining the mlanutl Tool Source Code
+### 1.1 Obtaining the Mlanutl Tool Source
 
-The mlanutl source code is usually located in the mapp directory of the driver provided by the vendor. If it is not available, clone the mlanutl or wlan_src source code as follows:
+The source of the mlanutl tool is generally located in the `mapp` directory of the driver provided by the manufacturer. If it is not present, clone the mlanutl tool source or the wlan_src source as follows:
 
 ```c
 git clone https://github.com/nxp-imx/mwifiex/tree/9b08cf4d6418bbde260581677e186464c720583d/mxm_wifiex/wlan_src/mapp/mlanutl
 ```
 
-### 1.2 mlanutl Source Location
-Copy the source directory to a new mlanutl directory under packages/apps/ in the Android SDK.
+### 1.2 Mlanutl Source Location
+
+Copy the source directory to a self-created `mlanutl` directory under `/packages/apps/` of the Android SDK.
 
 ### 1.3 Creating Android.mk
-Create Android.mk under the mlanutl tool to build the tool and specify the output directory.
+
+Create `Android.mk` under the mlanutl tool to compile the tool and specify the output directory.
 
 ```c
 LOCAL_PATH := $(call my-dir)
@@ -64,47 +69,47 @@ LOCAL_CFLAGS := -Wno-unused-parameter
 include $(BUILD_EXECUTABLE)
 ```
 
-### 1.4 Building Android
-After a successful build, the tool is generated at out/target/product/ok3588_c/system/bin/mlanutl in the SDK. It is already packaged into the system, so no manual copying is needed; the tool is located at /system/bin in the system.
+### 1.4 Compiling Android
 
-### 1.5 Obtaining the CFG File for the Specific Wi-Fi Module from the Vendor
-See the attached 2458_txpwrlimit_cfg_9098.conf.
+After a successful build, the tool is generated at `/out/target/product/ok3588_c/system/bin/mlanutl` in the SDK. It does not need to be copied manually because it is already packaged into the system; the tool is located at `/system/bin`.
 
-You can also set different power values for different regions.
+### 1.5 Obtaining the CFG Configuration File for the Exact Wi-Fi Module from the Manufacturer
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/OK3588_Android12_XM458_Txpwrlimit_Firmware-EN/image_20261117142626424.png)
+See the attached `2458_txpwrlimit_cfg_9098.conf`.
 
-Here, 11b, 11g, 11n, and 11ax refer to different Wi-Fi protocols and standards. 11 Mbps, 54 Mbps, HT20 MCS7, and similar values belong to modulation and coding schemes (MCS), which are groups used in wireless communications to describe different modulation methods and data rates. MCS groups organize modulation methods and data rates together for configuration and management in wireless communication systems.
+Different power values can also be set for different regions.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/OK3588_Android12_XM458_Txpwrlimit_Firmware-EN/image_20261117142648333.png)
+![Wi-Fi txpwrlimit power configuration table](https://typroa-xua.oss-cn-beijing.aliyuncs.com/20240820163211.png)
 
-For 11b (11 Mbps), the index is 0 and the RF power is 18.
+Here, 11b, 11g, 11n, and 11ax refer to different Wi-Fi protocols and standards; 11 Mbps, 54 Mbps, HT20 MCS7, and so on are modulation groups, which are classification groups used in wireless communication to describe different modulation schemes and data rates. Modulation groups organize different modulation schemes and data rates together for configuration and management in wireless communication systems.
 
-For 11g (54 Mbps), the index is 3 and the RF power is 17.
+![Wi-Fi modulation and data rate table](https://typroa-xua.oss-cn-beijing.aliyuncs.com/20240820113726.png)
 
-For 11n (HT20 MCS7), the index is 6 and the RF power is 16.
+- 11b (11 Mbps) has index 0 and RF power 18.
+- 11g (54 Mbps) has index 3 and RF power 17.
+- 11n (HT20 MCS7) has index 6 and RF power 16.
+- 11n (HT40 MCS7) has index 9 and RF power 16.
+- 11ax (HE20 MCS11) has index 29 and RF power 14.
+- 11ax (HE40 MCS11) has index 30 and RF power 14.
 
-For 11n (HT40 MCS7), the index is 9 and the RF power is 16.
+Modify according to the attached `NXP txpwrlimit configuration guide_210708`.
 
-For 11ax (HE20 MCS11), the index is 29 and the RF power is 14.
+For the relationship between wireless standards and modulation schemes, see [the Wi-Fi rate reference table (CSDN blog)](https://blog.csdn.net/wgl307293845/article/details/130640502).
 
-For 11ax (HE40 MCS11), the index is 30 and the RF power is 14.
+### 1.6 Building the Txpwrlimit Firmware from the txpwrlimit.cfg File
 
-Refer to the attached NXP txpwrlimit configuration guide_210708 when making changes.
-
-[[【Wi-Fi】802.11/802.11b/802.11g/802.11n/802.11a/802.11ac/802.11ax/802.11be Wi-Fi Rate Reference Table - CSDN Blog](https://blog.csdn.net/wgl307293845/article/details/130640502)]: For details on the relationship between wireless standards and modulation schemes, see this reference.
-
-### 1.6 Generating the TX Power Limit Firmware from the txpwrlimit.cfg File
-Log in to the development board and use the mlanutl tool added to the system to generate the corresponding firmware for the STA interface.
+Enter the development board and use the mlanutl tool added to the system to generate the corresponding firmware for the STA node.
 
 ```shell
  ./mlanutl wlan0 hostcmd 2458_txpwrlimit_cfg_9098.conf generate_raw txpwrlimit.bin
 ```
 
-[[AN13009.pdf (nxp.com.cn)](https://www.nxp.com.cn/docs/en/application-note/AN13009.pdf)]: Wi-Fi Tx Power Management in Linux
+See [AN13009.pdf (nxp.com.cn)](https://www.nxp.com.cn/docs/en/application-note/AN13009.pdf): Wi-Fi Tx Power Management in Linux.
 
-## 2. Verifying the TX Power Limit Firmware on Android 12.0
-### 2.1 Accessing the Device via ADB
+## 2. Verifying the Txpwrlimit Firmware on Android 12.0
+
+### 2.1 Entering Adb for Testing
+
 ```shell
 adb root
 adb remount
@@ -112,6 +117,7 @@ adb shell
 ```
 
 ### 2.2 Unloading the Originally Auto-Loaded Wi-Fi Driver
+
 ```shell
 ok3588_c:/ # lsmod
 Module                  Size  Used by
@@ -124,16 +130,18 @@ Module                  Size  Used by
 ok3588_c:/ #
 ```
 
-### 2.3 Loading the Wi-Fi Driver Module and TX Power Limit Firmware
+### 2.3 Loading the Wi-Fi Driver Module and Txpwrlimit Firmware
+
 ```shell
 ok3588_c:/ # insmod /vendor/lib/modules/mlan.ko
 ok3588_c:/ # insmod /vendor/lib/modules/moal.ko drv_mode=1 sta_name=wlan cal_data_cfg=none ps_mode=2 auto_ds=2 cfg80211_wext=0xf txpwrlimit_cfg=txpwrlimit.bin  fw_name=pcieuart9098_combo_v1.bin
-ok3588_c:/ # dmesg | grep txpwrlimit.bin    // If the output below is printed, the txpwrlimit firmware has been loaded
+ok3588_c:/ # dmesg | grep txpwrlimit.bin    //打印如下说明txpwrlimit固件加载进去了
 [   72.902932] Download txpwrlimit_cfg=txpwrlimit.bin
 [   72.963172] Download txpwrlimit_cfg=txpwrlimit.bin
 ```
 
-### 2.4 Checking the TX Power Limit Firmware Contents
+### 2.4 Viewing the Txpwrlimit Firmware Contents
+
 ```shell
 ok3588_c:/ # mlanutl wlan0 get_txpwrlimit 0                                                                                      
 ------------------------------------------------------------------------------------
@@ -197,7 +205,9 @@ Pwr:0,18,1,17,2,17,3,17,4,16,5,16,6,16,7,16,8,16,9,16,10,16,11,16,12,16,13,16,14
 ```
 
 ## 3. Adding Firmware Loading to the Android 12.0 SDK
-### 3.1 Building the Firmware into the File System
+
+### 3.1 Compiling the Firmware into the File System
+
 ```c
 --- a/device/rockchip/rk3588/ok3588_c/BoardConfig.mk
 +++ b/device/rockchip/rk3588/ok3588_c/BoardConfig.mk
@@ -210,9 +220,10 @@ Pwr:0,18,1,17,2,17,3,17,4,16,5,16,6,16,7,16,8,16,9,16,10,16,11,16,12,16,13,16,14
 +vendor/nxp/imx-firmware/nxp/FwImage_9098/txpwrlimit.bin:vendor/etc/firmware/txpwrlimit.bin
 ```
 
-Place the txpwrlimit firmware in the same directory as the initialization firmware: vendor/nxp/imx-firmware/nxp/FwImage_9098/. After the build, it will be copied to vendor/etc/firmware in the system.
+Place the txpwrlimit firmware in the same location as the initialization firmware: `vendor/nxp/imx-firmware/nxp/FwImage_9098/`. After compilation it is copied to the system's `vendor/etc/firmware` directory.
 
 ### 3.2 Changing the Module Auto-Load Parameters
+
 ```c
 --- a/frameworks/opt/net/wifi/libwifi_hal/wifi_hal_common.cpp
 +++ b/frameworks/opt/net/wifi/libwifi_hal/wifi_hal_common.cpp
@@ -238,26 +249,29 @@ new file mode 100644
 index 0000000000..e73ef69a49
 ```
 
-### 3.3 Verifying That Firmware Loading Works
+### 3.3 Verifying Whether Firmware Loading Takes Effect
+
 ```shell
-ok3588_c:/ # dmesg | grep txpwrlimit.bin    // If the output below is printed, the txpwrlimit firmware has been loaded
+ok3588_c:/ # dmesg | grep txpwrlimit.bin    //打印如下说明txpwrlimit固件加载进去了
 [   72.902932] Download txpwrlimit_cfg=txpwrlimit.bin
 [   72.963172] Download txpwrlimit_cfg=txpwrlimit.bin
 ```
 
-## 4. Verifying That the Power Was Set Successfully
-Transmit power and RF sensitivity are typically verified in a laboratory using conducted measurements over a cable.
+## 4. Testing Whether the Power Is Set Successfully
+
+Transmit power and RF sensitivity are generally measured by wired conduction in a laboratory.
 
 ## 5. Fixed-Frequency Testing (Test Method)
-Fixed-frequency testing is a test method that forces the device to transmit on a configured frequency, bandwidth, and channel in user space.
 
-Because the XM458 is an integrated plug-in module with the antenna attached to the module, the RF power loss when the antenna cannot be routed to the carrier board is not included. However, when you design an antenna connector on the carrier board or select a transmission line and antenna, this method is still a convenient way to verify the loss on the carrier board.
+Fixed-frequency testing is a method that forces the transmission of signals at a configured operating frequency, bandwidth, and channel from user space.
 
-Fixed-frequency testing is non-signaling and can force continuous transmission. Signaling involves uncertainty, so fixed-frequency testing is simpler and more accurate for measuring hardware loss.
+Because the XM458 is an integrated plug-in module with the antenna connected to it, the RF power loss cannot be measured when the antenna is routed to the carrier board. However, when the customer designs an antenna connector on the carrier board or selects a transmission line and antenna, it is a more convenient way to verify the loss on the carrier board.
 
-Detailed documentation is available for specific module models.
+Fixed-frequency testing is non-signaling and can force transmission, while signaling has uncertainty; it is simpler and more accurate for testing hardware loss.
 
-1. Load the corresponding fixed-frequency firmware into the driver module.
-2. Use the labtool utility to send test commands.
+Obtain detailed documentation for the specific model.
 
-See the attached AW-CM358_labtool Command User Guide_v02_20211104.pdf. [2458_txpwrlimit_cfg_9098.conf](https://forlinx-book.yuque.com/attachments/yuque/0/2025/conf/34340616/1743065956179-76660c73-922c-4d21-8a16-8064ce3e4b28.conf) [AW-CM358_labtool Command User Guide_v02_20211104.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2025/pdf/34340616/1743065973571-6c8dbafa-565d-40ef-b24f-44fde865540b.pdf)
+1. Load the firmware for the corresponding fixed frequency into the driver module.
+2. Use the labtool tool to send commands for testing.
+
+See the attached `2458_txpwrlimit_cfg_9098.conf` and [AW-CM358_labtool Command User Guide_v02_20211104.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2025/pdf/34340616/1743065973571-6c8dbafa-565d-40ef-b24f-44fde865540b.pdf).

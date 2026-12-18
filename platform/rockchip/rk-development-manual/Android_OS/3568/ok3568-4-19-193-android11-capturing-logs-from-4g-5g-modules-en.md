@@ -22,7 +22,7 @@ This guide describes how to capture logs from 4G and 5G modules.
 
 ## 1. Quectel
 
-### 1.1 Automatic log capture (recommended)
+### 1.1 Automatic Log Capture (recommended)
 
 To debug the Quectel RIL driver, the automatic log capture method is recommended, and the following two prerequisites must be met: SELinux is disabled, and the application library files are provided by Quectel. The detailed steps are as follows.
 
@@ -49,7 +49,7 @@ adb shell killall rild
 adb pull /data/quectel_debug_log 
 ```
 
-### 1.2 Manual log capture
+### 1.2 Manual Log Capture
 
 The Quectel RIL driver also supports manual log capture. The detailed steps are as follows.
 
@@ -65,7 +65,7 @@ logcat -b radio -v time > /sdcard/logcat_b_radio_v.log
 logcat -v time > /sdcard/logcat_v.log
 ```
 
-### 1.3 Common log tags
+### 1.3 Common Log Tags
 
 The table below lists some commonly used log tags.
 
@@ -77,6 +77,6 @@ The table below lists some commonly used log tags.
 - `RILJ` — `/frameworks/base/telephony/java/com/android/internal/telephony/gsm/RIL.java`
 - `GSM` — `/frameworks/base/telephony/java/com/android/internal/telephony/gsm/GSMPhone.java`
 
-### 1.4 Quectel forum
+### 1.4 Quectel Forum
 
 [https://forumschinese.quectel.com/t/topic/7593](https://forumschinese.quectel.com/t/topic/7593)
