@@ -1,0 +1,128 @@
+# OK3506-S AMP Support for Winbond NAND
+
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
+
+## Copyright
+
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
+
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
+
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
+
+## Revision History
+
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
+| 31/07/2026 | V1.0 | Initial release |
+
+## Overview
+
+This guide explains how to add Winbond NAND support to the OK3506 AMP system.
+
+## Background
+
++  The current 3506 replaces the Waan nand, Linux6.1.99 R4 supports this nand by default, but AMP does not, and the following steps need to be changed manually.
+
+## **Procedure**
+
+### Hit patch
+
+[3506-amp-r1-to-r2-patch.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1785924529706-cc53870b-5b77-4639-bb8a-b138340c0f37.zip)
+
+Depression file, with two patch files, hit 0001 and then 0002 and patch. They're all applied under source in source code directory
+
+Check if there's a problem with the patch file before you use it
+
+```powershell
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply --check 0001-OK3506_AMP_R1-to-R2.patch
+```
+
+If there's no problem, there's nothing out there
+
+![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924726121-1ef09380-9cd1-411a-9013-c2239e165ce0.png)
+
+If there's a problem, there's an error message
+
+![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924757901-0b152bbe-3fdc-4716-9d12-9b913a03878d.png)
+
+The problem is that after the 0001 patch, 0001 patch, 0002 will not be misreported
+
+```powershell
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply 0001-OK3506_AMP_R1-to-R2.patch
+0001-OK3506_AMP_R1-to-R2.patch:1806: new blank line at EOF.
++
+warning: 1 line adds whitespace errors.
+```
+
+![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1785924822541-093d026c-b46d-4543-9af7-14679b029d2f.png)
+
+```powershell
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ git apply --check 0002-OK3506_AMP_ROOTFS.patch
+```
+
+### Replace uboot.img and MiniLoaderAll.bin
+
+[u-boot.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/45201767/1785462247993-b7f463ec-b6db-47a7-8d13-a6336a9654cb.rar)
+
+```markdown
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ cd u-boot/
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/u-boot$ mv uboot.img uboot.img.bak 
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/u-boot$ mv MiniLoaderAll.bin MiniLoaderAll.bin.bak
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/u-boot$ cp /mnt/hgfs/share/3506-amp/uboot.img ./
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/u-boot$ cp /mnt/hgfs/share/3506-amp/MiniLoaderAll.bin ./
+```
+
+### Copy rk3506_usbplug_v1.04.bin
+
+[rkbin.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/45201767/1785462401449-6b1fdf61-b200-4b61-922f-4a842f5dab01.rar)
+
+```markdown
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ cd rkbin/bin/rk35/
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/rkbin/bin/rk35$ cp /mnt/hgfs/share/3506-amp/rk3506_usbplug_v1.03.bin ./
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source/rkbin/bin/rk35$ cp /mnt/hgfs/share/3506-amp/rk3506_usbplug_v1.04.bin ./
+```
+
+### Build the Source Code
+
+⚠️** Note: The nand, 256 and 512 configurations for China and Wang Hong are not consistent with file system and need to select the corresponding configuration file to compile.**
+
+**256: Select OK3506-S_linux_nand_rtt_defconfig**
+
+**512: Select OK3506-S_linux_nand_rtt_512M_defconfig**
+
+**nand for the rest of the plant, 256 or 512 configuration, select OK3506-S_linux_nand_rtt_defconfig.**
+
+```powershell
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ ./build.sh chip
+Log colors: message notice warning error fatal
+
+Log saved at /home/forlinx/35xx-nas/3506-amp/OK3506_Linux_Source/output/sessions/2026-08-05_18-21-16
+Pick a chip:
+
+1. ok3506
+2. rk3506
+Which would you like? [1]: 1
+Switching to chip: ok3506
+Pick a defconfig:
+
+1. OK3506-S_linux_emmc_defconfig
+2. OK3506-S_linux_emmc_rtt_defconfig
+3. OK3506-S_linux_emmc_tb_defconfig
+4. OK3506-S_linux_nand_512M_defconfig
+5. OK3506-S_linux_nand_defconfig
+6. OK3506-S_linux_nand_mcu_512M_defconfig
+7. OK3506-S_linux_nand_rtt_512M_defconfig
+8. OK3506-S_linux_nand_rtt_defconfig
+9. OK3506-S_linux_nand_tb_defconfig
+10. OK3506-S_linux_sdmmc_defconfig
+Which would you like? [1]: 8
+Switching to defconfig: /home/forlinx/35xx-nas/3506-amp/OK3506_Linux_Source/device/rockchip/.chip/OK3506-S_linux_nand_rtt_defconfig
+#
+# configuration written to /home/forlinx/35xx-nas/3506-amp/OK3506_Linux_Source/output/.config
+#
+Using last kernel version(6.1)
+forlinx@ubuntu:~/35xx-nas/3506-amp/OK3506_Linux_Source$ 
+```
+
+Configure complete compilation after completion, use the compiled update.img for flash.
