@@ -285,7 +285,7 @@ Apply the above patch to the device tree file. Take the device tree file of 3588
 
 Apply the patch file to the kernel:
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/OK3588_Linux_5_10_209_Buildroot_Modifying_TypeC0_and_TypeC1_to_Type A-Host/1741248800750_b2a35198_a441_4baf_88da_5c46ac954ab3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/OK3588_Linux_5_10_209_Buildroot_Modifying_TypeC0_and_TypeC1_to_Type%20A-Host/1741248800750_b2a35198_a441_4baf_88da_5c46ac954ab3.png)
 
 Compile the kernel and burn the boot.img image to verify the function.
 
