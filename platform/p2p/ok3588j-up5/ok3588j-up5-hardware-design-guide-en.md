@@ -42,11 +42,11 @@ The carrier board must supply the SoM's main power pins from an unswitched 12 V 
 
 Figure 1
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822550-27c4d608-28fd-4660-bab4-95ed17e0e084.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822550_27c4d608_28fd_4660_bab4_95ed17e0e084.png)
 
 Figure 2
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822631-1a63519e-b85b-4970-87da-3c930bef15e8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822631_1a63519e_b85b_4970_87da_3c930bef15e8.png)
 
 **2. Pin 145, signal EXTP_EN — design requirements**
 
@@ -59,11 +59,11 @@ Reference designs:
 
 Figure 1
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822699-386a87e2-1faa-4379-9c8f-0554cb8ac554.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822699_386a87e2_1faa_4379_9c8f_0554cb8ac554.png)
 
 Figure 2
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822765-dd61b22e-7ce0-4705-94e3-136618395fa1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822765_dd61b22e_7ce0_4705_94e3_136618395fa1.png)
 
 **3. Pin 144, signal STANDBY — design requirements**
 
@@ -75,7 +75,7 @@ In the carrier board design, no pull-up resistor may be connected to this pin. T
 
 Figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822827-7ba6e6f2-9dd0-4db3-a617-54020f4e3f28.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822827_7ba6e6f2_9dd0_4db3_a617_54020f4e3f28.png)
 
 **5. Pin 142, signal WAKEUP — design requirements**
 
@@ -83,7 +83,7 @@ In the carrier board design, no pull-up resistor may be connected to this pin. T
 
 Figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822897-940a2a70-ebda-49e3-92f5-d71e1b79c61e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822897_940a2a70_ebda_49e3_92f5_d71e1b79c61e.png)
 
 **6. Pin 141, signal PWRON — design requirements**
 
@@ -91,7 +91,7 @@ In the carrier board design, no pull-up resistor may be connected to this pin. T
 
 Figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864822993-1bcfa418-c0db-4b2c-ba78-12fe9cce4082.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864822993_1bcfa418_c0db_4b2c_ba78_12fe9cce4082.png)
 
 **7. Pins 137 and 138, signals BOOT0 and BOOT1 — design requirements**
 
@@ -106,7 +106,7 @@ In the carrier board design, both BOOT pins must be pulled down to ground throug
 
 Figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823101-17123bdd-2ab6-4258-8101-dc759ff60fe1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823101_17123bdd_2ab6_4258_8101_dc759ff60fe1.png)
 
 **8. Pin 139, signal FORCE_USBLOAD — design requirements**
 
@@ -114,7 +114,7 @@ In the carrier board design, no pull-up resistor may be connected to this pin. T
 
 Figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823167-f417f557-c01f-4b38-87d1-78f61f4d47eb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823167_f417f557_c01f_4b38_87d1_78f61f4d47eb.png)
 
 **9. Pin 140, signal POR_B — design requirements**
 
@@ -174,55 +174,55 @@ The UP4 platform is currently compatible with five platforms, namely RK3588 and 
 
 The UP5 definition supports five display interfaces: LVDS, LCD, MIPI-DSI, HDMI and eDP. For the enable pins of the display interfaces, reserve an RC circuit or a series resistor so the screen can be enabled normally even when a platform has no spare IO.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823287-3dd1b6d2-ef69-44b4-96ba-e0cfab1f7f65.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823287_3dd1b6d2_ef69_44b4_96ba_e0cfab1f7f65.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823355-e6a10b7a-bbad-435f-bf06-ba6a251616c6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823355_e6a10b7a_bbad_435f_bf06_ba6a251616c6.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823426-ca64732b-83a3-4e8c-9e28-568c9f3b8060.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823426_ca64732b_83a3_4e8c_9e28_568c9f3b8060.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823521-2b1994b9-1261-41f0-9edf-e5797771ff11.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823521_2b1994b9_1261_41f0_9edf_e5797771ff11.png)
 
 For the HDMI I2C and CEC signals, reserve compatibility with both 3.3 V and 5 V levels.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823588-ef006310-6c6e-4101-847b-8c7f5d016a8b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823588_ef006310_6c6e_4101_847b_8c7f5d016a8b.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823662-ba6fa549-6b3c-4bb5-b97c-5e1ae3fbf925.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823662_ba6fa549_6b3c_4bb5_b97c_5e1ae3fbf925.png)
 
 **2. Camera section design**
 
 If the MCLK clock output from the SoM is required, reserve series resistors and voltage divider resistors in the design so the clock level meets the camera requirements.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864823958-79c1e72e-e635-4ee8-b315-cf79580a4c48.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864823958_79c1e72e_e635_4ee8_b315_cf79580a4c48.png)
 
 For the four-channel analog camera module, reserve a 27 MHz active clock to provide a clock source for the module when the SoM has no MCLK resource.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864824228-b360f708-3af7-4c2b-8c84-a4e838940eff.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864824228_b360f708_3af7_4c2b_8c84_a4e838940eff.png)
 
 **3. Wi-Fi module design**
 
 To be compatible with different IO levels, reserve both 3.3 V and 1.8 V IO supplies for the module. Reserve both 3.3 V and 1.8 V supplies for the crystal circuit and replace the active oscillator according to the level used. Control signals also need reserved voltage divider resistors for level matching.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864824380-5ca77991-1f94-4de5-9437-273906591686.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864824380_5ca77991_1f94_4de5_9437_273906591686.png)
 
 **4. Gigabit Ethernet design**
 
 Take both 3.3 V and 1.8 V IO levels into account. Reserve options for level selection, pull-up level selection and Ethernet status LED selection. To support the RMII interface, design in an RMII chip and select which signal lines to populate by resistor.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864824465-7abcb971-4b01-4538-a07c-ff1734fe8cc4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864824465_7abcb971_4b01_4538_a07c_ff1734fe8cc4.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864824567-cb035005-2838-4a49-8101-572b843e35e0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864824567_cb035005_2838_4a49_8101_572b843e35e0.png)
 
 **5. Audio chip design**
 
 Be compatible with both 1.8 V and 3.3 V IO levels. Reserve 3.3 V and 1.8 V IO supplies and reserve both IO level states on the signal pins, selected by series resistors. Reserve a 24 MHz active clock for the chip's MCLK signal to cover platforms that have no MCLK output.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864824642-e7c807e0-ff92-4c76-a567-4e889494150b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864824642_e7c807e0_ff92_4c76_a567_4e889494150b.png)
 
 **6. USB interface design**
 
 In the carrier board BOM, use footprint compatibility to select whether to populate a dual-deck USB socket or a single-deck USB socket.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864824724-2c21c5b5-fef2-4148-a4d3-94590d03d809.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864824724_2c21c5b5_fef2_4148_a4d3_94590d03d809.png)
 
 ---
 
@@ -236,15 +236,15 @@ This specification applies to designs compatible with different platforms. For l
 
 The recommended four-layer stack-up is S1-POWER-GND-S2, with impedance as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826419-77069ea3-6799-44e7-8174-ec89e2f5e89b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826419_77069ea3_6799_44e7_8174_ec89e2f5e89b.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826548-aa0a2bc3-49f3-4db7-aa7a-a8fcc69bcb70.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826548_aa0a2bc3_49f3_4db7_aa7a_a8fcc69bcb70.png)
 
 The recommended six-layer stack-up is S1-GND-S2-S3-POWER-S4, with impedance as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826617-4d9b162d-edbd-4a40-ba86-a4b66c850b62.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826617_4d9b162d_edbd_4a40_ba86_a4b66c850b62.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826678-eb22adb8-d2e7-4192-be0b-27f24bd38b05.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826678_eb22adb8_d2e7_4192_be0b_27f24bd38b05.png)
 
 The actual stack-up can be adjusted according to real conditions.
 
@@ -262,25 +262,25 @@ For the LGA fanout area, a 12/20 mil via configuration is recommended.
 
 Because the SoM has many LGA pins and all differential signals plus most high-speed signals are located in the LGA area, fan out the LGA signals as a group and route them on the bottom layer to ensure signal integrity. See the figure below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826768-76b78f0c-7912-4835-a307-68b7ad47661e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826768_76b78f0c_7912_4835_a307_68b7ad47661e.png)
 
 The LGA differential pair fanout is shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826842-c76ee1ac-3588-4cd6-af20-548e753559ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826842_c76ee1ac_3588_4cd6_af20_548e753559ae.png)
 
 Maintain at least 3 W clearance between differential pairs to avoid crosstalk. Where space permits, use guard traces for isolation, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864826924-792f5bd6-fc5c-4ef0-98e0-bd9be42e4ac7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826924_792f5bd6_fc5c_4ef0_98e0_bd9be42e4ac7.png)
 
 At the LGA differential pad locations on the carrier board, cut out the reference planes in the first two layers to maintain impedance continuity. Refer to the figure below for the cutout area.
 
-![](https://cdn.nlark.com/yuque/0/2026/jpg/12459611/1796864826985-a39d9169-00c6-4831-8d85-9900afae04af.jpg)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826985_a39d9169_00c6_4831_8d85_9900afae04af.jpg)
 
 Single-ended 50 Ω impedance traces need at least 2.5 W clearance to avoid crosstalk.
 
 The overall routing result is shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864827065-3836f33d-437f-49f2-85cb-91e3af190468.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864827065_3836f33d_437f_49f2_85cb_91e3af190468.png)
 
 **4. Stencil and placement requirements**
 
@@ -288,8 +288,8 @@ The overall routing result is shown below.
 
 The stencil in the carrier board footprint is specially designed. Do not modify the stencil layer design. The stencil is shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864827127-818fb1ed-b2a8-4cfb-86c9-3a81bfa834fe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864827127_818fb1ed_b2a8_4cfb_86c9_3a81bfa834fe.png)
 
 Do not place components within 5 mm outside the carrier board outline. As shown below, no components are allowed inside the outer yellow frame. This area is reserved for the stencil used when soldering the SoM separately. The keep-out area can be modified according to actual conditions.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796864827249-b41a6029-018c-4417-a6b7-4eec8920c5a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864827249_b41a6029_018c_4417_a6b7_4eec8920c5a4.png)
