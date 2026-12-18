@@ -22,7 +22,7 @@ This guide explains how to add Winbond NAND support to the OK3506 AMP system.
 
 ## Background
 
-+  The current 3506 replaces the Waan nand, Linux6.1.99 R4 supports this nand by default, but AMP does not, and the following steps need to be changed manually.
++  The current 3506 replaces the Winbond nand, Linux6.1.99 R4 supports this nand by default, but AMP does not, and the following steps need to be changed manually.
 
 ## **Procedure**
 
