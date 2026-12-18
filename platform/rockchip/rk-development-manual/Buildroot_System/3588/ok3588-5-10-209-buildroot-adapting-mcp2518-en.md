@@ -40,7 +40,7 @@ Add the clock.
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775177581255-70d93fcc-5d07-40cd-90bf-58baa2660e89.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775177581255_70d93fcc_5d07_40cd_90bf_58baa2660e89.png)
 
 Add the SPI node and interrupt node.
 
@@ -73,17 +73,17 @@ Add the SPI node and interrupt node.
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775177799291-5f6beb9f-8ce4-4df8-a26e-15b8de955ddb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775177799291_5f6beb9f_8ce4_4df8_a26e_15b8de955ddb.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775177803166-1f26dcc0-824f-4295-b967-779814dc67c7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775177803166_1f26dcc0_824f_4295_b967_779814dc67c7.png)
 
 The figure above uses a GPIO as the chip-select enable signal for the MCP2518. To use the native chip-select signal instead, add the chip-select pin in pinctrl, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775178055892-0f717253-6b42-4758-951e-95842ef4a914.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775178055892_0f717253_6b42_4758_951e_95842ef4a914.png)
 
 Note that the native chip select and `reg` must correspond: cs0 corresponds to `reg = 0` and cs1 to `reg = 1`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775178155857-e336c658-27b7-422d-9bac-369cd438b97f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775178155857_e336c658_27b7_422d_9bac_369cd438b97f.png)
 
 Do not create pin-multiplexing conflicts.
 
@@ -106,7 +106,7 @@ Run `ifconfig can* up` to check whether the interface can be brought up (`*` cor
 
 Run `dmesg | grep -i mcp`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775178704595-48b2d8e2-8b92-48f0-a435-30b496cb9d55.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775178704595_48b2d8e2_8b92_48f0_a435_30b496cb9d55.png)
 
 2.3 If `failed to detect mcp2518` appears as in the figure above, check for multiplexing conflicts.
 
@@ -114,7 +114,7 @@ Run `dmesg | grep -i pinctrl`.
 
 2.4 Check whether the IO pin is at 3.3 V.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1775178841967-feae3673-bd20-4807-8847-4de4c17bc7b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-mcp2518-en/1775178841967_feae3673_bd20_4807_8847_4de4c17bc7b4.png)
 
 If the pin is at 1.8 V, a voltage-level converter is required.
 

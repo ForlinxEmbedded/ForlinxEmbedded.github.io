@@ -27,17 +27,17 @@ Shortcut: Win + X
 
 Select **Disk Management**.
 
-![Disk Management](https://cdn.nlark.com/yuque/0/2024/png/45535139/1734915012934-b6075ebb-0d52-46f7-a165-624d511c1b58.png)
+![Disk Management](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-adding-exfat-and-ntfs-formats-en/1734915012934_b6075ebb_0d52_46f7_a165_624d511c1b58.png)
 
 Select the partition corresponding to the storage device, **right-click** and select **Format**, choose the required filesystem format, and click OK.
 
-![Format partition dialog](https://cdn.nlark.com/yuque/0/2024/png/45535139/1734915039708-c24c2778-ca49-4594-a824-4db18ad7c76d.png)
+![Format partition dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-adding-exfat-and-ntfs-formats-en/1734915039708_c24c2778_ca49_4594_a824_4db18ad7c76d.png)
 
 ### Adding exFAT and NTFS Formats to the Buildroot System
 
 1. Add the following configuration in the Buildroot configuration items.
 
-![Buildroot configuration](https://cdn.nlark.com/yuque/0/2024/png/45535139/1734915066181-780ab298-0079-4789-ba30-5a9719cbc7ed.png)
+![Buildroot configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-adding-exfat-and-ntfs-formats-en/1734915066181_780ab298_0079_4789_ba30_5a9719cbc7ed.png)
 
 2. Select to flash `rootfs.ext2` to the development board separately.
 
@@ -147,7 +147,7 @@ Device       Boot StartCHS    EndCHS        StartLBA     EndLBA    Sectors  Size
 
 ```
 
-![Mounted filesystem information](https://cdn.nlark.com/yuque/0/2024/png/45535139/1734915118877-efd41be2-06d7-44b1-98a1-d8a315765e53.png)
+![Mounted filesystem information](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-adding-exfat-and-ntfs-formats-en/1734915118877_efd41be2_06d7_44b1_98a1_d8a315765e53.png)
 
 Mount:/n/n1. Since it is already mounted under `/run/media/`, unmount it first.
 

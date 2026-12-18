@@ -294,13 +294,13 @@ Apply the patch above to the device tree file, using the OK3588 Linux 5.10.209 d
 
 Note that because there is no FUSB302 to determine whether power is supplied, in host mode the host device must actively supply power to the slave device. Therefore, the `phy-supply` field under the corresponding PHY node must be filled in manually. It corresponds to the `vbus-supply` node of the FUSB302 node.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1770780734834-08346013-e507-4290-8522-53cc503b98a7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780734834_08346013_e507_4290_8522_53cc503b98a7.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1770780788329-81428b8e-ed04-44cc-83d8-7233e2d71a67.png)![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1770780816777-26242108-307e-4fd1-9c18-d09192a4a471.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780788329_81428b8e_ed04_44cc_83d8_7233e2d71a67.png)![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780816777_26242108_307e_4fd1_9c18_d09192a4a471.png)
 
 Apply the patch file to the kernel:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248800750-b2a35198-a441-4baf-88da-5c46ac954ab3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248800750_b2a35198_a441_4baf_88da_5c46ac954ab3.png)
 
 Compile the kernel and flash the boot.img image to verify functionality.
 
@@ -308,11 +308,11 @@ Compile the kernel and flash the boot.img image to verify functionality.
 
 To test Type-A Host functionality on the Forlinx carrier board, an external Type-A socket is required, connected as follows:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248830282-78d5ab70-a0d3-4448-b706-28a079396fc1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248830282_78d5ab70_a0d3_4448_b706_28a079396fc1.png)
 
 At TypeC0, connect the six wires in the red box above, plus the power and GND wires.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248840655-fa600cd7-3213-45c5-a050-abe1cb845d34.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248840655_fa600cd7_3213_45c5_a050_abe1cb845d34.png)
 
 The same applies to TypeC1.
 
@@ -326,20 +326,20 @@ Update the boot image on the SoM. With the hardware changes in place, insert a U
 
 Use the `fdisk -l` command to query the USB flash drive.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248931403-adfa9e6c-dab8-46eb-920d-f97365bc87cb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248931403_adfa9e6c_dab8_46eb_920d_f97365bc87cb.png)
 
 You can see that the USB flash drive is detected.
 
 Open `/run/media/sda1` to see that the USB flash drive is mounted successfully.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248946150-ac09e7f4-70f8-4494-a1f6-6737d4abe18a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248946150_ac09e7f4_70f8_4494_a1f6_6737d4abe18a.png)
 
 ### 2. TypeC1
 
 Use `fdisk -l` to query the USB flash drive.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248961965-ff8bde1e-38fb-4307-a199-b436f68f7d0e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248961965_ff8bde1e_38fb_4307_a199_b436f68f7d0e.png)
 
 Open `/run/media/sdb1` to see that the USB flash drive is mounted successfully.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1741248974799-c788b765-f1c8-42f8-a425-a6165f23761c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1741248974799_c788b765_f1c8_42f8_a425_a6165f23761c.png)

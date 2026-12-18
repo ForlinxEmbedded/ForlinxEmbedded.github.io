@@ -104,7 +104,7 @@ index ff53a9dbf..0a72d2854 100644
         /* Clear DONE and ERROR interrupts */
 ```
 
-![DDC I2C waveform](https://cdn.nlark.com/yuque/0/2025/jpeg/34340616/1753865858570-4d045dae-72cf-4240-a200-70cf0370c93d.jpeg)
+![DDC I2C waveform](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-hdmi-ddc-i2c-rate-modification-en/1753865858570_4d045dae_72cf_4240_a200_70cf0370c93d.jpeg)
 
 ## 3. Test
 
@@ -115,4 +115,4 @@ echo off >  /sys/class/drm/card0-HDMI-1/status
 echo on >  /sys/class/drm/card0-HDMI-1/status
 ```
 
-![DDC I2C waveform comparison](https://cdn.nlark.com/yuque/0/2025/jpeg/34340616/1753865858570-4d045dae-72cf-4240-a200-70cf0370c93d.jpeg)
+![DDC I2C waveform comparison](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-hdmi-ddc-i2c-rate-modification-en/1753865858570_4d045dae_72cf_4240_a200_70cf0370c93d.jpeg)

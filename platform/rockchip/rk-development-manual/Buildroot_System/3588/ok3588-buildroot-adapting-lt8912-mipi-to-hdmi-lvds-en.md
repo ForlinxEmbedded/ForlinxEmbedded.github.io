@@ -29,9 +29,9 @@ The LT8912 adaptation scheme described in this manual has been tested and verifi
 
 ## OK3588 Schematic and Corresponding Reset Pin
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1788227503212-e5b73db9-184f-4d78-a04e-c2f1d22151aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-buildroot-adapting-lt8912-mipi-to-hdmi-lvds-en/1788227503212_e5b73db9_184f_4d78_a04e_c2f1d22151aa.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1788227559690-cbd83a85-ee4c-4e57-a932-6c5382caaf3f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-buildroot-adapting-lt8912-mipi-to-hdmi-lvds-en/1788227559690_cbd83a85_ee4c_4e57_a932_6c5382caaf3f.png)
 
 ## MIPI to HDMI
 

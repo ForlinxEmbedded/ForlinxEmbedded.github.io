@@ -29,9 +29,9 @@ When compiling Buildroot for the first time on OK3588, errors may occur due to t
 
 When users compile Buildroot for the first time with the source code, the following two errors may occur:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1773391007512-46708225-d400-4dc0-a12d-39f032f67652.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-initial-compilation-precautions-en/1773391007512_46708225_d400_4dc0_a12d_39f032f67652.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1773391029044-4467ab43-1887-4135-af65-c2ea5065828d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-initial-compilation-precautions-en/1773391029044_4467ab43_1887_4135_af65_c2ea5065828d.png)
 
 One is caused by a problem with the Noto Sans SC font source, which prevents the source code from being downloaded; the other is caused by low computer specifications, which causes the Qt5WebEngine compilation to fail.
 
@@ -59,4 +59,4 @@ vi qt5webengine.mk
 # Modify according to the image below, then recompile Buildroot
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1773391417198-b5b81b48-9508-4bea-aa27-6f46db7cf18b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-initial-compilation-precautions-en/1773391417198_b5b81b48_9508_4bea_aa27_6f46db7cf18b.png)

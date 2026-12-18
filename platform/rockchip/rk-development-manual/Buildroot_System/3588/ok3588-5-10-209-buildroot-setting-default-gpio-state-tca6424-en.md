@@ -25,7 +25,7 @@ Set the default state of the TCA6424 GPIOs.
 
 Control P05 to output a high level by default.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1780908374910-3602c92b-3703-4e88-8b83-1462d51c7792.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-setting-default-gpio-state-tca6424-en/1780908374910_3602c92b_3703_4e88_8b83_1462d51c7792.png)
 
 ```shell
 extio: tca6424@23 {

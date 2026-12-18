@@ -29,7 +29,7 @@ The script path is `/etc/init.d/S99matrix-browser`. Modify the level of the `mat
 mv S5omatrix-browser S99matrix-browser
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240388768-af2a4f63-547e-4f4a-9b16-13528327bf45.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-launch-qt-app-without-desktop-en/1790240388768_af2a4f63_547e_4f4a_9b16_13528327bf45.png)
 
 ```bash
 vi /etc/init.d/S99matrix-browser
@@ -81,7 +81,7 @@ exit 0
 
 As shown in the figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240365941-0f05bbfc-ac14-4bc9-9bb5-9e12bb3308fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-launch-qt-app-without-desktop-en/1790240365941_0f05bbfc_ac14_4bc9_9bb5_9e12bb3308fa.png)
 
 ## 2.2 Weston Boot Service Script
 
@@ -89,7 +89,7 @@ As shown in the figure:
 vi /etc/init.d/S49weston
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240338950-f5e4c5e6-3c60-480e-9825-91ee70143a16.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-launch-qt-app-without-desktop-en/1790240338950_f5e4c5e6_3c60_480e_9825_91ee70143a16.png)
 
 ## 2.3 Custom Auto-Start Script
 
@@ -107,7 +107,7 @@ export XDG_RUNTIME_DIR=/run
 
 As shown in the figure:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240411039-fa45d7e2-4a4f-4875-921e-6512c755241c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-launch-qt-app-without-desktop-en/1790240411039_fa45d7e2_4a4f_4875_921e_6512c755241c.png)
 
 Add executable permission to the script and the Qt executable.
 
@@ -126,4 +126,4 @@ After the window pops up normally, you can reboot the board to check whether the
 
 Test log output:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1790240430840-bfae978e-20a9-4e8b-a2d1-47802faf5c7c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-launch-qt-app-without-desktop-en/1790240430840_bfae978e_20a9_4e8b_a2d1_47802faf5c7c.png)

@@ -79,16 +79,16 @@ index 6dc06d53e..28dd443e9 100644
 1. Apply the above patch to the kernel source, compile, and flash to the development board; **the SoM heartbeat LED should be normal**.
 2. Connect the debug port; the following is observed in the serial terminal:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1737164370317-9542ca05-e918-4443-9028-6ef68a9f1a06.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-debug-serial-to-normal-serial-en/1737164370317_9542ca05_e918_4443_9028_6ef68a9f1a06.png)
 
 The log output stops after the kernel startup section, indicating the modification was successful.
 
 3. Log in to the development board via ADB and use the `fltest_uarttest` script to test the normal serial functionality of UART2.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1737164560704-1ff232e0-3774-46a2-bf4e-fc14491652d6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-debug-serial-to-normal-serial-en/1737164560704_1ff232e0_3774_46a2_bf4e_fc14491652d6.png)
 
 Run the script on the ADB side and send the information in the red box above. If UART2 works normally, the serial terminal will receive the information in the red box.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45444988/1737164639443-fbd2cef7-a566-465e-a121-02a6a40bd76c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-debug-serial-to-normal-serial-en/1737164639443_fbd2cef7_a566_465e_a121_02a6a40bd76c.png)
 
 The received information is normal, so the UART2 normal serial functionality works and the modification is successful.

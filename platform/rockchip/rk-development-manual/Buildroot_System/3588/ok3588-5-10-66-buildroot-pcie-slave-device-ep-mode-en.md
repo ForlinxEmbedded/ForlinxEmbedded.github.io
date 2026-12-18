@@ -42,11 +42,11 @@ Complete resource package:
 
 ## Hardware Connection
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632828602-ccef4631-f67c-4a85-b358-b1eb2e005bac.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632828602_ccef4631_f67c_4a85_b358_b1eb2e005bac.png)
 
 Hardware connection requires only one PCIe 3x4 male-to-male extension cable (TX-RX crossover cable).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632828676-475a477b-d2d8-4aeb-9f1e-f07c8d30f5fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632828676_475a477b_d2d8_4aeb_9f1e_f07c8d30f5fa.png)
 
 ---
 
@@ -56,7 +56,7 @@ Hardware connection requires only one PCIe 3x4 male-to-male extension cable (TX-
 
 Rockchip provides a reference document and source patches to be replaced for setting the PCIe EP mode on OK3588; the document is in the `docs` directory.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632828793-0477efec-bad0-4740-a780-21fba181c795.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632828793_0477efec_bad0_4740_a780_21fba181c795.png)
 
 **PS**:
 
@@ -67,7 +67,7 @@ Rockchip provides a reference document and source patches to be replaced for set
 
 The kernel patch files are at: `Rockchip_PCIE_EP_Stardard_Card_20231215\patch-kernel5.10\linux_base\patch directory\kernel`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632828878-56e4a2f7-d046-4ae1-9efc-0933a0899ff0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632828878_56e4a2f7_d046_4ae1_9efc_0933a0899ff0.png)
 
 According to the patch files, apply them to the kernel.
 
@@ -77,7 +77,7 @@ Then replace the files under `kernel` in the update package.
 
 The U-Boot patch files are at: `Rockchip_PCIE_EP_Stardard_Card_20231215\patch-kernel5.10\linux_base\patch directory\u-boot`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632828950-478c8542-7cf0-41c6-9fb2-90301dfb66dd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632828950_478c8542_7cf0_41c6_9fb2_90301dfb66dd.png)
 
 After applying the patch, replace the files under `u-boot` in the update package.
 
@@ -89,7 +89,7 @@ Modifying the files under `rkbin` using the patch method is somewhat cumbersome;
 Rockchip_PCIE_EP_Stardard_Card_20231215\patch-kernel5.10\linux_base\source directory\rkbin
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829033-fe4096ce-35cb-4ae4-ac8e-68ca473da81d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829033_fe4096ce_35cb_4ae4_ac8e_68ca473da81d.png)
 
 After replacing the files in the folder, replace the files in the update package into the corresponding locations.
 
@@ -122,7 +122,7 @@ index 7a24a1d..f1ce41a 100755
 
 The kernel has a patch file for SRNS mode: `Rockchip_PCIE_EP_Stardard_Card_20231215\patch-kernel5.10\SRNS`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829127-dd34f848-8d84-496e-8f12-e2b5cbe3ca27.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829127_dd34f848_8d84_496e_8f12_e2b5cbe3ca27.png)
 
 Just apply it directly under the kernel.
 
@@ -321,18 +321,18 @@ After completing the above configuration, the following should be visible on the
 
 #### RC Side
 
-- PCIe-related nodes can be seen under `dev`. ![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829211-da7731c7-e6c5-4093-8ec8-f992dffd172e.png)
-- The successful registration of the `rkep` driver can be queried. ![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829294-0f2606c4-92f7-49a9-b32f-3d13fe6c372f.png)
+- PCIe-related nodes can be seen under `dev`. ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829211_da7731c7_e6c5_4093_8ec8_f992dffd172e.png)
+- The successful registration of the `rkep` driver can be queried. ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829294_0f2606c4_92f7_49a9_b32f_3d13fe6c372f.png)
 
 #### EP Side
 
-- PCIe-related nodes can be seen under `dev`. ![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829368-7b98b78c-3a6a-4bf1-b281-900801160f0b.png)
+- PCIe-related nodes can be seen under `dev`. ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829368_7b98b78c_3a6a_4bf1_b281_900801160f0b.png)
 
 ### 2. Demo Test
 
 The resource package provided by Rockchip contains many test demos. The speed test demo is used here: `Rockchip_PCIE_EP_Stardard_Card_20231215\examples\pcie_speed_test`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829439-6367a603-3ec9-4d20-a142-4b4627cc3b5e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829439_6367a603_3ec9_4d20_a142_4b4627cc3b5e.png)
 
 This demo must be compiled under Linux, and the compiled executable copied to the development board for testing.
 
@@ -355,7 +355,7 @@ According to the information in `README.txt` in the `examples` directory, you ne
 
 After downloading the resources, copy the entire resource package to any directory in the Linux source tree, and configure the compilation toolchain in the build script according to `README.txt` in the speed test demo.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829553-0c167216-5304-4f78-8e07-05493806c7b5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829553_0c167216_5304_4f78_8e07_05493806c7b5.png)
 
 The main modifications are as follows.
 
@@ -393,29 +393,29 @@ make -f rc.mk CROSS_COMPILE=${RC_CROSS_COMPILE} HOST=${RC_HOST} MEM_CONFIG=${RC_
 
 In the script directory, run the two `.sh` files respectively to obtain the speed test demo executables for the RC side and the EP side.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829639-403e232a-856a-4e29-8ad8-2dc1f3964ebd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829639_403e232a_856a_4e29_8ad8_2dc1f3964ebd.png)
 
 Copy them to the respective boards for speed testing.
 
 The `README.txt` in the speed test demo folder describes how to use the executable: `Rockchip_PCIE_EP_Stardard_Card_20231215\examples\pcie_speed_test`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829712-2e465eb0-ef53-4623-83ef-180b99795e6e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829712_2e465eb0_ef53_4623_83ef_180b99795e6e.png)
 
 #### EP-Side Test Script Run
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829785-8e93e403-ddf4-4f65-b305-ad04e6756b14.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829785_8e93e403_ddf4_4f65_b305_ad04e6756b14.png)
 
 #### RC-Side Test Script Run
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829856-5956b465-cc86-4e98-b5c4-2463d8d99728.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829856_5956b465_cc86_4e98_b5c4_2463d8d99728.png)
 
 #### EP-Side Actual Speed Test Result
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632829951-2c14c961-21a5-47b9-bcbf-626887bd9bea.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632829951_2c14c961_21a5_47b9_bcbf_626887bd9bea.png)
 
 #### RC-Side Actual Speed Test Result
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830024-764e2975-0735-40f2-ae1a-1e54f0a32fb6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830024_764e2975_0735_40f2_ae1a_1e54f0a32fb6.png)
 
 
 
@@ -425,13 +425,13 @@ The `README.txt` in the speed test demo folder describes how to use the executab
 
 The board hangs at startup, with the following terminal behavior:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830142-b7fec286-e5d0-4c57-bd7b-97ea4b7a0c63.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830142_b7fec286_e5d0_4c57_bd7b_97ea4b7a0c63.png)
 
 After waiting a while, the SoM flashes an abnormal blue light.
 
 This is because the configuration in `RK3588MINIALL.ini` was modified during configuration.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830231-727754a5-4ea6-406e-ad6e-8150dba7198e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830231_727754a5_4ea6_406e_ad6e_8150dba7198e.png)
 
 It must be set to all zeros by default.
 
@@ -441,7 +441,7 @@ If the EP card still cannot enter the system after trying the above methods, try
 
 ### 2. Error When Using the Speed Test Demo on the RC Side
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830327-a33740e6-c212-40cf-8611-f5e245e51193.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830327_a33740e6_c212_40cf_8611_f5e245e51193.png)
 
 The above error is summarized as **the program encountered a problem when allocating huge pages**.
 
@@ -449,13 +449,13 @@ You can check the number of hugepages:
 
 `cat /sys/kernel/mm/hugepages/hugepages-2048kB/nr_hugepages`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830410-90f570ae-3c4b-42d0-bcd7-e0257f63969d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830410_90f570ae_3c4b_42d0_bcd7_e0257f63969d.png)
 
 You can see the number is 0; use `echo` to assign a number:
 
 `echo 1000 > /sys/kernel/mm/hugepages/hugepages-2048kB/nr_hugepages`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830491-5cd720e9-24c3-4dd8-ad67-8144236a3ff0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830491_5cd720e9_24c3_4dd8_ad67_8144236a3ff0.png)
 
 This resolves the above error.
 
@@ -465,6 +465,6 @@ The above information can also be found in `/proc/meminfo`:
 
 `cat /proc/meminfo | grep Huge`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45444988/1731632830580-fecbbe32-68d4-434b-9234-2a5418864f33.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en/1731632830580_fecbbe32_68d4_434b_9234_2a5418864f33.png)
 
 If it is 0, you need to set the number of huge pages.

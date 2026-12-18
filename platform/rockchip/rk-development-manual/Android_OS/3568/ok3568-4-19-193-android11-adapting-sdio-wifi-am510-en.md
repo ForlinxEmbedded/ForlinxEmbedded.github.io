@@ -55,7 +55,7 @@ unrecognized command line option ‘-Wimplicit-fallthrough=3
 
 The schematic is shown below.
 
-![Module schematic](7d78a265-0afa-4004-9069-ccf6986ba3cf.png)
+![Module schematic](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-adapting-sdio-wifi-am510-en/7d78a265_0afa_4004_9069_ccf6986ba3cf.png)
 
 ```xml
      sdio_pwrseq: sdio-pwrseq {

@@ -50,7 +50,7 @@ Select **Target packages --> Libraries ---> Graphics ---> opencv4**, place the c
 
 Press **Enter** to enter `opencv4` and select the options as shown below (just match the red-box selections):
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1742799816593-189ccba7-31a6-4303-bf01-1e6256d56f40.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-installing-opencv4-upgrading-and-contrib-en/1742799816593_189ccba7_31a6_4303_bf01_1e6256d56f40.png)
 
 After compilation,
 
@@ -180,13 +180,13 @@ cmake ..  -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=../add_contrib_ins
 
 During the build, the following printout indicates that the cross-compiler path configuration is effective.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1742800489501-d02ef3d2-8c54-4e32-a967-edd40f7cf01d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-installing-opencv4-upgrading-and-contrib-en/1742800489501_d02ef3d2_8c54_4e32_a967_edd40f7cf01d.png)
 
 If the configuration is wrong, the paths in the red box below will be `/usr/bin/gcc` and `/usr/bin/g++`.
 
 After the CMake build completes, the following printout appears.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1742800498676-4d8928db-ce24-4581-bab6-866160e7eb62.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-66-buildroot-installing-opencv4-upgrading-and-contrib-en/1742800498676_4d8928db_ce24_4581_bab6_866160e7eb62.png)
 
 Because some modules failed to compile and the author did not examine them closely, those modules are skipped for now, using the command below.
 

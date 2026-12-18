@@ -27,7 +27,7 @@ This manual describes how to adapt the RTL8723DU Bluetooth and Wi-Fi module on t
 
 ## Hardware Schematic
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45471242/1735635195304-f5d34e1b-5e0f-41ba-bbf0-3fc36117869b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-adapting-rtl8723du-module-en/1735635195304_f5d34e1b_5e0f_41ba_bbf0_3fc36117869b.png)
 
 ## Software Configuration
 
