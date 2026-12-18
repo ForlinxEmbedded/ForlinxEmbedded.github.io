@@ -1,4 +1,4 @@
-# Shell Script Development Example Manual
+# Shell Script Development Demo Manual
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

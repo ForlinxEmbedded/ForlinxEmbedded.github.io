@@ -1,4 +1,4 @@
-# C Development Example Manual
+# C Development Demo Manual
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
