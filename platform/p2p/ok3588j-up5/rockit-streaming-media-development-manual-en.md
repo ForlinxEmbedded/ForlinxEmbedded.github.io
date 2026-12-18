@@ -60,7 +60,7 @@ mpi_camera_display is a real-time camera preview program based on Rockit MPI. It
 
 ### 1.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799920461_3610eef8_c5d0_445e_a1ac_88b847d26c2f.jpg)
+![Flowchart: camera preview pipeline from sensor capture to display](1796799920461_3610eef8_c5d0_445e_a1ac_88b847d26c2f.jpg)
 
 This program implements a complete hardware preview pipeline from camera capture to screen display. After the main thread initializes the MPI system, it creates the VI camera capture channel, VPSS image processing channel, and VO display channel in sequence. The three modules are bound with RK_MPI_SYS_Bind to form a hardware pipeline. After VI starts receiving the stream, video frames automatically flow through VPSS (the actual hardware is RGA) for processing and are displayed on the screen.
 
@@ -177,7 +177,7 @@ mpi_multi_camera_display captures video from up to four cameras concurrently and
 
 ### 2.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799921307_87c697d6_aa3e_4fb9_bb0d_bc51efe48093.jpg)
+![Flowchart: multi-camera capture and 2x2 display pipeline](1796799921307_87c697d6_aa3e_4fb9_bb0d_bc51efe48093.jpg)
 
 The main thread initializes MPI, creates a VI capture channel and a dedicated VPSS channel for each camera specified on the command line, and binds each VPSS channel to a separate VO channel. Display area coordinates form the 2 × 2 layout, enabling multiple video streams on a single VO layer.
 
@@ -375,7 +375,7 @@ mpi_decode_display uses Rockit MPI to decode local H.264/H.265 raw video streams
 
 ### 3.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799923416_afabd97c_6ada_4001_89e5_2d5f1ca90e46.jpg)
+![Flowchart: local-file decode and display pipeline](1796799923416_afabd97c_6ada_4001_89e5_2d5f1ca90e46.jpg)
 
 The main thread initializes MPI and creates VDEC, VPSS, and VO channels. RK_MPI_SYS_Bind connects the modules into a hardware pipeline. A worker thread reads NAL units from the file and submits them through RK_MPI_VDEC_SendStream. Decoded frames pass through VPSS and are displayed by VO.
 
@@ -493,7 +493,7 @@ mpi_encode_display provides real-time camera preview and simultaneous hardware H
 
 ### 4.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799924687_a6b1e2c9_0450_4268_bbfe_b366863eafb1.jpg)
+![Flowchart: video capture with display and file-saving branches](1796799924687_a6b1e2c9_0450_4268_bbfe_b366863eafb1.jpg)
 
 After initializing MPI, the main thread creates VI and VPSS channels. The VPSS output is split into two hardware paths: VPSS is bound to VO through RK_MPI_SYS_Bind for preview and to VENC for encoding. A worker thread writes encoded data to a local file.
 
@@ -638,7 +638,7 @@ mpi_encode_rtsp_push previews camera video locally and transmits an encoded RTSP
 
 ### 5.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799925807_127cf9ee_6a5e_49e8_b8cc_d649e6571299.jpg)
+![Flowchart: video capture with display and RTSP push branches](1796799925807_127cf9ee_6a5e_49e8_b8cc_d649e6571299.jpg)
 
 After initializing MPI, the main thread creates VI and VPSS channels. VPSS feeds both VO for local preview and VENC for hardware encoding. A worker thread retrieves encoded H.264 frames from VENC, submits them to the ZLMediaKit media source, and publishes the RTSP stream.
 
@@ -776,7 +776,7 @@ mpi_rtsp_pull_decode receives an RTSP stream from a network camera and displays 
 
 ### 6.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799926714_fae3a07e_d2c8_4edc_b18d_2f3cc8cff60e.jpg)
+![Flowchart: RTSP stream decode and display pipeline](1796799926714_fae3a07e_d2c8_4edc_b18d_2f3cc8cff60e.jpg)
 
 The main thread initializes MPI, creates VDEC, VPSS and VO channels, and binds them. The ZLMediaKit mk_player API connects to the remote RTSP URL. The frame callback allocates MMZ memory, copies each received H.264/H.265 frame, and submits it to RK_MPI_VDEC_SendStream. Decoded frames pass through VPSS to the display.
 
@@ -895,7 +895,7 @@ mpi_osd_rtsp_push adds an OSD timestamp to the real-time preview and RTSP stream
 
 ### 7.2 Program Workflow
 
-![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/rockit-streaming-media-development-manual-en/1796799927333_c1ad4ed5_5cae_49b7_adc6_6d7c7ebd0e1e.jpg)
+![Flowchart: RGN time overlay with display and RTSP push](1796799927333_c1ad4ed5_5cae_49b7_adc6_6d7c7ebd0e1e.jpg)
 
 The program attaches an OVERLAY_EX_RGN region to the VPSS channel. A worker thread uses FreeType to render the current system time as white text in an ARGB8888 bitmap and submits it to RGN. VPSS hardware scales the image and overlays the timestamp. The resulting video is sent to VENC for RTSP streaming and VO for local display.
 

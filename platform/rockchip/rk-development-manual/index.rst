@@ -19,7 +19,8 @@ RK Platform Developer Guide
 .. toctree::
    :caption: RK Development Manual
    :maxdepth: 3
-   
+   AI Deployment
+   AMP System
    Common_Commands/index
    Product_Design_Process/index
    Interfaces/index
