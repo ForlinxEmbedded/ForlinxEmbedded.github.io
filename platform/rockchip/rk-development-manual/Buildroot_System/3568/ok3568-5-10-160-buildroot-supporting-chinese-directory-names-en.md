@@ -29,7 +29,7 @@ forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10/device/rockchip/common/
 
 Comment out the highlighted lines shown below.
 
-![mk-buildroot.sh modification](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744766289094-62d09de3-d22c-44af-9382-0b7d6107e01e.png)
+![mk-buildroot.sh modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744766289094_62d09de3_d22c_44af_9382_0b7d6107e01e.png)
 
 ## 3. Modifying the BusyBox Configuration
 
@@ -40,13 +40,13 @@ forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10$ cd buildroot/output/OK
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10/buildroot/output/OK3568$ make ARCH=arm64 busybox-menuconfig
 ```
 
-![BusyBox menuconfig](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744769173290-f9c81bc8-4ef6-41d2-8b4c-e6f6980321b3.png)
+![BusyBox menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744769173290_f9c81bc8_4ef6_41d2_8b4c_e6f6980321b3.png)
 
 ### 3.2 Select the Unicode Options
 In the **Settings** menu, select the Unicode-related options shown below.
 
-![Settings menu](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744769413680-d0c051a7-1d0e-4db5-8f51-d6d55690f5cf.png)
-![Unicode options](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744769520076-14d6a668-c4f4-4adc-a4f9-3e6e4c27538d.png)
+![Settings menu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744769413680_d0c051a7_1d0e_4db5_8f51_d6d55690f5cf.png)
+![Unicode options](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744769520076_14d6a668_c4f4_4adc_a4f9_3e6e4c27538d.png)
 
 ## 4. Modifying the Buildroot Configuration
 
@@ -57,19 +57,19 @@ forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10$ cd buildroot/output/OK
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10/buildroot/output/OK3568$ make menuconfig
 ```
 
-![Buildroot menuconfig](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744769743648-e5b10873-4a7e-41ad-8965-0c654c30d06b.png)
+![Buildroot menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744769743648_e5b10873_4a7e_41ad_8965_0c654c30d06b.png)
 
 ### 4.2 System Configuration
 Open **System configuration** and change the three options shown below to support Chinese characters.
 
-![System configuration](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744769852365-35a6aa51-890b-44cb-9995-3f3d5fbbec1d.png)
-![Chinese support options](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744769966372-8cc8d855-291b-4560-b79f-16c45107b2cd.png)
+![System configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744769852365_35a6aa51_890b_44cb_9995_3f3d5fbbec1d.png)
+![Chinese support options](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744769966372_8cc8d855_291b_4560_b79f_16c45107b2cd.png)
 
 ### 4.3 Enable vim
 Search for `BR2_PACKAGE_VIM` in the filesystem configuration and set it to `y`.
 
-![Search for BR2_PACKAGE_VIM](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744786293251-bd0d3028-4e2f-44eb-a9d0-f17f07da3c7b.png)
-![Enable vim](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744786318594-21098eb8-36ad-42ba-b570-43b358bb7e23.png)
+![Search for BR2_PACKAGE_VIM](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744786293251_bd0d3028_4e2f_44eb_a9d0_f17f07da3c7b.png)
+![Enable vim](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744786318594_21098eb8_36ad_42ba_b570_43b358bb7e23.png)
 
 ### 4.4 Rebuild the Filesystem
 Rebuild the filesystem and flash the generated `rootfs.img` from the `rockdev` directory to the SoM.
@@ -82,7 +82,7 @@ Rebuild the filesystem and flash the generated `rootfs.img` from the `rockdev` d
 root@OK3568-buildroot:~# vi /etc/profile
 ```
 
-![Edit /etc/profile](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744772182506-7f0bc158-512b-4a95-9849-cc6e2fca9500.png)
+![Edit /etc/profile](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744772182506_7f0bc158_512b_4a95_9849_cc6e2fca9500.png)
 
 Add the following line at the end of the file:
 
@@ -90,13 +90,13 @@ Add the following line at the end of the file:
 export LANG=zh_CN.UTF-8
 ```
 
-![Added locale setting](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744772258393-ba2a5e89-37f4-4d7d-b473-6104c39e8bf8.png)
+![Added locale setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744772258393_ba2a5e89_37f4_4d7d_b473_6104c39e8bf8.png)
 
 ## 6. Verification
 Create a directory with a Chinese name:
 
-![Chinese directory](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744772528095-d44eae37-ad84-410c-9e20-a9b44c116f1f.png)
+![Chinese directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744772528095_d44eae37_ad84_410c_9e20_a9b44c116f1f.png)
 
 Create a `.txt` file with a Chinese name and add content:
 
-![Chinese file](https://cdn.nlark.com/yuque/0/2025/png/45576790/1744772775747-b8ae145a-7fe2-48f4-9638-6bdc9fb47991.png)
+![Chinese file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en/1744772775747_b8ae145a_7fe2_48f4_9638_6bdc9fb47991.png)

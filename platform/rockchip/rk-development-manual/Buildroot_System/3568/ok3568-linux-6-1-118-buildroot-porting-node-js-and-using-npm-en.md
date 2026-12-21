@@ -23,7 +23,7 @@ This document describes how to enable Node.js and npm in the OK3568 Linux 6.1 Bu
 ### 2.1 Using menuconfig
 Run the following command in the SDK source directory to open the Buildroot configuration interface:
 
-![Buildroot configuration interface](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797397929712-c6cd4c75-8c10-4a73-b74c-f8fbeeaf754b.png)
+![Buildroot configuration interface](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en/1797397929712_c6cd4c75_8c10_4a73_b74c_f8fbeeaf754b.png)
 
 Enable the Node.js and npm options in the configuration menu.
 
@@ -44,7 +44,7 @@ forlinx@ubuntu:~/OK3568-linux-source/buildroot$ ls output/rockchip_ok3568-c/targ
 lrwxrwxrwx 1 forlinx forlinx 38 target/usr/bin/npm -> ../lib/node_modules/npm/bin/npm-cli.js
 ```
 
-![Node.js build result](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797398100364-07c0bede-75e1-4752-852a-8f9b7c99d89d.png)
+![Node.js build result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en/1797398100364_07c0bede_75e1_4752_852a_8f9b7c99d89d.png)
 
 ### 3.2 Possible Build Error
 The `configure.py` script of Node.js requires host Python 3 with `bz2` support. If the host Python 3 in the `output` directory was built with an older configuration (without `BR2_PACKAGE_HOST_PYTHON3_BZIP2`), the configure stage fails:
@@ -80,7 +80,7 @@ root@OK3568-C-buildroot:~# node -e 'console.log("hello from", process.arch, proc
 hello from arm64 linux
 ```
 
-![Node.js verification](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797398267918-96ced5e0-36a7-4f3e-9bf9-72cd0bb76a61.png)
+![Node.js verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en/1797398267918_96ced5e0_36a7_4f3e_9bf9_72cd0bb76a61.png)
 
 Run a comprehensive test:
 
@@ -88,7 +88,7 @@ Run a comprehensive test:
 root@OK3568-C-buildroot:~# node -e 'const crypto=require("crypto"); const os=require("os"); console.log(os.platform(), os.arch(), crypto.createHash("sha256").update("ok3568").digest("hex").slice(0,12))'
 ```
 
-![Comprehensive test](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797398301813-3fe651cd-f1fc-4ac1-b723-ea71c6a376b7.png)
+![Comprehensive test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en/1797398301813_3fe651cd_f1fc_4ac1_b723_ea71c6a376b7.png)
 
 ## 5. Using npm
 
@@ -113,4 +113,4 @@ root@OK3568-C-buildroot:/data/npmtest# node -e 'const ms=require("ms"); console.
 172800000
 ```
 
-![Offline installation](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797398647403-79b651d8-3e8f-4ea2-8592-a2d6ade7fef4.png)
+![Offline installation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en/1797398647403_79b651d8_3e8f_4ea2_8592_a2d6ade7fef4.png)

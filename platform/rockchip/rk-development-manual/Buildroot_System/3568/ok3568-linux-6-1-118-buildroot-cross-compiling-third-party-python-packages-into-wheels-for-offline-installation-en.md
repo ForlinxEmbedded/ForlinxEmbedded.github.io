@@ -39,7 +39,7 @@ forlinx@ubuntu:~/xhdl_debug/wheel_build$ ./setup_env.sh
 platform: linux-aarch64
 ```
 
-![Environment setup](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797383748775-70cba1f4-4e55-46b8-bcf7-3d0b4ee4b33c.png)
+![Environment setup](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-cross-compiling-third-party-python-packages-into-wheels-for-offline-installation-en/1797383748775_70cba1f4_4e55_46b8_bcf7_3d0b4ee4b33c.png)
 
 The core steps of the script are shown below. If the environment path differs, only change the `BR=` variable.
 
@@ -128,14 +128,14 @@ longdouble_format = 'IEEE_QUAD_LE'   # aarch64 long double format; must be speci
 
 Verified build artifacts:
 
-![Build artifacts](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797384109772-0dd3d6a4-85b8-42ad-9780-e517290a3967.png)
+![Build artifacts](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-cross-compiling-third-party-python-packages-into-wheels-for-offline-installation-en/1797384109772_0dd3d6a4_85b8_42ad_9780_e517290a3967.png)
 
 ## 5. Offline Installation on the Board
 
 ### 5.1 Copying the Wheels
 Copy the wheels to `/data/wheels` on the board using a USB drive.
 
-![Wheels on the board](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797384246266-559da5fd-c78b-4e98-a48b-9da0cf4379e6.png)
+![Wheels on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-cross-compiling-third-party-python-packages-into-wheels-for-offline-installation-en/1797384246266_559da5fd_c78b_4e98_a48b_9da0cf4379e6.png)
 
 ### 5.2 Offline Installation
 Run the following command in the serial terminal on the board:
@@ -160,7 +160,7 @@ all tests OK
 root@OK3568-C-buildroot:~#
 ```
 
-![Verification result](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797384376280-1c91ce03-edc4-4ecd-aadc-011086d8dbe7.png)
+![Verification result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-cross-compiling-third-party-python-packages-into-wheels-for-offline-installation-en/1797384376280_1c91ce03_edc4_4ecd_aadc_011086d8dbe7.png)
 
 ## Appendix
 Verification script `/data/verify.py`:

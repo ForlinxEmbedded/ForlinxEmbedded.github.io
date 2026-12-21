@@ -26,7 +26,7 @@ This document can be used as a reference when frpc remote access is required dur
 
   This example uses version v0.71.0.
 
-  ![frp release](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789982522252-eddb1527-d593-446e-ba39-6e0f08890f28.png)
+  ![frp release](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789982522252_eddb1527_d593_446e_ba39_6e0f08890f28.png)
 
 ## 4. Test Method
 Preparation:
@@ -37,7 +37,7 @@ Preparation:
 
 The downloaded `frp_0.71.0_linux_arm64.tar.gz` contains five files: `LICENSE`, `frpc`, `frpc.toml`, `frps`, and `frps.toml`. `frpc.toml` is the client configuration file and `frps.toml` is the server configuration file.
 
-![frp files](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789983154353-fc0a2534-1108-40c2-be6d-5e84f36de4c3.png)
+![frp files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789983154353_fc0a2534_1108_40c2_be6d_5e84f36de4c3.png)
 
 Configure `frpc.toml` on the client and `frps.toml` on the server:
 
@@ -81,18 +81,18 @@ Start frpc on the OK3568 client:
 
 The logs indicate whether the tunnel was established successfully. Then run `ssh -p 6000 root@127.0.0.1` on the OK3562 server to connect to port 6000 and log in to the OK3568 remotely.
 
-![Tunnel established 1](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789984565577-b149241a-6d18-4054-a726-3ffe0c594ffc.png)
-![Remote login](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789984599881-86739c62-5eda-4cee-ba1a-2582d715c5be.png)
+![Tunnel established 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789984565577_b149241a_6d18_4054_a726_3ffe0c594ffc.png)
+![Remote login](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789984599881_86739c62_5eda_4cee_ba1a_2582d715c5be.png)
 
 ## 5. Common Issues
 If the frpc client reports `connect to server error: dial tcp 47.102.221.38:7000: connect: network is unreachable`, check network connectivity.
 
-![Network unreachable](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789984708590-0b30bda6-9336-47c9-964e-d9000342b8fb.png)
+![Network unreachable](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789984708590_0b30bda6_9336_47c9_964e_d9000342b8fb.png)
 
 If the frps server reports the error shown below when connecting different devices with the same IP address, clear the contents of `/root/.ssh/known_hosts`.
 
-![known_hosts error](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789984925000-4b6ac0eb-038f-49e3-bf44-0fb6b2b165b1.png)
+![known_hosts error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789984925000_4b6ac0eb_038f_49e3_bf44_0fb6b2b165b1.png)
 
 On the frps server, run `ss -tlnp` to check whether port 6000 is being listened on.
 
-![Port listening check](https://cdn.nlark.com/yuque/0/2026/png/45534390/1789985317099-87ce72c9-0205-4933-8c9e-8bbf45a68681.png)
+![Port listening check](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-6-1-118-buildroot-remote-login-with-frpc-en/1789985317099_87ce72c9_0205_4933_8c9e_8bbf45a68681.png)
