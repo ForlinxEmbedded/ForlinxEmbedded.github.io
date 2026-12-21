@@ -4,21 +4,6 @@
 .. toctree::
    :maxdepth: 2
 
-   OK3588_Buildroot_Export_FileSystem_for_Flashing_5.10.209-EN
-   OK3588_Linux 5_10_209_Buildroot_Filesystem_Building_System_Tool_Adding
-   OK3588_Linux_5_10_209_Buildroot_Auto_start_QT_Application
-   OK3588_Linux_5_10_209_Buildroot_HDMI_DDC_I2C_Rate_Modification
-   OK3588_Linux_5_10_209_Buildroot_Modifying_TypeC0_and_TypeC1_to_Type A-Host
-   OK3588_Linux_5_10_209_Buildroot_RTL8723DU_Module_Adaptation
-   OK3588_Linux_5_10_66 Buildroot_Analysis_of_the_Package_and_Example_of_Adding_rkmpp_Plugin_to_ffmpeg
-   OK3588_Linux_5_10_66_Buildroot _QT_Expanding_Userdate_Partition
-   OK3588_Linux_5_10_66_Buildroot_Adding_New_User
-   OK3588_Linux_5_10_66_Buildroot_Adding_exFAT_and_NTFS_Formats
-   OK3588_Linux_5_10_66_Buildroot_Boot_Animation
-   OK3588_Linux_5_10_66_Buildroot_Communication_via_USB_Virtual_Network_Adapter
-   OK3588_Linux_5_10_66_Buildroot_Debug_Serial_Port_to_Normal_Serial_Port_Conversion
-   OK3588_Linux_5_10_66_Buildroot_Installing_OpenCV4_Upgrading_OpenCV4_and_Compiling_OpenCV_Third_Party_Contrib_Libraries
-   OK3588_Linux_5_10_66_Buildroot_PCIE_Slave_Device_EP_Mode
    ok3588-5-10-209-buildroot-adapting-lan8720-en
    ok3588-5-10-209-buildroot-adapting-mcp2518-en
    ok3588-5-10-209-buildroot-adapting-rtl8723du-module-en
