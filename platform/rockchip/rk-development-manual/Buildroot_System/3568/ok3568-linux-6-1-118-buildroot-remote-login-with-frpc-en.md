@@ -1,4 +1,4 @@
-# OK3568 6.1.118 Buildroot Remote Login with frpc
+# OK3568 Linux 6.1.118 Buildroot Remote Login with frpc
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

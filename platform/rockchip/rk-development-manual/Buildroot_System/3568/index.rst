@@ -99,10 +99,10 @@
    ok3568-5-10-buildroot-disabling-the-desktop-environment-en
    ok3568-5-10-buildroot-enabling-core-dumps-en
    ok3568-5-10-buildroot-porting-ethercat-en
-   ok3568-6-1-118-buildroot-fixing-non-fixed-qt-application-pop-up-windows-en
-   ok3568-6-1-118-buildroot-remote-login-with-frpc-en
    ok3568-buildroot-configuring-automatic-password-login-on-the-serial-console-en
    ok3568-buildroot-hdmi-issue-investigation-across-the-system-en
    ok3568-linux-6-1-118-buildroot-cross-compiling-third-party-python-packages-into-wheels-for-offline-installation-en
+   ok3568-linux-6-1-118-buildroot-fixing-non-fixed-qt-application-pop-up-windows-en
    ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en
    ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en
+   ok3568-linux-6-1-118-buildroot-remote-login-with-frpc-en

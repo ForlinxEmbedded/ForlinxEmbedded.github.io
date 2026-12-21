@@ -1,4 +1,4 @@
-# OK3568 6.1.118 Buildroot Fixing Non-Fixed Qt Application Pop-up Windows
+# OK3568 Linux 6.1.118 Buildroot Fixing Non-Fixed Qt Application Pop-up Windows
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
