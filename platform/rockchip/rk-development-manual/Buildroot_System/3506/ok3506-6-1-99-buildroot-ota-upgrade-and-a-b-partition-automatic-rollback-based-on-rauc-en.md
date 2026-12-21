@@ -21,7 +21,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Enable the RAUC configuration in the graphical configuration interface:
 
-![RAUC option in Buildroot](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782445618012-39bfd28a-2dd5-407d-bc7e-e1dcc78d43c1.png)
+![RAUC option in Buildroot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782445618012_39bfd28a_2dd5_407d_bc7e_e1dcc78d43c1.png)
 
 Modify the `parameter.txt` partitions:
 
@@ -189,9 +189,9 @@ Here `bootargs` defines the low-level runtime environment required by the Linux 
 
 Enable `loop` and `ZLIB` in the graphical configuration interface:
 
-![Enabling loop device support](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782705229003-96b1cdf9-2ad5-4ef9-bedd-c1567ccd646f.png)
+![Enabling loop device support](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782705229003_96b1cdf9_2ad5_4ef9_bedd_c1567ccd646f.png)
 
-![Enabling ZLIB support](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782716557384-47ca92b5-3dbc-4be0-bab8-cfd4730d9971.png)
+![Enabling ZLIB support](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782716557384_47ca92b5_3dbc_4be0_bab8_cfd4730d9971.png)
 
 ### 4. Generate the Security Certificate Set
 
@@ -212,7 +212,7 @@ openssl req -x509 -newkey rsa:4096 -nodes \
 
 Two key files are generated in the target directory:
 
-![Generated key files](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782722598519-9daeb2a1-caa7-40fd-a78e-849f9314ce23.png)
+![Generated key files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782722598519_9daeb2a1_caa7_40fd_a78e_849f9314ce23.png)
 
 ### 5. Create the .raucb Upgrade Bundle
 
@@ -259,7 +259,7 @@ rauc --cert /home/forlinx/nas/tmp/tools/rauc-keys/rauc.cert.pem \
 
 After the command completes, a `.raucb` file is generated in `/home/forlinx/nas/tmp/`. It is essentially a ZLIB-compressed SquashFS virtual disk image with a digital signature attached.
 
-![Generated raucb bundle](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782722956459-dc08ad7a-977d-4e92-bab4-1af0a2fc55ec.png)
+![Generated raucb bundle](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782722956459_dc08ad7a_977d_4e92_bab4_1af0a2fc55ec.png)
 
 ### 6. Board Side
 
@@ -274,7 +274,7 @@ Because U-Boot has just been refreshed, inject the initial boot-attempt values r
 
 The U-Boot output then shows:
 
-![U-Boot RAUC output](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782724236717-b1e2fdea-5d4c-42d3-91b5-1539d004eca2.png)
+![U-Boot RAUC output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782724236717_b1e2fdea_5d4c_42d3_91b5_1539d004eca2.png)
 
 Before running the upgrade, force-unmount the background partition. The Linux automounter detects that partition B is a free ext4 disk and mounts it under `/run/media/`; to protect the filesystem, RAUC refuses to perform low-level overwrite writes on a mounted partition.
 
@@ -290,9 +290,9 @@ rauc install /userdata/update-1.0.0.raucb
 
 The progress bar goes from 0 to 100% and shows `Installing succeeded`.
 
-![RAUC install progress](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782725018191-b80ba6e0-42cf-4075-8db9-fdeedcc8423e.png)
+![RAUC install progress](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782725018191_b80ba6e0_42cf_4075_8db9_fdeedcc8423e.png)
 
-![RAUC install succeeded](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782725033678-e7eecca2-9679-4fed-b3cc-5de890cf0031.png)
+![RAUC install succeeded](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782725033678_e7eecca2_9679_4fed_b3cc_5de890cf0031.png)
 
 Then run:
 
@@ -303,7 +303,7 @@ root@ok3506-buildroot:/# reboot
 
 After reboot, the U-Boot output shows:
 
-![U-Boot output after upgrade](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782725133868-1b152c82-ee1f-491a-9be5-08e6edd15012.png)
+![U-Boot output after upgrade](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782725133868_1b152c82_ee1f_491a_9be5_08e6edd15012.png)
 
 Then check with:
 
@@ -318,19 +318,19 @@ Verification:
 
 First boot:
 
-![First boot verification](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782782505878-efe1bcc9-3cab-4a00-a8de-70f63d07fb4b.png)
+![First boot verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782782505878_efe1bcc9_3cab_4a00_a8de_70f63d07fb4b.png)
 
 First reboot:
 
-![First reboot verification](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782782424371-9e709814-4d27-4c20-870e-2dcc453e382a.png)
+![First reboot verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782782424371_9e709814_4d27_4c20_870e_2dcc453e382a.png)
 
 Second reboot:
 
-![Second reboot verification](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782782585719-0ec865d9-cc34-42f7-b699-e18ef283383c.png)
+![Second reboot verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782782585719_0ec865d9_cc34_42f7_b699_e18ef283383c.png)
 
 Third reboot:
 
-![Third reboot verification](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782782620076-6c5fd0f3-408d-4ce0-a2f0-8ef56ec1e1d5.png)
+![Third reboot verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782782620076_6c5fd0f3_408d_4ce0_a2f0_8ef56ec1e1d5.png)
 
 ```text
 root@ok3506-buildroot:/# cat /proc/cmdline
@@ -344,7 +344,7 @@ The system has switched from partition A to partition B.
 1. **Confirm the upgrade succeeded.** Once the application has started and passed its self-check, you must call `rauc status mark-good`. This resets the anti-rollback counter, restoring the current partition's boot tries to the full value (3) and permanently locking this version as a known-good state.
 2. **Trigger rollback on error.** RAUC rollback is based on U-Boot decrementing the boot attempts. If an application crashes or hangs but the system does not reboot, U-Boot cannot intervene. Therefore, add a watchdog mechanism at the application layer: when consecutive initialization failures or a severe hang are detected, actively issue `reboot` to trigger a hard restart. After three consecutive restarts, the underlying rollback mechanism is fully activated and automatically rolls back to the previous stable partition.
 
-![Application-layer rollback flow](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782800174491-6d0df362-da9b-407a-8bcc-85f73067b391.png)
+![Application-layer rollback flow](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782800174491_6d0df362_da9b_407a_8bcc_85f73067b391.png)
 
 ### 7. Practical Test
 
@@ -352,19 +352,19 @@ Add a new `test` folder under `$SDK/buildroot/board/forlinx/ok3506/fs-overlay-em
 
 After the upgrade, save and reboot; the system has entered partition B.
 
-![System booted into partition B](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782806247679-a5f43c69-b092-4f7d-b448-7c60cab9604f.png)
+![System booted into partition B](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782806247679_a5f43c69_b092_4f7d_b448_7c60cab9604f.png)
 
 The new `test` folder is visible in the root directory.
 
-![test folder present](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782806212519-a3daf77c-c13b-4376-93f1-40f8d3f2794b.png)
+![test folder present](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782806212519_a3daf77c_c13b_4376_93f1_40f8d3f2794b.png)
 
 Reboot three times in a row to force a rollback to partition A.
 
-![Rollback to partition A](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782806556340-88011598-4e0a-40d7-9ab4-b178374f9756.png)
+![Rollback to partition A](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782806556340_88011598_4e0a_40d7_9ab4_b178374f9756.png)
 
 Check for the `test` folder in the root directory.
 
-![test folder no longer present](https://cdn.nlark.com/yuque/0/2026/png/58711201/1782806588940-13b00f30-e3f9-4b09-8954-d64b22741bd6.png)
+![test folder no longer present](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-ota-upgrade-and-a-b-partition-automatic-rollback-based-on-rauc-en/1782806588940_13b00f30_e3f9_4b09_8954_d64b22741bd6.png)
 
 The `test` folder no longer exists, confirming the switch from partition B back to partition A.
 

@@ -70,7 +70,7 @@ Touch rotation only requires modifying the device tree files in `/home/forlinx/3
 		status = "disabled";
 ```
 
-![Touch rotation device tree configuration](https://cdn.nlark.com/yuque/0/2025/png/58711201/1761274742717-77fc3beb-0f73-4cea-b843-393e82407a4f.png)
+![Touch rotation device tree configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-qt-display-rotation-with-touch-rotation-en/1761274742717_77fc3beb_0f73_4cea_b843_393e82407a4f.png)
 
 ## Possible Issues
 

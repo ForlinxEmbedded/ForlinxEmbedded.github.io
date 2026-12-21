@@ -30,7 +30,7 @@ forlinx@Ubuntu:~/work/3506/git/OK3506-linux-source$ ./build.sh bconfig
 Target packages > Networking applications > Select bridge-utils
 ```
 
-![Selecting bridge-utils in Buildroot](https://cdn.nlark.com/yuque/0/2026/png/45201767/1769736618366-4104d42e-ec08-439b-8d55-0664fa2304fc.png)
+![Selecting bridge-utils in Buildroot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-network-bridge-configuration-en/1769736618366_4104d42e_ec08_439b_8d55_0664fa2304fc.png)
 
 Or modify the Buildroot defconfig file directly:
 
@@ -56,7 +56,7 @@ forlinx@Ubuntu:~/work/3506/git/OK3506-linux-source$ ./build.sh kconfig
 Networking support > Networking options > Select 802.1d Ethernet Bridging
 ```
 
-![Selecting 802.1d Ethernet Bridging](https://cdn.nlark.com/yuque/0/2026/png/45201767/1769736768840-b85059a6-a7bd-4524-ae41-3340d229d0da.png)
+![Selecting 802.1d Ethernet Bridging](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-network-bridge-configuration-en/1769736768840_b85059a6_a7bd_4524_ae41_3340d229d0da.png)
 
 Or modify the kernel defconfig file directly:
 
@@ -191,11 +191,11 @@ rtt min/avg/max/mdev = 0.904/0.914/0.923/0.007 ms
 
 3. From the PC, ping the development board and device B.
 
-![PC pinging both devices](https://cdn.nlark.com/yuque/0/2026/png/45201767/1769737318513-921102c6-a92a-454f-bb23-b61f14f67dbc.png)
+![PC pinging both devices](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-network-bridge-configuration-en/1769737318513_921102c6_a92a_454f_bb23_b61f14f67dbc.png)
 
 4. From device B, ping the development board and the PC.
 
-![Device B pinging both devices](https://cdn.nlark.com/yuque/0/2026/png/45201767/1769737339229-b4237ec3-a581-4236-a67b-582e7cd72550.png)
+![Device B pinging both devices](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-network-bridge-configuration-en/1769737339229_b4237ec3_a581_4236_a67b_582e7cd72550.png)
 
 If the pings above fail, disable the firewall on development board A:
 

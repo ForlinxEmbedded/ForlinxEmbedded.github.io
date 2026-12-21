@@ -29,11 +29,11 @@ When LCD and MIPI display are not used, the GPIO4 group of IOs may be needed as 
 
 This is the description of GPIO4_A*. All MIPI-related parts must be disabled, then the IO registers of the GPIO4 group must be reconfigured.
 
-![TRM description of GPIO4_A pins](https://cdn.nlark.com/yuque/0/2025/png/27181473/1750823276137-c996b736-4b8b-4947-9ca2-39d29522d106.png)
+![TRM description of GPIO4_A pins](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-using-gpio4-en/1750823276137_c996b736_4b8b_4947_9ca2_39d29522d106.png)
 
 This is the description of GPIO4_B*. A register must be written first before general-purpose configuration.
 
-![TRM description of GPIO4_B pins](https://cdn.nlark.com/yuque/0/2025/png/27181473/1750823502769-0f3953b6-cace-493a-90a9-f171e7393e76.png)
+![TRM description of GPIO4_B pins](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-using-gpio4-en/1750823502769_0f3953b6_cace_493a_90a9_f171e7393e76.png)
 
 ### 2. GPIO4_A* Configuration
 
@@ -292,7 +292,7 @@ keys:keys {
 
 Here the pins are multiplexed as keys. During testing, write the register configuration first to enable them as general-purpose GPIO.
 
-![Register configuration for general-purpose GPIO](https://cdn.nlark.com/yuque/0/2025/png/27181473/1751274646534-6e56aa16-cd4d-4ee0-8ad2-f9790043d7f3.png)
+![Register configuration for general-purpose GPIO](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-using-gpio4-en/1751274646534_6e56aa16_cd4d_4ee0_8ad2_f9790043d7f3.png)
 
 To export and use them directly, configure them as IO in the device tree or leave them unconfigured:
 
@@ -310,11 +310,11 @@ io -4 0xFF1E0000 0x4000400     // Output high
 io -4 0xFF1E0000 0x4000000     // Output low
 ```
 
-![Register output configuration](https://cdn.nlark.com/yuque/0/2025/png/27181473/1751275858101-5e53dacf-c3a2-4d2c-9d27-7cac86b6a9c7.png)
+![Register output configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-using-gpio4-en/1751275858101_5e53dacf_c3a2_4d2c_9d27_7cac86b6a9c7.png)
 
 Use a register to read the level changes of GPIO4_B*, which can be used to detect inputs.
 
-![GPIO_EXT_PORT register in the TRM](https://cdn.nlark.com/yuque/0/2025/png/27181473/1751276101965-ed30b21e-0ad3-4945-b9dd-bf934b60212b.png)
+![GPIO_EXT_PORT register in the TRM](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-using-gpio4-en/1751276101965_ed30b21e_0ad3_4945_b9dd_bf934b60212b.png)
 
 Read the `GPIO_EXT_PORT` register value:
 

@@ -23,13 +23,13 @@ Some users of OK3506 need to add a login password and change the welcome message
 
 Run `./build.sh bconfig` in the source root directory to open the configuration interface, then select **System configuration** and enter it.
 
-![Buildroot configuration main menu](https://cdn.nlark.com/yuque/0/2025/png/47472596/1767159595444-281e5b66-6867-45cc-bfa5-0b2ce04dfa88.png)
+![Buildroot configuration main menu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-changing-the-welcome-message-and-adding-a-login-password-en/1767159595444_281e5b66_6867_45cc_bfa5_0b2ce04dfa88.png)
 
-![System configuration submenu](https://cdn.nlark.com/yuque/0/2025/png/47472596/1767159628373-9627464a-daba-4c09-80ed-65cf7e63805e.png)
+![System configuration submenu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-changing-the-welcome-message-and-adding-a-login-password-en/1767159628373_9627464a_daba_4c09_80ed_65cf7e63805e.png)
 
 Configure the options as shown:
 
-![Welcome message and root password settings](https://cdn.nlark.com/yuque/0/2025/png/47472596/1767159651295-9439fdad-7570-4b9d-9c5e-3278c65d9f92.png)
+![Welcome message and root password settings](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-changing-the-welcome-message-and-adding-a-login-password-en/1767159651295_9439fdad_7570_4b9d_9c5e_3278c65d9f92.png)
 
 This sets the welcome message to `test success !!!!` and adds the login password `root`.
 
@@ -37,4 +37,4 @@ Save the configuration, exit, run a full build, and flash the image to the devel
 
 ## 2. Test Result
 
-![Login prompt and welcome message on the board](https://cdn.nlark.com/yuque/0/2025/png/47472596/1767159750085-d95ba479-4b6b-4b6a-bdb6-4449874bfcd0.png)
+![Login prompt and welcome message on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-changing-the-welcome-message-and-adding-a-login-password-en/1767159750085_d95ba479_4b6b_4b6a_bdb6_4449874bfcd0.png)

@@ -107,11 +107,11 @@ Running build.sh - post-rootfs succeeded.
 
 To mount `userdata` to `work` (a custom folder), besides changing the fstab file, you must also create the corresponding folder in the overlay. Without the target folder, the system reports `mount: /work: mount point does not exist` at boot.
 
-![Mount point does not exist error](https://cdn.nlark.com/yuque/0/2026/png/45444988/1768528352551-3e7eba54-36c7-4d73-83c8-2df7029c5d4b.png)
+![Mount point does not exist error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-modifying-the-fstab-file-in-source-for-nand-firmware-en/1768528352551_3e7eba54_36c7_4d73_83c8_2df7029c5d4b.png)
 
 After completing the above steps, rebuild the filesystem, flash the board, and test.
 
-![Custom mount path verified](https://cdn.nlark.com/yuque/0/2026/png/45444988/1768528364541-dc2de532-90b9-4a1d-b83e-ed60737e4d8f.png)
+![Custom mount path verified](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-modifying-the-fstab-file-in-source-for-nand-firmware-en/1768528364541_dc2de532_90b9_4a1d_b83e_ed60737e4d8f.png)
 
 The modification is successful.
 
@@ -193,6 +193,6 @@ Starting sshd: OK
 
 By default, the auto-start script path specified in `/etc/init.d/S90autorun.sh` is:
 
-![Default auto-start script path](https://cdn.nlark.com/yuque/0/2026/png/45444988/1768988337240-32f7ebba-21e5-4df9-8ab0-3cf908476bd5.png)
+![Default auto-start script path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-modifying-the-fstab-file-in-source-for-nand-firmware-en/1768988337240_32f7ebba_21e5_4df9_8ab0_3cf908476bd5.png)
 
 After changing the default mount path, `userdata` here must also be changed to the target mount path. The file to modify is `OK3506-linux-source/buildroot/board/forlinx/ok3506/fs-overlay-nand/etc/init.d/S90autorun.sh`. Rebuild the filesystem and flash to test after the change.

@@ -27,7 +27,7 @@ The Linux 6.1.99 system is configured by default; the sysfs interface can be cal
 
 Device tree file: `OK3506_Linux_Source_emmc/kernel-6.1/arch/arm/boot/dts/OK3506-S-common.dtsi`
 
-![PWM device tree configuration](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748223044962-e8330352-f879-4b30-bbee-f092a1c317d0.png)
+![PWM device tree configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748223044962_e8330352_f879_4b30_bbee_f092a1c317d0.png)
 
 The test uses `pwm0_4ch_2`, which is already configured in the device tree by default. Other devices must be prevented from claiming it; here the backlight claim can simply be commented out. Refer to the patch below:
 
@@ -83,11 +83,11 @@ For the test, short the PWM and GND lines of the peer device to the RK3506.
 
 Configure the PWM square-wave output on the peer device:
 
-![1 kHz square wave configuration](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748419362830-0731037f-0830-4cde-af77-6a2663e2042e.png)
+![1 kHz square wave configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748419362830_0731037f_0830_4cde_af77_6a2663e2042e.png)
 
 Oscilloscope view:
 
-![1 kHz square wave on the oscilloscope](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748419377331-6d0caf91-703a-4dce-bf52-379358e56f4d.png)
+![1 kHz square wave on the oscilloscope](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748419377331_6d0caf91_703a_4dce_bf52_379358e56f4d.png)
 
 RK3506 capture side:
 
@@ -98,18 +98,18 @@ root@ok3506-buildroot:/sys/class/pwm/pwmchip0#cd pwm0
 root@ok3506-buildroot:/sys/class/pwm/pwmchip0/pwm0# cat capture
 ```
 
-![1 kHz capture result](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748419388066-f3a60407-3457-4a6e-8923-0235689508a3.png)
+![1 kHz capture result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748419388066_f3a60407_3457_4a6e_8923_0235689508a3.png)
 
 #### Test with a 100 kHz Square Wave
 
 Configure the PWM square-wave output on the peer device:
 
-![100 kHz square wave configuration](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748419409075-3ce5e289-8b6d-4d84-bc03-27d2eeab51fb.png)
+![100 kHz square wave configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748419409075_3ce5e289_8b6d_4d84_bc03_27d2eeab51fb.png)
 
 Oscilloscope view:
 
-![100 kHz square wave on the oscilloscope](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748419428080-f07021a9-2399-44c2-a88c-f0de159bf2e0.png)
+![100 kHz square wave on the oscilloscope](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748419428080_f07021a9_2399_44c2_a88c_f0de159bf2e0.png)
 
 RK3506 capture side:
 
-![100 kHz capture result](https://cdn.nlark.com/yuque/0/2025/png/27181473/1748419451412-632b3c63-f493-4d80-8416-fa91f1e53eb1.png)
+![100 kHz capture result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-pwm-capture-test-en/1748419451412_632b3c63_f493_4d80_8416_fa91f1e53eb1.png)

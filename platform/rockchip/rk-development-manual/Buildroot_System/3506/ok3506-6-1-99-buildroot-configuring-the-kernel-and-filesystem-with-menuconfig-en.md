@@ -29,13 +29,13 @@ For the correct menuconfig method, go directly to Section 2!!
 
 1. The command to enter menuconfig in the kernel is `make menuconfig ARCH=arm`.
 
-![Opening kernel menuconfig](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584635393-599b8214-6233-485c-9ed5-6a920bde7e96.png)
+![Opening kernel menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584635393_599b8214_6233_485c_9ed5_6a920bde7e96.png)
 
 Make sure the architecture is `arm`; otherwise the configuration will not take effect and the build may even fail.
 
 2. After making the selections, the save dialog shows the save path.
 
-![menuconfig save dialog](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584697518-48c35cae-6bd0-40e0-ae07-f3b968893715.png)
+![menuconfig save dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584697518_48c35cae_6bd0_40e0_ae07_f3b968893715.png)
 
 By default it is saved to `source/kernel/.config`. The `.config` file is the configuration file the kernel ultimately uses.
 
@@ -43,7 +43,7 @@ When the kernel is compiled afterwards, the defconfig file `/home/forlinx/3506/O
 
 3. How to make them take effect:
 
-![Changing the save path to defconfig](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584729472-e4c53bfa-1dab-4ac2-93cb-c9dac7b3ae35.png)
+![Changing the save path to defconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584729472_e4c53bfa_1dab_4ac2_93cb_c9dac7b3ae35.png)
 
 When saving, change the `.config` path to the defconfig path so the configuration overwrites it. The `.config` generated during compilation then contains the modified configuration, and compiling and flashing takes effect.
 
@@ -52,11 +52,11 @@ When saving, change the `.config` path to the defconfig path so the configuratio
 1. The command to configure Buildroot menuconfig is `make menuconfig`.
 2. The reason the Buildroot configuration does not take effect is the same as for the kernel: it is also saved to a `.config` file by default.
 
-![Buildroot menuconfig save dialog](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584742654-4d035f81-5e1b-40c7-b5f6-2e1c257c12ee.png)
+![Buildroot menuconfig save dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584742654_4d035f81_5e1b_40c7_b5f6_2e1c257c12ee.png)
 
 3. During compilation, a defconfig file again generates a new `.config` that overwrites the original one. The path to change in this case is `/home/forlinx/3506/OK3506-linux-source/buildroot/configs/rockchip_ok3506_emmc_defconfig`.
 
-![Buildroot defconfig path](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584759254-4d23f16b-0e77-4405-a403-e03cf1bdb1df.png)
+![Buildroot defconfig path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584759254_4d23f16b_0e77_4405_a403_e03cf1bdb1df.png)
 
 ## 2. Correct menuconfig Method
 
@@ -64,7 +64,7 @@ When saving, change the `.config` path to the defconfig path so the configuratio
 
 Run `./build.sh kconfig` in the `source` directory.
 
-![Opening the kernel config with build.sh](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584778913-282b024a-8c90-4ab0-965a-d309a43770e2.png)
+![Opening the kernel config with build.sh](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584778913_282b024a_8c90_4ab0_965a_d309a43770e2.png)
 
 The architecture shown on entry is `arm`, so the configuration is correct. Save directly to `.config` without changing the save path, then compile to verify the change takes effect.
 
@@ -72,6 +72,6 @@ The architecture shown on entry is `arm`, so the configuration is correct. Save 
 
 Run `./build.sh bconfig` in the `source` directory.
 
-![Opening the Buildroot config with build.sh](https://cdn.nlark.com/yuque/0/2025/png/45444988/1748584820300-966c2377-a30e-446b-b5db-0f36ea920455.png)
+![Opening the Buildroot config with build.sh](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-configuring-the-kernel-and-filesystem-with-menuconfig-en/1748584820300_966c2377_a30e_446b_b5db_0f36ea920455.png)
 
 Save normally without changing the save path, then compile to verify the change takes effect.

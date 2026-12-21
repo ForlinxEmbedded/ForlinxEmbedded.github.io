@@ -27,7 +27,7 @@ This document applies primarily to the Linux 5.10 operating system on the Forlin
 
 This section uses UART7 and UART5 as examples to explain how to multiplex UART pins on OK3562.
 
-![OK3562 pin multiplexing table](https://cdn.nlark.com/yuque/0/2026/png/58711201/1793777007857-ba440a5b-3f34-47e6-a05d-ce9feaea9eef.png)
+![OK3562 pin multiplexing table](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-uart-interface-adaptation-en/1793777007857_ba440a5b_3f34_47e6_a05d_ce9feaea9eef.png)
 
 From the pin multiplexing table, you can see the pins corresponding to UART7 and UART5 that are to be multiplexed; their current function is SDMMC0.
 
@@ -75,7 +75,7 @@ In `rk3562-pinctrl.dtsi`, find the pin definitions for UART7 and UART5. Pins 1 R
 	};
 ```
 
-![UART7 pinctrl definitions](https://cdn.nlark.com/yuque/0/2026/png/58711201/1793777855015-6e5eff62-6491-455c-864b-6e278290aa0c.png)
+![UART7 pinctrl definitions](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-uart-interface-adaptation-en/1793777855015_6e5eff62_6491_455c_864b_6e278290aa0c.png)
 
 ```text
 	uart5 {
@@ -102,7 +102,7 @@ In `rk3562-pinctrl.dtsi`, find the pin definitions for UART7 and UART5. Pins 1 R
 		};
 ```
 
-![UART5 pinctrl definitions](https://cdn.nlark.com/yuque/0/2026/png/58711201/1793778415638-b4f78cf6-d24c-4a71-95a8-25e21b360224.png)
+![UART5 pinctrl definitions](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-uart-interface-adaptation-en/1793778415638_b4f78cf6_d24c_4a71_95a8_25e21b360224.png)
 
 Then modify the `OK3562-C-common.dtsi` device tree file by adding the `&uart7` and `&uart5` nodes:
 
@@ -120,7 +120,7 @@ Then modify the `OK3562-C-common.dtsi` device tree file by adding the `&uart7` a
 };
 ```
 
-![UART nodes added to the device tree](https://cdn.nlark.com/yuque/0/2026/png/58711201/1793778100677-7078e290-7071-4251-a81e-be94c1f16561.png)
+![UART nodes added to the device tree](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-uart-interface-adaptation-en/1793778100677_7078e290_7071_4251_a81e_be94c1f16561.png)
 
 In addition, other nodes that use this pin group must be disabled, either by commenting them out or by setting `status = "disabled"`:
 

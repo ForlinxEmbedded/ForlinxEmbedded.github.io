@@ -23,7 +23,7 @@ A USB drive is automatically mounted to `/run/media/sda1` (the mount point is ge
 
 The issue before the modification:
 
-![Residual USB drive mount directories](https://cdn.nlark.com/yuque/0/2026/jpeg/58711201/1793677676480-726c8d86-f88c-4e4f-af9d-d54a90e94e48.jpeg)
+![Residual USB drive mount directories](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-fixing-the-usb-drive-mount-path-en/1793677676480_726c8d86_f88c_4e4f_af9d_d54a90e94e48.jpeg)
 
 The `add`, `remove`, and `change` events in the udev rule `automount.rules` call the `mount.sh` script, so the original `mount.sh` must be modified:
 

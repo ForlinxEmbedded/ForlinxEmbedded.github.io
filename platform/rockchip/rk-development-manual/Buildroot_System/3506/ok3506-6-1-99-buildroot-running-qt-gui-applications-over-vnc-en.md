@@ -27,7 +27,7 @@ Qt 5.8 or later is required; you can download the corresponding source package. 
 
 Check that the `platforms` directory inside the `plugins` folder of the Qt installation contains the VNC dynamic library `libqvnc.so`.
 
-![libqvnc.so in the Qt platforms plugin directory](https://cdn.nlark.com/yuque/0/2025/png/45534390/1762224973129-1de38d10-5ad2-49ef-9251-6e29097b234b.png)
+![libqvnc.so in the Qt platforms plugin directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-gui-applications-over-vnc-en/1762224973129_1de38d10_5ad2_49ef_9251_6e29097b234b.png)
 
 ## 2. Test Method
 
@@ -48,17 +48,17 @@ Two methods are available on the board:
 
 The default OK3506 image places several `fltest_qt_XX` Qt demos in `/usr/bin`. Run `fltest_qt_4g` from that directory with a resolution of 800x600 and port 12345:
 
-![Running the Qt demo with the VNC platform](https://cdn.nlark.com/yuque/0/2025/png/45534390/1762227516685-a4abdb61-c206-4d3f-8f9a-3b2a6e5d1d44.png)
+![Running the Qt demo with the VNC platform](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-gui-applications-over-vnc-en/1762227516685_a4abdb61_c206_4d3f_8f9a_3b2a6e5d1d44.png)
 
 Run the VNC client on the PC and enter `172.20.2.159:12345` (IP:port) to connect:
 
-![Entering the VNC address](https://cdn.nlark.com/yuque/0/2025/png/45534390/1762227564376-89a5d138-a5fb-4ab1-b659-99a2abf66235.png)
+![Entering the VNC address](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-gui-applications-over-vnc-en/1762227564376_89a5d138_a5fb_4ab1_b659_99a2abf66235.png)
 
-![VNC connection established](https://cdn.nlark.com/yuque/0/2025/png/45534390/1762227573619-f9a73291-c956-4c37-b70b-67a418910842.png)
+![VNC connection established](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-gui-applications-over-vnc-en/1762227573619_f9a73291_c956_4c37_b70b_67a418910842.png)
 
 Remote display is achieved:
 
-![Remote Qt application display](https://cdn.nlark.com/yuque/0/2025/png/45534390/1762227601067-49ca5e42-1686-47b9-8c3f-f6e0050ce706.png)
+![Remote Qt application display](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-gui-applications-over-vnc-en/1762227601067_49ca5e42_1686_47b9_8c3f_f6e0050ce706.png)
 
 ## 3. Attachment
 

@@ -21,7 +21,7 @@ This document adapts the LT8912B MIPI-to-HDMI converter on OK3562.
 
 Referring to the `OK3562-C-common.dtsi` device tree, add the `lt8912` node under the `i2c1` node as shown. The binding and attachment of the I2C controller and device are handled in the driver; the `i2c-bus` property indicates which I2C bus the device is bound to. Since the LT8912 has three I2C addresses, an arbitrary one is attached here; the primary I2C address is added by a kernel function in the driver.
 
-![lt8912 node under i2c1](https://cdn.nlark.com/yuque/0/2025/png/58711201/1766106643597-aab57cd8-06d8-4b49-8b02-2eec73ad827b.png)
+![lt8912 node under i2c1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-converter-en/1766106643597_aab57cd8_06d8_4b49_8b02_2eec73ad827b.png)
 
 ```text
 	lt8912: lt8912@1 {
@@ -35,11 +35,11 @@ Referring to the `OK3562-C-common.dtsi` device tree, add the `lt8912` node under
 
 The native I2C rate of OK3562 is 400 kHz and must be reduced to 100 kHz or lower. Otherwise registers cannot be written and an error similar to the following appears:
 
-![I2C register write error](https://cdn.nlark.com/yuque/0/2025/png/58711201/1766106680761-3fe3d989-0998-43fa-abb2-af3f62ba527b.png)
+![I2C register write error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-converter-en/1766106680761_3fe3d989_0998_43fa_abb2_af3f62ba527b.png)
 
 Changing the rate directly in `OK3562-C-common.dtsi` is overwritten by other configuration files, so the modified rate does not take effect. Instead, edit `/home/forlinx/3562/OK3562-linux-source/kernel-5.10/arch/arm64/boot/dts/rockchip/OK3562-C-Linux.dts` and set the I2C1 rate at the end of the file.
 
-![Setting the I2C1 clock frequency](https://cdn.nlark.com/yuque/0/2025/png/58711201/1766106837206-278af4e9-110a-4e3e-864d-467cee5daa02.png)
+![Setting the I2C1 clock frequency](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-converter-en/1766106837206_278af4e9_110a_4e3e_864d_467cee5daa02.png)
 
 ```text
 &i2c1 {
@@ -50,7 +50,7 @@ Changing the rate directly in `OK3562-C-common.dtsi` is overwritten by other con
 
 After changing the rate, compile and flash `boot.img`, then check with `dmesg`:
 
-![dmesg output after the rate change](https://cdn.nlark.com/yuque/0/2025/png/58711201/1766106884888-a5959c45-af98-485a-abf3-72d2ad270ace.png)
+![dmesg output after the rate change](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-converter-en/1766106884888_a5959c45_af98_485a_abf3_72d2ad270ace.png)
 
 Addresses can now be written normally and the HDMI screen lights up.
 

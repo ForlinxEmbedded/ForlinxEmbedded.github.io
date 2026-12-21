@@ -144,6 +144,6 @@ Jumper wires are required for verification. For the hardware changes to the UART
 
 Short the SPI MISO and MOSI lines:
 
-![SPI MISO and MOSI shorted](https://cdn.nlark.com/yuque/0/2025/png/45534390/1756541075177-8377b438-bbde-40ba-b739-e4640fed5c15.png)
+![SPI MISO and MOSI shorted](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-multiplexing-spi-en/1756541075177_8377b438_bbde_40ba_b739_e4640fed5c15.png)
 
 Attachment: [spi test tool.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2025/zip/45534390/1756542213070-1a527dd7-d7a0-416e-b829-d68b58b163df.zip)

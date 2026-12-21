@@ -21,7 +21,7 @@ In the Linux source environment of the Forlinx OK3506 (Rockchip RK3506 platform)
 
 Error message:
 
-![Build error during python-numpy configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1780458075423-f087d81e-e017-415f-a04c-50cc79ae548e.png)
+![Build error during python-numpy configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-installing-the-numpy-and-scipy-libraries-en/1780458075423_f087d81e_e017_415f_a04c_50cc79ae548e.png)
 
 Core error:
 
@@ -49,7 +49,7 @@ Open `buildroot/package/python-numpy/python-numpy.mk`, delete the original `ifeq
 
 Original configuration:
 
-![Original python-numpy.mk configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1780456544231-92534c92-ae27-4e63-a930-b8bc4d788ee1.png)
+![Original python-numpy.mk configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-installing-the-numpy-and-scipy-libraries-en/1780456544231_92534c92_ae27_4e63_a930_b8bc4d788ee1.png)
 
 The correct complete file is:
 

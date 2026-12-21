@@ -33,7 +33,7 @@ Add the following environment variable and run the application again to see whic
 export QT_LOGGING_RULES="qt.qpa.input.debug=true"
 ```
 
-![Qt input debug output showing evdev](https://cdn.nlark.com/yuque/0/2026/png/58711201/1778310403326-416aa582-d7b0-4539-86f2-7f457f6d4c32.png) ![Second Qt input debug output](https://cdn.nlark.com/yuque/0/2026/png/58711201/1778310420909-16873e24-d4a6-4a90-8d10-5caee5d56844.png)
+![Qt input debug output showing evdev](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310403326_416aa582_d7b0_4539_86f2_7f457f6d4c32.png) ![Second Qt input debug output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310420909_16873e24_d4a6_4a90_8d10_5caee5d56844.png)
 
 The TSLIB environment variable was set, but events were still reported by `evdev`. The cause is therefore that the coordinate points reported by `tslib` were not being obtained.
 
@@ -46,7 +46,7 @@ export  QT_QPA_GENERIC_PLUGINS=TsLib
 
 Run the Qt application again; the tslib plugin is now in use.
 
-![Qt input debug output showing tslib](https://cdn.nlark.com/yuque/0/2026/png/58711201/1778310460191-0c7c7a33-1366-4ae8-876e-e1918faf084e.png)
+![Qt input debug output showing tslib](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310460191_0c7c7a33_1366_4ae8_876e_e1918faf084e.png)
 
 There was also a touch inversion problem: the customer uses a portrait screen, but the Qt interface was rotated 270 degrees through the following environment variable.
 

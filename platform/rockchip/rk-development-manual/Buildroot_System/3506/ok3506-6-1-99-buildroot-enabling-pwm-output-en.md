@@ -89,7 +89,7 @@ forlinx@Ubuntu:~/work/3506/git/OK3506-linux-source$ ./build.sh kconfig
 Select: PWM beeper support
 ```
 
-![PWM beeper support in kernel config](https://cdn.nlark.com/yuque/0/2026/png/45201767/1770600109922-badcd084-d293-49cc-9211-72acae621644.png)
+![PWM beeper support in kernel config](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-pwm-output-en/1770600109922_badcd084_d293_49cc_9211_72acae621644.png)
 
 Save and exit after configuration, then build with `./build.sh`.
 

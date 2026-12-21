@@ -23,11 +23,11 @@ On the OK3399 development board, USB drives are mounted automatically by udev. W
 
 The latest OK3399 image already includes the `ntfs-3g` utility.
 
-![ntfs-3g utility present in the image](https://cdn.nlark.com/yuque/0/2025/png/46863139/1740118311537-38dbacdb-a2b1-48fc-9038-2b10f5ee8afd.png)
+![ntfs-3g utility present in the image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3399/ok3399-4-4-189-buildroot-automatically-mounting-ntfs-usb-drives-en/1740118311537_38dbacdb_a2b1_48fc_9038_2b10f5ee8afd.png)
 
 If it is missing on your board, add it in Buildroot yourself.
 
-![Adding ntfs-3g in Buildroot menuconfig](https://cdn.nlark.com/yuque/0/2025/png/46863139/1740118446163-97f35df8-472d-484a-b097-41e20f15907e.png)
+![Adding ntfs-3g in Buildroot menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3399/ok3399-4-4-189-buildroot-automatically-mounting-ntfs-usb-drives-en/1740118446163_97f35df8_472d_484a_b097_41e20f15907e.png)
 
 ## 2. Modify the mount.sh Script
 
@@ -39,7 +39,7 @@ Check the udev rules:
 
 As shown, when a block device is added, the script `/etc/udev/scripts/mount.sh` is executed.
 
-![udev automount rule](https://cdn.nlark.com/yuque/0/2025/png/46863139/1740119715259-7107c20b-0714-4394-be34-477f30cc58c8.png)
+![udev automount rule](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3399/ok3399-4-4-189-buildroot-automatically-mounting-ntfs-usb-drives-en/1740119715259_7107c20b_0714_4394_be34_477f30cc58c8.png)
 
 The key change to the script is a check for whether the USB drive is formatted as NTFS. This script is provided as a reference only; you can run the following command manually and adapt the detection logic as needed:
 
@@ -47,7 +47,7 @@ The key change to the script is a check for whether the USB drive is formatted a
 blkid -s TYPE -o value /dev/sda1  | awk '{print $4}'|tr -d 'TYPE=""'
 ```
 
-![Filesystem type detection output](https://cdn.nlark.com/yuque/0/2025/png/46863139/1740120159965-2c80a2ba-4310-48b7-af33-fd3ef5146147.png)
+![Filesystem type detection output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3399/ok3399-4-4-189-buildroot-automatically-mounting-ntfs-usb-drives-en/1740120159965_2c80a2ba_4310_48b7_af33_fd3ef5146147.png)
 
 Replace `/etc/udev/scripts/mount.sh` with the `mount.sh` file from the attachment:
 

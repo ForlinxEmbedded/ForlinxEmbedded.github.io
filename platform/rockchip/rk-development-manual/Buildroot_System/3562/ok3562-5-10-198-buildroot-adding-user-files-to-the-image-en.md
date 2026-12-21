@@ -35,19 +35,19 @@ You can also create your own directories under `/OK3562-linux-source/buildroot/b
 
 Create a directory named `test` under `/OK3562-linux-source/buildroot/board/forlinx/ok3562/fs-overlay/` and place the `aarch64-buildroot-linux-gnu_sdk-buildroot.tar.gz` archive in it:
 
-![Archive placed in the fs-overlay test directory](https://cdn.nlark.com/yuque/0/2025/png/45201767/1736226731568-b5915eee-bff5-42f8-a9c2-c2a7cc9b7094.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Archive placed in the fs-overlay test directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adding-user-files-to-the-image-en/1736226731568_b5915eee_bff5_42f8_a9c2_c2a7cc9b7094.webp)
 
 #### Build the Source
 
 Run the full build command `./build.sh all`. After the build, the `test` directory containing the archive appears in `OK3562-linux-fs/rootfs`:
 
-![Generated test directory in rootfs](https://cdn.nlark.com/yuque/0/2025/png/45201767/1736226786955-fc35aff3-10fa-48cf-a4f2-d7e4b0ad174a.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_16%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Generated test directory in rootfs](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adding-user-files-to-the-image-en/1736226786955_fc35aff3_10fa_48cf_a4f2_d7e4b0ad174a.webp)
 
 #### Verify on the Development Board
 
 Flash the generated `update.img` and boot the board. The `test` directory exists in the filesystem:
 
-![test directory on the development board](https://cdn.nlark.com/yuque/0/2025/png/45201767/1736226826402-413e4697-caf8-468f-b3e7-d6499af3a7e8.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_36%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![test directory on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adding-user-files-to-the-image-en/1736226826402_413e4697_caf8_468f_b3e7_d6499af3a7e8.webp)
 
 The test is successful. This method is permanent: it only needs to be performed once. Afterwards, modifying the device tree or driver configuration in the source and rebuilding the image still includes the added files.
 
@@ -126,6 +126,6 @@ forlinx@ubuntu:~/work/OK3562-linux-source$ ./build.sh updateimg
 
 #### Verify on the Development Board
 
-![File present on the development board](https://cdn.nlark.com/yuque/0/2025/png/45201767/1736227594069-4929ea4c-8166-4b0e-82da-90c0787a1ab7.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_27%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![File present on the development board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adding-user-files-to-the-image-en/1736227594069_4929ea4c_8166_4b0e_82da_90c0787a1ab7.webp)
 
 The test is successful. This method applies to the current image only: if the source is rebuilt later, the change is lost and must be applied again.

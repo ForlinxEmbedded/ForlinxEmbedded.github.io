@@ -31,15 +31,15 @@ Enter the OK3506 source directory, run `./build.sh kconfig` to open the graphica
 
 > Device Drivers > Character devices
 
-![Character devices configuration](https://cdn.nlark.com/yuque/0/2026/png/22794272/1779330131494-4973ce06-f436-4869-8abc-842964db5e59.png)
+![Character devices configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-displaying-serial-console-output-on-the-screen-en/1779330131494_4973ce06_f436_4869_8abc_842964db5e59.png)
 
 > Device Drivers > Graphics support > Frame buffer Devices
 
-![Frame buffer devices configuration](https://cdn.nlark.com/yuque/0/2026/png/22794272/1779330234929-141fe9a7-aa5a-421b-9f11-9f394f4f288a.png)
+![Frame buffer devices configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-displaying-serial-console-output-on-the-screen-en/1779330234929_141fe9a7_aa5a_421b_9f11_9f394f4f288a.png)
 
 > Device Drivers > Graphics support > Console display driver support
 
-![Console display driver support configuration](https://cdn.nlark.com/yuque/0/2026/png/22794272/1779330303460-a3a5f8e6-e412-4351-82fe-d12191aa74ff.png)
+![Console display driver support configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-displaying-serial-console-output-on-the-screen-en/1779330303460_a3a5f8e6_e412_4351_82fe_d12191aa74ff.png)
 
 ### 2.2 Modify the Device Tree
 
@@ -71,7 +71,7 @@ If screen rotation is required, apply the following changes.
 
 > Device Drivers > Graphics support > Console display driver support
 
-![Console rotation configuration](https://cdn.nlark.com/yuque/0/2026/png/22794272/1779330855478-01bd376f-1d20-4597-b513-987029b42d44.png)
+![Console rotation configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-displaying-serial-console-output-on-the-screen-en/1779330855478_01bd376f_1d20_4597_b513_987029b42d44.png)
 
 ### 3.2 Modify the Device Tree
 
@@ -99,4 +99,4 @@ index 6abf34fc4..3de0c70dd 100644
 
 Save the configuration, run `./build.sh kernel` to generate `boot.img`, and update the image.
 
-![Console output rotated on the screen](https://cdn.nlark.com/yuque/0/2026/png/22794272/1779330981132-f3f10707-0d52-4476-9f9f-b0116a85a6a5.png)
+![Console output rotated on the screen](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-displaying-serial-console-output-on-the-screen-en/1779330981132_f3f10707_0d52_4476_9f9f_b0116a85a6a5.png)

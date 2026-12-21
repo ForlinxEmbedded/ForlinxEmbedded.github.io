@@ -138,7 +138,7 @@ Compile the image and flash it to the board.
 root@ok3562:/# cat proc/interrupts
 ```
 
-![Interrupt list showing pcal6524](https://cdn.nlark.com/yuque/0/2025/png/27181473/1753840357037-63e0bc19-bddd-4e53-9d31-bab9dc7a6431.png)
+![Interrupt list showing pcal6524](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-linux-5-10-198-using-pcal6524-interrupts-and-export-configuration-en/1753840357037_63e0bc19_bddd_4e53_9d31_bab9dc7a6431.png)
 
 The interrupt for `pcal6524` on `i2c1` has been generated, so the interrupt configuration is complete.
 
@@ -157,7 +157,7 @@ Here `gpiochip487` is the node for `pcal6524`.
 
 First open `kernel-5.10/include/dt-bindings/pinctrl/rockchip.h`:
 
-![IO pin header definitions](https://cdn.nlark.com/yuque/0/2025/png/27181473/1753840639597-6467dba8-2861-4d6b-be42-85d77f0f1ee2.png)
+![IO pin header definitions](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-linux-5-10-198-using-pcal6524-interrupts-and-export-configuration-en/1753840639597_6467dba8_2861_4d6b_be42_85d77f0f1ee2.png)
 
 This section defines the IO pins in the header file. Here we want to export P04; pins already claimed by the device tree cannot be exported.
 

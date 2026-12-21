@@ -45,7 +45,7 @@ Place `uboot.img` in `OK3506-linux-source/u-boot`, replacing the original file. 
 
 **After flashing, boot the development board and run `fdisk -l`; the LOGO partition is visible:**
 
-![LOGO partition shown by fdisk](https://cdn.nlark.com/yuque/0/2026/png/45201767/1770185474691-e1872abb-4289-4e9a-a133-eb15cb39a533.png)
+![LOGO partition shown by fdisk](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-replacing-the-boot-logo-in-user-space-adding-a-logo-partition-en/1770185474691_e1872abb_4289_4e9a_a133_eb15cb39a533.png)
 
 ## 3. Verification: Updating the Logo
 
@@ -92,7 +92,7 @@ check_sdcard &
 
 Make `logo.sh` start automatically at boot:
 
-![Boot auto-start configuration for logo.sh](https://cdn.nlark.com/yuque/0/2024/png/45201767/1730337064828-251bc6cb-f11e-48f1-b59b-048498c8216d.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_19%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Boot auto-start configuration for logo.sh](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-replacing-the-boot-logo-in-user-space-adding-a-logo-partition-en/1730337064828_251bc6cb_f11e_48f1_b59b_048498c8216d.webp)
 
 ```text
 root@ok3506-buildroot:/# cat /etc/autorun.sh 

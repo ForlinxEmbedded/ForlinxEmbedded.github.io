@@ -25,13 +25,13 @@ During development, customers need to debug Qt applications with a GUI and requi
 
 Enable the following configuration in the graphical configuration interface:
 
-![Kernel configuration for framebuffer support](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776925232190-b0cfd15d-4866-4964-a8fc-0cf90391fb1e.png)
+![Kernel configuration for framebuffer support](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-vnc-remote-display-and-local-screen-simultaneous-display-en/1776925232190_b0cfd15d_4866_4964_a8fc_0cf90391fb1e.png)
 
 After modifying the kernel, flash the image to the board.
 
 ## Install the X11VNC Tool
 
-![Buildroot configuration for x11vnc](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776928469942-cdc83c5c-a521-4209-8c11-f6fd58349d77.png)
+![Buildroot configuration for x11vnc](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-vnc-remote-display-and-local-screen-simultaneous-display-en/1776928469942_cdc83c5c_a521_4209_8c11_f6fd58349d77.png)
 
 ## Test Method
 
@@ -83,11 +83,11 @@ dragskip=4           -- Drag debouncing
 -bg                  -- Run in the background
 ```
 
-![x11vnc service running](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776925531788-713c124c-a1e7-4e64-9e47-931f8ab83a00.png)
+![x11vnc service running](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-vnc-remote-display-and-local-screen-simultaneous-display-en/1776925531788_713c124c_a1e7_4e64_9e47_931f8ab83a00.png)
 
 5. On the PC, use RealVNC Viewer to connect to the board IP on port 5900. Set the board IP in advance.
 
-![RealVNC Viewer showing the same screen](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776925539016-0a37cc15-fdde-4c50-a818-0dc3d6a85e8d.png)
+![RealVNC Viewer showing the same screen](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-vnc-remote-display-and-local-screen-simultaneous-display-en/1776925539016_0a37cc15_fdde_4c50_a818_0dc3d6a85e8d.png)
 
 ## Additional Notes
 

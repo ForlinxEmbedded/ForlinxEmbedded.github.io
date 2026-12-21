@@ -52,15 +52,15 @@ CONFIG_PHYLINK=m
 
 Run `./build.sh kconfig` to configure the kernel.
 
-![PREEMPT_RT kernel configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779779783436-6fe0c2e1-6d81-4c85-81f3-15f83aa35aff.png)
+![PREEMPT_RT kernel configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779779783436_6fe0c2e1_6d81_4c85_81f3_15f83aa35aff.png)
 
-![Kernel configuration details](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779779812538-7e813815-1c34-4cc8-870f-59795ec1c07a.png)
+![Kernel configuration details](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779779812538_7e813815_1c34_4cc8_870f_59795ec1c07a.png)
 
 #### 1.3 Isolate a CPU
 
 Isolate CPU core 2 so it does not participate in system task scheduling and serves as a real-time core.
 
-![CPU isolation configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779780018757-7aa6354c-5306-4ce4-ad7d-2293a95a1c34.png)
+![CPU isolation configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779780018757_7aa6354c_5306_4ce4_ad7d_2293a95a1c34.png)
 
 Modify `kernel/arch/arm/boot/dts/OK3506-S-MINI_linux_emmc.dts` to isolate the CPU:
 
@@ -182,7 +182,7 @@ autoupdate
 ./bootstrap
 ```
 
-![bootstrap after autoupdate](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779781445652-7ed8f667-7912-472e-900a-5514d5efe29f.png)
+![bootstrap after autoupdate](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779781445652_7ed8f667_7912_472e_900a_5514d5efe29f.png)
 
 #### 2.5 Package the Files
 
@@ -325,7 +325,7 @@ printf '#!/bin/sh\nexit 0\n' > /sbin/modinfo
 chmod +x /sbin/modinfo
 ```
 
-![Files deployed on the board](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779782072562-cfd0fce6-d538-452e-abb7-daf5eb83f25e.png)
+![Files deployed on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779782072562_cfd0fce6_d538_452e_abb7_daf5eb83f25e.png)
 
 ## Verification on the Development Board
 
@@ -336,7 +336,7 @@ ifconfig eth0 up # Select a network device and make it usable
 ifconfig eth0   # Check the MAC address of the network device
 ```
 
-![Network devices on the board](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779432869287-1d609495-d64c-4084-af57-fc12923872ea.png)
+![Network devices on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779432869287_1d609495_d64c_4084_af57_fc12923872ea.png)
 
 ```text
 root@ok3506-buildroot:/# ifconfig eth1 up
@@ -360,11 +360,11 @@ DEVICE_MODULES="generic"
 
 Run `ethercatctl start`.
 
-![ethercatctl start output](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779782209976-e1517d07-e61f-4134-9894-9e6aa9d79b19.png)
+![ethercatctl start output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779782209976_e1517d07_e61f_4134_9894_9e6aa9d79b19.png)
 
 The generated devices can be seen under `/dev/`.
 
-![EtherCAT devices under /dev](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779782267004-0df658dd-612f-4d74-b554-2374ef4ea28a.png)
+![EtherCAT devices under /dev](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-porting-igh-ethercat-en/1779782267004_0df658dd_612f_4d74_b554_2374ef4ea28a.png)
 
 Run `ethercat master`:
 

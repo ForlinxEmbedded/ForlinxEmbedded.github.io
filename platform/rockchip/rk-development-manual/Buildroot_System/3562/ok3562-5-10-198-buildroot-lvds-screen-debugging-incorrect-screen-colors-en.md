@@ -23,10 +23,10 @@ The ferrite beads on the carrier board can affect the displayed colors of the sc
 
 During LVDS screen debugging, the display colors are abnormal after the screen parameters have been modified correctly, and it has been verified that the problem is unrelated to the JEIDA or VESA format of the LVDS signal.
 
-![Abnormal LVDS screen colors](https://cdn.nlark.com/yuque/0/2024/png/45576790/1724121940583-56317c14-96e9-49c6-b0de-04444bfa46dd.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_36%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0)
+![Abnormal LVDS screen colors](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-lvds-screen-debugging-incorrect-screen-colors-en/1724121940583_56317c14_96e9_49c6_b0de_04444bfa46dd.webp)
 
 This color issue is related to the hardware ferrite beads. Replacing the ferrite beads with 0-ohm resistors restores normal colors.
 
-![Ferrite bead location on the carrier board](https://cdn.nlark.com/yuque/0/2024/jpeg/45576790/1724122126905-c226ce97-ce6f-440b-b011-6d6fd7769d1f.jpeg?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_55%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0%2Finterlace%2C1)
+![Ferrite bead location on the carrier board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-lvds-screen-debugging-incorrect-screen-colors-en/1724122126905_c226ce97_ce6f_440b_b011_6d6fd7769d1f.webp)
 
-![Normal screen colors after replacing the ferrite beads](https://cdn.nlark.com/yuque/0/2024/png/45576790/1724122203978-8f77ad97-3089-4eef-9fd9-755fe5f46588.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_25%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_888%2Climit_0)
+![Normal screen colors after replacing the ferrite beads](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-lvds-screen-debugging-incorrect-screen-colors-en/1724122203978_8f77ad97_3089_4eef_9fd9_755fe5f46588.webp)

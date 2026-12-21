@@ -19,13 +19,13 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 1. Before the modification, verify that no corresponding ACM node exists.
 
-![No ACM node before modification](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877100428-8a021385-1ad4-456a-8184-9b8bbae9f8ac.png)
+![No ACM node before modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877100428_8a021385_1ad4_456a_8184_9b8bbae9f8ac.png)
 
-![USB gadget configuration before modification](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877105460-60a7d0d4-5fec-4ef5-bacc-7f37f10fb524.png)
+![USB gadget configuration before modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877105460_60a7d0d4_5fec_4ef5_bacc_7f37f10fb524.png)
 
 2. Open the OK3506 kernel configuration interface, enable the configuration shown below, save it, compile the kernel, and flash the image.
 
-![Kernel configuration for USB ACM](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877195931-dde38807-c392-402b-8389-7341180a14b6.png)
+![Kernel configuration for USB ACM](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877195931_dde38807_c392_402b_8389_7341180a14b6.png)
 
 3. Run the following on the development board:
 
@@ -37,9 +37,9 @@ echo usb_acm_en > /tmp/.usb_config
 /etc/init.d/S50usbdevice.sh restart
 ```
 
-![ACM gadget enabled](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877358486-e4605a30-db38-436e-bd0f-3db109c487c5.png)
+![ACM gadget enabled](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877358486_e4605a30_db38_436e_bd0f_3db109c487c5.png)
 
-![ACM device enumeration](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877371404-21d5f93e-01a6-48a9-a3f3-4d610a673bfb.png)
+![ACM device enumeration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877371404_21d5f93e_01a6_48a9_a3f3_4d610a673bfb.png)
 
 Device Manager shows the ACM device successfully with virtual serial port COM24.
 
@@ -49,10 +49,10 @@ Device Manager shows the ACM device successfully with virtual serial port COM24.
 
 **The startup script is `S50usbdevice.sh`.**
 
-![S50usbdevice.sh startup script](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770879280778-66909d7b-7130-41f4-8546-ede0b7ade77a.png)
+![S50usbdevice.sh startup script](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770879280778_66909d7b_7130_41f4_8546_ede0b7ade77a.png)
 
 **Source material: Rockchip Linux USB Gadget Quick Start and Rockchip Linux USB Developer Guide.**
 
-![Rockchip USB developer guide](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877649338-a76ecfad-b44b-46b0-be1c-1ebfb53f9a31.png)
+![Rockchip USB developer guide](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877649338_a76ecfad_b44b_46b0_be1c_1ebfb53f9a31.png)
 
-![USB gadget configuration reference](https://cdn.nlark.com/yuque/0/2026/png/60079601/1770877506297-c5c65628-eedf-4c6c-ba17-77a3bb6d2eea.png)
+![USB gadget configuration reference](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en/1770877506297_c5c65628_eedf_4c6c_ba17_77a3bb6d2eea.png)

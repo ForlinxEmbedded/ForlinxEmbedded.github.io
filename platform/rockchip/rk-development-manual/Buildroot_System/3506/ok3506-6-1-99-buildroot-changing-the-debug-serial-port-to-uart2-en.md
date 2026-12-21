@@ -23,7 +23,7 @@ On the OK3506 carrier board, UART0 is used as the debug serial port. This docume
 
 At the SoM connector, bring out pins 55 and 56 with jumper wires to expose the TX and RX pins for a USB-to-TTL adapter (note the GND connection on the adapter).
 
-![SoM connector pins 55 and 56](https://cdn.nlark.com/yuque/0/2025/png/45534390/1748592258009-1471ed76-bfc6-4581-b9e1-81fbb06aa395.png)
+![SoM connector pins 55 and 56](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-changing-the-debug-serial-port-to-uart2-en/1748592258009_1471ed76_bfc6_4581_b9e1_81fbb06aa395.png)
 
 ## 2. Modification Method
 

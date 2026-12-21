@@ -86,4 +86,4 @@ Verify on the board:
 cat /etc/jw-release
 ```
 
-![Firmware version file on the board](https://cdn.nlark.com/yuque/0/2026/png/58711201/1790563508260-efa210f9-3a00-457f-8b52-db2b0625d0c5.png)
+![Firmware version file on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-automatic-firmware-version-file-synchronization-and-on-board-read-only-en/1790563508260_efa210f9_3a00_457f_8b52_db2b0625d0c5.png)

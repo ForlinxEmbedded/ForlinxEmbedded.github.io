@@ -27,7 +27,7 @@ Many users require online OTA upgrades in real-world use.
 
 Reference document: `docs/cn/Linux/Recovery/Rockchip_Developer_Guide_Linux_Upgrade_CN.pdf`
 
-![Rockchip Linux upgrade guide](https://cdn.nlark.com/yuque/0/2026/png/22794272/1789008317071-c406f80d-01bd-4110-a1c9-aad51fb1d619.png)
+![Rockchip Linux upgrade guide](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-buildroot-ota-upgrade-support-en/1789008317071_c406f80d_01bd_4110_a1c9_aad51fb1d619.png)
 
 The required options are already selected by default in the recovery configuration of the OK3506 source tree; only the rootfs configuration file needs to be modified, as follows:
 
@@ -50,7 +50,7 @@ index 921fa77f5..d2e93cdf0 100644
 
 Modify `buildroot/output/rockchip_ok3506_recovery/target/etc/init.d/S40recovery` and comment out the following content; otherwise the recovery boot hangs when upgrading from the command line.
 
-![S40recovery modification](https://cdn.nlark.com/yuque/0/2026/png/22794272/1789011085882-5a6b4a84-be76-46d4-b3a5-49984a6e22e9.png)
+![S40recovery modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-linux-6-1-99-buildroot-ota-upgrade-support-en/1789011085882_5a6b4a84_be76_46d4_b3a5_49984a6e22e9.png)
 
 After the configuration change, run `./build.sh` for a full build to generate `update.img`, then update the image with the flashing tool.
 

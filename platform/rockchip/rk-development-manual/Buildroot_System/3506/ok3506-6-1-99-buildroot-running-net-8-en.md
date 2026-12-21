@@ -23,21 +23,21 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Add the `icu` dependency to the filesystem:
 
-![Adding the icu dependency in menuconfig](https://cdn.nlark.com/yuque/0/2025/png/45576790/1742885909011-cce30193-b9d3-4f3a-9b2b-ae4c3c66b81e.png)
+![Adding the icu dependency in menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-net-8-en/1742885909011_cce30193_b9d3_4f3a_9b2b_ae4c3c66b81e.png)
 
 Rebuild the filesystem. When the following build output appears, the dependency has been added successfully.
 
-![icu being built](https://cdn.nlark.com/yuque/0/2025/png/45576790/1742886072310-ebbe9b42-99f5-4533-99b3-cee13deb7045.png)
+![icu being built](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-net-8-en/1742886072310_ebbe9b42_99f5_4533_99b3_cee13deb7045.png)
 
 The `icu` dependency is added in the virtual machine. Afterwards, flash `rootfs.ext2` to the SoM following the step-by-step flashing procedure.
 
-![Flashing rootfs.ext2](https://cdn.nlark.com/yuque/0/2025/png/45576790/1742886288135-bf524014-1fa0-4946-a5e6-f15b8e678f26.png)
+![Flashing rootfs.ext2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-net-8-en/1742886288135_bf524014_1fa0_4946_a5e6_f15b8e678f26.png)
 
 The following steps are performed on the development board:
 
 1. Copy `dotnet-sdk-8.0.407-linux-arm.tar.gz` to the SoM.
 
-![SDK archive on the board](https://cdn.nlark.com/yuque/0/2025/png/45576790/1742885337832-544ab799-0b57-4c66-91b0-a8b2d63770d3.png)
+![SDK archive on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-net-8-en/1742885337832_544ab799_0b57_4c66_91b0_a8b2d63770d3.png)
 
 2. Create the `dotnet` folder and extract `dotnet-sdk-8.0.407-linux-arm.tar.gz`:
 
@@ -60,7 +60,7 @@ root@ok3506-buildroot:/# export PATH=$PATH:$HOME/dotnet
 root@ok3506-buildroot:/# dotnet new console -o hwapp
 ```
 
-![Sample project generated](https://cdn.nlark.com/yuque/0/2025/png/45576790/1742886447815-ccbf369f-ac6a-42a7-8ad8-1e2686a1c557.png)
+![Sample project generated](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-net-8-en/1742886447815_ccbf369f_ac6a_42a7_8ad8_1e2686a1c557.png)
 
 2. Run the sample code. `Hello, World!` confirms the setup is complete:
 

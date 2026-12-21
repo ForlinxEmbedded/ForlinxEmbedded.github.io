@@ -38,4 +38,4 @@ root@ok3506-buildroot:/# killall demo_lvgl
 root@ok3506-buildroot:/# ./can3506-ch
 ```
 
-![Qt application displaying Chinese characters](https://cdn.nlark.com/yuque/0/2026/png/45201767/1773968529918-203e9911-c2b0-4236-b813-f7ffeec06ba0.png)
+![Qt application displaying Chinese characters](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-displaying-chinese-characters-in-qt-applications-en/1773968529918_203e9911_c2b0_4236_b813_f7ffeec06ba0.png)

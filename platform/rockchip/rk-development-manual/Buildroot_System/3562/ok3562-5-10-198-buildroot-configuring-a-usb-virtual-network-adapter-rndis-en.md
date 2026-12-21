@@ -34,7 +34,7 @@ This configuration can be checked in the U-Boot screen selection menu when the b
 
 [https://forlinx-book.yuque.com/rh74yu/ok3562/st3xon3bapzig8x0#Uhcrz](https://forlinx-book.yuque.com/rh74yu/ok3562/st3xon3bapzig8x0#Uhcrz)
 
-![U-Boot screen selection menu](https://cdn.nlark.com/yuque/0/2025/png/45444988/1761364110209-5478dbca-7654-47da-a729-2f799d00a089.png)
+![U-Boot screen selection menu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-configuring-a-usb-virtual-network-adapter-rndis-en/1761364110209_5478dbca_7654_47da_a729_2f799d00a089.png)
 
 ### 3. Kernel Modifications
 
@@ -69,16 +69,16 @@ index 0fa2a014d..69e872390 100644
 
 Search for `rndis`:
 
-![Searching for rndis in menuconfig](https://cdn.nlark.com/yuque/0/2025/png/45444988/1761364132738-d7fd948a-0a3d-4e8b-bb1f-d648fe18ee3c.png)
+![Searching for rndis in menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-configuring-a-usb-virtual-network-adapter-rndis-en/1761364132738_d7fd948a_0a3d_4e8b_bb1f_d648fe18ee3c.png)
 
 Select option 1 and enable the following configurations:
 
-![RNDIS configuration option 1](https://cdn.nlark.com/yuque/0/2025/png/45444988/1761364143191-e78eb916-c736-42b9-9114-0b2d053f0eda.png)
+![RNDIS configuration option 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-configuring-a-usb-virtual-network-adapter-rndis-en/1761364143191_e78eb916_c736_42b9_9114_0b2d053f0eda.png)
 
 Go back, select option 2, and enable the following configurations:
 
-![RNDIS configuration option 2](https://cdn.nlark.com/yuque/0/2025/png/45444988/1761364149163-510258ae-df69-44dd-b9a4-4fe25639efe7.png)
+![RNDIS configuration option 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-configuring-a-usb-virtual-network-adapter-rndis-en/1761364149163_510258ae_df69_44dd_b9a4_4fe25639efe7.png)
 
 ### 4. Build, Flash, and Verify
 
-![USB virtual network adapter verification](https://cdn.nlark.com/yuque/0/2025/png/45444988/1761364176957-4ddbaa71-d735-463e-a8fc-71cc6bfcfd7e.png)
+![USB virtual network adapter verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-configuring-a-usb-virtual-network-adapter-rndis-en/1761364176957_4ddbaa71_d735_463e_a8fc_71cc6bfcfd7e.png)

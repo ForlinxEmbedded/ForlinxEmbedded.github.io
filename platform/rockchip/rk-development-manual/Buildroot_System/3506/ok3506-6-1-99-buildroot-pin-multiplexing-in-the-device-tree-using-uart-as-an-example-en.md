@@ -36,11 +36,11 @@ The pin multiplexing table shows the current function of each pin and the functi
 
 Here, connector pin 91 (GPIO0_C3) is multiplexed as `uart3_tx` and connector pin 92 (GPIO0_C4) as `uart3_rx`, as shown below.
 
-![UART3 pin selection](https://cdn.nlark.com/yuque/0/2025/png/45534390/1761903257433-dc47fff5-d2e9-4196-b4dc-45ba64b47e99.png)
+![UART3 pin selection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-pin-multiplexing-in-the-device-tree-using-uart-as-an-example-en/1761903257433_dc47fff5_d2e9_4196_b4dc_45ba64b47e99.png)
 
 UART5 is special compared with other UARTs: the pin multiplexing table shows two pin groups that can be multiplexed as UART5 M0 and M1.
 
-![UART5 M0 and M1 pin groups](https://cdn.nlark.com/yuque/0/2025/png/45534390/1761903269978-b9e2598e-b7fa-44f8-bd3a-e5c273a8d70d.png)
+![UART5 M0 and M1 pin groups](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-pin-multiplexing-in-the-device-tree-using-uart-as-an-example-en/1761903269978_b9e2598e_b7fa_44f8_bd3a_e5c273a8d70d.png)
 
 The `uart5_m1` group is selected here.
 
@@ -57,13 +57,13 @@ Rockchip pin configuration files:
 
 Most pin multiplexing can be referenced from `kernel/arch/arm/boot/dts/rk3506-pinctrl-rmio.dtsi`. For example, `0 RK_PC3` multiplexed as `uart3 tx` and `0 RK_PC4` as `uart3 rx` can be found there as shown below.
 
-![UART3 pinctrl description part 1](https://cdn.nlark.com/yuque/0/2025/png/45534390/1761903986733-fbace342-de34-4e20-acbc-ebeb7a3ba0b4.png)
+![UART3 pinctrl description part 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-pin-multiplexing-in-the-device-tree-using-uart-as-an-example-en/1761903986733_fbace342_de34_4e20_acbc_ebeb7a3ba0b4.png)
 
-![UART3 pinctrl description part 2](https://cdn.nlark.com/yuque/0/2025/png/45534390/1761903995933-6e25b95a-00ee-4083-ad1f-d3e1bf775e8f.png)
+![UART3 pinctrl description part 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-pin-multiplexing-in-the-device-tree-using-uart-as-an-example-en/1761903995933_6e25b95a_00ee_4083_ad1f_d3e1bf775e8f.png)
 
 UART5 can be found in `kernel/arch/arm/boot/dts/rk3506-pinctrl.dtsi`, as shown below.
 
-![UART5 pinctrl description](https://cdn.nlark.com/yuque/0/2025/png/45534390/1761904059392-8cbc1613-499d-4c4e-bfed-168bb7ff2845.png)
+![UART5 pinctrl description](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-pin-multiplexing-in-the-device-tree-using-uart-as-an-example-en/1761904059392_8cbc1613_499d_4c4e_bfed_168bb7ff2845.png)
 
 #### 2.1.4 Describe the UART Functions in the Device Tree and Comment Out the Native Functions
 
@@ -113,4 +113,4 @@ index 4c6f947ee..644f986f2 100644
 
 Following the user manual and compilation manual, compile the kernel separately and flash `boot.img`, or run a full build and flash the complete `update.img`. On the board, `ls /dev` shows that the driver has registered the `ttyS3` and `ttyS5` nodes successfully.
 
-![ttyS3 and ttyS5 device nodes](https://cdn.nlark.com/yuque/0/2025/png/45534390/1761904238350-d1197ac7-e84d-4510-88d7-7657a6717ae2.png)
+![ttyS3 and ttyS5 device nodes](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-pin-multiplexing-in-the-device-tree-using-uart-as-an-example-en/1761904238350_d1197ac7_e84d_4510_88d7_7657a6717ae2.png)

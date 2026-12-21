@@ -25,11 +25,11 @@ A boot auto-start script example already exists for OK3568. This document adds a
 
 Use `vi` in the `/etc/init.d` directory to create a script named `autoqcamera` (the name is arbitrary; testing shows that the `.sh` suffix is not required for boot auto-start).
 
-![Creating the autoqcamera script](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733108323333-e46e996a-7e96-48b7-9efe-df7b2c8e2926.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_51%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0)
+![Creating the autoqcamera script](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adding-a-boot-auto-start-script-en/1733108323333_e46e996a_7e96_48b7_9efe_df7b2c8e2926.webp)
 
 ### 2.2 Add the Script Content
 
-![Contents of the autoqcamera script](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733108332265-435f5b78-4549-411a-b46a-fc974d95fcac.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_692%2Climit_0)
+![Contents of the autoqcamera script](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3562/ok3562-5-10-198-buildroot-adding-a-boot-auto-start-script-en/1733108332265_435f5b78_4549_411a_b46a_fc974d95fcac.webp)
 
 ```text
 #!/bin/sh

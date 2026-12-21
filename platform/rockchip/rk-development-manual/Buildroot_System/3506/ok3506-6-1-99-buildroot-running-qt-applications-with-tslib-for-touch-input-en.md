@@ -33,9 +33,9 @@ Enable `TSLIB` and `QT5BASE_TSLIB` in the configuration:
  BR2_PACKAGE_QT5VIRTUALKEYBOARD=y
 ```
 
-![TSLIB option in Buildroot](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777449965375-df82bf19-79e0-495a-a353-e0d3bcd79c24.png)
+![TSLIB option in Buildroot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-applications-with-tslib-for-touch-input-en/1777449965375_df82bf19_79e0_495a_a353_e0d3bcd79c24.png)
 
-![QT5BASE_TSLIB option in Buildroot](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777449954099-29e337e6-6720-498a-b0c0-7aaf4718df4e.png)
+![QT5BASE_TSLIB option in Buildroot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-applications-with-tslib-for-touch-input-en/1777449954099_29e337e6_6720_498a_b0c0_7aaf4718df4e.png)
 
 `ts.conf` is the configuration file of the tslib touch-screen library. It determines how raw, jittery touch signals from the lower layer are filtered and calibrated layer by layer into precise coordinates that upper-layer applications can identify.
 
@@ -137,7 +137,7 @@ export TSLIB_FBDEVICE=/dev/fb0
 ts_uinput -d /dev/input/event0 &
 ```
 
-![ts_uinput started on the board](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777450508551-c042d6d1-ec9a-440f-b8df-bf5019c646f4.png)
+![ts_uinput started on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-running-qt-applications-with-tslib-for-touch-input-en/1777450508551_c042d6d1_ec9a_440f_b8df_bf5019c646f4.png)
 
 Wait one or two seconds, then run `evtest` to confirm the number of the newly created node. Assuming `evtest` shows the new node as `/dev/input/event4`:
 
