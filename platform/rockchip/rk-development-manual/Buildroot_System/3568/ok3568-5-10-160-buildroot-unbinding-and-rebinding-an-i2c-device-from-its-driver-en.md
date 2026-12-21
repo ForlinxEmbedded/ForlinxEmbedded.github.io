@@ -27,7 +27,7 @@ First, determine the I2C address of the RTC chip. The target device is `3-0051`:
 i2cdetect -r -y 3
 ```
 
-![I2C device address](https://cdn.nlark.com/yuque/0/2024/png/45534390/1731380227704-be0a326b-5192-4af8-809f-6aa43b55e9fe.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_24%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![I2C device address](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-unbinding-and-rebinding-an-i2c-device-from-its-driver-en/1731380227704_be0a326b_5192_4af8_809f_6aa43b55e9fe.png)
 
 Locate the driver under the I2C bus. The PCF8563T currently uses `rtc-pcf8563`:
 
@@ -66,4 +66,4 @@ root@OK3568-buildroot:/sys/bus/i2c/drivers/rtc-pcf8563# echo 3-0051 > unbind
 root@OK3568-buildroot:/sys/bus/i2c/drivers/rtc-pcf8563# echo 3-0051 > bind
 ```
 
-![Binding result](https://cdn.nlark.com/yuque/0/2024/png/45534390/1731459133794-f45bf7fb-4cbd-42ec-b0b2-0df0497f0741.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_24%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Binding result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-unbinding-and-rebinding-an-i2c-device-from-its-driver-en/1731459133794_f45bf7fb_4cbd_42ec_b0b2_0df0497f0741.png)

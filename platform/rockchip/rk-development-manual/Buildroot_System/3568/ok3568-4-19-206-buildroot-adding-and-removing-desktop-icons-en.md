@@ -25,6 +25,6 @@ Delete the following entry from `/usr/share/matrix-gui-2.0/json.txt` on the deve
 {"Name":"RTC","Order":999,"Icon":"apps\/images\/forlinx\/rtc-icon.png","Type":"application","Exec":"fltest_qt_rtc","ProgramType":"gui","Description_Link":-1,"Lock":-1,"Category":-1},
 ```
 
-![json.txt content](https://cdn.nlark.com/yuque/0/2024/png/46863139/1723106325708-ba686f09-56da-4ba8-bedf-6f964d6cfcb7.png)
+![json.txt content](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-4-19-206-buildroot-adding-and-removing-desktop-icons-en/1723106325708_ba686f09_56da_4ba8_bedf_6f964d6cfcb7.png)
 
 Delete the highlighted entry. It is recommended to copy `json.txt` to a Windows PC for editing to avoid file format errors.

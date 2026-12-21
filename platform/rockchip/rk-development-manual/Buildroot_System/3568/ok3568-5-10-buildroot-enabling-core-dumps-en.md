@@ -21,7 +21,7 @@ A core dump records a process's memory, register state, stack information, and o
 ## 2. Enabling Core Dump
 Core dump is disabled by default on the OK3568 platform running Linux 5.10.
 
-![Default core dump setting](https://cdn.nlark.com/yuque/0/2025/png/58711201/1761360566883-e5e2b469-9eeb-4426-a8c6-1127da78be2a.png)
+![Default core dump setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-enabling-core-dumps-en/1761360566883_e5e2b469_9eeb_4426_a8c6_1127da78be2a.png)
 
 To enable core dump on the board, proceed as follows.
 
@@ -31,7 +31,7 @@ To enable core dump on the board, proceed as follows.
 mkdir -p /userdata/core
 ```
 
-![Core dump directory created](https://cdn.nlark.com/yuque/0/2025/png/58711201/1761360621162-2072529a-c4ea-413d-92b6-5607451d0495.png)
+![Core dump directory created](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-enabling-core-dumps-en/1761360621162_2072529a_c4ea_413d_92b6_5607451d0495.png)
 
 2. Set the directory permissions:
 
@@ -39,7 +39,7 @@ mkdir -p /userdata/core
 chmod 777 /userdata/core
 ```
 
-![Core dump directory permissions](https://cdn.nlark.com/yuque/0/2025/png/58711201/1761360665703-b1a65228-48ac-4c2a-96c9-1be8231cf8ec.png)
+![Core dump directory permissions](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-enabling-core-dumps-en/1761360665703_b1a65228_48ac_4c2a_96c9_1be8231cf8ec.png)
 
 3. Set the path for core files:
 
@@ -61,7 +61,7 @@ ulimit -c
 
 An output of `0` means core dump is disabled. An output of `unlimited` means it is enabled.
 
-![Core dump verification](https://cdn.nlark.com/yuque/0/2025/png/58711201/1761360750413-05074483-6ce7-4cb7-8194-5d52c86991c7.png)
+![Core dump verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-enabling-core-dumps-en/1761360750413_05074483_6ce7_4cb7_8194_5d52c86991c7.png)
 
 Then run the application. If the program crashes (for example, with a segmentation fault), the system generates the following file in `/userdata/core/`:
 

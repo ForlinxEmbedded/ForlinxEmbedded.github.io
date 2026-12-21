@@ -26,4 +26,4 @@ root@OK3568-buildroot:~# vi /etc/init.d/S99matrix-browser
 
 Add the absolute path of the application to be auto-started in the highlighted area. The crossed-out entries are related to the desktop environment and must be commented out; otherwise, the desktop environment will replace the auto-started application.
 
-![Auto-start configuration](https://cdn.nlark.com/yuque/0/2024/png/46863139/1729492624149-5ad9c529-070c-447e-8391-87bdfffbec86.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_40%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Auto-start configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-auto-starting-a-qt-application-at-boot-en/1729492624149_5ad9c529_070c_447e_8391_87bdfffbec86.png)

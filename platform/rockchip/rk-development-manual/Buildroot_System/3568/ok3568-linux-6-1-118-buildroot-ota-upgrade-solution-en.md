@@ -171,13 +171,13 @@ This example verifies a partial image update. To perform a partial update, edit 
 forlinx@ubuntu:~/35xx-nas/6-1_3568/user/OK3568-linux-source$ ./build.sh edit-ota-package-file
 ```
 
-![OTA package-file editor](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869184659-8fa54400-1390-4437-a773-04444411434b.png)
+![OTA package-file editor](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869184659_8fa54400_1390_4437_a773_04444411434b.png)
 
 > **Important:** Testing shows that this file must contain `package-file`, `parameter.txt`, and `recovery.img`. If any one of them is missing, the OTA update image will fail to be generated.
 
 In this example, the `boot` and `rootfs` images are kept. To make the change easy to identify, both the kernel and filesystem images were modified.
 
-![Selected OTA package entries](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869184759-532d2d12-3e08-4355-b664-a091cdf3e956.png)
+![Selected OTA package entries](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869184759_532d2d12_3e08_4355_b664_a091cdf3e956.png)
 
 After editing the file, rebuild the components and then package the image. Because an OTA image is being packaged, use the OTA packaging command so that the edited `ota-package-file` is used.
 
@@ -225,28 +225,28 @@ The generated update image is placed in:
 
 `OK3568-linux-source/output/update-ota`
 
-![Generated OTA image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869184856-fc2aa71e-ca6c-4353-b7b2-8ce767d57579.png)
+![Generated OTA image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869184856_fc2aa71e_ca6c_4353_b7b2_8ce767d57579.png)
 
 ## 3. Performing the OTA Upgrade
 The OTA image can be placed on the board or on external storage such as a USB drive or TF card. If it is placed on the board, it must be stored in the `userdata` directory and **must not** be placed in any directory mounted from the rootfs filesystem. This example uses a USB drive for the OTA upgrade test.
 
 After the OTA image is copied to the USB drive and the drive is connected, it is mounted automatically. In this example, the mount path is `/run/media/sda1`.
 
-![USB drive mount path](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869184939-87280788-f7bd-41ff-9826-0dd04936c4ae.png)
+![USB drive mount path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869184939_87280788_f7bd_41ff_9826_0dd04936c4ae.png)
 
 > **Important:** By default, the rootfs filesystem and the recovery partition mount USB drives and TF cards at different paths. As a result, recovery cannot find `update.img` and the OTA upgrade fails.
 
 The mount paths under the rootfs filesystem are shown below.
 
-![Mount paths in rootfs](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185027-19a55f50-4104-468b-9f96-d7734600543f.png)
+![Mount paths in rootfs](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185027_19a55f50_4104_468b_9f96_d7734600543f.png)
 
 The corresponding paths in the recovery partition are shown below.
 
-![Mount paths in recovery](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185131-762ad608-3b1e-422f-9941-62c42d4705c4.png)
+![Mount paths in recovery](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185131_762ad608_3b1e_422f_9941_62c42d4705c4.png)
 
 Because the paths differ, change the mount path in the rootfs filesystem before starting the OTA upgrade.
 
-![Modified USB mount path](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185210-ea47d3be-24fa-4402-8975-d40b133f5176.png)
+![Modified USB mount path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185210_ea47d3be_24fa_4402_8975_d40b133f5176.png)
 
 Set it to the same USB mount path used in recovery so that `rkupdate` can find `update.img`.
 
@@ -260,15 +260,15 @@ Use the actual path of `update.img`; the path above is only an example.
 
 The system information before the upgrade is shown below.
 
-![System information before upgrade](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185344-da023c57-0dd9-4a93-ae7a-a639ac313590.png)
+![System information before upgrade](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185344_da023c57_0dd9_4a93_ae7a_a639ac313590.png)
 
-![Kernel and rootfs information before upgrade](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185422-a76fa7c0-78a7-40e7-8733-1a31c0f5e86b.png)
+![Kernel and rootfs information before upgrade](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185422_a76fa7c0_78a7_40e7_8733_1a31c0f5e86b.png)
 
 When the screens above appear, the system reboots into recovery to write the image.
 
 In recovery, query the `rkupdate` process as shown below.
 
-![rkupdate process in recovery](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185505-7b6feb3f-5c3a-4f8d-9b37-ca7e665859e9.png)
+![rkupdate process in recovery](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185505_7b6feb3f_5c3a_4f8d_9b37_ca7e665859e9.png)
 
 This confirms that the upgrade process is running normally and that `rkupdate` is working.
 
@@ -276,16 +276,16 @@ During the upgrade, the heartbeat LED on the SoM remains solid. After the upgrad
 
 The system reboots automatically when the upgrade finishes. Check whether the OTA upgrade took effect.
 
-![System information after upgrade](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185587-18e19a19-708a-439e-a0d9-06915a0fb0ca.png)
+![System information after upgrade](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185587_18e19a19_708a_439e_a0d9_06915a0fb0ca.png)
 
 Both the kernel and rootfs changes are present, so the OTA upgrade was successful.
 
 > **Note:** After a successful upgrade, the original OTA image file is deleted.
 
-![Deleted OTA image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185663-0c5c307b-2baf-4bfa-b947-4d42382315de.png)
+![Deleted OTA image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185663_0c5c307b_2baf_4bfa_b947_4d42382315de.png)
 
 The procedure above uses a USB drive. The TF-card procedure is the same, except that the TF-card mount path must be changed accordingly.
 
 You can also place the update image directly in the `userdata` directory. This method requires no path changes because `userdata` has the same name and path in both rootfs and recovery. Check the available space in the `userdata` partition first. In this example, `update.img` is 1.62 GB, while only 1.5 GB is available in `userdata`; therefore, the OTA upgrade cannot be performed from `userdata`.
 
-![userdata partition capacity](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185734-d9d05513-5439-4ed1-a030-21b7f490bd27.png)![update.img size](https://cdn.nlark.com/yuque/0/2026/png/45444988/1793869185803-d4ee0832-dd0c-4ead-9cdd-3253a95ec8f6.png)
+![userdata partition capacity](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185734_d9d05513_5439_4ed1_a030_21b7f490bd27.png)![update.img size](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en/1793869185803_d4ee0832_dd0c_4ead_9cdd_3253a95ec8f6.png)

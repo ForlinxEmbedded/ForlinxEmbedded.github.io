@@ -92,9 +92,9 @@ AllowUsers root forlinx
 
 2. Test login.
 
-![root SSH login test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424261299-96717fcd-fb27-42fd-85c0-095a56eee408.png)
+![root SSH login test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424261299_96717fcd_fb27_42fd_85c0_095a56eee408.png)
 
-![Regular-user SSH login test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424265821-7f903eee-038c-4a36-8605-3f7c3d791275.png)
+![Regular-user SSH login test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424265821_7f903eee_038c_4a36_8605_3f7c3d791275.png)
 
 Both login methods work.
 
@@ -112,7 +112,7 @@ The only setting that needs to change is `AllowUsers`. List the users that are a
 
 Login test:
 
-![Regular user rejected by SSH](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424313185-ecbe306b-2615-4480-b6da-910ed845a9c9.png)
+![Regular user rejected by SSH](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424313185_ecbe306b_2615_4480_b6da_910ed845a9c9.png)
 
 2. Allow only the regular user to log in:
 
@@ -127,7 +127,7 @@ AllowUsers forlinx
 
 Login test:
 
-![root rejected by SSH](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424336593-ece8c5cd-452e-4e53-89dc-7aa0205b58c2.png)
+![root rejected by SSH](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424336593_ece8c5cd_452e_4e53_89dc_7aa0205b58c2.png)
 
 #### 2.1.3 Read/write and read-only permission control
 SSH provides a terminal environment, so its read/write permissions depend entirely on the underlying Linux filesystem permissions and cannot be restricted at the SSH service layer. To control file access, use `chmod` and `chown` to modify the file permissions and ownership.
@@ -152,7 +152,7 @@ Subsystem       sftp    /usr/libexec/sftp-server
 
 Without it, connections fail.
 
-![SFTP connection failure](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424387190-90021825-52ff-41b3-8be0-638e3e57a1a7.png)![SFTP connection failure details](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424391478-a766353a-bedd-4392-b2f8-187f019eb77b.png)
+![SFTP connection failure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424387190_90021825_52ff_41b3_8be0_638e3e57a1a7.png)![SFTP connection failure details](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424391478_a766353a_bedd_4392_b2f8_187f019eb77b.png)
 
 Neither user can connect normally.
 
@@ -168,7 +168,7 @@ AllowUsers root
 Subsystem sftp  /usr/libexec/sftp-server
 ```
 
-![root SFTP login test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424419918-837f65a6-e729-4c2f-94eb-ef39616cb389.png)![root SFTP directory listing](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424422998-d20bc726-f662-4e03-b273-8088a06bafd8.png)
+![root SFTP login test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424419918_837f65a6_e729_4c2f_94eb_ef39616cb389.png)![root SFTP directory listing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424422998_d20bc726_f662_4e03_b273_8088a06bafd8.png)
 
 2. Allow only the `forlinx` user to log in:
 
@@ -181,7 +181,7 @@ AllowUsers forlinx
 Subsystem sftp  /usr/libexec/sftp-server
 ```
 
-![Regular-user SFTP login test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424440286-ead4f8e2-049b-477e-b4d5-7277eb7a2d91.png)![Regular-user SFTP directory listing](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424443271-4730bb93-992a-4a00-a311-c7d0905b7027.png)
+![Regular-user SFTP login test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424440286_ead4f8e2_049b_477e_b4d5_7277eb7a2d91.png)![Regular-user SFTP directory listing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424443271_4730bb93_992a_4a00_a311_c7d0905b7027.png)
 
 #### 2.2.3 Read/write and read-only permission control
 Read/write permissions work in the same way as for SSH and must be combined with the underlying Linux permissions. The owner of the target directory should be the corresponding user.
@@ -195,7 +195,7 @@ Match User forlinx
 
 With the `-R` option, the user can only download files through SFTP and cannot upload or modify them, regardless of the underlying Linux permissions.
 
-![SFTP read-only test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424464292-611a8016-b89f-4ddd-baeb-1e2e882ef3ff.png)![SFTP upload rejected](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424467011-fb133eb9-05a8-4ffe-80d7-decbcbd42685.png)
+![SFTP read-only test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424464292_611a8016_b89f_4ddd_baeb_1e2e882ef3ff.png)![SFTP upload rejected](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424467011_fb133eb9_05a8_4ffe_80d7_decbcbd42685.png)
 
 Here, `forlinx` can be replaced with `root`; the same behavior applies.
 
@@ -223,7 +223,7 @@ chown forlinx:forlinx /userdata/Network
 chmod 777 /userdata/Network
 ```
 
-![SFTP chroot test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424545160-6f343e89-4174-44e0-8fb6-21f043a13f42.png)
+![SFTP chroot test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424545160_6f343e89_4174_44e0_8fb6_21f043a13f42.png)
 
 This method has one issue: if `/userdata` contains files or folders other than `Network`, the restricted user can still read and write those items.
 
@@ -250,7 +250,7 @@ chmod 755 /userdata/sftp
 
 Now the user cannot write files in the parent directory of `Network` during an SFTP session; read/write access is limited to `Network`.
 
-![Nested SFTP chroot test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424575217-5c35d7b7-a231-4ee2-bca2-22dfd4fd11e2.png)![Nested SFTP chroot directory listing](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424578211-780a29eb-9fe9-4c97-b66f-5afd3c698193.png)
+![Nested SFTP chroot test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424575217_5c35d7b7_a231_4ee2_bca2_22dfd4fd11e2.png)![Nested SFTP chroot directory listing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424578211_780a29eb_9fe9_4c97_b66f_5afd3c698193.png)
 
 2. Tighten permissions on all files and folders except `Network`.
 
@@ -308,7 +308,7 @@ Create `/etc/vsftpd.user_list`. To allow only `forlinx` to log in and deny `root
 echo "forlinx" > /etc/vsftpd.user_list
 ```
 
-![Regular-user FTP login test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424638313-d0d6ae74-bd34-41f3-b726-841c529a9f1c.png)![root FTP login denied](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424640888-09c7a2a5-fc41-4acd-baec-e12d5e25eb2a.png)
+![Regular-user FTP login test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424638313_d0d6ae74_bd34_41f3_b726_841c529a9f1c.png)![root FTP login denied](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424640888_09c7a2a5_fc41_4acd_baec_e12d5e25eb2a.png)
 
 To restrict `forlinx` and allow only `root`, change the contents of `/etc/vsftpd.user_list` to `root`.
 
@@ -326,7 +326,7 @@ The FTP configuration file `/etc/vsftpd.conf` contains the `write_enable` option
 write_enable=NO
 ```
 
-![FTP read-only test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424679205-8a4764de-bd44-42ae-a214-2356f99618f3.png)![FTP write denied](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424681870-963adb7a-0135-45c5-9ca8-31224518c02b.png)
+![FTP read-only test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424679205_8a4764de_bd44_42ae_a214_2356f99618f3.png)![FTP write denied](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424681870_963adb7a_0135_45c5_9ca8_31224518c02b.png)
 
 #### 2.3.3 Restricting a regular user to a specific directory
 To restrict FTP users to a specific directory, use the `chroot` parameters.
@@ -340,7 +340,7 @@ chroot_local_user=YES
 local_root=/userdata/sftp/Network
 ```
 
-![FTP chroot test](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424694734-b1a6fb95-0ef9-443f-b09e-3cd2f5207c8c.png)
+![FTP chroot test](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424694734_b1a6fb95_0ef9_443f_b09e_3cd2f5207c8c.png)
 
 After chroot is enabled, an FTP user sees only the restricted root directory. The `/` shown here is actually `/userdata/sftp/Network` on the system.
 
@@ -398,10 +398,10 @@ Log in with each user to test.
 
 `forlinx`:
 
-![forlinx FTP login result](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424723730-10f21ac5-5cc4-46e9-99f1-c8ea43e931af.png)
+![forlinx FTP login result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424723730_10f21ac5_5cc4_46e9_99f1_c8ea43e931af.png)
 
 `root`:
 
-![root FTP login result](https://cdn.nlark.com/yuque/0/2026/png/45444988/1774424731058-b52608a4-54ee-4251-864f-161a3864d80a.png)
+![root FTP login result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en/1774424731058_b52608a4_54ee_4251_864f_161a3864d80a.png)
 
 The test succeeded.

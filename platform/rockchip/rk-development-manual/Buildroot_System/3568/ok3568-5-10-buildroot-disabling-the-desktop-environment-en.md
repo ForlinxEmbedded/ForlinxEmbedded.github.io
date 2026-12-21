@@ -21,17 +21,17 @@ This document describes how to remove an unused desktop environment and its appl
 ## 2. Linux System
 Delete the following file, save the change, and reboot to remove the desktop environment:
 
-![S99matrix-browser location](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218469484-08a0fc0d-7b63-456d-b3f1-8b71a5c69e48.png)
+![S99matrix-browser location](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218469484_08a0fc0d_7b63_456d_b3f1_8b71a5c69e48.png)
 
 ```text
 rm S99matrix-browser
 ```
 
-![Removed startup script](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218466446-c0da8fa0-e35d-40b6-8b29-26418d47fd1d.png)
+![Removed startup script](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218466446_c0da8fa0_e35d_40b6_8b29_26418d47fd1d.png)
 
 After rebooting, the system will no longer enter the desktop environment and will remain on the boot logo screen.
 
-![Boot logo screen](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218349242-2545bd29-dfa0-43c9-a79d-aeff45b22730.png)
+![Boot logo screen](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218349242_2545bd29_dfa0_43c9_a79d_aeff45b22730.png)
 
 ## 3. Ubuntu System
 The display manager can be controlled with the following commands.
@@ -42,7 +42,7 @@ Check the current status:
 sudo systemctl status display-manager.service
 ```
 
-![Display manager status](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218461982-7bff7f6a-d524-4bf6-8a51-595bec5e0ee8.png)
+![Display manager status](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218461982_7bff7f6a_d524_4bf6_8a51_595bec5e0ee8.png)
 
 Stop the running display manager service:
 
@@ -50,7 +50,7 @@ Stop the running display manager service:
 sudo systemctl stop display-manager.service
 ```
 
-![Display manager stopped](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218356052-2fb3289c-0687-4d1e-ae77-fd233c3dbf7e.png)
+![Display manager stopped](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218356052_2fb3289c_0687_4d1e_ae77_fd233c3dbf7e.png)
 
 The desktop environment will close immediately. To prevent it from starting at every boot, disable its autostart service:
 
@@ -58,8 +58,8 @@ The desktop environment will close immediately. To prevent it from starting at e
 sudo systemctl disable lightdm.service
 ```
 
-![Disabled autostart](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218456876-cbbc9477-4633-4efb-868b-f94c81bfa110.png)
+![Disabled autostart](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218456876_cbbc9477_4633_4efb_868b_f94c81bfa110.png)
 
 Run `sync` to save the changes and then reboot. The graphical interface will no longer start.
 
-![Graphical interface disabled](https://cdn.nlark.com/yuque/0/2025/png/58711201/1759218361885-b7566470-a51d-472b-8e08-a3d12f2efe22.png)
+![Graphical interface disabled](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-disabling-the-desktop-environment-en/1759218361885_b7566470_a51d_472b_8e08_a3d12f2efe22.png)

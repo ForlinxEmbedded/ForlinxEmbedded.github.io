@@ -23,7 +23,7 @@ Use the rootfs overlay to place precompiled programs, data, and scripts.
 
 Place the precompiled application `myapp` and its libraries in the overlay directory:
 
-![Overlay directory](https://cdn.nlark.com/yuque/0/2026/png/58711201/1795139511287-9090c1b2-70b1-415f-95e7-7b75c4cf864b.png)
+![Overlay directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-packaging-applications-or-data-into-an-image-en/1795139511287_9090c1b2_70b1_415f_95e7_7b75c4cf864b.png)
 
 Configuration files can be placed under `/etc/` on the board. Create the corresponding path in the overlay directory:
 
@@ -60,7 +60,7 @@ The `target` directory is located at:
 buildroot/output/OK3568/target/
 ```
 
-![target directory](https://cdn.nlark.com/yuque/0/2026/png/58711201/1795140843864-646d33f6-ddfb-4ec0-a2de-5cd354ec39b7.png)
+![target directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-packaging-applications-or-data-into-an-image-en/1795140843864_646d33f6_ddfb_4ec0_a2de_5cd354ec39b7.png)
 
 Copy the application to the location corresponding to `/usr/bin/` on the board, or add it in another directory. Then return to the root directory and run the packaging command or a full build:
 
@@ -88,7 +88,7 @@ mkdir -p /mnt/rootfs
 sudo mount -o loop rootfs.ext2 /mnt/rootfs
 ```
 
-![Mounted image](https://cdn.nlark.com/yuque/0/2026/png/58711201/1795141497949-7cb832df-398a-4b4b-af94-8e2130f6aa9c.png)
+![Mounted image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-packaging-applications-or-data-into-an-image-en/1795141497949_7cb832df_398a_4b4b_af94_8e2130f6aa9c.png)
 
 Grant modification permissions:
 
@@ -96,7 +96,7 @@ Grant modification permissions:
 sudo chown forlinx:forlinx rootfs -R
 ```
 
-![Permission granted](https://cdn.nlark.com/yuque/0/2026/png/58711201/1795141644740-7992f996-9e4b-4689-b36a-39c81cba6cf5.png)
+![Permission granted](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-packaging-applications-or-data-into-an-image-en/1795141644740_7992f996_9e4b_4689_b36a_39c81cba6cf5.png)
 
 You can now add programs or scripts as described in Method 2. When finished, unmount the image:
 

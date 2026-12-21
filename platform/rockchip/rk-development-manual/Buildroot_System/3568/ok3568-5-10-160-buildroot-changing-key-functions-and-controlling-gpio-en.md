@@ -23,11 +23,11 @@ Key values are defined in `/3568/OK3568-Linux-sdk5.10/kernel/include/uapi/Linux/
 
 As shown below, the key function definitions are listed in this file. For example, `KEY_VOLUMEUP` (volume up) has the value `115`.
 
-![Key code definitions](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776911162170-4654f498-870e-4d47-89bb-3a7fd8adcf7a.png)
+![Key code definitions](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-key-functions-and-controlling-gpio-en/1776911162170_4654f498_870e_4d47_89bb_3a7fd8adcf7a.png)
 
 Device tree modification location:
 
-![Device tree key configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776911296280-c60666c5-25bb-4e68-8508-abf36e74e1de.png)
+![Device tree key configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-key-functions-and-controlling-gpio-en/1776911296280_c60666c5_25bb_4e68_8508_abf36e74e1de.png)
 
 The `linux,code` property defines the key function and can be changed to the desired function.
 
@@ -43,7 +43,7 @@ For the key driver, see:
 
 The core voltage matching logic is in the `adc_keys_poll` function:
 
-![adc_keys_poll](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776911383723-09d58568-9961-46ff-9c6a-292f66d51d01.png)
+![adc_keys_poll](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-key-functions-and-controlling-gpio-en/1776911383723_09d58568_9961_46ff_9c6a_292f66d51d01.png)
 
 This function runs periodically (the polling interval is determined by `poll-interval`), reads the ADC voltage, and decides which key event to report.
 
@@ -57,8 +57,8 @@ Important function definitions:
 ## 3. Controlling GPIO with a Key
 The following example shows how to control a GPIO with a key:
 
-![Key GPIO example 1](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776911495019-eeb064d0-52d4-40b5-8a24-158aa8dbf97b.png)
-![Key GPIO example 2](https://cdn.nlark.com/yuque/0/2026/png/58711201/1776911500998-01b48f30-5fbe-40f5-907e-df8587ef4ed9.png)
+![Key GPIO example 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-key-functions-and-controlling-gpio-en/1776911495019_eeb064d0_52d4_40b5_8a24_158aa8dbf97b.png)
+![Key GPIO example 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-key-functions-and-controlling-gpio-en/1776911500998_01b48f30_5fbe_40f5_907e_df8587ef4ed9.png)
 
 ```text
 	gpio_keys: gpio-keys {

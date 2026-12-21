@@ -26,11 +26,11 @@ forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs$ cd buildroot/
 forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs/buildroot$ make menuconfig
 ```
 
-![menuconfig](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726622913543-535b6605-68e7-4e5d-b05b-83ca274d8f17.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_32%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![menuconfig](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-adding-the-sudo-command-en/1726622913543_535b6605_68e7_4e5d_b05b_83ca274d8f17.png)
 
 Select the `sudo` option, then save and exit.
 
-![Save and exit](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726622928403-0253b097-df45-43df-8bdf-a63a8fa2a01b.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_32%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Save and exit](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-adding-the-sudo-command-en/1726622928403_0253b097_df45_43df_8bdf_a63a8fa2a01b.png)
 
 ```text
 forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs/buildroot$ cp configs/OK3568_defconfig configs/OK3568_defconfig.bak      # back up the filesystem configuration
@@ -48,4 +48,4 @@ recovery.img  rootfs.img  uboot.img  update.img  userdata.img  MiniLoaderAll.bin
 
 The result after enabling `sudo` is shown below:
 
-![sudo enabled](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726626881780-ba32cf73-921e-4b62-8a1d-4a88e20e0a67.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_30%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![sudo enabled](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-adding-the-sudo-command-en/1726626881780_ba32cf73_921e_4b62_8a1d_4a88e20e0a67.png)

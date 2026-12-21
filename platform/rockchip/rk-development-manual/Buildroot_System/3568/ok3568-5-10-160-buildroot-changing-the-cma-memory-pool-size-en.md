@@ -29,7 +29,7 @@ Run:
 cat /proc/meminfo | grep Cma
 ```
 
-![CMA information](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777083330660-bff1ac4c-8938-4ea4-a084-cc30ff3b9c2a.png)
+![CMA information](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-the-cma-memory-pool-size-en/1777083330660_bff1ac4c_8938_4ea4_a084_cc30ff3b9c2a.png)
 
 - `CmaTotal`: total size of the CMA pool.
 - `CmaAllocated`: amount of CMA memory currently in use by hardware devices.
@@ -43,7 +43,7 @@ Enter the U-Boot command line and check the current `bootargs` variable:
 printenv bootargs         # display the current bootargs environment variable
 ```
 
-![Current bootargs](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777083582717-3e3f2c73-6e4c-4c56-9c58-fdce84bdad6f.png)
+![Current bootargs](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-the-cma-memory-pool-size-en/1777083582717_3e3f2c73_6e4c_4c56_9c58_fdce84bdad6f.png)
 
 Append the `cma` parameter. This example uses 64 MB:
 
@@ -53,7 +53,7 @@ setenv bootargs "${bootargs} cma=64M"
 
 Check that the parameter was added:
 
-![Updated bootargs](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777083673012-a6f472d2-02cb-4ed5-a9ab-527194396009.png)
+![Updated bootargs](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-the-cma-memory-pool-size-en/1777083673012_a6f472d2_02cb_4ed5_a9ab_527194396009.png)
 
 Save the environment variable to flash:
 
@@ -73,6 +73,6 @@ After the system starts, check the CMA information again:
 cat /proc/meminfo | grep Cma
 ```
 
-![CMA information after reboot](https://cdn.nlark.com/yuque/0/2026/png/58711201/1777083743480-920fd431-8183-4f41-afa6-e8082304100d.png)
+![CMA information after reboot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-the-cma-memory-pool-size-en/1777083743480_920fd431_8183_4f41_afa6_e8082304100d.png)
 
 As shown in the screenshot, the configuration has taken effect and the system has reserved a 64 MB CMA pool.

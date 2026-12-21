@@ -22,39 +22,39 @@ NAT traversal exposes the board's IP address to the public network so that devic
 
 > Exposing an IP address to the public network carries security risks. Take appropriate precautions.
 
-![NAT traversal overview](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788511320465-a592499b-60c7-4e4c-9731-15446b84d18a.png)
+![NAT traversal overview](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788511320465_a592499b_60c7_4e4c_9731_15446b84d18a.png)
 
 ## 2. Configuration
 1. Go to the [Sakura Frp website](https://www.natfrp.com/user/), register an account, and complete real-name authentication to obtain two free tunnels.
 
-   ![Registration](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710249-bb540e5e-9980-4b64-84d3-191d4abedad4.png)
+   ![Registration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710249_bb540e5e_9980_4b64_84d3_191d4abedad4.png)
 
 2. Create and start a tunnel.
 
-   ![Start a tunnel](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710354-81054787-b415-45aa-a435-bb3604646c25.png)
+   ![Start a tunnel](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710354_81054787_b415_45aa_a435_bb3604646c25.png)
 
 3. Select a server close to your location and the board. This example uses the Tianjin server.
 
-   ![Select a server](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710436-6cb43a97-e389-4804-a7d1-fde3fec8134f.png)
+   ![Select a server](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710436_6cb43a97_e389_4804_a7d1_fde3fec8134f.png)
 
 4. Configure the tunnel as needed. This example uses SSH and selects `22 SSH/SFTP`.
 
-   ![Tunnel configuration](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710514-79889ad1-d317-4762-8622-ab2c41594e89.png)
+   ![Tunnel configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710514_79889ad1_d317_4762_8622_ab2c41594e89.png)
 
 5. Save the configuration file.
 
-   ![Saved configuration](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710593-e03a727d-d123-462f-b958-f54be7c24726.png)
-   ![Configuration details](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710668-c253add2-4301-4fdf-af8e-acb841dc516d.png)
+   ![Saved configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710593_e03a727d_d123_462f_b958_f54be7c24726.png)
+   ![Configuration details](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710668_c253add2_4301_4fdf_af8e_acb841dc516d.png)
 
 6. Download the client. A pre-downloaded copy is included in the attachment.
 
-   ![Download the client](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710765-652b27cf-8410-44f9-ae16-91c0586edd0d.png)
-   ![Client files](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710841-1079d2dd-af09-4c99-8f63-e77d62d97c83.png)
-   ![Client selection](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710917-7782aff4-b51e-421a-bde4-3d8a35408324.png)
+   ![Download the client](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710765_652b27cf_8410_44f9_ae16_91c0586edd0d.png)
+   ![Client files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710841_1079d2dd_af09_4c99_8f63_e77d62d97c83.png)
+   ![Client selection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710917_7782aff4_b51e_421a_bde4_3d8a35408324.png)
 
 7. Copy these files to the Linux 5.10.160 filesystem on the board and grant execute permission.
 
-   ![Copy files to the board](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505710994-6f5539b5-2b50-40d2-b105-96844949dde0.png)
+   ![Copy files to the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505710994_6f5539b5_2b50_40d2_b105_96844949dde0.png)
 
 8. Configure network access on the board:
 
@@ -79,7 +79,7 @@ NAT traversal exposes the board's IP address to the public network so that devic
    /root/frpc -f <your-configuration-token>
    ```
 
-   ![Tunnel started](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505711108-7bb04ef0-b38a-44ec-813d-2f8b5f915a75.png)
+   ![Tunnel started](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505711108_7bb04ef0_b38a_44ec_813d_2f8b5f915a75.png)
 
    Record the generated IP address.
 
@@ -88,10 +88,10 @@ NAT traversal exposes the board's IP address to the public network so that devic
 ## 3. Verification
 On a device with Internet access, use SSH to log in to the IP address and port displayed after running `/root/frpc -f <token>`.
 
-![SSH login](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505711213-5ba805b1-7238-4b57-bcbc-83cf6070038e.png)
+![SSH login](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505711213_5ba805b1_7238_4b57_bcbc_83cf6070038e.png)
 
 Other local network operations, such as throughput testing, can also be attempted; only the port needs to be changed. Note that the measured speed is limited by the Sakura Frp server and does not reflect the real maximum rate.
 
-![Throughput test 1](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505711383-3568559d-adf0-4576-acb4-3c85121d49f9.png)
-![Throughput test 2](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505711521-e16cdf2a-df93-4c53-a19f-3f8ad33b5313.png)
-![Throughput test 3](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788505711602-7a9af177-dbf8-4aaa-818f-864d948fcf01.png)
+![Throughput test 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505711383_3568559d_adf0_4576_acb4_3c85121d49f9.png)
+![Throughput test 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505711521_e16cdf2a_df93_4c53_a19f_3f8ad33b5313.png)
+![Throughput test 3](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en/1788505711602_7a9af177_dbf8_4aaa_818f_864d948fcf01.png)

@@ -21,10 +21,10 @@ This document describes how to modify the Wi-Fi and 4G scripts so that Wi-Fi or 
 ## 2. Modification Method
 To resolve the Wi-Fi/Ethernet conflict, delete the configuration shown below from `/usr/bin/fltest_wifi.sh`. The Ethernet interface will then work normally.
 
-![Wi-Fi script configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1794379364029-a8908207-42f3-4247-8f7c-cdcc85dccf9d.png)
+![Wi-Fi script configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-coexistence-of-wi-fi-or-4g-with-ethernet-en/1794379364029_a8908207_42f3_4247_8f7c_cdcc85dccf9d.png)
 
 To resolve the 4G/Ethernet conflict, delete the configuration shown below from `/usr/bin/fltest_quectel.sh`. The Ethernet interface will then work normally.
 
-![4G script configuration](https://cdn.nlark.com/yuque/0/2026/png/58711201/1794379409602-426ee99d-d52d-4d41-9adf-fd8a47ffbddd.png)
+![4G script configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-coexistence-of-wi-fi-or-4g-with-ethernet-en/1794379409602_426ee99d_d52d_4d41_9adf_fd8a47ffbddd.png)
 
 Tests show that you can specify a network interface for `ping`. Both interfaces can reach the external network at the same time, or one can access the internal network while the other accesses the external network.

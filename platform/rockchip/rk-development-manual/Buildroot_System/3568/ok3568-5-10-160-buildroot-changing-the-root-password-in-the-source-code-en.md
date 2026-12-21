@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 This document describes how to change the `root` password in the source code.
 
 ## 2. Modification Method
-![common.config](https://cdn.nlark.com/yuque/0/2026/png/58711201/1786610585744-cd25b92f-4e7d-429d-a382-8e633b880aa7.png)
+![common.config](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-the-root-password-in-the-source-code-en/1786610585744_cd25b92f_4e7d_429d_a382_8e633b880aa7.png)
 
 Modify `common.config`:
 

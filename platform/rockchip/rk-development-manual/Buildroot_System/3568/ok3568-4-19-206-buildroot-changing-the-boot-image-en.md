@@ -20,7 +20,7 @@ The boot logo on the OK3568 platform has two stages: the U-Boot stage logo and t
 
 To replace the boot logo, overwrite `kernel/logo.bmp` and `kernel/logo_kernel.bmp`. The logo display mode can also be changed in the device tree: centered or full screen. In centered mode, the logo is not scaled; if the image is smaller than the screen, the remaining area is filled with black. In full-screen mode, an image smaller than the screen is scaled up. To avoid distortion or black borders, use a logo with the same resolution as the screen.
 
-![Boot logo display mode](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719646143145-3f7b414f-1cdb-48f6-94ac-53026be4165e.png)
+![Boot logo display mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-4-19-206-buildroot-changing-the-boot-image-en/1719646143145_3f7b414f_1cdb_48f6_94ac_53026be4165e.png)
 
 After replacing the logo, rebuild the kernel and flash `boot.img`.
 
@@ -30,7 +30,7 @@ The logo size should be close to that of the Forlinx logo. The image must be in 
 1. Do not use a BMP image with a resolution higher than 1080p. If `boot.img` becomes too large, the eMMC partition size must be increased; otherwise, flashing will fail even though compilation succeeds.
 2. Because the VOP virtual width is word-aligned, all Rockchip platforms require the logo to be aligned to 4 bytes. On the 356x platform, the BMP image width must be a multiple of 4 pixels. Otherwise, the system may crash intermittently during startup.
 
-![IOMMU page fault screenshot](https://cdn.nlark.com/yuque/0/2025/png/45387297/1767056574596-e58aa4a2-39d1-4d33-be20-03d22851097b.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_26%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![IOMMU page fault screenshot](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-4-19-206-buildroot-changing-the-boot-image-en/1767056574596_e58aa4a2_39d1_4d33_be20_03d22851097b.png)
 
 A typical crash message is `rk_iommu Page fault`.
 

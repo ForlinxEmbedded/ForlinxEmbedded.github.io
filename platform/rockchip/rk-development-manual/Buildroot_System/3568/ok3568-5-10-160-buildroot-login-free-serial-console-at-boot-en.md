@@ -69,4 +69,4 @@ console::respawn:/bin/login -f root
 
 Change the highlighted line as shown above to log in as `root` automatically at boot.
 
-![Modified inittab](https://cdn.nlark.com/yuque/0/2026/png/58711201/1783494670381-4cd7f3c6-1b4b-421d-9614-91f276f9608e.png)
+![Modified inittab](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-login-free-serial-console-at-boot-en/1783494670381_4cd7f3c6_1b4b_421d_9614_91f276f9608e.png)

@@ -25,7 +25,7 @@ For a camera connected through a USB port, list the available device nodes:
 ls -l /dev/v4l/by-path/
 ```
 
-![by-path device nodes](https://cdn.nlark.com/yuque/0/2026/png/47472596/1769848549045-fed62b74-95e2-4402-ad8e-6d3030c89409.png)
+![by-path device nodes](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-assigning-a-fixed-device-node-to-a-uvc-camera-en/1769848549045_fed62b74_95e2_4402_ad8e_6d3030c89409.png)
 
 In the output, `platform-xhci-hcd.0.auto-usb-0:1:1.0-video-index0` identifies the physical USB port, and `video9` is the generated video node. If an application originally opens `/dev/video9`, it can instead open:
 

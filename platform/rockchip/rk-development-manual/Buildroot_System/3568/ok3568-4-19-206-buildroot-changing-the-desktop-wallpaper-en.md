@@ -26,7 +26,7 @@ Copy the prepared wallpaper image to `OK3568-linux-source/buildroot/board/rockch
 ### 2.2 Modify global.css
 Open `OK3568-linux-source/buildroot/board/rockchip/ok3568/fs-overlay/usr/share/matrix-gui-2.0/css/global.css`, locate the `html` style block, and replace the `background-color` property with a `background` image property.
 
-![global.css modification](https://cdn.nlark.com/yuque/0/2026/png/71051063/1790649629881-e6d2b690-ef7a-4f56-bcc2-360dfa749f7e.png)
+![global.css modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-4-19-206-buildroot-changing-the-desktop-wallpaper-en/1790649629881_e6d2b690_ef7a_4f56_bcc2_360dfa749f7e.png)
 
 ```text
 forlinx@ubuntu:~/work/OK3568-linux-source/buildroot/board/rockchip/ok3568/fs-overlay/usr/share/matrix-gui-2.0$ git diff
@@ -47,7 +47,7 @@ index 49f7c560a..8e7ce7cf2 100755
 ## 3. Verification
 After making the changes, run `./build.sh` to rebuild the source, flash the image to the board, and verify that the wallpaper is displayed normally.
 
-![Wallpaper verification](https://cdn.nlark.com/yuque/0/2026/jpeg/71051063/1790650554105-fe471229-9857-4486-aec0-961a7d95481e.jpeg)
+![Wallpaper verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-4-19-206-buildroot-changing-the-desktop-wallpaper-en/1790650554105_fe471229_9857_4486_aec0_961a7d95481e.jpeg)
 
 ## 4. Related Documents
 - [OK3568 4.19.206 Buildroot Removing the Forlinx App Launcher String from the Desktop](https://forlinx-book.yuque.com/rh74yu/rkword/xzopgd5bqznwtwkf)

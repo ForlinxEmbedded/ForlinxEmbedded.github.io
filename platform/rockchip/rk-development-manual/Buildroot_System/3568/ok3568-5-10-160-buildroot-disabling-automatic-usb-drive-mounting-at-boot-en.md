@@ -27,8 +27,8 @@ Two files need to be modified.
 vi etc/udev/rules.d/automount.rules
 ```
 
-![Automount rules](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734593396573-200e0b95-39f7-489c-b3ea-c404f497b03f.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_18%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
-![Automount rules after editing](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734593414843-8bc26e0e-f127-4c71-88d5-9b5311e05e28.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_30%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Automount rules](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-disabling-automatic-usb-drive-mounting-at-boot-en/1734593396573_200e0b95_39f7_489c_b3ea_c404f497b03f.png)
+![Automount rules after editing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-disabling-automatic-usb-drive-mounting-at-boot-en/1734593414843_8bc26e0e_f127_4c71_88d5_9b5311e05e28.png)
 
 ### 2.2 Change the Variable in the usbmount Configuration File
 
@@ -36,12 +36,12 @@ vi etc/udev/rules.d/automount.rules
 vi etc/usbmount/usbmount.conf
 ```
 
-![usbmount configuration](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734593450311-f7fe4db5-9da0-4495-bd3b-dc91862254cc.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
-![usbmount configuration after editing](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734593455580-47a33dd8-5e41-4722-a2fe-e0f01f2e6687.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_692%2Climit_0)
+![usbmount configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-disabling-automatic-usb-drive-mounting-at-boot-en/1734593450311_f7fe4db5_9da0_4495_bd3b_dc91862254cc.png)
+![usbmount configuration after editing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-disabling-automatic-usb-drive-mounting-at-boot-en/1734593455580_47a33dd8_5e41_4722_a2fe_e0f01f2e6687.png)
 
 After both changes are made, USB drives will no longer be mounted automatically.
 
 ## 3. Verifying Manual Mounting
 Manual mounting of a USB drive was verified to work normally.
 
-![Manual mount result](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734593487204-10161ce1-e692-47a4-a9c5-626c43414836.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_38%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Manual mount result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-disabling-automatic-usb-drive-mounting-at-boot-en/1734593487204_10161ce1_e692_47a4_a9c5_626c43414836.png)

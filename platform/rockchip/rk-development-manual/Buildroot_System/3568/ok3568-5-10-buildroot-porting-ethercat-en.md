@@ -34,7 +34,7 @@ After adding the options above, build the filesystem:
 
 Comment out the indicated code in `buildroot/output/Ok3568/build/linux-custom/drivers/video/rockchip/rga3/rga_policy.c`:
 
-![rga_policy.c modification](https://cdn.nlark.com/yuque/0/2025/png/58711201/1764314636656-11b3d47e-c909-4281-ba30-f6da6526b383.png)
+![rga_policy.c modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-porting-ethercat-en/1764314636656_11b3d47e_c909_4281_ba30_f6da6526b383.png)
 
 During compilation, the following directory is generated:
 
@@ -70,7 +70,7 @@ ifconfig eth1 up     # enable eth1
 ifconfig eth1        # display the MAC address of eth1
 ```
 
-![Network interface information](https://cdn.nlark.com/yuque/0/2025/png/58711201/1764314803220-a342909f-6ceb-4543-ba19-6afde929d93b.png)
+![Network interface information](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-porting-ethercat-en/1764314803220_a342909f_6ceb_4543_ba19_6afde929d93b.png)
 
 The HWaddr is `2E:ED:17:AC:7C:66`. Configure it in `/etc/sysconfig/ethercat` on the board:
 
@@ -140,7 +140,7 @@ Start the EtherCAT service:
 /etc/init.d/ethercat start
 ```
 
-![EtherCAT service started](https://cdn.nlark.com/yuque/0/2025/png/58711201/1764314873556-4b367f6c-075e-4afb-9051-717d308ab8eb.png)
+![EtherCAT service started](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-porting-ethercat-en/1764314873556_4b367f6c_075e_4afb_9051_717d308ab8eb.png)
 
 Check the master status:
 
@@ -148,7 +148,7 @@ Check the master status:
 ethercat master
 ```
 
-![EtherCAT master](https://cdn.nlark.com/yuque/0/2025/png/58711201/1764314887223-4d939ec3-151c-4b7c-90f1-c6d68f843ba6.png)
+![EtherCAT master](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-buildroot-porting-ethercat-en/1764314887223_4d939ec3_151c_4b7c_90f1_c6d68f843ba6.png)
 
 Check the slaves:
 

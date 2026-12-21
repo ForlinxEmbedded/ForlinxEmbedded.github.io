@@ -18,7 +18,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## Disabling Hotkeys
 Modify the `Makefile` in `/home/forlinx/3568/OK3568-linux-source/u-boot/arch/arm/mach-rockchip/` and comment out the following line:
 
-![Commented Makefile line](https://cdn.nlark.com/yuque/0/2026/png/58711201/1769653590517-c1637381-5655-44d0-9f95-d407d918eefd.png)
+![Commented Makefile line](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-4-19-206-buildroot-disabling-hotkey-functions-en/1769653590517_c1637381_5655_44d0_9f95_d407d918eefd.png)
 
 At this point, compilation will fail because `board.c` still calls key-related functions whose implementations cannot be found during linking:
 

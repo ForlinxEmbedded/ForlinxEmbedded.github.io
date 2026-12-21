@@ -21,7 +21,7 @@ This document describes how to skip the Forlinx wallpaper and launch a Qt applic
 ## 2. Modification Method
 In `/etc/init.d/S99matrix-browser`, replace the highlighted content with the Qt application to be launched.
 
-![S99matrix-browser script](https://cdn.nlark.com/yuque/0/2026/png/58711201/1774399346165-b429e57e-d3e4-4ff3-a6d2-253a74108749.png)
+![S99matrix-browser script](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-removing-the-forlinx-wallpaper-and-entering-a-qt-application-en/1774399346165_b429e57e_d3e4_4ff3_a6d2_253a74108749.png)
 
 Modify `/etc/init.d/S49weston` as shown below:
 
@@ -37,6 +37,6 @@ start_weston()
 }
 ```
 
-![Modified S49weston](https://cdn.nlark.com/yuque/0/2026/png/58711201/1774399391742-b5289535-7721-47f3-9d40-9b5f97b80413.png)
+![Modified S49weston](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-removing-the-forlinx-wallpaper-and-entering-a-qt-application-en/1774399391742_b5289535_7721_47f3_9d40_9b5f97b80413.png)
 
 > If the system does not respond within two seconds after `sleep 2`, increase the sleep time.

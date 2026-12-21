@@ -39,6 +39,6 @@ locking=true
 ```
 
 ### In the Source Code
-![Wallpaper source path](https://cdn.nlark.com/yuque/0/2026/png/45444988/1770170062259-7627c912-ab79-4273-8b4d-965dda0ed4c3.png)
+![Wallpaper source path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-changing-the-wallpaper-default-earth-image-en/1770170062259_7627c912_ab79_4273_8b4d_965dda0ed4c3.png)
 
 Place the replacement image in the directory shown above and rename it to `2-1280x800`. The image must be in **PNG** format.

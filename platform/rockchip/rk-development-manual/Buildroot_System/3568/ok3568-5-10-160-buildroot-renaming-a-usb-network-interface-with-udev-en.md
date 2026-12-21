@@ -69,12 +69,12 @@ Create a naming rule file:
 
 Add the content shown below. The matching key is the highlighted output above.
 
-![Naming rule](https://cdn.nlark.com/yuque/0/2024/png/46863139/1730422973414-b1150c84-8035-402f-9cb0-173363834924.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_30%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Naming rule](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-renaming-a-usb-network-interface-with-udev-en/1730422973414_b1150c84_8035_402f_9cb0_173363834924.png)
 
 After saving and exiting, reboot the board to verify the new name.
 
-![Renamed interface 1](https://cdn.nlark.com/yuque/0/2024/png/46863139/1730423060196-9ee57e99-b750-41da-b432-11255e366046.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_26%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
-![Renamed interface 2](https://cdn.nlark.com/yuque/0/2024/png/46863139/1730423100048-d89b3ed4-1147-4ecf-a625-651394e6a2e8.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_14%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Renamed interface 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-renaming-a-usb-network-interface-with-udev-en/1730423060196_9ee57e99_b750_41da_b432_11255e366046.png)
+![Renamed interface 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-renaming-a-usb-network-interface-with-udev-en/1730423100048_d89b3ed4_1147_4ecf_a625_651394e6a2e8.png)
 
 ### 2.2 Method 2: Renaming by Matching the USB Network Adapter ID
 Query the device ID:
@@ -106,4 +106,4 @@ SUBSYSTEM=="net", ACTION=="add", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="815
 
 Reboot to verify:
 
-![Verification result](https://cdn.nlark.com/yuque/0/2025/png/46863139/1736739130202-05ea5b62-7902-48c0-b2c3-1bd61960141b.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_33%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Verification result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-renaming-a-usb-network-interface-with-udev-en/1736739130202_05ea5b62_7902_48c0_b2c3_1bd61960141b.png)

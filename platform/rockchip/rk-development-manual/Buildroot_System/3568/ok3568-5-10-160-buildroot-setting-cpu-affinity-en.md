@@ -23,7 +23,7 @@ CPU affinity is the mechanism that binds a process or thread to specific CPU cor
 
 Find the PID with `ps`:
 
-![Find the PID](https://cdn.nlark.com/yuque/0/2025/png/45781369/1737166119069-eb6fec67-16e1-4672-a3f1-b591ee2f381d.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_38%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Find the PID](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-setting-cpu-affinity-en/1737166119069_eb6fec67_16e1_4672_a3f1_b591ee2f381d.png)
 
 Check the affinity of a process:
 
@@ -31,7 +31,7 @@ Check the affinity of a process:
 taskset -p <pid>
 ```
 
-![Affinity of a process](https://cdn.nlark.com/yuque/0/2025/png/45781369/1737166146348-baee7a1e-8a9c-44c7-8947-04b9a0eba648.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_39%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Affinity of a process](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-setting-cpu-affinity-en/1737166146348_baee7a1e_8a9c_44c7_8947_04b9a0eba648.png)
 
 The value `f` is a mask indicating that all four cores can execute the process.
 
@@ -42,7 +42,7 @@ taskset -c 0,1 <command>
 taskset 0x3 <command>
 ```
 
-![Setting CPU affinity](https://cdn.nlark.com/yuque/0/2025/png/45781369/1737166286129-b93a6684-d0dd-486c-8c1c-762972f0bc73.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_38%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Setting CPU affinity](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-setting-cpu-affinity-en/1737166286129_b93a6684_d0dd_486c_8c1c_762972f0bc73.png)
 
 ## 3. Affinity Masks
 An affinity mask is a bitmask that indicates the CPU cores that may be used:

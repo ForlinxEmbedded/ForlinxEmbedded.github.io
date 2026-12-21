@@ -29,7 +29,7 @@ forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs$ vi device/rockchip/common/scripts/
 
 Around line 58 of the script, comment out the highlighted line, then save and exit.
 
-![mk-buildroot.sh modification](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725333252763-9f18238f-887c-4d9a-9376-7623c763b27f.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_23%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![mk-buildroot.sh modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en/1725333252763_9f18238f_887c_4d9a_9376_7623c763b27f.png)
 
 Enable `rsync` by selecting it in the graphical configuration interface:
 
@@ -37,7 +37,7 @@ Enable `rsync` by selecting it in the graphical configuration interface:
 forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs/buildroot/output/OK3568$ make menuconfig
 ```
 
-![Enable rsync](https://cdn.nlark.com/yuque/0/2024/png/45534390/1726735439787-8acd1896-8ad7-4cf1-98a5-3a84b1385625.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_28%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Enable rsync](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en/1726735439787_8acd1896_8ad7_4cf1_98a5_3a84b1385625.png)
 
 Build the filesystem to generate a new one:
 
@@ -64,7 +64,7 @@ forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs/buildroot/output/OK3568/target$ cp 
 
 Copy the files from the shared folder to a USB drive.
 
-![Copy files to the USB drive](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725334726598-63329215-e591-430e-b8d2-c29fed37a8b0.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_18%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Copy files to the USB drive](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en/1725334726598_63329215_e591_430e_b8d2_c29fed37a8b0.png)
 
 ### 2.2 Installing rsync on the Board
 Insert the USB drive and open its directory:
@@ -126,7 +126,7 @@ Last login: Tue Sep  3 11:00:07 2024 from 172.20.2.103
 
 Possible issues:
 
-![SSH issue](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725335265383-8ca39141-3921-4794-87b3-fcb830677dbf.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_24%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![SSH issue](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en/1725335265383_8ca39141_3921_4794_87b3_fcb830677dbf.png)
 
 ```text
 root@OK3568-buildroot:/# rm ~/.ssh/known_hosts     # delete the .ssh/known_hosts file for the current account
@@ -139,7 +139,7 @@ Are you sure you want to continue connecting (yes/no/[fingerprint])? yes   # ent
 
 If root SSH login is not enabled on the VM, modify the VM configuration file:
 
-![SSH configuration issue](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725341768872-5448d626-a49e-46af-a428-1b1409b25ed4.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![SSH configuration issue](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en/1725341768872_5448d626_a49e_46af_a428_1b1409b25ed4.png)
 
 ```text
 forlinx@ubuntu22:~$ sudo vi /etc/ssh/sshd_config
@@ -147,7 +147,7 @@ forlinx@ubuntu22:~$ sudo vi /etc/ssh/sshd_config
 
 Around line 33, change the setting to the highlighted value.
 
-![sshd_config modification](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725335650051-803aede9-bbde-4540-a0db-8211491f4cb0.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_11%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![sshd_config modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en/1725335650051_803aede9_bbde_4540_a0db_8211491f4cb0.png)
 
 Then restart the SSH service or reboot the VM:
 

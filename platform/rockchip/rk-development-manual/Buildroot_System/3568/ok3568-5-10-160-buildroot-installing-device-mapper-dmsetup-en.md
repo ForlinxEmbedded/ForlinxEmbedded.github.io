@@ -35,7 +35,7 @@ CONFIG_BLK_DEV_DM=y
 CONFIG_DM_USER=y
 ```
 
-![Added kernel options](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726802531909-a180c4e2-54b4-46e4-9701-6cbc6d658c66.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_16%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Added kernel options](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-installing-device-mapper-dmsetup-en/1726802531909_a180c4e2_54b4_46e4_9701_6cbc6d658c66.png)
 
 Add device-mapper support to Buildroot:
 
@@ -43,11 +43,11 @@ Add device-mapper support to Buildroot:
 forlinx@ubuntu22:~/3568.5.10/OK3568_Linux_fs/buildroot$ make menuconfig
 ```
 
-![Buildroot device-mapper option](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726212075724-40abfd9a-50ee-43c5-9e73-844b7f33e221.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_32%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Buildroot device-mapper option](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-installing-device-mapper-dmsetup-en/1726212075724_40abfd9a_50ee_43c5_9e73_844b7f33e221.png)
 
 Select **Save** and exit.
 
-![Save configuration](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726212232672-1d60b483-81d1-4e3c-9c77-7dc6c0ddb4b9.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_32%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Save configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-installing-device-mapper-dmsetup-en/1726212232672_1d60b483_81d1_4e3c_9c77_7dc6c0ddb4b9.png)
 
 Save the modified configuration file. Before running the following command, make sure that the Buildroot configuration file `OK3568_defconfig` has been backed up.
 
@@ -102,4 +102,4 @@ Check the installed version on the board:
 root@OK3568-buildroot:~# dmsetup --version
 ```
 
-![dmsetup version](https://cdn.nlark.com/yuque/0/2024/png/46863139/1726212725367-e0838b3a-5053-45b2-91d1-b5f08e8f3c97.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_16%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![dmsetup version](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/ok3568-5-10-160-buildroot-installing-device-mapper-dmsetup-en/1726212725367_e0838b3a_5053_45b2_91d1_b5f08e8f3c97.png)
