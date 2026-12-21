@@ -22,8 +22,8 @@ RK Platform Developer Guide
    
    Common_Commands/index
    Product_Design_Process/index
-   Peripheral Interface Adaptation/index
-   Expansion Interface Solution/index
+   peripheral-interface-adaptation/index
+   expansion-interface-solution/index
    Interfaces/index
    AMP_System/index
    Buildroot_System/index
