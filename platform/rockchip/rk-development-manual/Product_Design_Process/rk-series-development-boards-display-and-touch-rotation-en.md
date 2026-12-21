@@ -65,7 +65,7 @@ Add a `rotation` property to the panel timing node in the device tree:
 
 The DRM framework reads this property and applies the rotation.
 
-![Panel rotation property in the device tree](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762568204443-077bf9be-ac70-460d-bb10-f97e9dc21235.png)
+![Panel rotation property in the device tree](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1762568204443_077bf9be_ac70_460d_bb10_f97e9dc21235.png)
 
 #### Rotating the Display in Qt
 
@@ -99,11 +99,11 @@ Logo rotation can only be achieved by changing the orientation of the original B
 
 Add the `touchscreen-swapped-x-y` property to the touch chip node in the device tree:
 
-![Touch rotation properties in the device tree](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762742106449-d19098f5-39d6-4e68-b06e-225fea9e63a6.png)
+![Touch rotation properties in the device tree](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1762742106449_d19098f5_39d6_4e68_b06e_225fea9e63a6.png)
 
 The properties are parsed by `drivers/input/touchscreen/of_touchscreen.c`.
 
-![Touchscreen property parsing in of_touchscreen.c](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762580395717-efbbfc72-173f-430c-96d9-715b87b6b70c.png)
+![Touchscreen property parsing in of_touchscreen.c](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1762580395717_efbbfc72_173f_430c_96d9_715b87b6b70c.png)
 
 - `touchscreen-swapped-x-y;` swaps the X and Y axes.
 - `touchscreen-inverted-y;` inverts the Y axis.
@@ -115,15 +115,15 @@ These properties can be combined to rotate touch events.
 
 The most common touch chip is the GT9xx series. Its driver, `kernel/drivers/input/touchscreen/gt9xx/gt9xx.c`, contains properties similar to those in `of_touchscreen.c`.
 
-![Touch properties in the gt9xx driver](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762580838032-d523e61a-53c3-49f0-83e8-849bd2152b6b.png)
+![Touch properties in the gt9xx driver](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1762580838032_d523e61a_53c3_49f0_83e8_849bd2152b6b.png)
 
 Change the corresponding property to TRUE or FALSE to rotate the touch input. Check whether the device tree passes a `tp-size` property.
 
-![Device tree tp-size property](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762746370968-792dd861-376a-4bc3-bb05-06e73da73970.png)
+![Device tree tp-size property](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1762746370968_792dd861_376a_4bc3_bb05_06e73da73970.png)
 
 After the gt9xx driver reads the `tp-size` value, it overwrites the initial properties.
 
-![tp-size handling in gt9xx.c](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762746409012-56060e4a-50f5-4ca0-9f1f-fbd8c14a4139.png)
+![tp-size handling in gt9xx.c](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1762746409012_56060e4a_50f5_4ca0_9f1f_fbd8c14a4139.png)
 
 ### Forlinx Desktop
 
@@ -131,15 +131,15 @@ After the gt9xx driver reads the `tp-size` value, it overwrites the initial prop
 
 Xserver supports touch rotation through `/usr/share/X11/xorg.conf.d/40-libinput.conf`. Open the file, find the "libinput touchscreen catchall" section, and add the following content:
 
-![Touch rotation entry in 40-libinput.conf](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802486543-576a8626-e82c-436b-a784-dd9494050460.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_19%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Touch rotation entry in 40-libinput.conf](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1718802486543_576a8626_e82c_436b_a784_dd9494050460.webp)
 
 Find the event number of the touch chip with `evtest`:
 
-![Finding the touch event number with evtest](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802492569-6cd30241-1c0c-4f0c-9e6e-a9743156638d.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_15%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Finding the touch event number with evtest](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1718802492569_6cd30241_1c0c_4f0c_9e6e_a9743156638d.webp)
 
 Enter the event number of the corresponding touch chip in the configuration file. The nine numbers in the statement form a 3x3 matrix.
 
-![3x3 touch coordinate transformation matrix](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802502585-46c15a6f-972d-4475-a8fc-7dbf049c073c.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_12%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![3x3 touch coordinate transformation matrix](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-display-and-touch-rotation-en/1718802502585_46c15a6f_972d_4475_a8fc_7dbf049c073c.webp)
 
 Write the appropriate matrix as a row vector into the configuration file for the rotation angle you need.
 
