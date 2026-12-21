@@ -21,9 +21,9 @@ This document describes how to specify display output through the device tree on
 ## Method
 By default, the 3576 allows display output to be selected only during the U-Boot screen-selection stage. Some customers need to change it in the device tree, and some need to output 4K video over DP. Because the three VP ports of the 3576 support different resolutions, and by default vp0 is bound to HDMI, vp1 to MIPI-DSI, and vp2 to DP, selecting the display in the U-Boot stage cannot make DP output 4K.
 
-![Display port default bindings](https://cdn.nlark.com/yuque/0/2025/png/43555823/1763082048658-efd124b5-0a88-47d5-bc7a-a6cf3faccccf.png)
+![Display port default bindings](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-specifying-display-output-in-the-device-tree-en/1763082048658_efd124b5_0a88_47d5_bc7a_a6cf3faccccf.png)
 
-![VP port resolution support](https://cdn.nlark.com/yuque/0/2025/png/43555823/1761892018604-b0c6082d-91c2-4fe2-865a-d82a228b99f7.png)
+![VP port resolution support](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-specifying-display-output-in-the-device-tree-en/1761892018604_b0c6082d_91c2_4fe2_865a_d82a228b99f7.png)
 
 The 3576 source code also provides a corresponding interface. By adding the corresponding node in the device tree, you can specify whether display output is enabled and which display interface each VP port uses. `video-hdmi` corresponds to video port 0, and the following attribute is the display interface to be specified, such as HDMI or DP; the same applies to the other two. `video-mipi` is video port 1 and `video-dp0` is video port 2. You can change the attribute to map a video port to a different display interface. Also refer to `Rockchip_Developer_Guide_DRM_Display_Driver_CN.pdf` in the original manufacturer's docs.
 
@@ -98,4 +98,4 @@ index 4dc387e43..452695077 100644
 
 Result after the change:
 
-![Result after the change](https://cdn.nlark.com/yuque/0/2025/png/43555823/1763081988589-9b67b825-0791-4ab7-8fb6-57bb2f27a5ce.png)
+![Result after the change](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-specifying-display-output-in-the-device-tree-en/1763081988589_9b67b825_0791_4ab7_8fb6_57bb2f27a5ce.png)

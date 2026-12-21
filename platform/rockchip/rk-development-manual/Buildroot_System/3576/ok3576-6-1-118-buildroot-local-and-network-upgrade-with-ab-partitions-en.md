@@ -29,16 +29,16 @@ This is a full-image upgrade and can be used for complete flashing.
 
 The generated firmware is located at `OK3576-linux-source/output/update-ab/Image/update.img`.
 
-![Firmware output directory](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791601586830-1693ada8-6b89-498f-9343-6ca8f90a47f4.png)
+![Firmware output directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-local-and-network-upgrade-with-ab-partitions-en/1791601586830_1693ada8_6b89_498f_9343_6ca8f90a47f4.png)
 
 Check the file creation time.
 
-![File creation time](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791601652575-d2340360-22bd-44eb-a82b-55f95ee0859b.png)
+![File creation time](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-local-and-network-upgrade-with-ab-partitions-en/1791601652575_d2340360_22bd_44eb_a82b_55f95ee0859b.png)
 
 ### 2. Local OTA Upgrade
 If the board is currently running from slot A (system A), the target of this OTA upgrade is slot B: the set of B partitions `uboot_b / boot_b / system_b`.
 
-![A/B slot status](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791601494920-80c43b12-498e-4db7-a934-86fa33bca9c5.png)
+![A/B slot status](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-local-and-network-upgrade-with-ab-partitions-en/1791601494920_80c43b12_498e_4db7_a934_86fa33bca9c5.png)
 
 Before starting the upgrade, place the firmware in `/userdata` or a subdirectory such as `/userdata/xxx`:
 
@@ -52,7 +52,7 @@ root@OK3576-C-buildroot:~# updateEngine --image_url=/userdata/update.img --updat
 
 After a successful upgrade and reboot, the system boots from partition B.
 
-![Booting from partition B](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791601458819-2a136fcd-e5c3-42ce-8b37-a636628d83af.png)
+![Booting from partition B](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-local-and-network-upgrade-with-ab-partitions-en/1791601458819_2a136fcd_e5c3_42ce_8b37_a636628d83af.png)
 
 After the reboot, if the new firmware contains files that did not exist in the original system, you can check the post-upgrade file list to verify that the new firmware is as expected.
 
@@ -121,7 +121,7 @@ forlinx@OK3576:~$
 
 You can open the address on a PC to confirm that the firmware under `file` is accessible.
 
-![Accessing the firmware from a PC](https://cdn.nlark.com/yuque/0/2026/png/60826624/1789982558920-d8ba8dde-1e4a-41b6-b408-a3d0c21c1059.png)
+![Accessing the firmware from a PC](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-local-and-network-upgrade-with-ab-partitions-en/1789982558920_d8ba8dde_1e4a_41b6_b408_a3d0c21c1059.png)
 
 On the board:
 

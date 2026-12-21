@@ -68,7 +68,7 @@ index 67c3658be..053663a14 100644
 
 Depending on the bootcontrol setting, there are two boot modes: `successful_boot` and `reset retry`. The two modes are compared below.
 
-![Boot mode comparison](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783576844218-4db28aad-c62d-4641-8b2d-a5a47aa92e9b.png)
+![Boot mode comparison](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-using-a-b-partitions-en/1783576844218_4db28aad_c62d_4641_8b2d_a5a47aa92e9b.png)
 
 Here we configure Buildroot to use the `reset retry` mode.
 
@@ -160,7 +160,7 @@ Note: delete `OK3576-linux-source/prebuilts/forlinx/rk3576/buildroot/rootfs.ext4
 
 Reading the device partition table shows the A/B images and system.
 
-![A/B partition table](https://cdn.nlark.com/yuque/0/2026/png/45411062/1773983635830-49bade52-219f-467e-8611-0caf5455fe4f.png)
+![A/B partition table](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-using-a-b-partitions-en/1773983635830_49bade52_219f_467e_8611_0caf5455fe4f.png)
 
 3. Replace the `updateEngine` tool.
 
@@ -235,7 +235,7 @@ A/B-slot: _a, successful: 1, tries-remain: 0
 strings /usr/bin/updateEngine | grep slotsuffix
 ```
 
-![Checking the updateEngine version](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783655468860-894e5967-00bf-4e3f-ba32-35da7f000303.png)
+![Checking the updateEngine version](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-using-a-b-partitions-en/1783655468860_894e5967_00bf_4e3f_ba32_35da7f000303.png)
 
 If the returned information does not contain `android_slotsuffix`, the binary is the old, incorrect one.
 
