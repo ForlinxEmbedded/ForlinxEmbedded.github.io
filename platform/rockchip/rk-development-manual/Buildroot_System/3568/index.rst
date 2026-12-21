@@ -1,80 +1,108 @@
-
 3568
 ========
-
-
 
 .. toctree::
    :maxdepth: 2
 
-   OK3568_4_19_206_Buildroot_Installing_Bridge_Tool_bridge-utils_in_Buildroot
-   OK3568_4_19_206_Buildroot_Controlling_GPIO_Pins_via_Sysfs_in_C_Language
-   OK3568_4_19_206_Buildroot_Debugging_with_GDB_and_GDB_Server
-   OK3568_4_19_206_Buildroot_JDK_Support
-   OK3568_4_19_206_Buildroot_Not_Effective_After_Menuconfig_Configuration
-   OK3568_4_19_206_Buildroot_PCIe_to_SATA_Function_Modification_Method
-   OK3568_4_19_206_Buildroot_PWM_Multiplexing_Method_and_Test
-   OK3568_4_19_206_Buildroot_Qt-creator_Remote_Debug
-   OK3568_4_19_206_Buildroot_UART8_Multiplexed_as_CAN2
-   OK3568_4_19_206_Buildroot_Multiplexing_UART8_Bluetooth_Serial_Port_as_a_General_Serial_Port
-   OK3568_4_19_206_Buildroot_Disabling_the_Watchdog_in_Uboot
-   OK3568_4_19_206_Buildroot_USB_Host_to_Slave_Switching
-   OK3568_4_19_206_Buildroot_USB_to_Ethernet_Adapter_Renaming_Method
-   OK3568_4_19_206_Buildroot_Weston_Desktop_Reference_Link
-   OK3568_4_19_206_Buildroot_WIFI_Renaming_Operation_Method
-   OK3568_4_19_206_Buildroot_Configuring_Static_IP_for_WiFi_and_Enabling_Automatic_Connection_on_Startup
-   OK3568_4_19_206_Buildroot_WiFi_Auto_Start_Script
-   OK3588_4_19_206_Buildroot_Nginx_Installation
-   OK3568_4_19_206_Buildroot_Package_Recompilation.md
-   OK3568_4_19_206_Memory_View_and_Capacity_Storage
-   OK3568_4_19_206_Buildroot_Kernel_Configuration_View
-   OK3568_4_19_206_Buildroot_Issue_of_Incorrect_MAC_Address_Reply_When_PC_Pings_Device
-   OK3568_4_19_206_Buildroot_Fixed_Resolution_Output
-   OK3568_4_19_206_Buildroot_Fixed_USB_to_Network_Port_or_Serial_Port_Name
-   OK3568_4_19_206_Compatibility_Method_for_32_bit_Applications
-   OK3568_4_19_206_Python3_Installation
-   OK3568_4_19_206_Tool_Command_Line_for_Recording_Mouse_Actions
-   OK3568_4_19_206_Buildroot_Command_Line_Control_of_GPIO_Pins
-   OK3568_4_19_206_Buildroot_Auto_start_Applications_on_Boot
-   OK3568_4_19_206_Add_an_Auto_start_Script
-   OK3568_4_19_206_Command_Line_Control_of_GPIO_Pins
-   OK3568_4_19_206_Non_effective_Configuration_Packages
-   OK3568_4_19_206_Buildroot_Serial_Port_Automatic_Login_Cancellation
-   OK3568_4_19_206_Buildroot_Removing_Desktop_Forlinx_App_Launcher_String
-   OK3568_4_19_206_Buildroot_Removing_Desktop_Forlinx_Icon
-   OK3568_4_19_206_Buildroot_Delayline_Parameter_Scanning_and_Modification
-   OK3568_4_19_206_Implementing_Support_for_NFS_Services
-   OK3568_4_19_206_Buildroot_Adding_HP_Printer
-   OK3568_4_19_206_Implementing_Logo_Animation_Effects
-   OK3568_4_19_206_Adding_mysql8_0_32
-   OK3568_4_19_206_Buildroot_Adding_PCIe_to_NIC_Driver_81111H
-   OK3568_4_19_206_Buildroot_Adding_the_Python3_pip_Installation_Package
-   OK3568_4_19_206_Buildroot_Adding_User_Programs
-   OK3568_4_19_206_Buildroot_Webcam_Stream_Pull_then_Push_to_Virtual Machine
-   OK3568_4_19_206_Buildroot_Tailoring_and_Removal_of_QT_Related_Elements_in_File_System
-   OK3568_4_19_206_Display_Color_Temperature_Adjustment
-   OK3568_4_19_206_Buildroot_Modification_of_BusyBox_Configuration
-   OK3568_4_19_206_Modifying_the_EMMC_Partition_Size
-   OK3568_4_19_206_Buildroot_Modifying_the_Screen_Display_Configuration
-   OK3568_4_19_206_Buildroot_Modifying_User_Name_and_Password
-   OK3568_4_19_206_Buildroot_Lvgl8_2_Porting
-   OK3568_4_19_206_Library_Porting
-   OK3568_4_19_206_Browser_Porting
-   OK3568_4_19_206_User_Layer_Logo_Replacement
-   OK3568_4_19_206_Self_Reception_Scheme_in_the_Native_CAN_Driver
-   OK3568_4_19_206_Porting_Java_on_the_Development_Board.md
-   OK3568_4_19_206_Adding_Fortran_Compilers
-   OK3568_4_19_206_Automatic_Detection_of_USB_Drive_Upgrade_Packages
-   OK3568_4_19_206_Buildroot_Rapid_Deployment_of_CODESYS_Runtime
-   OK3568_4_19_232_LinuxRT_Buildroot_Porting_for_EtherCAT
-   OK3568_5_10_160_Buildroot_New_Partition_Addition
-   OK3568_4_19_206_Buildroot_Fixed_HDMI_Resolution
-
-
-
-
-
-
-
-  
-
+   ok3568-4-19-206-buildroot-adding-a-fortran-compiler-en
+   ok3568-4-19-206-buildroot-adding-a-logo-animation-en
+   ok3568-4-19-206-buildroot-adding-a-user-application-en
+   ok3568-4-19-206-buildroot-adding-an-hp-printer-en
+   ok3568-4-19-206-buildroot-adding-and-removing-desktop-icons-en
+   ok3568-4-19-206-buildroot-adding-mysql-8-0-32-en
+   ok3568-4-19-206-buildroot-adding-the-pcie-to-ethernet-driver-for-the-rtl8111h-en
+   ok3568-4-19-206-buildroot-adding-the-python3-pip-package-en
+   ok3568-4-19-206-buildroot-auto-starting-a-script-at-boot-en
+   ok3568-4-19-206-buildroot-auto-starting-an-application-at-boot-en
+   ok3568-4-19-206-buildroot-automatically-detecting-a-usb-drive-upgrade-package-update-img-en
+   ok3568-4-19-206-buildroot-changing-pcie-to-sata-en
+   ok3568-4-19-206-buildroot-changing-the-boot-image-en
+   ok3568-4-19-206-buildroot-changing-the-desktop-wallpaper-en
+   ok3568-4-19-206-buildroot-changing-the-display-color-temperature-en
+   ok3568-4-19-206-buildroot-changing-the-user-name-and-password-en
+   ok3568-4-19-206-buildroot-checking-memory-and-storage-capacity-en
+   ok3568-4-19-206-buildroot-configuring-a-static-ip-for-wi-fi-and-automatic-connection-at-startup-en
+   ok3568-4-19-206-buildroot-configuring-busybox-en
+   ok3568-4-19-206-buildroot-controlling-gpio-pins-from-the-command-line-en
+   ok3568-4-19-206-buildroot-controlling-gpio-pins-via-sysfs-in-c-en
+   ok3568-4-19-206-buildroot-debugging-with-gdb-and-gdb-server-en
+   ok3568-4-19-206-buildroot-disabling-automatic-serial-login-en
+   ok3568-4-19-206-buildroot-disabling-hotkey-functions-en
+   ok3568-4-19-206-buildroot-disabling-the-watchdog-in-u-boot-en
+   ok3568-4-19-206-buildroot-enabling-nfs-service-support-en
+   ok3568-4-19-206-buildroot-fixing-the-names-of-usb-to-ethernet-adapters-and-serial-ports-en
+   ok3568-4-19-206-buildroot-incorrect-mac-address-reply-when-a-pc-pings-the-device-en
+   ok3568-4-19-206-buildroot-installing-nginx-en
+   ok3568-4-19-206-buildroot-installing-python-3-en
+   ok3568-4-19-206-buildroot-installing-the-bridge-utils-network-bridge-tool-en
+   ok3568-4-19-206-buildroot-jdk-support-en
+   ok3568-4-19-206-buildroot-modifying-the-busybox-configuration-adding-the-z-option-to-tar-en
+   ok3568-4-19-206-buildroot-modifying-the-dual-display-configuration-en
+   ok3568-4-19-206-buildroot-modifying-the-emmc-partition-size-en
+   ok3568-4-19-206-buildroot-multiplexing-the-uart8-bluetooth-serial-port-as-a-standard-serial-port-en
+   ok3568-4-19-206-buildroot-multiplexing-uart8-as-can2-en
+   ok3568-4-19-206-buildroot-porting-a-browser-en
+   ok3568-4-19-206-buildroot-porting-java-to-the-development-board-en
+   ok3568-4-19-206-buildroot-porting-library-files-en
+   ok3568-4-19-206-buildroot-porting-lvgl-8-2-en
+   ok3568-4-19-206-buildroot-pulling-a-webcam-stream-and-pushing-it-to-a-virtual-machine-en
+   ok3568-4-19-206-buildroot-pwm-multiplexing-method-and-test-en
+   ok3568-4-19-206-buildroot-qt-creator-remote-debugging-en
+   ok3568-4-19-206-buildroot-rapid-deployment-of-the-codesys-runtime-en
+   ok3568-4-19-206-buildroot-recompiling-a-package-en
+   ok3568-4-19-206-buildroot-recording-mouse-operations-from-the-command-line-with-evemu-en
+   ok3568-4-19-206-buildroot-removing-qt-components-from-the-filesystem-en
+   ok3568-4-19-206-buildroot-removing-the-forlinx-app-launcher-string-from-the-desktop-en
+   ok3568-4-19-206-buildroot-removing-the-forlinx-icon-from-the-desktop-en
+   ok3568-4-19-206-buildroot-renaming-a-usb-to-ethernet-adapter-en
+   ok3568-4-19-206-buildroot-renaming-a-wi-fi-interface-en
+   ok3568-4-19-206-buildroot-replacing-the-logo-at-the-user-level-en
+   ok3568-4-19-206-buildroot-scanning-and-modifying-delayline-parameters-en
+   ok3568-4-19-206-buildroot-setting-a-fixed-hdmi-resolution-en
+   ok3568-4-19-206-buildroot-supporting-32-bit-applications-en
+   ok3568-4-19-206-buildroot-usb-host-slave-mode-switching-en
+   ok3568-4-19-206-buildroot-using-the-native-can-driver-in-self-reception-mode-en
+   ok3568-4-19-206-buildroot-viewing-the-kernel-configuration-en
+   ok3568-4-19-206-buildroot-weston-desktop-configuration-en
+   ok3568-4-19-206-buildroot-why-configuration-changes-in-make-menuconfig-do-not-take-effect-en
+   ok3568-4-19-206-buildroot-why-some-package-configurations-do-not-take-effect-en
+   ok3568-4-19-206-buildroot-wi-fi-auto-start-script-en
+   ok3568-4-19-232-linuxrt-buildroot-porting-ethercat-en
+   ok3568-5-10-160-buildroot-adding-a-build-configuration-to-specify-a-custom-device-tree-en
+   ok3568-5-10-160-buildroot-adding-a-new-partition-en
+   ok3568-5-10-160-buildroot-adding-gdb-debugging-tools-en
+   ok3568-5-10-160-buildroot-adding-the-sudo-command-en
+   ok3568-5-10-160-buildroot-assigning-a-fixed-device-node-to-a-uvc-camera-en
+   ok3568-5-10-160-buildroot-auto-starting-a-qt-application-at-boot-en
+   ok3568-5-10-160-buildroot-changing-key-functions-and-controlling-gpio-en
+   ok3568-5-10-160-buildroot-changing-the-cma-memory-pool-size-en
+   ok3568-5-10-160-buildroot-changing-the-hostname-en
+   ok3568-5-10-160-buildroot-changing-the-root-password-in-the-source-code-en
+   ok3568-5-10-160-buildroot-changing-the-wallpaper-default-earth-image-en
+   ok3568-5-10-160-buildroot-changing-the-wallpaper-en
+   ok3568-5-10-160-buildroot-coexistence-of-wi-fi-or-4g-with-ethernet-en
+   ok3568-5-10-160-buildroot-configuring-multi-user-permissions-for-ssh-and-ftp-en
+   ok3568-5-10-160-buildroot-creating-an-image-by-rsyncing-the-development-board-filesystem-en
+   ok3568-5-10-160-buildroot-different-mount-paths-for-usb-drives-with-different-filesystems-en
+   ok3568-5-10-160-buildroot-disabling-automatic-usb-drive-mounting-at-boot-en
+   ok3568-5-10-160-buildroot-installing-device-mapper-dmsetup-en
+   ok3568-5-10-160-buildroot-login-free-serial-console-at-boot-en
+   ok3568-5-10-160-buildroot-packaging-applications-or-data-into-an-image-en
+   ok3568-5-10-160-buildroot-removing-the-forlinx-wallpaper-and-entering-a-qt-application-en
+   ok3568-5-10-160-buildroot-renaming-a-usb-network-interface-with-udev-en
+   ok3568-5-10-160-buildroot-setting-cpu-affinity-en
+   ok3568-5-10-160-buildroot-split-display-on-dual-dsi-screens-en
+   ok3568-5-10-160-buildroot-supporting-chinese-directory-names-en
+   ok3568-5-10-160-buildroot-switching-the-chinese-input-method-in-a-qt-application-en
+   ok3568-5-10-160-buildroot-unbinding-and-rebinding-an-i2c-device-from-its-driver-en
+   ok3568-5-10-160-using-sakura-frp-for-nat-traversal-en
+   ok3568-5-10-buildroot-disabling-the-desktop-environment-en
+   ok3568-5-10-buildroot-enabling-core-dumps-en
+   ok3568-5-10-buildroot-porting-ethercat-en
+   ok3568-6-1-118-buildroot-fixing-non-fixed-qt-application-pop-up-windows-en
+   ok3568-6-1-118-buildroot-remote-login-with-frpc-en
+   ok3568-buildroot-configuring-automatic-password-login-on-the-serial-console-en
+   ok3568-buildroot-hdmi-issue-investigation-across-the-system-en
+   ok3568-linux-6-1-118-buildroot-cross-compiling-third-party-python-packages-into-wheels-for-offline-installation-en
+   ok3568-linux-6-1-118-buildroot-ota-upgrade-solution-en
+   ok3568-linux-6-1-118-buildroot-porting-node-js-and-using-npm-en
