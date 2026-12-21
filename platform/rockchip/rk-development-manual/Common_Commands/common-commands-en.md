@@ -255,7 +255,7 @@ Add the following line to `/etc/fstab`:
 .host:/ /mnt/hgfs fuse.vmhgfs-fuse allow_other 0 0
 ```
 
-![Shared folder mount configuration in /etc/fstab](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718868505671-e13140cc-1bae-49d3-9ac9-dcbeb94c1bb5.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_22%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Shared folder mount configuration in /etc/fstab](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Common_Commands/common-commands-en/1718868505671_e13140cc_1bae_49d3_9ac9_dcbeb94c1bb5.png)
 
 ## Querying Supported GLIBC Versions
 

@@ -25,7 +25,7 @@ All RK series products display a logo at power-on and keep displaying it until t
 
 Across all RK platforms and systems, the logo is configured by two BMP files in the SDK `kernel` directory: `logo.bmp` and `logo_kernel.bmp`. To change the displayed logo, simply replace these two files in the `kernel` folder. The filenames must be exactly `logo.bmp` and `logo_kernel.bmp`.
 
-![Logo BMP files in the kernel directory](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762589132072-83e454ea-c18e-4458-927a-a7b3a1b13c43.png)
+![Logo BMP files in the kernel directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-boot-logo-and-animation-replacement-en/1762589132072_83e454ea_c18e_4458_927a_a7b3a1b13c43.png)
 
 ## Rotating the System Logo
 
@@ -35,7 +35,7 @@ Logo rotation can only be achieved by changing the orientation of the original B
 
 During U-Boot and kernel startup, the two BMP files are displayed separately. The default display mode is `center`; you can change it to `fullscreen`. Configure this in the DTSI file of your platform. Taking the RK3568 as an example, modify the logo display mode under the `panel` node in `arch/arm64/boot/dts/rockchip/rk3568.dtsi`.
 
-![Logo display mode in the panel node](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762589367661-a252903d-7e99-4770-ab8f-4186185670cc.png)
+![Logo display mode in the panel node](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-boot-logo-and-animation-replacement-en/1762589367661_a252903d_7e99_4770_ab8f_4186185670cc.png)
 
 Because BMP images are uncompressed, a small-resolution image displayed in `center` mode leaves the area outside the logo filled with black; for this reason, use a black background for the logo image. In `fullscreen` mode, obvious scaling blur occurs, while a large-resolution image makes the kernel image too large. Forlinx uses a small-resolution image with a black background in centered mode.
 
@@ -43,12 +43,12 @@ Because BMP images are uncompressed, a small-resolution image displayed in `cent
 
 1. When converting an image to BMP with Photoshop, select the Windows format, 24-bit color depth, and reversed row order.
 
-   ![BMP export settings in Photoshop](https://cdn.nlark.com/yuque/0/2025/png/45387297/1762590188253-cce492ff-afc4-4005-a016-8fe437997fdc.png)
+   ![BMP export settings in Photoshop](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-boot-logo-and-animation-replacement-en/1762590188253_cce492ff_afc4_4005_a016_8fe437997fdc.png)
 
 2. The resolution of the BMP image should not exceed 1080P. An oversized boot image requires changing the eMMC partition size; otherwise, flashing fails even though compilation succeeds.
 3. Because the VOP virtual width is measured in words, RK platforms require the logo width to be 4-byte aligned. On RK356x platforms, the BMP width must be aligned to 4 pixels; otherwise, the system may crash intermittently during startup.
 
-   ![Logo width alignment requirement](https://cdn.nlark.com/yuque/0/2025/png/45387297/1767056574596-e58aa4a2-39d1-4d33-be20-03d22851097b.png)
+   ![Logo width alignment requirement](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Product_Design_Process/rk-series-development-boards-boot-logo-and-animation-replacement-en/1767056574596_e58aa4a2_39d1_4d33_be20_03d22851097b.png)
 
    The crash log contains the key message `rk_iommu Page fault`.
 
