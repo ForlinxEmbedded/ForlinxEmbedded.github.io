@@ -1,33 +1,35 @@
-# OK3576 A/B Partitioning on Buildroot 6.1.118
+# OK3576 6.1.118 Buildroot Using A/B Partitions
 
-Document classification: □ Top secret □ Secret □ Internal information ■ Open
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
 ## Copyright
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
 
-The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co., Ltd. Without the written permission of our company, no organizations or individuals have the right to copy, distribute, or reproduce any part of this manual in any form, and violators will be held legally responsible.
-Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.
-The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
 
-## **Overview**
-OK3576 6.1.118 Buildroot System Using A/B Partitions
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
-## Notes
-**Do not mix the updateEngine tool with the one used on 6.1.84 systems**
+## Revision History
 
-## **Revision History**
-| **Date** | **Document Version** | **Changes** |
-| --- | --- | --- |
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
 | 11/05/2026 | V1.0 | Initial release |
 
+## Overview
+OK3576 6.1.118 Buildroot system using A/B partitions.
 
-## Reference Documents
-sdk/docs/cn/Linux/Recovery/Rockchip_Developer_Guide_Linux_Upgrade_CN.pdf
+## Notes
+The `updateEngine` tool must not be mixed with the one used on 6.1.84 systems.
+
+## Reference Document
+`sdk/docs/cn/Linux/Recovery/Rockchip_Developer_Guide_Linux_Upgrade_CN.pdf`
 
 ## Modifications
-### U-Boot Modifications
-Patch changes
 
-```plain
+### U-Boot Modifications
+Patch changes:
+
+```text
 diff --git a/u-boot/configs/OK3576-C_defconfig b/u-boot/configs/OK3576-C_defconfig
 index 3176a61fa..6ed2d2e26 100644
 --- a/u-boot/configs/OK3576-C_defconfig
@@ -40,13 +42,12 @@ index 3176a61fa..6ed2d2e26 100644
  CONFIG_OPTEE_CLIENT=y
  CONFIG_OPTEE_V2=y
  CONFIG_OPTEE_ALWAYS_USE_SECURITY_PARTITION=y
-
 ```
 
-A/B partitioning requires U-Boot support. If you need A/B partitioning, contact your sales representative to request a suitable U-Boot image.
+A/B partitions require corresponding support in U-Boot. Customers who need A/B partitions can contact sales with their requirements to obtain a U-Boot image.
 
-### Buildroot Modifications
-```shell
+### Modifying Buildroot
+```text
 diff --git a/buildroot/configs/rockchip_ok3576-c_defconfig b/buildroot/configs/rockchip_ok3576-c_defconfig
 index 67c3658be..053663a14 100644
 --- a/buildroot/configs/rockchip_ok3576-c_defconfig
@@ -59,21 +60,22 @@ index 67c3658be..053663a14 100644
 +#AB System
 +BR2_PACKAGE_RECOVERY=y                        # Enable the upgrade function
 +BR2_PACKAGE_RECOVERY_BOOTCONTROL=y            # Enable the boot control script
-+BR2_PACKAGE_RECOVERY_RETRY=y     # Boot mode is retry; if not configured, the default is successful_boot
-+BR2_PACKAGE_RECOVERY_USE_UPDATEENGINE=y       # Use the updateEngine program
-+BR2_PACKAGE_RECOVERY_UPDATEENGINEBIN=y        # Build the updateEngine program
-+BR2_PACKAGE_RECOVERY_NO_UI=y 
++BR2_PACKAGE_RECOVERY_RETRY=y     # Use retry boot mode; if not configured, successful_boot mode is used by default
++BR2_PACKAGE_RECOVERY_USE_UPDATEENGINE=y       # Use the updateEngine upgrade program
++BR2_PACKAGE_RECOVERY_UPDATEENGINEBIN=y        # Build the updateEngine upgrade program
++BR2_PACKAGE_RECOVERY_NO_UI=y
 ```
 
-Depending on the upper-layer bootcontrol configuration, there are two boot modes: successful_boot and reset retry. The two modes are compared below:
+Depending on the bootcontrol setting, there are two boot modes: `successful_boot` and `reset retry`. The two modes are compared below.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/OK3576_Buildroot_AB_Partitioning_6.1.118-EN/01_Boot_Modes_Comparison_EN.png)
+![Boot mode comparison](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783576844218-4db28aad-c62d-4641-8b2d-a5a47aa92e9b.png)
 
-Here we configure it as reset retry mode in Buildroot.
+Here we configure Buildroot to use the `reset retry` mode.
 
 ### Device Modifications
+
 #### Modifying the defconfig File
-```shell
+```text
 diff --git a/device/rockchip/.chips/rk3576/OK3576_C_buildroot_defconfig b/device/rockchip/.chips/rk3576/OK3576_C_buildroot_defconfig
 index c47e958c4..e4e51623c 100644
 --- a/device/rockchip/.chips/rk3576/OK3576_C_buildroot_defconfig
@@ -87,12 +89,10 @@ index c47e958c4..e4e51623c 100644
  RK_EXTRA_PARTITION_1_SRC="rk3576"
  RK_USE_FIT_IMG=y
 +RK_AB_UPDATE=y
-
-
 ```
 
 #### Adding the update-ab.img Packaging Rule Configuration File
-```shell
+```text
 diff --git a/device/rockchip/.chips/rk3576/package-file-ab b/device/rockchip/.chips/rk3576/package-file-ab
 new file mode 100644
 index 000000000..f8787167e
@@ -114,8 +114,7 @@ index 000000000..f8787167e
 ```
 
 #### Modifying the Partition Table Description File
-```shell
-
+```text
 diff --git a/device/rockchip/.chips/rk3576/parameter-ab.txt b/device/rockchip/.chips/rk3576/parameter-ab.txt
 index efae0c58f..b33b68ea5 100644
 --- a/device/rockchip/.chips/rk3576/parameter-ab.txt
@@ -130,11 +129,10 @@ index efae0c58f..b33b68ea5 100644
 +uuid:system_b=920f0000-0000-480f-8000-4b5900004973
 +uuid:boot_a=83000000-0000-404a-8000-4565000029ca
 \ No newline at end of file
-
 ```
 
 #### Modifying the updateEngine Application
-```shell
+```text
 diff --git a/external/recovery/update_engine/rktools.c b/external/recovery/update_engine/rktools.c
 index cd909df82..06bd82e30 100644
 --- a/external/recovery/update_engine/rktools.c
@@ -147,66 +145,59 @@ index cd909df82..06bd82e30 100644
      if (slot != NULL) {
          slot = strstr(slot, "=");
          if (slot != NULL && *(++slot) == '_') {
-
 ```
 
 ## Verification
-Rebuild the image.
+1. Rebuild the image.
 
-**Note: Delete OK3576-linux-source/prebuilts/forlinx/rk3576/buildroot/rootfs.ext4 and rebuild the file system so that the updateEngine tool is updated.**
+Note: delete `OK3576-linux-source/prebuilts/forlinx/rk3576/buildroot/rootfs.ext4` and rebuild the filesystem so that the `updateEngine` tool is updated.
 
-```plain
-./build.sh 
+```text
+./build.sh
 ```
 
-Flash sdk/rockdev/update.img
+2. Flash `sdk/rockdev/update.img`.
 
-Read the device partition table to see the A/B images and system.
+Reading the device partition table shows the A/B images and system.
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/OK3576_Buildroot_AB_Partitioning_6.1.118-EN/02_Rockchip_Development_Tool_EN.png)
+![A/B partition table](https://cdn.nlark.com/yuque/0/2026/png/45411062/1773983635830-49bade52-219f-467e-8611-0caf5455fe4f.png)
 
-Replacing the updateEngine Tool
+3. Replace the `updateEngine` tool.
 
-The /usr/bin/updateEngine installed by default in the Buildroot file system is outdated and does not match the current system; running it will exit immediately.
+The `/usr/bin/updateEngine` installed by default in the Buildroot filesystem is old and does not match the current system; running it exits immediately.
 
-Manually copy **SDK/buildroot/output/rockchip_ok3576-c/build/recovery-develop/updateEngine** to the development board.
+Manually copy `SDK/buildroot/output/rockchip_ok3576-c/build/recovery-develop/updateEngine` to the development board.
 
-To mark the current partition as bootable through misc, run this after the system has booted successfully, indicating a successful startup:
+To set the current partition as bootable through misc, run the following after the system has booted successfully, marking the system as successfully started:
 
-```plain
+```text
 ./updateEngine --misc=now
 ```
 
-Boot the other partition
+To boot the other partition:
 
-```plain
+```text
 ./updateEngine --misc=other --reboot
 ```
 
-Procedure:
+Process description:
 
-- Write a command at offset 4K in misc; this command boots the other partition;
+1. Write a command to the misc offset 4K; this command instructs the system to boot the other partition.
+2. Reboot.
+   Optional parameter: `--reboot`; if omitted, the machine does not reboot immediately and the change takes effect at the next reboot.
 
-- Reboot
-  Optional parameters:
-  
-- --reboot: If omitted, the machine will not reboot immediately; the change takes effect on the next reboot.
+Note: the `updateEngine` program sets this automatically after the OTA upgrade finishes; no manual setting is needed.
 
-**Note: The updateEngine program sets this automatically after an OTA upgrade; no manual setting is needed.**
+### Tips
 
-## Tips
+#### reset retry Mode
+Note that the default configuration is `reset retry` mode, so in the U-Boot log (the red line below), `successful_boot` is always 0. This is a healthy state, not a failure to mark success.
 
-### Reset retry Mode
+The real "boot health counter" is `tries_remain`. Each normal boot of slot **A** decrements it by 1 and writes it back. After the system boots successfully, run `updateEngine --misc=now` to restore it to 7.
 
-Note that the default configuration is reset retry mode, so in the U-Boot log (the red line below), successful_boot is always 0. This indicates a healthy state, not a failure to mark the boot as successful.
+If slot **A** fails to boot repeatedly, or if `updateEngine --misc=now` is not run after a successful boot, `tries_remain` decreases to 0 and U-Boot rolls back to slot **B**.
 
-The actual "boot health counter" is **tries_remain**. Each normal boot of slot **A** decrements it by 1 and writes the value back;
-
-After the system boots normally, run updateEngine --misc=now to restore it to 7.
-
-If slot **A** fails to boot repeatedly, or if updateEngine --misc=now is not run after a successful boot, **tries-remain** decreases to 0 and U-Boot rolls back to slot **B**.
-
-```shell
+```text
 U-Boot 2017.09 (Jul 07 2026 - 18:23:25 +0800)
 
 Model: Forlinx OK3576-C board
@@ -230,29 +221,28 @@ resource: sha256+
 FIT: no signed, no conf required
 ```
 
-### Successful_boot Mode
+#### successful_boot Mode
+If this mode is selected, after one successful boot, running `updateEngine --misc=now` acts as a permanent mark and no rollback occurs.
 
-In this mode, after one successful boot, running updateEngine --misc=now permanently marks the boot as successful and disables rollback.
+The U-Boot startup log changes to:
 
-The U-Boot log then shows:
-
-```shell
+```text
 A/B-slot: _a, successful: 1, tries-remain: 0
 ```
 
-### Checking Whether updateEngine Is the Correct Version
-```shell
+#### Checking Whether the updateEngine Application Is the Correct Version
+```text
 strings /usr/bin/updateEngine | grep slotsuffix
 ```
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/OK3576_Buildroot_AB_Partitioning_6.1.118-EN/image.png)
+![Checking the updateEngine version](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783655468860-894e5967-00bf-4e3f-ba32-35da7f000303.png)
 
-If the output does not contain **android_slotsuffix**, it is an old, incorrect binary.
+If the returned information does not contain `android_slotsuffix`, the binary is the old, incorrect one.
 
-### Automatically Marking a Successful Boot at Startup
-In reset retry mode, to automatically mark a successful boot when the system starts, configure a startup script.
+## Automatically Marking a Successful Boot at Startup
+In `reset retry` mode, to automatically mark a successful boot when the system starts, configure a startup script:
 
-```shell
+```text
 root@OK3576-C-buildroot:~# cat /etc/init.d/S99_bootcontrol
 case "$1" in
   start)
@@ -267,7 +257,6 @@ case "$1" in
         ;;
 esac
 exit 0
-
 ```
 
-Modify this script; the highlighted area is the **actual path to the updateEngine tool**.
+Modify this script; the highlighted path is the actual path of the `updateEngine` tool.
