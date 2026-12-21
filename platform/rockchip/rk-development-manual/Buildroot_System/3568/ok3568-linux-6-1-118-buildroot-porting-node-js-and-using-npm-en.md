@@ -31,13 +31,13 @@ Enable the Node.js and npm options in the configuration menu.
 
 ### 3.1 Building the Node.js Package
 
-```bash
+```text
 forlinx@ubuntu:~/OK3568-linux-source/buildroot$ make O=output/rockchip_ok3568-c nodejs
 ```
 
 After the build completes, the artifacts are automatically installed in the Buildroot target directory:
 
-```bash
+```text
 forlinx@ubuntu:~/OK3568-linux-source/buildroot$ ls -lh output/rockchip_ok3568-c/target/usr/bin/node
 -rwxr-xr-x 1 forlinx forlinx 48M target/usr/bin/node
 forlinx@ubuntu:~/OK3568-linux-source/buildroot$ ls output/rockchip_ok3568-c/target/usr/bin/npm -la
@@ -56,7 +56,7 @@ make[1]: *** [.../build/nodejs-src-20.11.1/.stamp_configured] Error 1
 
 To fix this, clean the host Python 3 so that it is rebuilt with the new configuration, then continue building Node.js:
 
-```bash
+```text
 forlinx@ubuntu:~/OK3568-linux-source/buildroot$ make O=output/rockchip_ok3568-c host-python3-dirclean
 forlinx@ubuntu:~/OK3568-linux-source/buildroot$ make O=output/rockchip_ok3568-c nodejs
 ```
@@ -64,7 +64,7 @@ forlinx@ubuntu:~/OK3568-linux-source/buildroot$ make O=output/rockchip_ok3568-c 
 ### 3.3 Repackaging the Filesystem Image
 Perform a full build or build the filesystem separately:
 
-```bash
+```text
 forlinx@ubuntu:~/OK3568-linux-source$ ./build.sh updateimg
 ```
 
@@ -84,7 +84,7 @@ hello from arm64 linux
 
 Run a comprehensive test:
 
-```bash
+```text
 root@OK3568-C-buildroot:~# node -e 'const crypto=require("crypto"); const os=require("os"); console.log(os.platform(), os.arch(), crypto.createHash("sha256").update("ok3568").digest("hex").slice(0,12))'
 ```
 
@@ -95,7 +95,7 @@ root@OK3568-C-buildroot:~# node -e 'const crypto=require("crypto"); const os=req
 ### 5.1 Online Installation
 When DNS and the gateway are configured correctly on the board, npm can be used directly. The default registry is the official npm registry; a domestic mirror can be used to speed up downloads.
 
-```bash
+```text
 npm install express          # official registry
 npm config set registry https://registry.npmmirror.com   # use a domestic mirror (optional)
 ```
@@ -103,7 +103,7 @@ npm config set registry https://registry.npmmirror.com   # use a domestic mirror
 ### 5.2 Offline Installation
 Method 1: Install a single `.tgz` package offline. Use npm on an x86 virtual machine to download and package the module, copy it to the board, and install it locally:
 
-```bash
+```text
 forlinx@ubuntu:~$ npm pack ms@2.1.3        # generates ms-2.1.3.tgz
 # After copying to the board:
 root@OK3568-C-buildroot:~# mkdir -p /data/npmtest && cd /data/npmtest

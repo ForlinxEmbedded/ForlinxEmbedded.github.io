@@ -31,34 +31,34 @@ Copy the lvgl and lv _ drivers folders to the lv _ port _ Linux _ frame _ buffer
 
  2.1 Modify lv_port_linux_frame_buffer/lv_conf.h file
 
-```c
+```text
 /* clang-format off */
 #if 1 /*Set it to "1" to enable content*/
 ```
 
-```c
+```text
 /*Color depth: 1 (1 byte per pixel), 8 (RGB332), 16 (RGB565), 32 (ARGB8888)*/
 #define LV_COLOR_DEPTH 32
 ```
 
-```c
+```text
 /*1: use custom malloc/free, 0: use the built-in `lv_mem_alloc()` and `lv_mem_free()`*/
 #define LV_MEM_CUSTOM 1
 ```
 
-```c
+```text
 /*Show some widget. It might be required to increase `LV_MEM_SIZE` */
 #define LV_USE_DEMO_WIDGETS        1
 ```
 
  2.2 Modify lv_port_linux_frame_buffer/lv_drv_conf.h file 
 
-```c
+```text
 /* clang-format off */
 #if 1 /*Set it to "1" to enable the content*/
 ```
 
-```c
+```text
 #ifndef USE_FBDEV
 #endif
 
@@ -66,7 +66,7 @@ Copy the lvgl and lv _ drivers folders to the lv _ port _ Linux _ frame _ buffer
 #endif
 ```
 
-```c
+```text
 #ifndef USE_EVDEV
 #endif
 
@@ -74,35 +74,35 @@ Copy the lvgl and lv _ drivers folders to the lv _ port _ Linux _ frame _ buffer
 #endif
 ```
 
-```c
+```text
 #if USE_EVDEV || USE_BSD_EVDEV
 ```
 
-```c
+```text
 ```
 
-```c
+```text
 #endif  /*USE_EVDEV*/
 ```
 
 2.3 Modify lv_port_linux_frame_buffer/main.c file 
 
-```c
+```text
 #define DISP_BUF_SIZE (600 * 1024)
 ```
 
-```c
+```text
 disp_drv.hor_res    = 1024;
 disp_drv.ver_res    = 600;
 ```
 
 2.4 Modify lv_port_linux_frame_buffer/Makefile file 
 
-```c
+```text
 CC ?= aarch64-buildroot-linux-gnu-gcc
 ```
 
-```c
+```text
 CFLAGS ?= -O3 -g0 -I$(LVGL_DIR)/ # -Wall -Wshadow -Wundef -Wmissing-prototypes -Wno-discarded-qualifiers -Wall -Wextra -Wno-unused-function -Wno-error=strict-prototypes -
 Wpointer-arith -fno-strict-aliasing -Wno-error=cpp -Wuninitialized -Wmaybe-uninitialized
 -Wno-unused-parameter -Wno-missing-field-initializers -Wtype-limits -Wsizeof-pointer-

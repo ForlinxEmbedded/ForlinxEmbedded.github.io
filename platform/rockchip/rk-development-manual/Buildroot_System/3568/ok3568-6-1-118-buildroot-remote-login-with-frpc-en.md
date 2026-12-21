@@ -43,7 +43,7 @@ Configure `frpc.toml` on the client and `frps.toml` on the server:
 
 Client configuration (`frpc.toml`):
 
-```diff
+```text
 serverAddr = "172.20.2.158"   # frps server IP address
 serverPort = 7000
 auth.token = "123456"
@@ -58,7 +58,7 @@ remotePort = 6000        # tunnel port opened on the frps server; used for login
 
 Server configuration (`frps.toml`):
 
-```diff
+```text
 bindPort = 7000
 auth.token = "123456"    # token; must match the client
 # Allow frp to use port 6000 externally
@@ -69,13 +69,13 @@ allowPorts = [
 
 Start frps on the OK3562 server:
 
-```diff
+```text
 ./frps -c frps.toml
 ```
 
 Start frpc on the OK3568 client:
 
-```diff
+```text
 ./frpc -c frpc.toml
 ```
 

@@ -26,7 +26,7 @@ This section must be understood before troubleshooting HDMI problems.
 
 The RK3568 has one HDMI TX interface (HDMI 2.0, register base address `fe0a0000`, maximum `4096x2304@60Hz`). In the kernel device tree `OK3568-C-common.dtsi`, the `&hdmi`, `&hdmi_in_vp0/vp1`, and `&route_hdmi` nodes are disabled by default:
 
-```shell
+```text
 &hdmi {
 	status = "disabled";
 	rockchip,phy-table =
@@ -57,7 +57,7 @@ The OK3568-C supports five mainstream display interfaces by default: MIPI, EDP, 
 ### 4.1 Method 1: U-Boot Menu
 Press Ctrl+C at startup to enter the U-Boot command line:
 
-```shell
+```text
 Hit key to stop autoboot('CTRL+C'):  0
 ---------------------------------------------
 0:Exit to console
@@ -68,7 +68,7 @@ Hit key to stop autoboot('CTRL+C'):  0
 
 Enter `2` to open the display type selection menu:
 
-```shell
+```text
 ---------------------------------------------
 hdmi==>hdmi mipi_edp==>mipi lvds_rgb=>lvds
 Select  display
@@ -83,7 +83,7 @@ Enter the corresponding number. The selection is written to an environment varia
 ### 4.2 Method 2: Device Tree Node
 Modify the `forlinx_control` node under the root node in `OK3568-C-common.dtsi`, then rebuild and flash the kernel. U-Boot will use the node properties as authoritative. This method is suitable for fixing the default display configuration in mass-produced firmware.
 
-```shell
+```text
 forlinx_control {
 	status = "okay";
 	video-hdmi = "hdmi";	/* hdmi / off */
@@ -95,7 +95,7 @@ forlinx_control {
 ### 4.3 Method 3: U-Boot Environment Variables
 Operate directly in the U-Boot command line:
 
-```shell
+```text
 setenv video_hdmi hdmi
 setenv video_mipi_edp off
 setenv video_lvds_rgb off
@@ -141,7 +141,7 @@ For Android 11, see [OK3568 4.19.193 Android11 Fixing HDMI Hot-Plug Issues](http
 ## 8. HDMI Audio
 HDMI audio device numbers differ between systems. Check them first with `aplay -l`:
 
-```shell
+```text
 | System | HDMI Audio Device |
 | --- | --- |
 | Buildroot / Linux 5.10 / Linux 6.1 | hw:1,0 |
@@ -150,13 +150,13 @@ HDMI audio device numbers differ between systems. Check them first with `aplay -
 
 Playback test:
 
-```shell
+```text
 gst-play-1.0 /userdata/media/test.mp3 --audiosink="alsasink device=hw:1,0"
 ```
 
 ## 9. Common Debugging Commands
 
-```shell
+```text
 dmesg | grep -iE "hdmi|edid"                     # driver loading / HPD / EDID logs
 cat /sys/kernel/debug/dri/0/summary              # display pipeline summary
 ls /sys/class/drm/                               # enumerate connectors

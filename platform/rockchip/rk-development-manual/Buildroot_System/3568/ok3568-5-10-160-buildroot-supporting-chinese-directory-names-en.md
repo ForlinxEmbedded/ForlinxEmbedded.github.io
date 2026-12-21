@@ -22,7 +22,7 @@ This document was verified on the OK3568 Linux 5.10.160 system. It describes how
 
 ## 2. Enabling the Graphical Configuration Interface
 
-```shell
+```text
 forlinx@ubuntu:~$ cd git-3568-linux5.10/OK3568-linux-sdk5.10/device/rockchip/common/scripts
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10/device/rockchip/common/scripts$ vi mk-buildroot.sh
 ```
@@ -35,7 +35,7 @@ Comment out the highlighted lines shown below.
 
 ### 3.1 Open the BusyBox Configuration
 
-```shell
+```text
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10$ cd buildroot/output/OK3568/
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10/buildroot/output/OK3568$ make ARCH=arm64 busybox-menuconfig
 ```
@@ -52,7 +52,7 @@ In the **Settings** menu, select the Unicode-related options shown below.
 
 ### 4.1 Open the Buildroot Configuration
 
-```shell
+```text
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10$ cd buildroot/output/OK3568/
 forlinx@ubuntu:~/git-3568-linux5.10/OK3568-linux-sdk5.10/buildroot/output/OK3568$ make menuconfig
 ```
@@ -78,7 +78,7 @@ Rebuild the filesystem and flash the generated `rootfs.img` from the `rockdev` d
 
 ## 5. Modifying the Board Environment
 
-```shell
+```text
 root@OK3568-buildroot:~# vi /etc/profile
 ```
 

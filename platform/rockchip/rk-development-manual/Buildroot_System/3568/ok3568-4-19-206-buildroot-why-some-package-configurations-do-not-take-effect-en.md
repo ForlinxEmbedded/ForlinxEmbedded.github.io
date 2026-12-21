@@ -72,7 +72,7 @@ Manually unzip the package to the root directory of the development board to tak
 
 A full Linux 5.10 kernel compilation does not automatically rebuild the filesystem. Please first execute: ./build.sh buildroot
 
-```markdown
+```text
 forlinx@ubuntu22:~/3568/OK3568-linux-source/buildroot/output/OK3568/build$ rm -rf python3-3.10.5
 forlinx@ubuntu22:~/3568/OK3568-linux-source/buildroot/output/OK3568/build$ cd ../../../../
 forlinx@ubuntu22:~/3568/OK3568-linux-source$ ./build.sh

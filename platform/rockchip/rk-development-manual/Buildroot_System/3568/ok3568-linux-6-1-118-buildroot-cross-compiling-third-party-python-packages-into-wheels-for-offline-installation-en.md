@@ -31,7 +31,7 @@ Cross-compilation uses `crossenv`, which builds wheels based on the Buildroot ho
 ## 3. Setting Up the Cross-Compilation Environment
 The scripts in the following directory encapsulate all steps (see the Appendix at the end of this document):
 
-```bash
+```text
 forlinx@ubuntu:~$ cd /home/forlinx/xhdl_debug/wheel_build
 forlinx@ubuntu:~/xhdl_debug/wheel_build$ ./setup_env.sh
 ...
@@ -43,7 +43,7 @@ platform: linux-aarch64
 
 The core steps of the script are shown below. If the environment path differs, only change the `BR=` variable.
 
-```bash
+```text
 BR=<SDK>/buildroot/output/rockchip_ok3568-c
 SYS=$BR/host/aarch64-buildroot-linux-gnu/sysroot
 
@@ -71,7 +71,7 @@ cross-pip3 install -U 'setuptools>=77' wheel
 
 ### 4.1 Pure Python Packages
 
-```bash
+```text
 forlinx@ubuntu:~/xhdl_debug/wheel_build$ . ./cross311/bin/activate
 (cross311) forlinx@ubuntu:~/xhdl_debug/wheel_build$ export PKG_CONFIG_PATH=$PWD/ffi-fix
 (cross311) forlinx@ubuntu:~/xhdl_debug/wheel_build$ cross-pip3 wheel --no-deps pyserial -w wheels/
@@ -80,7 +80,7 @@ Successfully built pyserial
 
 ### 4.2 Packages with C Extensions
 
-```bash
+```text
 (cross311) forlinx@ubuntu:~/xhdl_debug/wheel_build$ cross-pip3 wheel --no-deps cffi -w wheels/
 Successfully built cffi
 (cross311) forlinx@ubuntu:~/xhdl_debug/wheel_build$ cross-pip3 wheel --no-deps pycryptodome -w wheels/
@@ -89,7 +89,7 @@ Successfully built pycryptodome
 
 The `.so` file names inside a built wheel may contain an `x86_64` suffix, which will cause import failures on the board. Rename them with post-processing:
 
-```bash
+```text
 (cross311) forlinx@ubuntu:~/xhdl_debug/wheel_build$ python3 fix_wheel_sonames.py wheels/cffi-2.1.1-cp311-cp311-linux_aarch64.whl
 fixed 1 file(s) in cffi-2.1.1-cp311-cp311-linux_aarch64.whl: x86_64-linux-gnu -> aarch64-linux-gnu
 ```
@@ -97,14 +97,14 @@ fixed 1 file(s) in cffi-2.1.1-cp311-cp311-linux_aarch64.whl: x86_64-linux-gnu ->
 ### 4.3 numpy
 numpy 2.3 and later require Python 3.12 or newer. With Python 3.11 on the board, use 2.2.x (this document uses 2.2.6). The numpy Meson build cannot automatically detect cross-compilation, so a cross file must be provided:
 
-```bash
+```text
 forlinx@ubuntu:~/xhdl_debug/wheel_build$ ./build_numpy.sh     # approximately 20-40 minutes
 Successfully built numpy
 ```
 
 Apply the same post-processing to the numpy wheel:
 
-```bash
+```text
 (cross311) forlinx@ubuntu:~/xhdl_debug/wheel_build$ python3 fix_wheel_sonames.py wheels/numpy-2.2.6-cp311-cp311-linux_aarch64.whl
 fixed 19 file(s) in numpy-2.2.6-cp311-cp311-linux_aarch64.whl: x86_64-linux-gnu -> aarch64-linux-gnu
 ```
@@ -165,7 +165,7 @@ root@OK3568-C-buildroot:~#
 ## Appendix
 Verification script `/data/verify.py`:
 
-```python
+```text
 import serial, cffi, numpy
 from Crypto.Cipher import AES
 print('pyserial:', serial.__version__)

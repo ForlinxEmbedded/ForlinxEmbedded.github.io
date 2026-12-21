@@ -27,7 +27,7 @@ Set Up Environment Variables:
 
 After configuring the environment variables, you can directly invoke the cross-compilation toolchain from the command line.
 
-```c
+```text
 export 	PATH=$PATH:/home/forlinx/ok3568/OK3568-linux-source/prebuilts/gcc/linux-x86/aarch64/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu/bin
 ```
 
@@ -41,7 +41,7 @@ Use the network cable to connect the development board and the computer, and set
 
 3\. Compile the application in the development environment;
 
-```c
+```text
 aarch64-linux-gnu-gcc -g gpiotest.c -o gpiotest
 ```
 
@@ -51,7 +51,7 @@ aarch64-linux-gnu-gcc -g gpiotest.c -o gpiotest
 
 Copy the gpiotest executable file to the development board and execute the following command:
 
-```c
+```text
 gdbserver 172.16.0.169:2345 gpiotest
 ```
 
@@ -63,7 +63,7 @@ Change to the gpiotest executable directory:
 
 Execute the following command:
 
-```c
+```text
 arch64-linux-gnu-gdb ./gpiotest
 target remote 172.16.0.169:2345
 ```

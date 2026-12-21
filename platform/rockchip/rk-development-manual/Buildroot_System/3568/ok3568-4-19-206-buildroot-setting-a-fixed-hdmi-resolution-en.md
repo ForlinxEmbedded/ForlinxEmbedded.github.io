@@ -33,7 +33,7 @@ View supported resolution.
 
 Modify /etc/xdg/weston/weston.ini.
 
-```makefile
+```text
 [output]
 name=HDMI-A-1 //corresponds to the above list, with card0- removed
 mode=1280x960 ///valid resolution supported by the screen
@@ -56,7 +56,7 @@ scale=1 //zoom factor, which must be an integer multiple
 
 Source file location: **`kernel/drivers/gpu/drm/bridge/synopsys/dw-hdmi.c`**
 
-```c
+```text
 static int dw_hdmi_connector_get_modes(struct drm_connector *connector)
 {
     struct dw_hdmi *hdmi = container_of(connector, struct dw_hdmi,

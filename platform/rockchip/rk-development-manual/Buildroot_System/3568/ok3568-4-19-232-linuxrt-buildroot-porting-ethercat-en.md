@@ -87,7 +87,7 @@ The error focus is:./igh-ethercat-1.5.2/examples/mini/mini. C init _ timer probl
 
 Solution:
 
-```c
+```text
 //Modify row 495 of the corresponding igh-ethercat-1.5.2/examples/mini/mini. C to read as follows:
 
     printk(KERN_INFO PFX "Starting cyclic sample thread.\n");
@@ -120,7 +120,7 @@ The key error is:./igh-ethercat-1.5.2/master/cdev. C.
 Solution:   
 65 line:
 
-```c
+```text
 #define PAGE_FAULT_VERSION KERNEL_VERSION(2, 6, 23)
  
 #if LINUX_VERSION_CODE >= PAGE_FAULT_VERSION
@@ -134,7 +134,7 @@ static struct page *eccdev_vma_nopage(
 
 259 line:
 
-```c
+```text
 //static int eccdev_vma_fault(
  //   #if LINUX_VERSION_CODE < KERNEL_VERSION(5, 4, 0)
 // vm_area_struct *vma, /**< Virtual memory area. */
@@ -147,7 +147,7 @@ static vm_fault_t eccdev_vma_fault(struct vm_area_struct *vma)
 
 278 line:
 
-```c
+```text
 EC_MASTER_DBG(priv->cdev->master, 1, "Vma fault, virtual_address = %p,"
             " offset = %lu, page = %p\n", vmf->virtual_address, offset, page);
 Modify to 
@@ -174,7 +174,7 @@ Error is still reported when recompiling after modification
 The key points of error reporting are: igh-ethercat-1.5.2/./devices/generic. C:   
 Solution:
 
-```c
+```text
 //Add NET_NAME_UNKNOWN in line 152 
 dev->netdev = alloc_netdev(sizeof(ec_gen_device_t *), &null, NET_NAME_UNKNOWN, ether_setup);
  
@@ -215,7 +215,7 @@ Ifconfig # Check if there are currently available NIC devices
 
  Ifconfig eth0 # View the mac address of the NIC device
 
-```shell
+```text
 root@OK3568-C-buildroot:/# ifconfig eth0
 eth0      Link encap:Ethernet  HWaddr 72:D0:18:BC:C8:C9
           BROADCAST MULTICAST  MTU:1500  Metric:1
@@ -228,7 +228,7 @@ eth0      Link encap:Ethernet  HWaddr 72:D0:18:BC:C8:C9
 
 You can see HWaddr 72:D0:18:BC:C8:C9, and then configure it in the (development board)/etc/sysconfig/ethercat file.
 
-```shell
+```text
 MASTER0_DEVICE="72:D0:18:BC:C8:C9"
 MASTER0_BACKUP="72:D0:18:BC:C8:C9"
 MODPROBE_FLAGS="-b"
@@ -236,7 +236,7 @@ MODPROBE_FLAGS="-b"
 
 Execute/etc/init.d/ethercat start
 
-```shell
+```text
 root@OK3568-C-buildroot:/# /etc/init.d/ethercat start
 Starting EtherCAT master 1.5.2 [  253.539612] ec_master: loading out-of-tree module taints kernel.
 [  253.555547] EtherCAT: Master driver 1.5.2 2eff7c993a63
@@ -247,7 +247,7 @@ root@OK3568-C-buildroot:/# [  253.555648] EtherCAT WARNING 0: Ignoring backup MA
 
 Execute ethercat master
 
-```shell
+```text
 root@OK3568-C-buildroot:/# ethercat master
 Master0
   Phase: Waiting for device(s)...
@@ -285,7 +285,7 @@ Master0
 
 Execute ethercat slaves.
 
-```shell
+```text
 root@OK3568-C-buildroot:/# ethercat slaves
 root@OK3568-C-buildroot:/#
 ```

@@ -23,7 +23,7 @@ This document describes how to add a custom device tree for the OK3568 and selec
 ### 2.1 Adding the Device Tree
 Add the customer's device tree file under `kernel/arch/arm64/boot/dts/rockchip/`. It is recommended that the file include the Forlinx device tree:
 
-```shell
+```text
 forlinx@ubuntu:~/work/OK3568_Linux_fs$ vi kernel/arch/arm64/boot/dts/rockchip/OK3568-new.dts
 
 #include "OK3568-C-common.dtsi"            /* include the Forlinx device tree */
@@ -38,7 +38,7 @@ forlinx@ubuntu:~/work/OK3568_Linux_fs$ vi kernel/arch/arm64/boot/dts/rockchip/OK
 ### 2.2 Locating the Configuration
 Change to `OK3568_Linux_fs/device/rockchip/.chips/` and open `OK3568/OK3568-C-linux_defconfig` to review the existing configuration format:
 
-```shell
+```text
 forlinx@ubuntu:~/work/OK3568_Linux_fs$ cd device/rockchip/.chips/
 forlinx@ubuntu:~/work/OK3568_Linux_fs/device/rockchip/.chips$ vi OK3568/OK3568-C-linux_defconfig
 RK_KERNEL_CFG=OK3568-C-linux_defconfig
@@ -52,7 +52,7 @@ RK_USE_FIT_IMG=y
 ### 2.3 Adding a Configuration File
 Create a new configuration file based on the existing `defconfig` and fill it in using the same format:
 
-```shell
+```text
 forlinx@ubuntu:~/work/OK3568_Linux_fs/device/rockchip/.chips$ mkdir OK3568_new
 forlinx@ubuntu:~/work/OK3568_Linux_fs/device/rockchip/.chips$ cd OK3568-new/
 forlinx@ubuntu:~/work/OK3568_Linux_fs/device/rockchip/.chips/OK3568-new$ cp ../OK3568/* ./
@@ -73,7 +73,7 @@ RK_USE_FIT_IMG=y
 
 ### 2.4 Selecting the Configuration
 
-```shell
+```text
 forlinx@ubuntu:~/work/OK3568_Linux_fs/device/rockchip/.chips/OK3568-new$ cd ../../../..
 forlinx@ubuntu:~/work/OK3568_Linux_fs$ ./build.sh chip
 Log saved at /home/forlinx/work/OK3568_Linux_fs/output/sessions/2025-07-25_09-44-11

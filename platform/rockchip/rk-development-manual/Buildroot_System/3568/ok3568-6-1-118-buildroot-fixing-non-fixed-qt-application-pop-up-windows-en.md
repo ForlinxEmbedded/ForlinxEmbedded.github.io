@@ -24,7 +24,7 @@ Pop-up windows opened by a customer application appear at a different position e
 ## 3. Solution
 Apply a position patch to `qtwayland` to restore the application-side `move()` capability.
 
-```shell
+```text
 +    if (m_window) {
 +        QPoint position = m_window->geometry().topLeft();
 +        if (m_position == position)
@@ -38,7 +38,7 @@ Apply a position patch to `qtwayland` to restore the application-side `move()` c
 
 Add the member `QPoint m_position;` to the header file `qwaylandxdgshell_p.h`:
 
-```shell
+```text
 diff --git a/src/plugins/shellintegration/xdg-shell/qwaylandxdgshell_p.h b/src/plugins/shellintegration/xdg-shell/qwaylandxdgshell_p.h
 index f77a4d4ba..babe8a944 100644
 --- a/src/plugins/shellintegration/xdg-shell/qwaylandxdgshell_p.h
@@ -60,7 +60,7 @@ Place the patch in `buildroot/package/qt5/qt5wayland/`. There is no need to run 
 
 If `qtwayland` has been unpacked before, delete the old unpacked directory; otherwise, the patch will not take effect:
 
-```shell
+```text
 cd buildroot
 rm -rf output/rockchip_ok3568-c/build/qt5wayland-*/
 ```

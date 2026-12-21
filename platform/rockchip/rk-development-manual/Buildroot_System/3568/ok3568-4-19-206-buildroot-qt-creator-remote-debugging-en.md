@@ -25,7 +25,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Install debugging software in Ubuntu virtual machine.
 
-```c
+```text
 sudo apt-get install gdb-multiarch
 ```
 
