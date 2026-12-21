@@ -1,15 +1,10 @@
-
 Product Design Process
 =========================
-
-
 
 .. toctree::
    :maxdepth: 2
 
-   RK_Series_Development_Boards-Customized_File_System_Partition_Sizes
-   RK_Series_Development_Boards-Self-Selected_Screen_Adaptation
-
-
-  
-
+   rk-series-development-boards-boot-logo-and-animation-replacement-en
+   rk-series-development-boards-custom-file-system-partition-sizes-en
+   rk-series-development-boards-display-and-touch-rotation-en
+   rk-series-development-boards-self-selected-screen-adaptation-en
