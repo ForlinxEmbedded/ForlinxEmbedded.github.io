@@ -19,17 +19,18 @@ RK Platform Developer Guide
 .. toctree::
    :caption: RK Development Manual
    :maxdepth: 3
-
-   AI_Deployment/index
-   AMP_System/index
+   
    Common_Commands/index
    Product_Design_Process/index
    Interfaces/index
+   AMP_System/index
    Buildroot_System/index
    Forlinx_Desktop_System/index
    Android_OS/index
    Debian_OS/index
+   AI_Deployment/index
    General_Platform_Skills_Knowledge/index
+   FAQ/index
 
 
 
