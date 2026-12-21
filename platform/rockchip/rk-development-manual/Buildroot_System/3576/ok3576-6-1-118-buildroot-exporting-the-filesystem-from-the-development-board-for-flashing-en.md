@@ -38,25 +38,25 @@ Prepare a TF card of 64 GB or larger (depending on the image size) and format it
 
 Copy `ntfs-3g`, `update.sh`, and `Image_pack_tools` to the TF card.
 
-![Tools copied to the TF card](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787710804344-9a550154-49a2-4118-a889-1933c61fa93d.png)
+![Tools copied to the TF card](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787710804344_9a550154_49a2_4118_a889_1933c61fa93d.png)
 
 Unpack the factory image `update.img` as shown below.
 
-![Unpacking update.img](https://cdn.nlark.com/yuque/0/2026/png/60826624/1793329971579-a26faa3d-e85c-4da7-9eb7-4da6d9e48f8d.png)
+![Unpacking update.img](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1793329971579_a26faa3d_e85c_4da7_9eb7_4da6d9e48f8d.png)
 
 Copy the three files `MiniLoaderAll.bin`, `package-file`, and `parameter.txt` from the `Output/Android` directory to the `Image_pack_tools` folder.
 
-![Copying loader files](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787710753897-4de43554-eed6-4a73-8357-a5030d4ce1cd.png)
+![Copying loader files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787710753897_4de43554_eed6_4a73_8357_a5030d4ce1cd.png)
 
 Copy `misc.img`, `oem.img`, `recovery.img`, `uboot.img`, and `env.img` from the `Output/Android/Image` directory to the `Image_pack_tools` folder.
 
-![Copying image files](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787726869405-4141907e-8d03-47d2-b64d-85da5f5bd175.png)
+![Copying image files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787726869405_4141907e_8d03_47d2_b64d_85da5f5bd175.png)
 
 If you have modified the kernel image yourself, copy your generated `boot.img` to `Image_pack_tools` (if not, copy the unpacked `boot.img` there).
 
 After copying, the `Image_pack_tools` folder contains the following files:
 
-![Image_pack_tools contents](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787727143481-f30be34f-ebb2-4d32-b7b8-b7a005949aff.png)
+![Image_pack_tools contents](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787727143481_f30be34f_ebb2_4d32_b7b8_b7a005949aff.png)
 
 During the operation, check the actual system partitions and modify the MMC partitions in `update.sh` accordingly.
 
@@ -70,7 +70,7 @@ During the operation, check the actual system partitions and modify the MMC part
 # ./update.sh
 ```
 
-![Export in progress](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787724108779-c842a630-12bb-4921-997f-e81757b119f1.png)
+![Export in progress](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787724108779_c842a630_12bb_4921_997f_e81757b119f1.png)
 
 After the copy completes, the blue LED on the SoM changes from steady on to a heartbeat pattern.
 
@@ -84,7 +84,7 @@ forlinx@OK3576:~/test$ cd Image_pack_tools
 forlinx@OK3576:~/test/Image_pack_tools$ ls
 ```
 
-![Directory listing](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787724222241-d1d78c64-e9ad-4b3f-8fc4-588104ed128b.png)
+![Directory listing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787724222241_d1d78c64_e9ad_4b3f_8fc4_588104ed128b.png)
 
 ```text
 forlinx@OK3576:~/test/Image_pack_tools$ ./rk3576-mkupdate.sh
@@ -100,13 +100,13 @@ Error:No found parameter!
 
 To fix it, modify the addresses in the red boxes in the image below as indicated. Alternatively, create an `Image` folder under `Image_pack_tools` and copy the required images—`parameter.txt`, `MiniLoaderAll.bin`, `boot.img`, `misc.img`, `env.img`, `oem.img`, `recovery.img`, `rootfs.img`, `userdata.img`, and `uboot.img`—from the `Image_pack_tools` directory into it.
 
-![Fixing the parameter paths](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787724574706-c8595ffe-bb27-4e0a-add9-3859eabd9e05.png)
+![Fixing the parameter paths](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787724574706_c8595ffe_bb27_4e0a_add9_3859eabd9e05.png)
 
 Generate the `update.img` image.
 
-![Generated image](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787725580354-fc94c285-ab80-4726-9cb7-15bdb195cc80.png)
+![Generated image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787725580354_fc94c285_ab80_4726_9cb7_15bdb195cc80.png)
 
-![Generated image 2](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787725618039-9a325b3c-0fca-45ff-b30e-ade996ff7f4e.png)
+![Generated image 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-exporting-the-filesystem-from-the-development-board-for-flashing-en/1787725618039_9a325b3c_0fca_45ff_b30e_ade996ff7f4e.png)
 
 Flash the generated image to the development board to confirm that it is consistent.
 

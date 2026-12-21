@@ -29,7 +29,7 @@ Place `0008-qwaylandxdgshellv6-Support-setting-window-position.patch` in the pat
 
 [0008-qwaylandxdgshellv6-Support-setting-window-position.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2026/patch/60826624/1793326987863-03c2d695-202c-4aed-88af-2f121b53759d.patch)
 
-![Patch path](https://cdn.nlark.com/yuque/0/2026/png/60826624/1793323187702-5e1a9412-92df-4053-ab20-c976d3949a96.png)
+![Patch path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-fixing-the-position-of-pop-up-windows-in-qt-applications-en/1793323187702_5e1a9412_92df_4053_ab20_c976d3949a96.png)
 
 If the project was built before (determined by whether the `qt5wayland-*` folder exists), delete the previously generated build files before rebuilding:
 
@@ -44,7 +44,7 @@ If you do not want to flash an image, you can update by replacing the library fi
 
 The compiled `libxdg-shell.so` is located in `buildroot/output/rockchip_ok3576-c/build/qt5wayland-*/plugins/wayland-shell-integration`.
 
-![Compiled library path](https://cdn.nlark.com/yuque/0/2026/png/60826624/1793325677350-526a6eb8-9661-4c82-b108-301bb3e84d8c.png)
+![Compiled library path](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-fixing-the-position-of-pop-up-windows-in-qt-applications-en/1793325677350_526a6eb8_9661_4c82_b108_301bb3e84d8c.png)
 
 Test executable: [untitled_2.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/60826624/1793327110844-262f6f02-602b-4f96-8ebb-a30fa939c713.zip).
 

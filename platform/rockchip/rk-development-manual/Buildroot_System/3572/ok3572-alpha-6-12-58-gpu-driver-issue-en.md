@@ -21,7 +21,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 - Symptom 1: On the OK3572 Buildroot system, only the Weston background image is displayed by default; the Forlinx desktop application does not appear.
 - Symptom 2: The screen flickers while browsing pages in Google Chrome.
 
-![Screen flicker in Chrome](https://cdn.nlark.com/yuque/0/2026/png/45535139/1795678011316-140e548a-0b56-466d-81ce-9d3f01507f71.png)
+![Screen flicker in Chrome](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3572/ok3572-alpha-6-12-58-gpu-driver-issue-en/1795678011316_140e548a_0b56_466d_81ce_9d3f01507f71.png)
 
 ### Cause
 In the OK3572 native SDK, the `libmali` library has a problem with concatenated EGL extension fields: two extensions are not loaded. Updating the `libmali` library resolves the issue.

@@ -188,7 +188,7 @@ Add the patch file to the `ok3576-linux-source/kernel` directory, apply the patc
 ## 2. Hardware Changes
 To test the Type-A device function on the Forlinx carrier board, an external Type-A socket is required, connected as follows:
 
-![Type-A socket wiring](https://cdn.nlark.com/yuque/0/2025/png/45535139/1749628554868-599c9183-18c5-4527-9822-ddbf19a0360a.png)
+![Type-A socket wiring](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-converting-a-full-featured-type-c-port-to-type-c-type-a-2-0-device-mode-en/1749628554868_599c9183_18c5_4527_9822_ddbf19a0360a.png)
 
 Connect the two wires in the red box in the figure above, plus GND, to the external Type-A socket.
 
@@ -197,10 +197,10 @@ Update `boot.img` on the SoM. With the hardware changes in place, connect the PC
 
 On the virtual machine, use the `lsusb` command to check whether the development board is detected.
 
-![lsusb detection](https://cdn.nlark.com/yuque/0/2025/png/45535139/1749628688411-eb698114-247b-4811-834a-ba0f7d2c0f9f.png)
+![lsusb detection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-converting-a-full-featured-type-c-port-to-type-c-type-a-2-0-device-mode-en/1749628688411_eb698114_247b_4811_834a_ba0f7d2c0f9f.png)
 
 The development board is detected.
 
 Run the `adb` command to log in to the development board.
 
-![adb login](https://cdn.nlark.com/yuque/0/2025/png/45535139/1749628723016-1e602e92-7582-4cc1-8b93-545d2552456d.png)
+![adb login](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-converting-a-full-featured-type-c-port-to-type-c-type-a-2-0-device-mode-en/1749628723016_1e602e92_7582_4cc1_8b93_545d2552456d.png)

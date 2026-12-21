@@ -96,4 +96,4 @@ uuid:boot=7A3F0000-0000-446A-8000-702F00006273
 
 After the change, run a full build with `./build.sh`. After flashing `update.img`, the `userdata` partition size is reported as about 3 GB.
 
-![userdata partition size after the change](https://cdn.nlark.com/yuque/0/2026/png/60826624/1791616223774-b7e420cc-3357-4d9c-9cbd-d489e59621ff.png)
+![userdata partition size after the change](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-118-buildroot-changing-the-userdata-partition-size-en/1791616223774_b7e420cc_3357_4d9c_9cbd_d489e59621ff.png)

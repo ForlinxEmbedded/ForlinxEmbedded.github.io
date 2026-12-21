@@ -23,7 +23,7 @@ The 3576 device tree adapts the RTL8211 gigabit PHY by default, so adapting the 
 ## Key Device Tree Configuration Points
 Take the YT8512H schematic of the 3562 as an example:
 
-![YT8512H schematic](https://cdn.nlark.com/yuque/0/2026/png/60826624/1795758951391-11c85ca9-6a7e-4b5a-9b1d-63f1abdc4bd5.png)
+![YT8512H schematic](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adapting-a-custom-carrier-board-to-the-yt8512h-100m-phy-en/1795758951391_11c85ca9_6a7e_4b5a_9b1d_63f1abdc4bd5.png)
 
 In the schematic above, the PHY outputs a 50 MHz clock to the MAC (TXC outputs RMII_CLK), and the PHY address is `0x01`.
 
@@ -85,7 +85,7 @@ Important: the TX_CTL of the RTL8211 gigabit PHY connects to GMAC1_TXCTL_M0 of t
 [  100.198353] rk_gmac-dwmac 2a230000.ethernet: Failed to reset the dma
 ```
 
-![DMA initialization failure](https://cdn.nlark.com/yuque/0/2026/png/60826624/1795758744917-c866fef2-290e-44f5-a32d-be08b12498db.png)
+![DMA initialization failure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adapting-a-custom-carrier-board-to-the-yt8512h-100m-phy-en/1795758744917_c866fef2_290e_44f5_a32d_be08b12498db.png)
 
 ## Testing
 ```text
@@ -99,4 +99,4 @@ root@ok3576-buildroot:~# cat /sys/bus/mdio_bus/devices/*/phy_id
 0x00000128
 ```
 
-![Test result](https://cdn.nlark.com/yuque/0/2026/png/60826624/1795770333186-3a5a711a-3aa1-4245-9924-236850562fa6.png)
+![Test result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adapting-a-custom-carrier-board-to-the-yt8512h-100m-phy-en/1795770333186_3a5a711a_3aa1_4245_9924_236850562fa6.png)

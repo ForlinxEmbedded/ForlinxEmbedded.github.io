@@ -25,19 +25,19 @@ Note: perform a full build of the source code before modifying Buildroot.
 
 2. In the configuration interface, press `/` and search for `fortran`, then press `1`.
 
-   ![Searching for fortran](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825340914-3a3264f1-f691-497d-866d-0fded1170827.png)![Search result](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825394102-ccf1f663-f6f4-4057-a2d9-9ed023c2eed5.png)
+   ![Searching for fortran](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825340914_3a3264f1_f691_497d_866d_0fded1170827.png)![Search result](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825394102_ccf1f663_f6f4_4057_a2d9_9ed023c2eed5.png)
 
 3. Press `Y` to select `enable fortran support`, then save.
 
-   ![Enabling Fortran support](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825413229-5f7c6984-656a-471f-aacd-99c83c65963c.png)
+   ![Enabling Fortran support](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825413229_5f7c6984_656a_471f_aacd_99c83c65963c.png)
 
    Press Enter to confirm.
 
-   ![Confirmation](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825444960-c2ffcf8e-ec34-47d6-8efa-f66cfb7e38ef.png)
+   ![Confirmation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825444960_c2ffcf8e_ec34_47d6_8efa_f66cfb7e38ef.png)
 
    Press Enter to confirm again.
 
-   ![Second confirmation](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825463763-c065fd28-e2cc-46c0-a730-8814c2078b4d.png)
+   ![Second confirmation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825463763_c065fd28_e2cc_46c0_a730_8814c2078b4d.png)
 
    Press `Esc` repeatedly to exit the configuration interface.
 
@@ -49,7 +49,7 @@ After the build, check whether `aarch64-linux-gfortran` exists in:
 OK3576-linux-source/buildroot/output/rockchip_ok3576/host/bin
 ```
 
-![Checking for aarch64-linux-gfortran](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825640658-5e742478-2c31-4997-84a9-5ec0b8b205d0.png)
+![Checking for aarch64-linux-gfortran](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825640658_5e742478_2c31_4997_84a9_5ec0b8b205d0.png)
 
 ## 2. Troubleshooting
 
@@ -62,6 +62,6 @@ In:
 
 delete `host-gcc-final-12.4.0`, then rebuild Buildroot.
 
-![Deleting host-gcc-final-12.4.0](https://cdn.nlark.com/yuque/0/2025/png/45535139/1755825751302-6cbbe275-ad8f-4acc-9a3b-560ba1f95a62.png)
+![Deleting host-gcc-final-12.4.0](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-adding-a-fortran-compiler-en/1755825751302_6cbbe275_ad8f_4acc_9a3b_560ba1f95a62.png)
 
 The final generated compiler is `aarch64-linux-gfortran`.

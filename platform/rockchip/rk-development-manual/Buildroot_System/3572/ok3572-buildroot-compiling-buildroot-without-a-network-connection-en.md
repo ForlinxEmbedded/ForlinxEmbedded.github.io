@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 The OK3572 Buildroot must be compiled without a network connection.
 
 ### Symptoms
-![Compilation failure without a network connection](https://cdn.nlark.com/yuque/0/2026/png/45411062/1789438152573-7a645c39-fd72-4b40-901f-e720a8776958.png)
+![Compilation failure without a network connection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3572/ok3572-buildroot-compiling-buildroot-without-a-network-connection-en/1789438152573_7a645c39_fd72_4b40_901f_e720a8776958.png)
 
 ### Cause
 A configuration file restriction.
@@ -45,4 +45,4 @@ index 609b72336..1db7d6916 100755
  if ! "$BUILDROOT_DIR/support/dependencies/check-host-make.sh" 4.0 make \
 ```
 
-![Result after the change](https://cdn.nlark.com/yuque/0/2026/png/45411062/1789438199461-24bb9893-dbdc-4918-8638-23ee5dd3d85e.png)
+![Result after the change](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3572/ok3572-buildroot-compiling-buildroot-without-a-network-connection-en/1789438199461_24bb9893_dbdc_4918_8638_23ee5dd3d85e.png)
