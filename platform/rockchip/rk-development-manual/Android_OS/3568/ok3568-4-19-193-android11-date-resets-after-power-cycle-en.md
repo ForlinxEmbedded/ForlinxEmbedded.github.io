@@ -16,7 +16,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 18/12/2026 | V1.0 | Initial release |
 
-Symptom: if the current time is set to before 2020, the system restores to the network time after a power cycle.
+Issue: if the current time is set to before 2020, the system restores to the network time after a power cycle.
 
 Solution: on Android, if the set time is later than the build time, the current time is returned, so this logic can be removed.
 

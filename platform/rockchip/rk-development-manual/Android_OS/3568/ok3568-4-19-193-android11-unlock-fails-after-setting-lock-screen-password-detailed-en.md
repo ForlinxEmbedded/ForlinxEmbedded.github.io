@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This guide describes how to resolve the issue where unlocking fails after rebooting once a lock-screen password has been set on Android.
 
-Symptom: after setting a lock-screen password, rebooting and verifying the password fails, and the following log appears.
+Issue: after setting a lock-screen password, rebooting and verifying the password fails, and the following log appears.
 
 ```verilog
 ...

@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This guide provides a solution to the problem that permissions fail to be granted after adding SELinux permissions.
 
-## 1. Symptom
+## 1. Issue
 
 We encountered an AVC error today, as shown below:
 

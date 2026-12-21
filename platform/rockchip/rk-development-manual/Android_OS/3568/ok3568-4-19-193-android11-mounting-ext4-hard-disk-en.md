@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 In the default Android 11 system image, mounting an EXT4-format hard disk fails. In testing, an EXT4-format USB drive was used, and the system warned that there was a problem with the USB drive and that it needed to be formatted before use. However, a formatted USB drive is no longer in EXT4 format. This guide describes how to support EXT4-format hard disks on Android 11.
 
-## 2. Symptom
+## 2. Issue
 
 1. Opening the USB drive in the UI shows that it needs formatting.
 ![USB drive needs formatting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-mounting-ext4-hard-disk-en/1750902524374_100b2577_ccbf_46ac_8fd3_05be87cb54af.jpeg)

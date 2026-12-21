@@ -18,7 +18,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## Overview
 After applying the real-time patch to the OK3576 6.1.84 source code, building and flashing only the kernel repeatedly produces the error `Bluetooth: hci0: Frame reassembly failed (-84)`. A full build and flash resolves this issue.
 
-## Symptoms
+## Issues
 After applying the real-time patch, building and flashing only the kernel repeatedly produces the error `Bluetooth: hci0: Frame reassembly failed (-84)`, and the Bluetooth test tool reports that no device is found.
 
 ![Bluetooth error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3576/ok3576-6-1-84-buildroot-bluetooth-driver-error-after-installing-the-real-time-patch-en/1764830594424_bb832a5c_8346_4a69_9a1d_52aac845c2d9.png)

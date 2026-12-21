@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This guide describes how to resolve the issue where Bluetooth connects to a speaker but disconnects when paired with a phone.
 
-## 1. Symptom
+## 1. Issue
 
 AM358 can connect to a Bluetooth speaker, but after pairing with a phone and connecting again, it disconnects immediately.
 

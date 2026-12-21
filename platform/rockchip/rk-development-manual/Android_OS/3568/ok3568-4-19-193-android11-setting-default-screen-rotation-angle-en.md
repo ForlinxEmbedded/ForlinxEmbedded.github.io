@@ -16,7 +16,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 18/12/2026 | V1.0 | Initial release |
 
-Symptom: some customers only want to set the default screen rotation angle without adding a UI. If you only want to set the default angle, refer to the following patch.
+Issue: some customers only want to set the default screen rotation angle without adding a UI. If you only want to set the default angle, refer to the following patch.
 
 If the screen does not fill the display after rotation, disable the other VP interfaces and keep only the VP interface required by your screen (for example, to rotate only the MIPI screen, turn off HDMI).
 

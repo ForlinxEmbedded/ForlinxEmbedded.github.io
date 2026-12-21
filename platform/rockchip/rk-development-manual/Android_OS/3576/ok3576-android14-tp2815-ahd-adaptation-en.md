@@ -154,7 +154,7 @@ index 2c7198c65..07129bf55 100644
 
 ## 4. Possible Problems
 
-Symptom: when a customer uses their own app to call the AHD camera, after running for a period of time it freezes and the screen goes black.
+Issue: when a customer uses their own app to call the AHD camera, after running for a period of time it freezes and the screen goes black.
 
 Explanation: the techpoint driver has two locks:
 

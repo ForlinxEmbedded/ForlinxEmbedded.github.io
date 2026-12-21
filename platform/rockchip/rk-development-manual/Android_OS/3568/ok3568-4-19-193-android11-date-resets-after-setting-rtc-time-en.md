@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This guide provides a solution to the problem that the date resets after setting the RTC time and rebooting the system.
 
-Symptom: if the current time is set to a date before 2020, the system reverts to network time after a reboot.
+Issue: if the current time is set to a date before 2020, the system reverts to network time after a reboot.
 
 Solution: in Android, when setting the time, if the time is later than the compile time, the current time is returned, so simply remove this logic.
 

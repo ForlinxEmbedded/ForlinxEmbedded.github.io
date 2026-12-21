@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This guide describes how to set the default display/touch rotation angle.
 
-Symptom: some customers only want to set the default screen rotation angle without adding a UI, and want touch to rotate with the display. To set only the default angle, refer to the following patch.
+Issue: some customers only want to set the default screen rotation angle without adding a UI, and want touch to rotate with the display. To set only the default angle, refer to the following patch.
 
 If the screen does not fill the display after rotation, disable the other VP interfaces and keep only the VP interface required by your screen (for example, to rotate only the MIPI screen, turn off HDMI).
 

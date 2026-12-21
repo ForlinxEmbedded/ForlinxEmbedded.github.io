@@ -20,9 +20,9 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 OK3588S2 Android 14: adb root fails; set it from the app.
 
-## Symptom
+## Issue
 
-![adb root failure symptom](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-adb-root-failure-solution-en/1792140444540_74d4387e_1479_4d8b_b520_695d51911d12.png)
+![adb root failure issue](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3588/ok3588s2-android14-adb-root-failure-solution-en/1792140444540_74d4387e_1479_4d8b_b520_695d51911d12.png)
 
 On Android 14, when you log in with `adb shell`, you may find that many apps lack permissions, or the system has a read-only partition so files cannot be copied.
 

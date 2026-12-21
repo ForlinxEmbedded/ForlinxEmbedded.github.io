@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This guide resolves the issue where `pcf8563 hwclock` reads fail when a customer's application runs on the development board.
 
-## 1. Symptom
+## 1. Issue
 
 The `pcf8563` driver is registered, but `hwclock` reads fail.
 

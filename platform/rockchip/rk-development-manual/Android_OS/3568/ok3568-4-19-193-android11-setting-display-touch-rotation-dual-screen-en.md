@@ -18,7 +18,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 ## 1. Introduction
 
-Symptom: some customers only want to set the default screen rotation angle without adding a UI, and want touch to rotate with the display. To set only the default angle, refer to the following.
+Issue: some customers only want to set the default screen rotation angle without adding a UI, and want touch to rotate with the display. To set only the default angle, refer to the following.
 
 Two screens were used in this test: a Forlinx 1024x600 MIPI screen and a 1280x800 LVDS screen. First determine which screen the system recognizes as the **primary display** and which as the **secondary display**. You can use `dumpsys display` to check `FLAG_DEFAULT_DISPLAY`, for example `adb shell dumpsys display | grep -B1 "FLAG_DEFAULT_DISPLAY"`. Only the screen with `FLAG_DEFAULT_DISPLAY` is the primary display. In this test, the 1280x800 LVDS is the primary screen; the primary display and touch rotate 90 degrees and the secondary display and touch rotate 270 degrees.
 

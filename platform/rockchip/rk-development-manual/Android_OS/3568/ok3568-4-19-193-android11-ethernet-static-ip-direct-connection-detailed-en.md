@@ -16,7 +16,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 06/05/2025 | V1.0 | Initial release |
 
-## 1. Symptom
+## 1. Issue
 
 With a switch connected, setting the Ethernet static IP from Settings works fine. When directly connecting the PC and the development board with a network cable and setting the static IP from Settings, it fails and `ipconfig.txt` has content. Only after unplugging and replugging the cable can the setting succeed.
 

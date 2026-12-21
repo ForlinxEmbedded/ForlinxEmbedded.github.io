@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Solution for the issue where the boot animation shows only part of the logo after rotation on OK3588 5.10.66 Android 12.0.
 
-## Symptom
+## Issue
 
 ![Boot animation showing only part of the logo after rotation](https://forlinx-book.yuque.com/api/filetransfer/images?url=https%3A%2F%2Ftyproa-xua.oss-cn-beijing.aliyuncs.com%2F20240830145825.jpg&sign=2f104ce45c8d87dbb0ba7e35fd90c4cabbc0d7b5063ff997b809af40b9aa26fe)
 

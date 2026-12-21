@@ -33,7 +33,7 @@ This guide only provides the implementation approach and verification steps. Per
 
 In Android 14, a boot-time startup program that accesses a device node must satisfy all of the following conditions:
 
-| Condition | Artifact | Symptom when not satisfied |
+| Condition | Artifact | Issue when not satisfied |
 | :--- | :--- | :--- |
 | Program installed to the system | `/vendor/bin/mydevd` | The service cannot start |
 | init configuration correct | `/vendor/etc/init/mydevd.rc` | `getprop init.svc.mydevd` is empty |

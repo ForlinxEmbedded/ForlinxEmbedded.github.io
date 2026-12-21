@@ -22,7 +22,7 @@ This guide describes how to remove the Bluetooth permission and pairing prompt d
 
 ## 1. Bluetooth Permission Dialog
 
-### 1.1 Symptom
+### 1.1 Issue
 
 When a customer requests a Bluetooth scan in an app, the following dialog appears. We want to remove it.
 ![Bluetooth permission dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bluetooth-permission-and-pairing-dialogs-detailed-en/1733730506676_7a05c5ac_c58d_49a9_999d_544212037fe7.png)
@@ -109,7 +109,7 @@ index 4446fb6d8..750003c3f 100644
 
 ## 2. Bluetooth Pairing Dialog: Silently Confirming Pairing
 
-### 2.1 Symptom
+### 2.1 Issue
 ![Bluetooth pairing dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-removing-bluetooth-permission-and-pairing-dialogs-detailed-en/1733730506656_c4809c57_22c9_414b_be1d_e2d79e6196e3.png)
 
 ### 2.2 Solution
