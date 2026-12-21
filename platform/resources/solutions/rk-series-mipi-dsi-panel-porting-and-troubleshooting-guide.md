@@ -268,7 +268,7 @@ Typical configuration:
 dsi,format = <MIPI_DSI_FMT_RGB888>;
 ```
 
-If the pixel format is configured incorrectly, the usual symptoms include:
+If the pixel format is configured incorrectly, the usual issues include:
 
 + Abnormal colors;
 + Overall color cast;
@@ -607,7 +607,7 @@ but the panel initialization registers are set to RGB565 — this may cause disp
 
 - **Color Cast**
 
-Common symptoms:
+Common issues:
 
 ```plain
 Red appears blue

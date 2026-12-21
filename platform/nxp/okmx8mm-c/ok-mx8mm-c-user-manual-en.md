@@ -197,20 +197,20 @@ PuTTY is used here as an example.
 
 If serial console access fails, follow the troubleshooting steps below.
 
-**Symptom 1: No Serial Console Output**
+**Issue 1: No Serial Console Output**
 
 1. Verify that the DIP switches are set correctly.
 2. Reopen the serial terminal.
 3. Try a different serial cable.
 4. If the issue persists, check the SoM heartbeat LED. If it is not blinking, the system may have failed to boot. Check the boot process or reprogram the system.
 
-**Symptom 2: Serial Console Input Failure**
+**Issue 2: Serial Console Input Failure**
 
 1. Reopen the serial terminal.
 2. Move the USB-to-RS232 adapter to another USB port on the PC, check the corresponding COM port in Device Manager, and reopen the terminal.
 3. Try a different serial cable.
 
-**Symptom 3: Missing COM Port in Device Manager**
+**Issue 3: Missing COM Port in Device Manager**
 
 Install the serial port driver and try again.
 
