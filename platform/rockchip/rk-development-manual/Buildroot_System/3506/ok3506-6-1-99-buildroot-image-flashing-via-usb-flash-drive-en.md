@@ -1,31 +1,19 @@
-# OK3506 6.199 Buildroot Image Flashing via USB Flash Drive
+# OK3506 6.1.99 Buildroot Image Flashing via USB Flash Drive
 
-Document classification: □ Top secret □ Secret □ Internal information ■ Open
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
-##  Copyright
+## Copyright
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
 
-The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co., Ltd. Without the written permission of our company, no organizations or individuals have the right to copy, distribute, or reproduce any part of this manual in any form, and violators will be held legally responsible.   
-Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.  
-The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
 
-## Overview
-
-The eMMC version of the OK3506 development board does not support TF cards, so flashing images via TF card is unavailable. This document describes the method to flash images using a USB flash drive.
-
-⚠️ **Note:**
-
-- **This method applies to the OK3506 development board;**
-
-- **Image Version: OK3506 Release Version 2;**
-- **The native USB scanning command in U-Boot is time-consuming, so USB flash drive image flashing is disabled by default.**
-
-PS: For OK3506 Release Version 3, the source and kernel patches mentioned in Step 2 have been integrated into the source code by default. To enable USB flash drive flashing, you still need to replace the U-Boot image and recompile as described in Step 3.
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
 ## Revision History
 
-| Date       | Manual Version | Revision History |
-| ---------- | -------------- | ---------------- |
-| 03/07/2025 | V1.0           | Initial Version  |
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
+| 03/07/2025 | V1.0 | Initial release |
 
 ## 1. Preparations Before Modification
 
@@ -40,7 +28,7 @@ Source Patch
 
 [0001-22485-recovery-fix-config-file-not-found.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2025/patch/45444988/1751535973700-c51d6490-f10a-4fc4-b875-68b909230057.patch)
 
-```diff
+```text
 diff --git a/buildroot/package/rockchip/recovery/S40recovery b/buildroot/package/rockchip/recovery/S40recovery
 index a9a5ec257..fac33d842 100755
 --- a/buildroot/package/rockchip/recovery/S40recovery
@@ -62,7 +50,7 @@ index a9a5ec257..fac33d842 100755
 
 [0002-22485-recovery-use-updateEngine.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2025/patch/45444988/1751535989055-f1457be6-17f8-4d93-a958-98c2b5cb0a0b.patch)
 
-```diff
+```text
 diff --git a/buildroot/configs/rockchip_ok3506_recovery_defconfig b/buildroot/configs/rockchip_ok3506_recovery_defconfig
 index 06ac4f111..2b79f72c4 100644
 --- a/buildroot/configs/rockchip_ok3506_recovery_defconfig
@@ -83,7 +71,7 @@ index 06ac4f111..2b79f72c4 100644
 
 [0003-22485-recovery-fix-udisk-burn-nand.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2025/patch/45444988/1751535999265-6909ae3f-6d47-448c-8c0b-903f20d87a72.patch)
 
-```diff
+```text
 diff --git a/external/recovery/update_engine/rkboot.c b/external/recovery/update_engine/rkboot.c
 index 54cbcf9c1..0b7ce5563 100644
 --- a/external/recovery/update_engine/rkboot.c
@@ -230,7 +218,7 @@ Kernel source code patches:
 
 [0001-22485-fix-recovery-fs-mount.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2025/patch/45444988/1751536014251-b23b23c5-f428-4d26-86c0-c04c855dac62.patch)
 
-```diff
+```text
 diff --git a/arch/arm/configs/OK3506-S_linux_defconfig b/arch/arm/configs/OK3506-S_linux_defconfig
 index 53538d515..b3f213c28 100644
 --- a/arch/arm/configs/OK3506-S_linux_defconfig
@@ -265,7 +253,7 @@ Replace the `uboot.img` and `rk3506_spl_loader_v1.04.110.bin` files under `sourc
 
 Compile the kernel
 
-```shell
+```text
 forlinx@ubuntu:~/3506/OK3506-linux-source$ ./build.sh kernel
 ```
 
@@ -275,19 +263,19 @@ Delete the directory `source/buildroot/output/rockchip_ok3506_recovery/build/rec
 
 Compile `recovery.img`
 
-```shell
+```text
 forlinx@ubuntu:~/3506/OK3506-linux-source$ ./build.sh recovery
 ```
 
 Compile buildroot
 
-```shell
+```text
 forlinx@ubuntu:~/3506/OK3506-linux-source$ ./build.sh buildroot
 ```
 
 Package update image
 
-```shell
+```text
 forlinx@ubuntu:~/3506/OK3506-linux-source$ ./build.sh updateimg
 ```
 
@@ -310,4 +298,3 @@ After flashing the patched image to the SoM and preparing the flashing USB drive
 If the following message appears, this indicates that the flashing process is complete; remove the USB stick and the system will restart automatically. Flashing complete.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/OK3506_6_1_99_Buildroot_Image_Flashing_via_USB_Flash_Drive/1751536173302_808908b9_e576_4d2f_9e12_9429bcd369d2.png)
-
