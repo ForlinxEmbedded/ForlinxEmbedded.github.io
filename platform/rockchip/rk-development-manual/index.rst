@@ -20,19 +20,19 @@ RK Platform Developer Guide
    :caption: RK Development Manual
    :maxdepth: 3
    
-   Common_Commands/index
-   Product_Design_Process/index
+   common-commands/index
+   product-design-process/index
    peripheral-interface-adaptation/index
    expansion-interface-solution/index
-   Interfaces/index
-   AMP_System/index
-   Buildroot_System/index
-   Forlinx_Desktop_System/index
-   Android_OS/index
-   Debian_OS/index
-   AI_Deployment/index
-   General_Platform_Skills_Knowledge/index
-   FAQ/index
+   interfaces/index
+   amp-system/index
+   buildroot-system/index
+   forlinx-desktop-system/index
+   android-os/index
+   debian-os/index
+   ai-deployment/index
+   general-platform-skills-knowledge/index
+   faq/index
 
 
 

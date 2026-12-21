@@ -7,9 +7,9 @@ CAN
 .. toctree::
    :maxdepth: 2
 
-   OK3588_CAN_Issues_Summary
-   OK3568_CAN_Issues_Summary
-   OK3562_5_10_96_Adaptation_for_MCP2518_CANFD
+   ok3588-can-issues-summary
+   ok3568-can-issues-summary
+   ok3562-5-10-96-adaptation-for-mcp2518-canfd
 
 
 
