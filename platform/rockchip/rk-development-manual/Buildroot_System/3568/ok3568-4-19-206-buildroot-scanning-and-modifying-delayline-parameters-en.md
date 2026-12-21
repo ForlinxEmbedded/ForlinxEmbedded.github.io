@@ -51,32 +51,32 @@ echo 1000 > phy_lb
 
 After test pass, fill delayline into dts respectively: tx_delay = \<0x2e>; rx_delay = \<0x0f>; reburn the firmware, and then continue to test the ping or iperf performance test. In general, this step is enough.
 
-<font style="color:#981A1A;">\&</font><font style="color:#000000;">gmac { </font>
+\&gmac { 
 
-<font style="color:#000000;">assigned</font><font style="color:#981A1A;">-</font><font style="color:#000000;">clocks </font><font style="color:#981A1A;">\= \<\&</font><font style="color:#000000;">cru SCLK_RMII_SRC</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+assigned-clocks \= \<\&cru SCLK_RMII_SRC>; 
 
-<font style="color:#000000;">assigned</font><font style="color:#981A1A;">-</font><font style="color:#000000;">clock</font><font style="color:#981A1A;">-</font><font style="color:#000000;">parents </font><font style="color:#981A1A;">\= \<\&</font><font style="color:#000000;">clkin_gmac</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+assigned-clock-parents \= \<\&clkin_gmac>; 
 
-<font style="color:#000000;">clock_in_out </font><font style="color:#981A1A;">\= </font><font style="color:#AA1111;">"input"</font><font style="color:#000000;">; </font>
+clock_in_out \= "input"; 
 
-<font style="color:#000000;">phy</font><font style="color:#981A1A;">-</font><font style="color:#000000;">supply </font><font style="color:#981A1A;">\= \<\&</font><font style="color:#000000;">vcc_lan</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+phy-supply \= \<\&vcc_lan>; 
 
-<font style="color:#000000;">phy</font><font style="color:#981A1A;">-</font><font style="color:#000000;">mode </font><font style="color:#981A1A;">\= </font><font style="color:#AA1111;">"rgmii"</font><font style="color:#000000;">; </font>
+phy-mode \= "rgmii"; 
 
-<font style="color:#000000;">pinctrl</font><font style="color:#981A1A;">-</font><font style="color:#000000;">names </font><font style="color:#981A1A;">\= </font><font style="color:#AA1111;">"default"</font><font style="color:#000000;">; </font>
+pinctrl-names \= "default"; 
 
-<font style="color:#000000;">pinctrl</font><font style="color:#981A1A;">-</font><font style="color:#116644;">0 </font><font style="color:#981A1A;">\= \<\&</font><font style="color:#000000;">rgmii_pins</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+pinctrl-0 \= \<\&rgmii_pins>; 
 
-<font style="color:#000000;">snps,reset</font><font style="color:#981A1A;">-</font><font style="color:#000000;">gpio </font><font style="color:#981A1A;">\= \<\&</font><font style="color:#000000;">gpio3 RK_PB7 GPIO_ACTIVE_LOW</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+snps,reset-gpio \= \<\&gpio3 RK_PB7 GPIO_ACTIVE_LOW>; 
 
-<font style="color:#000000;">snps,reset</font><font style="color:#981A1A;">-</font><font style="color:#000000;">active</font><font style="color:#981A1A;">-</font><font style="color:#000000;">low; </font>
+snps,reset-active-low; 
 
-<font style="color:#000000;">snps,reset</font><font style="color:#981A1A;">-</font><font style="color:#000000;">delays</font><font style="color:#981A1A;">-</font><font style="color:#000000;">us </font><font style="color:#981A1A;">\= \<</font><font style="color:#116644;">0 10000 50000</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+snps,reset-delays-us \= \<0 10000 50000>; 
 
-<font style="color:#000000;">tx_delay </font><font style="color:#981A1A;">\= \<</font><font style="color:#116644;">0x2e</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+tx_delay \= \<0x2e>; 
 
-<font style="color:#000000;">rx_delay </font><font style="color:#981A1A;">\= \<</font><font style="color:#116644;">0x0f</font><font style="color:#981A1A;">></font><font style="color:#000000;">; </font>
+rx_delay \= \<0x0f>; 
 
-<font style="color:#000000;">status </font><font style="color:#981A1A;">\= </font><font style="color:#AA1111;">"okay"</font><font style="color:#000000;">; </font>
+status \= "okay"; 
 
-<font style="color:#000000;">}; </font>
+}; 

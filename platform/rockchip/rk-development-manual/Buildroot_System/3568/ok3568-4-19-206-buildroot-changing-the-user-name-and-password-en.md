@@ -26,7 +26,7 @@ After entering the file in vi mode, use vi commands to make replacements.
 For example: %s/foo/bar/g #Search for "foo" and replace it with "bar" throughout the entire file.
 ```
 
-Refer to the link: [vim/vi 4种替换方法，批量替换，手动替换_vim替换指定内容-CSDN博客](https://blog.csdn.net/qq_49643092/article/details/124390153)
+Refer to the link: [vim/vi replacement methods (CSDN)](https://blog.csdn.net/qq_49643092/article/details/124390153)
 
 1\. Change the root user to another username, e.g., master
 

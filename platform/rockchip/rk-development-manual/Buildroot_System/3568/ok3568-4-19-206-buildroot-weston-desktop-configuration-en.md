@@ -29,11 +29,11 @@ Enter the command ls /sys/class/drm. Taking MIPI display as an example.
 
 Modify the file /etc/xdg/weston/weston.ini:
 
-<font style="color:#FF0000;">\[output]</font>
+\[output]
 
 name=DSI-1       // Corresponds to the list above, remove "card0"
 
-<font style="color:#FF0000;">transform=0/90/180/270</font> //Rotation angle
+transform=0/90/180/270 //Rotation angle
 
 Note: For SDK versions with Linux kernel 5.10 and above, use transform = rotate-90 / rotate-180 / rotate-270.
 
@@ -45,7 +45,7 @@ View the supported resolutions for the display adapter, using MIPI display as an
 
 4. Configure Resolution
 
-<font style="color:#FF0000;">\[output]</font>
+\[output]
 
 name=DSI-1       // Corresponds to the list above, remove "card0"
 
@@ -57,7 +57,7 @@ scale=2          // Must be an integer multiple
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Weston_Desktop_Reference_Link/1719646159329_9b4d7271_beb5_4fcb_bf0f_fbad2ac4a869.png)
 
-<font style="color:#FF0000;">\[shell]</font>
+\[shell]
 
 panel-position=none        // Remove the panel toolbar
 

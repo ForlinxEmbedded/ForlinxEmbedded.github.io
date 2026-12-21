@@ -21,11 +21,11 @@ The 3568 Linux system does not support the NFS service by default. You can use t
 
 Open the file /OK3568-linux-source/buildroot/configs/OK3568_defconfig, and add
 
-<font style="color:#000000;">BR2_PACKAGE_NFS_UTILS=y </font>
+BR2_PACKAGE_NFS_UTILS=y 
 
-<font style="color:#000000;">BR2_PACKAGE_NFS_UTILS_RPCDEBUG=y BR2_PACKAGE_NFS_UTILS_RPC_LOCKD=y </font>
+BR2_PACKAGE_NFS_UTILS_RPCDEBUG=y BR2_PACKAGE_NFS_UTILS_RPC_LOCKD=y 
 
-<font style="color:#000000;">BR2_PACKAGE_NFS_UTILS_RPC_NFSD=y BR2_PACKAGE_NFS_UTILS_RPC_RQUOTAD=y</font>
+BR2_PACKAGE_NFS_UTILS_RPC_NFSD=y BR2_PACKAGE_NFS_UTILS_RPC_RQUOTAD=y
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Implementing_Support_for_NFS_Services/1719646560973_5dc78252_004f_4c54_ab4d_655a7fbeafe6.png)
 

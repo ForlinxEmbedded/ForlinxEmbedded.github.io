@@ -47,33 +47,33 @@ If several PWMs are set in the device tree, several corresponding PWM chipNs wil
 
 Bring up the PWM subdirectory.
 
-<font style="color:#000000;">echo 0 > /sys/class/pwm/pwmchip2/export </font>
+echo 0 > /sys/class/pwm/pwmchip2/export 
 
 Turn off the PWM subdirectory.
 
-<font style="color:#000000;">echo 0 > /sys/class/pwm/pwmchip2/unexport </font>
+echo 0 > /sys/class/pwm/pwmchip2/unexport 
 
 Pin level normal or flipped.
 
-<font style="color:#000000;">echo normal> /sys/class/pwm/pwmchip2/pwm0/polarity</font>
+echo normal> /sys/class/pwm/pwmchip2/pwm0/polarity
 
 Frequency \* period = 1, calculate the frequency.
 
 Set the PWM period in ns.
 
-<font style="color:#000000;">echo 50000 > /sys/class/pwm/pwmchip2/pwm0/period</font>
+echo 50000 > /sys/class/pwm/pwmchip2/pwm0/period
 
 Set the PWM duty cycle in ns.
 
-<font style="color:#000000;">echo 10000 > /sys/class/pwm/pwmchip2/pwm0/duty_cycle</font>
+echo 10000 > /sys/class/pwm/pwmchip2/pwm0/duty_cycle
 
 Enable PWM.
 
-<font style="color:#000000;">echo 1 > /sys/class/pwm/pwmchip2/pwm0/enable</font>
+echo 1 > /sys/class/pwm/pwmchip2/pwm0/enable
 
 Turn off the PWM.
 
-<font style="color:#000000;">echo 0 > /sys/class/pwm/pwmchip2/pwm0/enable</font>
+echo 0 > /sys/class/pwm/pwmchip2/pwm0/enable
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_PWM_Multiplexing_Method_and_Test/1719647125365_34f99ac5_c079_4af3_b8c6_2be8eb31fb67.png)
 

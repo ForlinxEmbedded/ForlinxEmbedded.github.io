@@ -59,25 +59,25 @@ Enter the password "root" twice.
 
 Add qmake.
 
-Tools->options->Kits->Compilers->Add（<font style="color:#FF0000;">The red path is configured according to the customer path</font>）
+Tools->options->Kits->Compilers->Add（The red path is configured according to the customer path）
 
-<font style="color:#FF0000;">/home/forlinx/linux-3568</font>/OK3568-linux-source/buildroot/output/OK3568/host/bin/qmake
+/home/forlinx/linux-3568/OK3568-linux-source/buildroot/output/OK3568/host/bin/qmake
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Qt-creator_Remote_Debug/1719647256993_649e500e_ac2b_4820_9d7d_b2cd35d35359.png)
 
 Add gcc.
 
-Tools->options->Kits->Compilers->Add（<font style="color:#FF0000;">The red path is configured according to the customer path</font>）
+Tools->options->Kits->Compilers->Add（The red path is configured according to the customer path）
 
-<font style="color:#FF0000;">/home/forlinx/linux-3568/</font>OK3568-linux-source/buildroot/output/OK3568/host/bin/aarch64-linux-gcc
+/home/forlinx/linux-3568/OK3568-linux-source/buildroot/output/OK3568/host/bin/aarch64-linux-gcc
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Qt-creator_Remote_Debug/1719647257185_a5fb4c99_9e70_42ee_8db9_29400ee08da0.png)
 
 Add g++.
 
-Tools->options->Kits->Compilers->Add（<font style="color:#FF0000;">The red path is configured according to the customer path</font>）
+Tools->options->Kits->Compilers->Add（The red path is configured according to the customer path）
 
-<font style="color:#FF0000;">/home/forlinx/linux-3568</font>/OK3568-linux-source/buildroot/output/OK3568/host/bin/aarch64-linux-g++
+/home/forlinx/linux-3568/OK3568-linux-source/buildroot/output/OK3568/host/bin/aarch64-linux-g++
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Qt-creator_Remote_Debug/1719647257423_dd3a0b70_132d_4b5b_9479_7d5d06c8b7a5.png)
 
@@ -97,7 +97,7 @@ Configure devices.
 
 Configure complete test. 
 
-<font style="color:#FF0000;">Note: To configure the development board and the computer virtual machine to be on the same network segment.</font>
+Note: To configure the development board and the computer virtual machine to be on the same network segment.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Qt-creator_Remote_Debug/1719647258191_2418fe9d_b7d9_46c9_9456_086a4e7dfcc9.png)
 
@@ -147,7 +147,7 @@ Close the application that was just launched on the development board.
 
 Enter the following command on the development board to enter listening mode:
 
-\[root@ok3568:/home/forlinx]# <font style="color:#FF0000;">gdbserver 172.16.0.169:2345 ./fltest_qt_backlight</font>
+\[root@ok3568:/home/forlinx]# gdbserver 172.16.0.169:2345 ./fltest_qt_backlight
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Qt-creator_Remote_Debug/1719647260100_c28372bb_2475_4736_90a7_c27b9a36aa56.png)
 

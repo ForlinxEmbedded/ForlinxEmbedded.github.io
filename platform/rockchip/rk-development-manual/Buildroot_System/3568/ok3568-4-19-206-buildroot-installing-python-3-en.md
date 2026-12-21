@@ -17,17 +17,17 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 ## Python3 Installation
 
-<font style="color:rgb(0,0,0);">Execute the make menuconfig command under the path OK3568-linux-source/buildroot/output/OK3568/.</font>
+Execute the make menuconfig command under the path OK3568-linux-source/buildroot/output/OK3568/.
 
 ```text
 forlinx@ubuntu18:~/3568.4.19/OK3568-linux-source/buildroot/output/OK3568$ make menuconfig
 ```
 
-<font style="color:rgb(0,0,0);">Turn on support for wide characters:Target packages-->Libraries-->Text and terminal-->handing-->ncurses</font>
+Turn on support for wide characters:Target packages-->Libraries-->Text and terminal-->handing-->ncurses
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Python3_Installation/1723443799373_9df69321_e520_48c8_9365_5b1c0938fec5.png)
 
-<font style="color:rgb(0,0,0);">Provide dynamic libraries: -->Build options</font>
+Provide dynamic libraries: -->Build options
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Python3_Installation/1723443860302_0021a157_7c17_4acb_8a6d_4d30fce7760e.png)
 

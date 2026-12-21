@@ -39,17 +39,17 @@ Turn off pcie 2.0 function and add SATA function description
     
     vpcie3v3-supply = <&vcc3v3_sys>;
     
-    status = "<font style="color:#FF0000;">disabled</font>";
+    status = "disabled";
 
 };
 
-<font style="color:#FF0000;">\&sata2 {</font>
+\&sata2 {
 
-<font style="color:#FF0000;">	status = "okay";</font>
+	status = "okay";
 
-<font style="color:#FF0000;">	assigned-clock-rates = \<24000000>;</font>
+	assigned-clock-rates = \<24000000>;
 
-<font style="color:#FF0000;">};</font>
+};
 
 Modify the default configuration file**
 
@@ -57,13 +57,13 @@ Modify the default configuration file**
 
 **Add the followings:**
 
-<font style="color:#FF0000;">CONFIG_ATA=y </font>
+CONFIG_ATA=y 
 
-<font style="color:#FF0000;">CONFIG_SATA_AHCI=y </font>
+CONFIG_SATA_AHCI=y 
 
-<font style="color:#FF0000;">CONFIG_SATA_AHCI_PLATFORM=y </font>
+CONFIG_SATA_AHCI_PLATFORM=y 
 
-<font style="color:#FF0000;">CONFIG_PHY_ROCKCHIP_NANENG_COMBO_PHY=y</font>
+CONFIG_PHY_ROCKCHIP_NANENG_COMBO_PHY=y
 
 **Execute the./build. sh kernel in the/OK3568-linux-source directory.**
 

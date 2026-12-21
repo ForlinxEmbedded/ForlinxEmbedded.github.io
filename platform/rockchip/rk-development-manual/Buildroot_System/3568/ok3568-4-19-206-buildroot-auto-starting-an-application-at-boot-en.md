@@ -57,9 +57,9 @@ start)
     
                         done
 
-<font style="color:#FF0000;">#/usr/bin/matrix-browser -no-sandbox --disable-gpu 127.0.0.1 >> /dev/null \&</font>
+#/usr/bin/matrix-browser -no-sandbox --disable-gpu 127.0.0.1 >> /dev/null \&
 
-<font style="color:#FF0000;">/usr/bin/helloworld</font>
+/usr/bin/helloworld
 
                 }&
     

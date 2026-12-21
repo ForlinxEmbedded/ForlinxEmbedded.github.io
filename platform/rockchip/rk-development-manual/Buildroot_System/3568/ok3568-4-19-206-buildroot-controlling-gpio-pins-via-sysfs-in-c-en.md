@@ -25,7 +25,7 @@ gpiotest-write(gpio3_b0)
 
 2\. Import environment variables (set the red font part according to the specific path):
 
-export PATH=$PATH:<font style="color:#FF0000;">/home/forlinx/ubuntu-/</font>OK3568-linux-source/prebuilts/gcc/linux-x86/aarch64/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu/bin
+export PATH=$PATH:/home/forlinx/ubuntu-/OK3568-linux-source/prebuilts/gcc/linux-x86/aarch64/gcc-linaro-6.3.1-2017.05-x86_64_aarch64-linux-gnu/bin
 
 3\. Compile the gpiotest-write.c file
 

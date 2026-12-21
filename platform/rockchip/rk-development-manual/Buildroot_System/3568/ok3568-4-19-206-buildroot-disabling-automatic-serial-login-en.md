@@ -35,9 +35,9 @@ Startup system.
 
 Now run any rc scripts.
 
-<font style="color:#FF0000;">::respawn:-/bin/login</font>
+::respawn:-/bin/login
 
-<font style="color:#FF0000;">#::respawn:-/bin/sh</font>
+#::respawn:-/bin/sh
 
 ::sysinit:/etc/init.d/rcS
 

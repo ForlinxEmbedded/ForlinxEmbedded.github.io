@@ -37,13 +37,13 @@ jdk-8-linux-aarch64-demos.tar.gz
 
 3\. Append the Following to /etc/profile (at the end of the file):
 
-<font style="color:#0000FF;">JAVA_HOME=/home/forlinx/jdk1.8.0_351</font>
+JAVA_HOME=/home/forlinx/jdk1.8.0_351
 
-<font style="color:#0000FF;">CLASSPATH=.:$JAVA_HOME/jre/lib/rt.jar:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar</font>
+CLASSPATH=.:$JAVA_HOME/jre/lib/rt.jar:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar
 
-<font style="color:#0000FF;">PATH=$JAVA_HOME/bin:$PATH</font>
+PATH=$JAVA_HOME/bin:$PATH
 
-<font style="color:#0000FF;">export JAVA_HOME CLASSPATH PATH</font>
+export JAVA_HOME CLASSPATH PATH
 
 4\. Source /etc/profile
 
@@ -57,7 +57,7 @@ There are many test programs in jdk-8-linux-aarch64-demos.tar.gz.
 
 Extract it to jdk1.8.0_341.
 
-<font style="color:#0000FF;">The routine d jdk1.8.0_341/sample/forkjoin/mergesort/ requires running javac in the routine directory, otherwise an error will be reported.</font>
+The routine d jdk1.8.0_341/sample/forkjoin/mergesort/ requires running javac in the routine directory, otherwise an error will be reported.
 
 Test (Here, due to version mismatch between the demo and JDK, two files from jdk1.8.0_341 were copied to jdk1.8.0_351):
 

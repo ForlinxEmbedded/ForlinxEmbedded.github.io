@@ -21,11 +21,11 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 udevadm info --attribute-walk --path=$(udevadm info --query=path --path=/sys/class/net/eth0)
 
-udevadm info --attribute-walk --path=$(udevadm info --query=path --name=<font style="color:#FF0000;">/dev/ttyUSB0</font>)
+udevadm info --attribute-walk --path=$(udevadm info --query=path --name=/dev/ttyUSB0)
 
-udevadm info --attribute-walk --path=$(udevadm info --query=path --name=<font style="color:#FF0000;">/dev/ttyXRUSB0</font>)
+udevadm info --attribute-walk --path=$(udevadm info --query=path --name=/dev/ttyXRUSB0)
 
-udevadm info --attribute-walk --path=$(udevadm info --query=path --name=<font style="color:#FF0000;">/dev/usb-serial1</font>)
+udevadm info --attribute-walk --path=$(udevadm info --query=path --name=/dev/usb-serial1)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3568/OK3568_4_19_206_Buildroot_Fixed_USB_to_Network_Port_or_Serial_Port_Name/1719646905604_a945622e_3f7f_438b_9130_9d74877cefea.png)
 

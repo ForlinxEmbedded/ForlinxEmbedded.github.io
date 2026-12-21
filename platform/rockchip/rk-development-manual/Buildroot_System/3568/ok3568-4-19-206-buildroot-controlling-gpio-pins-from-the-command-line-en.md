@@ -19,11 +19,11 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 1\. Control GPIO pins through sysfs/sys/class/gpio
 
-<font style="color:#FF0000;">A-D corresponding 1-4：A-1，B-2，C-3，D-4.</font>
+A-D corresponding 1-4：A-1，B-2，C-3，D-4.
 
-<font style="color:#FF0000;">GPIOn_xy =n\*32+(x-1)\*8+y</font>
+GPIOn_xy =n\*32+(x-1)\*8+y
 
-<font style="color:#FF0000;">GPIO4_C6=4\*32+(3-1)\*8+6=150</font>
+GPIO4_C6=4\*32+(3-1)\*8+6=150
 
 2\. Configure gpio as input read state
 
