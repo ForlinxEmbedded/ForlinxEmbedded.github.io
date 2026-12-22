@@ -1,35 +1,29 @@
-
 BSP (Kernel)
 ======================
-
 
 
 .. toctree::
    :maxdepth: 2
 
-   sata/index
-   pcie/index
    4g5g/index
-   pwm/index
+   audiovideo/index
    camera/index
-   uart/index
    can/index
-   npu/index
+   display/index
+   ethernet/index
    gpio/index
    i2c/index
-   wifi-bt/index
-   display/index
-   tp/index
-   ethernet/index
-   usb/index
+   mipi-dsi/index
+   npu/index
+   pcie/index
+   pwm/index
    qt/index
-   audiovideo/index
+   rgb/index
+   sata/index
    spi/index
+   tp/index
+   uart/index
+   usb/index
+   wifi-bt/index
 
-
-
-
-
-
-  
-
+   summary-of-kernel-driver-compilation-methods-en

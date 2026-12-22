@@ -1,0 +1,52 @@
+# Using the GPS Function of 4G Modules Such as EC20, EC25, and EM05
+
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
+
+## Copyright
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
+
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
+
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
+
+## Revision History
+
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
+| 20/09/2024 | V1.0 | Initial release |
+
+## Overview
+
+This article mainly introduces the use of the GPS function in 4G modules such as EC20, EC25, and EM05.
+
+Using the GPS function requires a GNSS base on the EC20 module and a GPS antenna placed in a location with good signal.
+
+Hardware Connections
+Simply connect the GPS antenna and place the end of the antenna in an open, outdoor environment.
+
+Note:
+
+EC20 and EC25 modules require an active antenna
+
+EM05 requires the use of a passive antenna. For testing, the antenna used for 4G connectivity can be used as the GPS antenna.
+
+The type of antenna used is related to the module design and cannot be mixed.
+
+# Software Control
+Use the command below to connect to the input interface first, then use the at command to obtain location information.
+
+Connect to the AT command test interface:
+
+busybox  microcom -s 9600 /dev/ttyUSB2
+
+Enable GPS function:
+
+AT+QGPS=1
+
+Return GPS information in the test interface:
+
+AT+QGPSLOC=0
+
+![Image](https://cdn.nlark.com/yuque/0/2024/png/45471259/1721957209531-bf0760ff-5b7f-4ee0-9c3e-8a0cf9ec497a.png)
+
+###### Please note that this method uses GNSS cold start positioning. Even with a strong signal, it takes over 30 seconds to obtain a position. If the signal is weak, the time required will be longer, or positioning may not be possible.
