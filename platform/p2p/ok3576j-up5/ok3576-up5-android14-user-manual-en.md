@@ -895,7 +895,7 @@ Use this function when a single image needs to be flashed. It is available only 
 
 FactoryTool is used for batch OTG flashing in production. It does not need to parse an image and supports batch flashing and some larger image files. If RKDevTool is not compatible with a specific file or workflow, try FactoryTool. Before use, extract it to a path containing only English characters. Connect the development board to the host through Type-C, press and hold **Recovery**, press **Reset** to reset the system, and release **Recovery** approximately two seconds later. The Rockchip utility should detect a Loader device.
 
-  **Note: **
+  **Note:** 
 
 - **To detect the device, keep the Recovery button pressed while the development board is powered on;**
 
