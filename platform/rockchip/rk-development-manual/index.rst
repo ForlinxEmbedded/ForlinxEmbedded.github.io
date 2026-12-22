@@ -24,7 +24,6 @@ RK Platform Developer Guide
    product-design-process/index
    peripheral-interface-adaptation/index
    expansion-interface-solution/index
-   interfaces/index
    amp-system/index
    buildroot-system/index
    forlinx-desktop-system/index
