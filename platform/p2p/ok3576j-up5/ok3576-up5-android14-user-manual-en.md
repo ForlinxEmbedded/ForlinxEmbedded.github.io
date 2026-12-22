@@ -471,7 +471,7 @@ The development board provides eight buttons: VOL+, VOL-, MENU, ESC, HOME, PWRON
 | ESC | Back |
 
 The board is configured not to enter sleep automatically. Shortly press PWRON to turn off the screen and enter sleep mode. Do not connect wake sources such as USB OTG to the carrier board, and do not expect sleep mode while the Type-C port is connected to a PC. The sleep-mode console output is shown below:
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796966899641-a8cf0989-60e4-4310-9d92-ca32e9ba1642.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-manual-en/1796966899641_a8cf0989_60e4_4310_9d92_ca32e9ba1642.png)
 
 Check the CPU state: `on` means enabled and `off` means disabled.
 
@@ -807,14 +807,14 @@ Open **SilentInstallDemo** from the app drawer and tap **Install silent** to sil
 ## **3.32 SPI Interface Test**
 Open **FltestSpiDemo** from the app drawer. Connect the SPI MISO and MOSI lines, select the corresponding SPI interface for **Device**, select the SPI mode, and tap **OPEN** to open the SPI send/receive page.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796966900069-bbd08e95-5f0c-4b5f-8ae2-9642e080b719.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-manual-en/1796966900069_bbd08e95_5f0c_4b5f_8ae2_9642e080b719.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796966900129-73d6ff57-823a-400e-b4f4-f4d39eea3a5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-manual-en/1796966900129_73d6ff57_823a_400e_b4f4_f4d39eea3a5b.png)
 
 On the SPI send/receive test page, enter `12345678456` in **Send Data** and tap **TRANSFER**.
 The sent text `12345678456` appears in **Received Data**, indicating that the test passed.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1796966900201-e07b5f8d-594a-4ec1-b33a-5d18e14d9061.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-manual-en/1796966900201_e07b5f8d_594a_4ec1_b33a_5d18e14d9061.png)
 
 
 
