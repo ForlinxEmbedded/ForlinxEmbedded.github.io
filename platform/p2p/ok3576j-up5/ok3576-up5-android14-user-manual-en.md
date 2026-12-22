@@ -76,7 +76,7 @@ The RK3576 is a low-power, high-performance processor based on the ARM64 archite
 The Forlinx OK3576-UP5 SoM and carrier board are connected by connectors. 
 
 The key debugging interfaces are shown below:
-![OK3576-UP5 board interface layout](./images/OK3576-UP5_Android14_User_Manual/board-interface-en.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/board-interface-en.png)
 
 **<font style="color:#df2a3f;">The 2 GB RAM version of the OK3576-UP5 may have less than 100 MB of memory available when running a complete Android 14 system. Trim unnecessary system services according to intended use to avoid insufficient-memory issues.</font>**
 
@@ -379,11 +379,11 @@ Open **Settings** from the app drawer, then tap **Network & internet**.
 
 Tap **Internet**.
 
-![Image](1718940864025_06484d1e_2829_47f5_a6b2_0f4fad4621f4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940864025_06484d1e_2829_47f5_a6b2_0f4fad4621f4.png)
 
 Enable **WLAN**, select the SSID, and enter the password.
 
-![Image](1718940864282_5bdbecbd_046b_46de_858f_b19ec4f40b3c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940864282_5bdbecbd_046b_46de_858f_b19ec4f40b3c.png)
 
 After the connection succeeds, open **Lightning** from the app drawer.
 
@@ -426,13 +426,13 @@ Open **Settings** from the app drawer, then tap **Network & internet**.
 
 The board should now show a successful connection to China Unicom.
 
-![Image](1718940866665_05981542_30f0_4e0c_b6a8_6724a66c585f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940866665_05981542_30f0_4e0c_b6a8_6724a66c585f.png)
 
 After the connection succeeds, open **Lightning** from the app drawer.
 
 Enter `www.forlinx.net` in the address bar to test network access.
 
-![](Image_20261222115224.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/Image_20261222115224.png) 
 
 ### 3.14 Bluetooth Test
 📚**Note: iPhone Bluetooth connections are not currently supported.**
@@ -514,7 +514,7 @@ The OK3576 development board supports USB OTG.
 
 Connect the development board to a PC through the Type-C port. The PC should detect the board as shown below.
 
-![Image](1718940872870_c63a428a_532c_47f4_878a_630f552f06dc.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940872870_c63a428a_532c_47f4_878a_630f552f06dc.png) 
 
 Open **Settings** from the app drawer, then tap **Connected devices**.
 
@@ -567,11 +567,11 @@ console:/ #
 
 The app now receives data from ttyS6, as shown below.
 
-![Image](1718940874004_57297b44_a639_4f3c_8085_b55823a4aaf3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940874004_57297b44_a639_4f3c_8085_b55823a4aaf3.png)
 
-![Image](1718940874230_15709e28_b324_4fec_8ac8_c4d39c97d49e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940874230_15709e28_b324_4fec_8ac8_c4d39c97d49e.png)
 
-![Image](1718940874414_b8f2501b_6f8a_47b6_add9_3053bc10fc40.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940874414_b8f2501b_6f8a_47b6_add9_3053bc10fc40.png)
 
 Open ttyS6 in the command terminal and receive data.
 
@@ -599,7 +599,7 @@ The system supports OV13855 cameras (connected to P33), OV5645 cameras (connecte
 
 Open **Camera** from the app drawer and configure the required permissions.
 
-![Image](1718940878930_a2a62514_7da5_475c_ab45_b021f234801d.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940878930_a2a62514_7da5_475c_ab45_b021f234801d.png) 
 
 Preview screen
 
@@ -607,7 +607,7 @@ Preview screen
 
 Swipe right on the preview screen to switch between photo and video modes.
 
-![Image](1718940880055_4ec30317_f3cd_43e1_b53e_ccd7d1323346.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1718940880055_4ec30317_f3cd_43e1_b53e_ccd7d1323346.png) 
 
 Swipe left on the preview screen and tap the first icon ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793558787_2554f9e2_5f7e_4bb1_a655_a82b4d14ac6f.jpg) to switch cameras. This Camera app supports two cameras.
 
@@ -828,11 +828,11 @@ Extract the file to any directory and run it with administrator privileges.
 
 Open `DriverInstall.exe`.
 
-![Image](33_L1841_1787727807326_0455b4d2_d755_4729_98bc_d225de82ed41.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/33_L1841_1787727807326_0455b4d2_d755_4729_98bc_d225de82ed41.png)
 
 Click **Install Driver**.
 
-![Image](34_L1845_1787727807596_1db60625_96f0_487b_a52c_98653b6ba06a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/34_L1845_1787727807596_1db60625_96f0_487b_a52c_98653b6ba06a.png)
 
 #### **4.1.2** OTG Flashing Test
 **4.1.2.1 RKDevTool Flashing Test**
@@ -858,17 +858,17 @@ Click the **Upgrade Firmware** tab, then click **Firmware** and select the compl
 
 Click **Advanced Function** -> **Erase All** to erase the device.
 
-![Image](image_071.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/image_071.png)
 
 Click **Upgrade Firmware** -> **Upgrade** to begin flashing.
 
-![Image](image_072.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/image_072.png)
 
 **MASKROM Mode**
 
 If Loader mode is unavailable because Loader is damaged, press and hold the red **Maskroom** button and press the reset button to enter Maskrom mode.
 
-![Image](image_073.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/image_073.png) 
 
 RKDevTool should detect a Maskrom device. The flashing procedure is the same as in Loader mode. Using `update.img` is recommended.
 
@@ -882,7 +882,7 @@ RKDevTool should detect a Maskrom device. The flashing procedure is the same as 
 
 Use this function when a single image needs to be flashed. It is available only in Loader mode.
 
-![Image](image_080.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/image_080.png) 
 
 - Click the **Download Image** tab;
 - Click **Device Partition Table** to read the image partition locations;
@@ -901,11 +901,11 @@ FactoryTool is used for batch OTG flashing in production. It does not need to pa
 
 -  **Although the extraction directory should not normally affect the utility, some users have reported that a path containing only English characters is required. If the interface differs from the one shown below, extract the utility to an English-only path.**
 
-![Image](1719278372564_b2d07d5e_1a3a_489b_833e_a89f8b946368.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1719278372564_b2d07d5e_1a3a_489b_833e_a89f8b946368.png)
 
 Click **Firmware**, click **Run**, and FactoryTool automatically begins flashing when a Loader device is detected.
 
-![Image](1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
 
 ### 4.2 Flashing the System from a microSD Card
 Creating and using a bootable microSD card
@@ -914,11 +914,11 @@ Creating and using a bootable microSD card
 
 Copy `SDDiskTool_v1.69.zip` from the tools directory in the documentation package to any directory on Windows. Run `SD_Firmware_Tool.exe` with administrator privileges.
 
-![Image](sd_tool_0_explorer_en.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/sd_tool_0_explorer_en.png) 
 
 Select the disk device, enable **Firmware Upgrade**, and select `update.img`. Click **Start**.
 
-![Image](sd_tool_5_created_en.png) 
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/sd_tool_5_created_en.png) 
 
 Insert the microSD card into the development board and power on the board. The system automatically begins the flashing process. After flashing completes, the screen and serial terminal display:
 
