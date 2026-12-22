@@ -21,7 +21,7 @@ This document briefly describes how to read the contents of files from storage d
 
 Common storage devices include eMMC, TF cards, and USB drives. Although their initialization subsystems differ, all of these common storage devices can be read from and written to in the U-Boot console, as described below.
 
-## I. Entering the U-Boot Console
+## Entering the U-Boot Console
 
 Press Space or Ctrl+C during the U-Boot startup stage to enter the console.
 
@@ -40,7 +40,7 @@ Hit key to stop autoboot('Spacebar'):  0
 => 
 ```
 
-## II. Reading and Writing MMC Devices
+## Reading and Writing MMC Devices
 
 1. Run `mmc list` to view the current MMC controllers. These controllers are defined by the device tree: 0 is eMMC and 1 is the TF card.
 
@@ -240,7 +240,7 @@ a0000000: 48 69 21 0a 46 4f 52 4c 49 4e 58 21 21 0a ff fe    Hi!.FORLINX!!...
 => ext4write mmc 0:6 0xA0000000 /home/forlinx/Hello.txt 0xe
 ```
 
-## III. Reading File Contents from a USB Device
+## Reading File Contents from a USB Device
 
 The procedure is the same as for eMMC, except that the USB subsystem must be initialized first.
 

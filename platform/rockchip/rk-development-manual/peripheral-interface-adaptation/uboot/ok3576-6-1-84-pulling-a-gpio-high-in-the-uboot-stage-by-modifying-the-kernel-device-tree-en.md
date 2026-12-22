@@ -17,7 +17,9 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 ## Overview
 
-The method in this article modifies the kernel device tree to pull a GPIO high in the U-Boot stage. For finer control, U-Boot itself must still be modified; **<font style="color:#DF2A3F;">Note:</font>**<font style="color:#DF2A3F;">The user materials verified in this article are OK3576-C_Linux6.1.84_User_Material_R2. Other RK platforms or other material versions can use this method as a reference for similar modifications.</font>
+The method in this article modifies the kernel device tree to pull a GPIO high in the U-Boot stage. For finer control, U-Boot itself must still be modified.
+
+**Note: The user materials verified in this article are OK3576-C_Linux6.1.84_User_Material_R2. Other RK platforms or other material versions can use this method as a reference for similar modifications.**
 
 ## Defining the Goal
 Before modifying U-Boot to control a GPIO, first confirm whether pulling the pin high in the U-Boot stage achieves your goal, to avoid unnecessary work;
