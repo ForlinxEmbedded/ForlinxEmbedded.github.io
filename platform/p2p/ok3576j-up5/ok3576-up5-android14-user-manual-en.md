@@ -9,7 +9,8 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
-# Overview
+## Overview
+
 This manual helps users become familiar with the product quickly and understand its interface functions and test methods. It primarily describes interface testing, image flashing procedures, and troubleshooting methods for issues encountered during use. Comments are provided for selected commands to improve understanding. For kernel compilation, application compilation, and development environment setup, refer to Forlinx's *OK3576-UP5 Android 14 User Compilation Manual*.
 
 This manual consists of five chapters:
@@ -46,10 +47,10 @@ OK3576-android-source  OK3576-android-source.tar.bz2
 + <font style="color:blue;background-color:#e5e5e5;">ls</font>: Blue text on a gray background indicates a command to enter manually.
 + **<font style="background-color:#e5e5e5;">OK3576-android-source</font>**: Output after command execution. Bold text identifies key information; here, it indicates that the NXP AW9098 module driver is loaded.
 
-# Application Scope
+## Application Scope
 This document applies primarily to the Android 14 operating system on the Forlinx OK3576-UP5 platform. Users of other platforms may use it as a reference, but differences may exist and may require adaptation.
 
-# Documentation
+## Documentation
 The OK3576-UP5 development board provides software documentation for the Android operating system. This is the Android user manual and describes function testing and related information for Android 14. Use documentation that matches the image installed on the development board. Software and hardware documents and source code are available from the download links provided by the company.
 
 **Documentation download site: Please contact sales to obtain download permission.**
@@ -60,15 +61,15 @@ The OK3576-UP5 development board provides software documentation for the Android
 
 **For more information, refer to the OK3576-UP5 user documentation. Unless otherwise noted, paths in this document are relative to the OK3576-UP5 documentation package.**
 
-# Revision History
+## Revision History
 | **Date** | **Manual Version** | **SoM Version** | **Carrier Board Version** | **Revision History** |
 | :---: | :---: | :---: | :---: | --- |
 | 16/12/2026 | V1.0 | V1.1 | V1.2 and above | Initial release  |
 
 
-# 1. OK3576 Development Board Introduction
+## 1. OK3576 Development Board Introduction
 
-## 1.1 OK3576 Development Board Overview
+### 1.1 OK3576 Development Board Overview
 The RK3576 is a low-power, high-performance processor based on the ARM64 architecture. It includes four Cortex-A53 cores, four Cortex-A72 cores, a dedicated NEON coprocessor, and an NPU for neural network processing. It is suitable for computers, smartphones, personal mobile internet devices, and digital multimedia equipment.
 
 The Forlinx OK3576-UP5 SoM and carrier board are connected by connectors. 
@@ -80,7 +81,7 @@ The key debugging interfaces are shown below:
 
 📚**Note: Hardware parameters are not described in this software manual. Before using this manual for software development, read the *OK3576-UP5 User's Hardware Manual* (available through the same download process as the software documentation). It explains the product naming convention and hardware configuration of your board.**
 
-## 1.2 **Android 14** Software Resources and Features
+### 1.2 **Android 14** Software Resources and Features
 | **Device** | **Kernel Source Location** | **Device Node** |
 | --- | --- | --- |
 | LCD backlight | drivers/video/backlight/pwm_bl.c | /sys/class/backlight |
@@ -107,7 +108,7 @@ The key debugging interfaces are shown below:
 | PWM | drivers/video/backlight/pwm_bl.c |  |
 
 
-## 1.3 eMMC Partition Table
+### 1.3 eMMC Partition Table
 The table below shows the eMMC partition layout for the Android operating system. Each block is 512 bytes.
 
 | **Partition Index** | **Name** | **Offset (block)** | **Size (block)** | **Content** |
@@ -123,9 +124,9 @@ The table below shows the eMMC partition layout for the Android operating system
 | 8 | super | 0x001fd400 |  | super.img |
 
 
-# 2. Quick Startup
+## 2. Quick Startup
 
-## 2.1 Startup Preparation
+### 2.1 Startup Preparation
 The OK3576 development board supports serial login. Prepare the following hardware before startup:
 
 + 12 V/2 A or 12 V/3 A DC power cable
@@ -133,15 +134,15 @@ The OK3576 development board supports serial login. Prepare the following hardwa
 
 The debug serial port on the board uses a Type-C connector. Connect the board to a PC with a USB-A-to-Type-C cable to monitor the board status.
 
-## 2.2 Installing the Debug Serial Port Driver
+### 2.2 Installing the Debug Serial Port Driver
 The debug serial port on the OK3576 platform uses a Type-C interface labeled `DEBUG` on the carrier board. A USB-to-UART chip is integrated on the board, so no external USB-to-UART adapter is required. Install the serial port driver before use. ADB and flashing functions use the Type-C interface labeled `P40` on the carrier board and require the OTG driver.
 
 🛤️ Serial port driver: `3-Tools\CP210x_Windows_Drivers.zip`.
 
 🛤️ OTG driver: `3-Tools\DriverAssitant_v5.13.zip`.
 
-## 2.3 Serial Login
-### 2.3.1 Serial Connection Settings
+### 2.3 Serial Login
+#### 2.3.1 Serial Connection Settings
 + **Serial terminal login:** The terminal automatically logs in as `root` without a password.
 + **Serial settings:** Baud rate 115200, 8 data bits, 1 stop bit, no parity, no flow control.
 + **Hardware requirement:** A Type-C cable is required to connect the PC and development board.
@@ -161,13 +162,13 @@ Step 3: Enter the PC COM port in **Saved Sessions**, as shown below using COM24 
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793550972_3992b27b_5d24_4265_a91d_09ea3caae604.png)
 
-### 2.3.2 Serial Login
+#### 2.3.2 Serial Login
 After configuring the terminal software on the PC, connect the PC and development board with the serial cable. Connect the power supply and power on the board. Startup information will appear in the terminal.
 
-## 2.4 **U-Boot Menu**
+### 2.4 U-Boot Menu
 The U-Boot menu on the OK3576 can switch between supported displays without rebuilding or reflashing the system.
 
-### 2.4.1 Dynamically Control Display Output from the U-Boot Menu
+#### 2.4.1 Dynamically Control Display Output from the U-Boot Menu
 During U-Boot startup, press the Spacebar in the serial terminal to display the control options:
 
 ```plain
@@ -219,7 +220,7 @@ Select  display
 ---------------------------------------------
 ```
 
-## 2.5 **Shutting Down the System**
+### 2.5 Shutting Down the System
 The power supply can normally be disconnected directly. However, if data is being stored or a function is in use, do not disconnect power unexpectedly because files may be irreversibly damaged and the firmware may need to be reflashed. If necessary, run `sync` to complete data synchronization before disconnecting power.
 
 To shut down Android, press and hold **KEY3**, then select **Power off**.
@@ -231,19 +232,19 @@ On the development board, **KEY1** corresponds to **V+**.
 
 **Note: If a product based on this SoM may experience unexpected shutdown due to power loss, consider implementing power-loss protection in the product design.**
 
-# 3. Android Function Use and Testing
+## 3. Android Function Use and Testing
 
-## 3.1 Home Screen
+### 3.1 Home Screen
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793552561_c48281ee_e47d_4c7f_b609_48790a594bc9.png)
 
-## 3.2 App Drawer
+### 3.2 App Drawer
 Swipe up on the home screen to open the app drawer.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793552677_75a59f28_f261_4f0c_8a82_1b52dee819df.png)
 
 **Note: Minor differences may appear after software updates. Screenshots are for reference only and do not represent every future software version.**
 
-## 3.3 Setting the Language
+### 3.3 Setting the Language
 Open **Settings** from the app drawer, then tap **System**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793552868_417f92c1_4736_4a8d_ba47_e1ed36ce58a9.png)
@@ -256,7 +257,7 @@ Select the desired language.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793553046_a4d626e6_d765_463d_92b3_d132870d4fbd.png)
 
-## 3.4 Viewing Images and Videos
+### 3.4 Viewing Images and Videos
 Copy the images and videos to a microSD card and insert the card into the development board.
 
 Open **Gallery** from the app drawer.
@@ -267,7 +268,7 @@ Configure permissions:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793553248_5e73bd9f_419a_42bf_8059_495dcae541cd.png)
 
-## 3.5 Audio Test
+### 3.5 Audio Test
 Copy the audio files to a microSD card and insert the card into the development board.
 
 Open **Music** from the app drawer.
@@ -282,7 +283,7 @@ Tap a song to open the playback screen.
 
 Use the **VOL+** and **VOL-** buttons on the carrier board to adjust the volume.
 
-## 3.6 Recording (Microphone Input Supported)
+### 3.6 Recording (Microphone Input Supported)
 Open **Recorder** from the app drawer.
 
 Tap the round button to start recording. The meter moves according to the input sound level.
@@ -299,7 +300,7 @@ Tap the ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok35
 
 Tap an audio file to begin playback.
 
-## 3.7 Adjusting the Volume
+### 3.7 Adjusting the Volume
 Open **Settings** from the app drawer, then tap **Sound and vibration**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793553821_b6088547_e46a_4b58_b651_b15473fd8d50.png)
@@ -308,7 +309,7 @@ Use this screen to adjust the volume for each category. The **VOL-** and **VOL+*
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793553979_a43c885d_5372_4b9d_a925_ca4b454bdc38.png)
 
-## 3.8 Display Settings
+### 3.8 Display Settings
 Open **Settings** from the app drawer, then tap **Display**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793554081_74b123f7_8fb5_4e9c_968a_0d6201bd4a3f.png)
@@ -323,7 +324,7 @@ The OK3576 is configured to keep the screen on indefinitely at the factory. To e
 
 If the screen receives no input for the configured timeout, it enters sleep mode. Briefly press **PWRON** on the carrier board to wake it.
 
-## 3.9 Setting the Time (RTC)
+### 3.9 Setting the Time (RTC)
 Open **Settings** from the app drawer, then tap **System**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793554426_00ddef62_bf53_4eda_8a8e_8fe2daa8af9c.png)
@@ -336,7 +337,7 @@ Disable **Set time automatically** to use the RTC time. You can change the date 
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793554621_3ed5f4c2_21f3_4b0e_a837_11cfdba84e05.png)
 
-## **3.10** **Ethernet Test**
+### **3.10** **Ethernet Test**
 The OK3576 includes two onboard Gigabit Ethernet interfaces (ETH0 and ETH1). Additional network adapters can be added through PCIe.
 
 **Network priority: Ethernet > Wi-Fi > mobile network**
@@ -363,7 +364,7 @@ Enter `www.forlinx.net` in the address bar to test network access.
 
 ![](Image_20261222115224.png)
 
-## 3.11 Wi-Fi Test
+### 3.11 Wi-Fi Test
 📚**Note:**
 
 -  **Network priority: Ethernet > Wi-Fi > mobile network;**
@@ -389,7 +390,7 @@ Enter `www.forlinx.net` in the address bar to test network access.
 
 ![](Image_20261222115224.png)
 
-## 3.12 Wi-Fi Hotspot Test
+### 3.12 Wi-Fi Hotspot Test
 The OK3576 can share Ethernet or mobile network access through Wi-Fi. Connect an Ethernet cable first and verify that Ethernet access works.
 
 Open **Settings** from the app drawer, then tap **Network & internet**.
@@ -410,7 +411,7 @@ Enable the WLAN hotspot and configure the hotspot name and password.
 
 After a smartphone connects to the hotspot, it should have internet access.
 
-## **3.13** 4G/5G Module Test
+### **3.13** 4G/5G Module Test
 📚**Note:**
 
 - **Network priority: Ethernet > Wi-Fi > mobile network;**
@@ -432,7 +433,7 @@ Enter `www.forlinx.net` in the address bar to test network access.
 
 ![](Image_20261222115224.png) 
 
-## 3.14 Bluetooth Test
+### 3.14 Bluetooth Test
 📚**Note: iPhone Bluetooth connections are not currently supported.**
 
 Bluetooth testing on the OK3576 platform uses a combined Wi-Fi/Bluetooth module. The board operates as a Bluetooth master device.
@@ -457,7 +458,7 @@ After the connection succeeds, a mouse pointer appears on the desktop.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793556617_5622736c_6a8d_4a3d_abf4_92bd78489c87.png)
 
-## **3.15** Button Test (Sleep and Wake)
+### **3.15** Button Test (Sleep and Wake)
 The development board provides eight buttons: VOL+, VOL-, MENU, ESC, HOME, PWRON, RESET, and Maskroom.
 
 | **Button** | **Function** |
@@ -487,7 +488,7 @@ In sleep mode, briefly press PWRON again to wake the CPU. Press and hold PWRON t
 
 The functions of the remaining buttons are straightforward; test them as needed.
 
-## 3.16 MicroSD and USB Storage Test
+### 3.16 MicroSD and USB Storage Test
 This test covers microSD and USB storage devices. The following procedure uses a microSD card as an example.
 
 Open **Settings** from the app drawer and tap **Storage** to view internal storage and inserted storage devices.
@@ -504,10 +505,10 @@ Tap **Files** to manage files on the microSD card.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793557028_cf70e90f_3edc_4ddd_b2dd_6bf298d2851e.png)
 
-## 3.17 USB Mouse Test
+### 3.17 USB Mouse Test
 After the system starts, connect a USB mouse to a USB host port. A pointer appears on the screen, and the Android system can be operated with the mouse.
 
-## 3.18 USB OTG Interface Test
+### 3.18 USB OTG Interface Test
 The OK3576 development board supports USB OTG.
 
 Connect the development board to a PC through the Type-C port. The PC should detect the board as shown below.
@@ -526,7 +527,7 @@ Open **This PC** on the computer. The `ok3576_up5` device appears and files can 
 
 ![Windows device recognition showing the ok3576_up5 removable device](./images/OK3576-UP5_Android14_User_Manual/windows-device-recognition-en.png)
 
-## **3.19 UART Test**
+### 3.19 UART Test
 The OK3576 carrier board schematic exposes UART0, UART4, UART5, UART2, and UART8. UART0 is the debug serial port, UART4 is the Bluetooth serial port, UART5 and UART2 are RS-485 ports, and UART8 is a TTL serial port.
 
 | **UART** | **Device Node** | **Description** |
@@ -592,7 +593,7 @@ console:/ # cat /dev/ttyS6
 qwer
 ```
 
-## 3.20 Camera Test
+### 3.20 Camera Test
 The system supports OV13855 cameras (connected to P33), OV5645 cameras (connected to P13, P14, or P15), and UVC cameras (connected to a USB interface).
 
 Open **Camera** from the app drawer and configure the required permissions.
@@ -615,7 +616,7 @@ Open **MultipleCamera** from the app drawer to display multiple camera feeds sim
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793558952_69756fa3_4fb1_4d50_bc6b_83a2b92701c5.png)
 
-## 3.21 HDMI and eDP Resolution Test
+### 3.21 HDMI and eDP Resolution Test
 The OK3576 platform supports dynamic HDMI resolution configuration.
 
 The OK3576 CPU provides three Video Ports: VP0 supports up to 4K@120 Hz at 10-bit and connects to HDMI; VP1 supports up to 2560 × 1600@60 Hz at 10-bit and connects to DSI (MIPI display); and VP3 supports up to 1920 × 1080@60 Hz and connects to eDP (Type-C). The Video Port-to-output-interface mapping can be changed in the device tree.
@@ -632,7 +633,7 @@ Configure the HDMI display parameters on this screen.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793559334_14816cdf_7983_4c11_b3d9_d85b9c11a777.png) 
 
-## 3.22 **Factory Reset**
+### 3.22 Factory Reset
 The OK3576 platform supports a factory reset.
 
 Open **Settings** from the app drawer, then tap **System**.
@@ -647,7 +648,7 @@ Select the data to reset based on your requirements and wait for the OK3576 to r
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793559703_46fea020_f43f_4ddd_8b8f_33a9a935c62f.png)
 
-## 3.23 Installing an APK from a microSD Card
+### 3.23 Installing an APK from a microSD Card
 Copy the APK file to a microSD card, then open the card directory in the **Files** app as described earlier.
 
 Tap the APK file. In the dialog, tap **Settings**.
@@ -658,7 +659,7 @@ Enable **Allow from this source**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793560003_96b9ca87_69d2_4c9d_a35a_d0f849762361.png) 
 
-## 3.24 Root Access Test
+### 3.24 Root Access Test
 Open **Settings** from the app drawer, then tap **About tablet**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793560151_161a89d3_c264_46b9_9b37_ee6ed0c8ee32.png) 
@@ -687,7 +688,7 @@ Open **RootChecker** from the app drawer to test whether a system app can obtain
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793560946_7f89af88_5cba_4570_a7e8_f095581163a5.png) 
 
-## 3.25 Screen Lock Test
+### 3.25 Screen Lock Test
 **Note: The OK3576 does not lock the screen by default.**
 
 Open **Settings** from the app drawer, then tap **Security & privacy**.
@@ -704,7 +705,7 @@ Tap **Screen lock**.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793561629_ade5032a_3c87_48ce_84e2_a853fa496c5e.png)
 
-## **3.26** CAN Test
+### **3.26** CAN Test
 The OK3576-UP5 provides two CAN buses and does not support CAN FD.
 
 CAN parameters can be configured in **Settings** or in the **CAN** app.
@@ -755,21 +756,19 @@ console:/ # candump can1
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793562859_28c0cad8_f596_4c23_823d_213b5debb926.png) 
 
-## **3.27 Watchdog Test**
+### 3.27 Watchdog Test
 Open **WatchdogTest** from the app drawer.
 
 Set the timeout and tap **Start** to enable the watchdog. Tap **Feed** to refresh the watchdog. If the watchdog is not fed within the timeout, the development board resets.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793562962_258a302b_bf83_4e89_b7c7_1885b9e6a5b2.png) 
 
-## **3.28 ADC Test**
+### 3.28 ADC Test
 Open **ADCTest** from the app drawer. The displayed value is the ADC reading.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793563106_dfc810b1_5ec2_46ba_9345_444b90088861.png) 
 
-
-
-## **3.29 GPIO Test**
+### 3.29 GPIO Test
 The OK3576-UP5 GPIOs are divided into CPU-direct GPIOs and expanded I/O GPIOs.
 
 CPU-direct GPIOs use the name `GPIOx_yz`, where x = 0–4, y = A–D, and z = 0–7.
@@ -794,17 +793,17 @@ Open **GPIOTest** from the app drawer. Enter the calculated `pin_number` in the 
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793563247_3b62d3f1_5699_489c_af01_f01f031a524e.png) 
 
-## **3.30 U-Boot Menu**
+### 3.30 U-Boot Menu
 Open **UbootMenu** from the app drawer to configure display on/off, the primary display, DPI, and related settings.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793563343_8a230a4e_7984_4764_a55f_984bbeb80bf6.png) 
 
-## **3.31 Silent Installation**
+### 3.31 Silent Installation
 Open **SilentInstallDemo** from the app drawer and tap **Install silent** to silently install `/storage/emulated/0/Android/data/com.forlinx.SilentInstallDemo/files/test.apk`. Place the APK at this location in advance. Users can modify the SilentInstallDemo source code to implement silent installation as needed.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793563460_58994a8e_d898_4e77_9543_870228667bc2.png)
 
-## **3.32 SPI Interface Test**
+### 3.32 SPI Interface Test
 Open **FltestSpiDemo** from the app drawer. Connect the SPI MISO and MOSI lines, select the corresponding SPI interface for **Device**, select the SPI mode, and tap **OPEN** to open the SPI send/receive page.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-manual-en/1796966900069_bbd08e95_5f0c_4b5f_8ae2_9642e080b719.png)
@@ -818,10 +817,10 @@ The sent text `12345678456` appears in **Received Data**, indicating that the te
 
 
 
-# 4. Flashing the System
+## 4. Flashing the System
 
-## 4.1 **Flashing the System over OTG**
-### 4.1.1 **Installing the OTG Driver**
+### 4.1 Flashing the System over OTG
+#### 4.1.1 Installing the OTG Driver
 🛤️ Path: `3-Tools\DriverAssitant_v5.13.zip`
 
 Extract the file to any directory and run it with administrator privileges.
@@ -834,8 +833,9 @@ Click **Install Driver**.
 
 ![Image](34_L1845_1787727807596_1db60625_96f0_487b_a52c_98653b6ba06a.png)
 
-### **4.1.2** **OTG Flashing Test**
-#### **4.1.2.1 RKDevTool Flashing Test**
+#### **4.1.2** OTG Flashing Test
+**4.1.2.1 RKDevTool Flashing Test**
+
 🛤️ Path: `3-Tools\RKDevTool_v3.30_for_window.zip`
 
 RKDevTool is a development utility provided by Rockchip. Before use, extract it to a path containing only English characters. Connect the development board to the host through the Type-C port labeled Typc0. Press and hold the board's **Recovery** button, press **Reset** to reset the system, and release **Recovery** approximately two seconds later. RKDevTool should detect a Loader device.
@@ -890,7 +890,8 @@ Use this function when a single image needs to be flashed. It is available only 
 - Click **Run** to start flashing;
 - Reboot the board after flashing completes.
 
-#### **4.1.2.2 FactoryTool Flashing Test**
+**4.1.2.2 FactoryTool Flashing Test**
+
 FactoryTool is used for batch OTG flashing in production. It does not need to parse an image and supports batch flashing and some larger image files. If RKDevTool is not compatible with a specific file or workflow, try FactoryTool. Before use, extract it to a path containing only English characters. Connect the development board to the host through Type-C, press and hold **Recovery**, press **Reset** to reset the system, and release **Recovery** approximately two seconds later. The Rockchip utility should detect a Loader device.
 
   **Note: **
@@ -905,7 +906,7 @@ Click **Firmware**, click **Run**, and FactoryTool automatically begins flashing
 
 ![Image](1719278373317_68796c78_84ac_4218_92c9_0a30ec517c45.png)
 
-## **4.2 Flashing the System from a microSD Card**
+### 4.2 Flashing the System from a microSD Card
 Creating and using a bootable microSD card
 
   ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793565386_ec93e535_b051_4a3d_89c2_af3ca1099564.png) **Note: Testing shows that microSD cards up to 16 GB are supported. Cards of 32 GB or larger may fail to flash.**
@@ -936,7 +937,7 @@ During batch production, flashing status can be determined from the heartbeat LE
 
 If the board does not restart automatically after the microSD card is removed, restart it manually. Wait patiently while flashing is in progress.
 
-# 5. System OTA Upgrade Test
+## 5. System OTA Upgrade Test
 
 OTA (over-the-air) upgrade is the standard software upgrade method provided by Android. The current system supports two OTA methods: local full-package upgrade and network upgrade.
 
@@ -946,7 +947,7 @@ For the build procedure, refer to the *OK3576-UP5 Android 14 User Compilation Ma
 
 **<font style="color:#df2a3f;">OTA upgrades may fail on the 2 GB RAM version of the OK3576-UP5 because of insufficient available memory. Users of this model should trim unnecessary system services according to actual usage requirements.</font>**
 
-## **5.1 OTA Upgrade**
+### 5.1 OTA Upgrade
 #### 5.1.1 Local Upgrade
 Copy the generated full or incremental OTA package to the root directory of a USB drive or microSD card, or to `/storage/emulated/0`. The system detects the package automatically and opens an upgrade dialog.
 
@@ -985,7 +986,7 @@ Verify that the Android system has been updated.
 **Note: The firmware upgrade prompt after reboot is expected if `update.zip` is present. Remove `update.zip` if the firmware upgrade dialog is no longer required.**
 
 #### 5.1.2 Remote Upgrade
-1. **Server**
+**1. Server:**
 
 This implementation uses a static HTTP server. The server root directory must contain `cmd.json`. The board sends a GET request for `cmd.json`, then determines whether an upgrade is required.
 
@@ -1013,7 +1014,8 @@ The `cmd.json` file has the following format:
     - `name`: Unique product name.
     - `version`: Version number in `x.y` format (provided as a decimal-style string).
     - `path`: Relative image path.
-2. **Board**
+
+**2. Board:**
 
 `device/rockchip/rk3576/ok3576_up5/ok3576_up5.mk`
 
@@ -1032,7 +1034,8 @@ The `cmd.json` file has the following format:
     - Detect network status. If Ethernet or Wi-Fi is connected successfully, connect to the server and read `cmd.json`.
     - Determine whether an upgrade is required according to `cmd.json`.
     - If an upgrade is required, download the image to `/storage/emulated/0/update_dl.zip`.
-3. **HTTP server**
+
+**3. HTTP Server:**
 
 `gohttpserver_1.1.4_windows_amd64` is a simple HTTP server.
 
