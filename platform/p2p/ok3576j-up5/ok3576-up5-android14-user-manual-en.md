@@ -363,7 +363,7 @@ After the connection succeeds, open **Lightning** from the app drawer.
 
 Enter `www.forlinx.net` in the address bar to test network access.
 
-![](Image_20261222115224.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/Image_20261222115224.png)
 
 ### 3.11 Wi-Fi Test
 📚**Note:**
@@ -389,7 +389,7 @@ After the connection succeeds, open **Lightning** from the app drawer.
 
 Enter `www.forlinx.net` in the address bar to test network access.
 
-![](Image_20261222115224.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/Image_20261222115224.png)
 
 ### 3.12 Wi-Fi Hotspot Test
 The OK3576 can share Ethernet or mobile network access through Wi-Fi. Connect an Ethernet cable first and verify that Ethernet access works.
