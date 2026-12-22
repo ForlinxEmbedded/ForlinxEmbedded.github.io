@@ -57,9 +57,10 @@ The OK3576-UP5 development board provides software documentation for the Android
 
 **Note:**
 
-**The OK3576-UP5 board ships with a Linux system. Before using Android, flash the Android image. For flashing instructions, refer to Chapter 4, “[Flashing the System](#04_flashing-the-system).” After flashing, use the procedure in “[Serial Login](#232-serial-login)” to check the kernel version.**
+- **The OK3576-UP5 board ships with a Linux system. Before using Android, flash the Android image. For flashing instructions, refer to Chapter 4, “[Flashing the System](#04_flashing-the-system).” After flashing, use the procedure in “[Serial Login](#232-serial-login)” to check the kernel version;**
 
-**For more information, refer to the OK3576-UP5 user documentation. Unless otherwise noted, paths in this document are relative to the OK3576-UP5 documentation package.**
+- **For more information, refer to the OK3576-UP5 user documentation. Unless otherwise noted, paths in this document are relative to the OK3576-UP5 documentation package.**
+
 
 ## Revision History
 | **Date** | **Manual Version** | **SoM Version** | **Carrier Board Version** | **Revision History** |
