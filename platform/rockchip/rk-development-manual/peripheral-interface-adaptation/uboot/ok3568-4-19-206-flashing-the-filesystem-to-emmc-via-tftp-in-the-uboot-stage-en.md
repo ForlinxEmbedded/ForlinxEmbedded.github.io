@@ -24,8 +24,6 @@ The environment used for testing in this article is the OK3568-C Linux 4.19.206 
 
 To transfer files via TFTP, first ensure the development board can ping the TFTP server. Place boot.img and rootfs.img on the TFTP server.
 
-1）
-
 First enter U-Boot and set environment variables so the board can ping the virtual machine.
 
 ```plain
@@ -48,8 +46,6 @@ host 172.16.0.177 is alive
 Saving Environment to ENV_BLK...
 Writing to mmc(0)... done
 ```
-
-2）
 
 Check the MMC partitions
 

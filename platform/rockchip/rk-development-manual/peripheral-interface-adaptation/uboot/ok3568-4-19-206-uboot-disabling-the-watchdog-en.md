@@ -15,10 +15,10 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 27/02/2025 | V1.0 | Initial release |
 
-# Background of the Requirement
+## Background of the Requirement
 + When customers design their own baseboard, unadapted interface functions can lengthen boot time, preventing the U-Boot watchdog from being fed and causing a system reboot. This creates the need to disable the U-Boot watchdog.
 
-# 2. Modification Method
+## Modification Method
 Here OK3568-Linux4.19.206 is used as an example to disable the U-Boot watchdog.
 
 First locate ok3568.c under OK3568-linux-source/u-boot/board/rockchip/ok3568 and edit it.

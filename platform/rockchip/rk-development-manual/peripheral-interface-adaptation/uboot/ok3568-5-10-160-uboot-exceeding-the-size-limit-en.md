@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Modifying U-Boot-related content can easily make U-Boot exceed its size limit, causing the build to fail.
 
-# Issue Cause
+## Issue Cause
 After adding files to the U-Boot source or enabling a macro, the following error occurs during compilation.
 
 ```plain
@@ -29,7 +29,7 @@ ERROR: Running /home/rk3568ubuntu/OK3568_Linux_fs/device/rockchip/common/build-h
 
 The main reason is that when packaging uboot.img, the check finds that uboot.itb exceeds its allowed size.
 
-# Solution
+## Solution
 Edit /u-boot/configs/OK3568_defconfig and add the following line to the configuration:
 
 ```plain

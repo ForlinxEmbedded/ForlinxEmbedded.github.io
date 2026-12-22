@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 The method in this article modifies the kernel device tree to pull a GPIO high in the U-Boot stage. For finer control, U-Boot itself must still be modified; **<font style="color:#DF2A3F;">Note:</font>**<font style="color:#DF2A3F;">The user materials verified in this article are OK3576-C_Linux6.1.84_User_Material_R2. Other RK platforms or other material versions can use this method as a reference for similar modifications.</font>
 
-# I. Defining the Goal
+## Defining the Goal
 Before modifying U-Boot to control a GPIO, first confirm whether pulling the pin high in the U-Boot stage achieves your goal, to avoid unnecessary work;
 
 If the hardware circuit uses a relay control that must be pulled high at power-on, but that GPIO pin is low initially at power-on, then the GPIO pin must be changed: select a GPIO that is already high after power-on (i.e., hardware support is required). U-Boot takes control roughly two seconds after power-on, so software can only help stabilize the GPIO high state once U-Boot is running; before U-Boot starts, the pin will still be low.
@@ -34,7 +34,7 @@ Pin selection can be determined by checking the hardware pin function table and 
 
 If module reset/pull-high or power-on enable is not implemented by a hardware scheme and requires software control of the GPIO before kernel drivers load, then this method can be used to pull the corresponding GPIO high in the U-Boot stage.
 
-# II. Modification and Verification Method
+## Modification and Verification Method
 Taking `GPIO2_B4` as an example, this is the `PCIE0_PERSTn` pin of the PCIe interface on the 3576 baseboard. With a multimeter you can probe directly on resistor R354 (between the PCIe connector and the electrolytic capacitor on the baseboard). Flash the factory image, connect the debug serial port, and you will see the pin being pulled high only after the kernel starts;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3576-6-1-84-pulling-a-gpio-high-in-the-uboot-stage-by-modifying-the-kernel-device-tree-en/1759212905388_0052f15e_3129_4aa8_8929_2d101b6fd3de.png)
