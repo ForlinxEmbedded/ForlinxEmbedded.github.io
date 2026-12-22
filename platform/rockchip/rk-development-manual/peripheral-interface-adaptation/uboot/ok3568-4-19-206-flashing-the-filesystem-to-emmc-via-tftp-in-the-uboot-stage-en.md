@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Write the file system to eMMC via TFTP in the U-Boot stage.
 
-# **Procedure**
+## Procedure
 The environment used for testing in this article is the OK3568-C Linux 4.19.206 standard development environment. The TFTP server runs on Ubuntu, which is bridged to the development board at address 172.16.0.177.
 
 To transfer files via TFTP, first ensure the development board can ping the TFTP server. Place boot.img and rootfs.img on the TFTP server.

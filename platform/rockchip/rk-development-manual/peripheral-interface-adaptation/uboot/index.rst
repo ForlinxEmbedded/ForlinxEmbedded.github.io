@@ -6,11 +6,11 @@ Uboot
    :maxdepth: 2
 
    disabling-the-watchdog-in-uboot-en
-   ok1126b-6-1-141-buildroot-uboot-controlling-gpio-en
+   ok1126b-6-1-141-buildroot-controlling-gpio-in-uboot-en
    ok1126b-6-1-141-buildroot-uboot-modifying-the-bootdelay-parameter-en
    ok3562-5-10-198-buildroot-controlling-gpio-in-uboot-en
    ok3568-4-19-206-flashing-the-filesystem-to-emmc-via-tftp-in-the-uboot-stage-en
-   ok3568-4-19-206-uboot-controlling-gpio-en
+   ok3568-4-19-206-controlling-gpio-in-uboot-en
    ok3568-4-19-206-uboot-disabling-the-watchdog-en
    ok3568-5-10-160-modifying-the-bootdelay-parameter-takes-no-effect-en
    ok3568-5-10-160-uboot-edp-repeated-training-intermittent-edp-no-display-en

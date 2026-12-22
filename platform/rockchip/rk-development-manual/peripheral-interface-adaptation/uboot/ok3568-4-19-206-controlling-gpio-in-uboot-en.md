@@ -1,4 +1,4 @@
-# OK3568 4.19.206 U-Boot Controlling GPIO
+# OK3568 4.19.206 Controlling GPIO in U-Boot 
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

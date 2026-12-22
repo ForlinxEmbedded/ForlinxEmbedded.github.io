@@ -1,4 +1,4 @@
-# OK1126B 6.1.141 Buildroot U-Boot Controlling GPIO
+# OK1126B 6.1.141 Buildroot Controlling GPIO in U-Boot 
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
