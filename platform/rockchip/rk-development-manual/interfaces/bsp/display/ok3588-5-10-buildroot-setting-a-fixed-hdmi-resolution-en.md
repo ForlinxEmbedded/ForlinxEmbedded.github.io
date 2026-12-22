@@ -27,7 +27,7 @@ The following is an example of adaptation using a fixed output resolution of 128
 
 Screen parameters can be obtained using the gtf command in a Linux system as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/43555360/1773474632383-a9434990-9c47-4f07-ab06-3d14b9480366.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3588-5-10-buildroot-setting-a-fixed-hdmi-resolution-en/1773474632383_a9434990_9c47_4f07_ab06_3d14b9480366.png)
 
 (2) Add <font style="color:red;">edid = NULL;</font>
 

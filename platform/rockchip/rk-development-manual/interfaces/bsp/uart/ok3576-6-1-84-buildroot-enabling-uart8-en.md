@@ -29,11 +29,11 @@ View Changelog
 
 # Background of the Requirement
 + The baseboard of the OK3576 development board has a silkscreen label for uart8, and some customers want to test it.
-+ ![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1781516732025-3389f477-ab66-44cb-9765-b9c36c72d696.png)
++ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3576-6-1-84-buildroot-enabling-uart8-en/1781516732025_3389f477_ab66_44cb_9765_b9c36c72d696.png)
 
 Its pins are in the red box in the figure above, and their silkscreen labels are on the back side, as shown below.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1781516812450-ba28adc9-2a8b-4460-b5db-50109571a113.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3576-6-1-84-buildroot-enabling-uart8-en/1781516812450_ba28adc9_2a8b_4460_b5db_50109571a113.png)
 
 
 # **<font style="color:rgb(34, 34, 34);">2. Modification Method</font>**

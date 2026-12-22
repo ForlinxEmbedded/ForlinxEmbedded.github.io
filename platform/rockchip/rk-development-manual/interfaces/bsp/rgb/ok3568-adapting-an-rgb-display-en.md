@@ -22,14 +22,14 @@ Guide the customer on how to adapt the RGB interface screen according to the scr
 ****
 
 # RK3568 chip supports RGB interface and maximum resolution
-![Image](https://cdn.nlark.com/yuque/0/2026/png/40395721/1772500142696-4b4701b4-6652-4cdd-8fe6-bcd0c9ef4187.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/rgb/ok3568-adapting-an-rgb-display-en/1772500142696_4b4701b4_6652_4cdd_8fe6_bcd0c9ef4187.png)
 
 ```plain
 From the chipset datasheet, we can see that the RGB display supports up to 1920x1080@60Hz.
 ```
 
 Hardware Connections
-![Image](https://cdn.nlark.com/yuque/0/2026/png/40395721/1772500199093-cbe52b19-8aa9-4fb1-a074-04a741893ac7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/rgb/ok3568-adapting-an-rgb-display-en/1772500199093_cbe52b19_8aa9_4fb1_a074_04a741893ac7.png)
 
 ```plain
 R[7:0] 8 red data lines.
@@ -85,7 +85,7 @@ rgb: rgb {
 ```
 
 # Analyzing display timing parameters
-![Image](https://i-blog.csdnimg.cn/blog_migrate/3b37f69513721e32c2c7b05af1accd79.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/rgb/ok3568-adapting-an-rgb-display-en/3b37f69513721e32c2c7b05af1accd79.png)
 
 ```plain
 Related parameter descriptions:

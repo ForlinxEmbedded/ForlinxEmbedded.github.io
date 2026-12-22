@@ -44,28 +44,28 @@ Reference Document: sdk\docs\cn\Common\ISP\ISP30\Rockchip_Driver_Guide_VI_CN_v1.
 Refer primarily to the following sections
 
   
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658166293-3446fe69-ab72-4e1c-aa43-6a992ae3fa50.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658166293_3446fe69_ab72_4e1c_aa43_6a992ae3fa50.png)
 
 1. cam1 and cam2 instructions
 The dcphy of rk is described below.
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658184650-c8b2447a-265c-41ed-ba3c-4813139619f3.png)  
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658184650_c8b2447a_265c_41ed_ba3c_4813139619f3.png)  
 For OK3588, we choose to use all dcphys as dphys. cam1 and cam2 use dcphy0 and dcphy1 respectively.
 2. cam3  
-The ![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658204767-4e4022e2-83a6-4267-b941-8271e5c70441.png)cam3 hardware uses the **full_mode** mode of dphy0_hw, but the software is only configured for 2 lanes.
+The ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658204767_4e4022e2_83a6_4267_b941_8271e5c70441.png)cam3 hardware uses the **full_mode** mode of dphy0_hw, but the software is only configured for 2 lanes.
 The node name used in the software is "csi2_dphy0"
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658478046-18c99c8d-12ee-44db-a795-e1fa05129d3a.png)  
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658478046_18c99c8d_12ee_44db_a795_e1fa05129d3a.png)  
 Hardware Correspondence
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658294791-9e046f65-e390-4822-838d-00bba1bb2084.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658294791_9e046f65_e390_4822_838d_00bba1bb2084.png)
 
 3. Can4, Cam5 Description
 Cam4 and cam5 share the same hardware, dphy2_hw, in **spilt_mode** mode.
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658308208-cd6f992d-88db-45cd-a9e3-7c7185b4e0be.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658308208_cd6f992d_88db_45cd_a9e3_7c7185b4e0be.png)
 
 The node names used in the software are "csi2_dphy4" and "csi2_dphy5",
 
 The hardware uses 0, 1 lane and 2, 3 lane of dphy2_hw respectively.
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1769658378225-44ae80f2-c1ac-4ba2-aebd-fa5b3ab6e22f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-development-board-camera-overview-en/1769658378225_44ae80f2_c1ac_4ba2_aebd_fa5b3ab6e22f.png)
 
 
 # Description of the number of camera lanes

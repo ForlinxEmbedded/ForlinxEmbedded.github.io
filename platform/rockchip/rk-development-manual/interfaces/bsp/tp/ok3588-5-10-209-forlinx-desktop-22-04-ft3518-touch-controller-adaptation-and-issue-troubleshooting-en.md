@@ -26,11 +26,11 @@ Specifically, when monitoring input events with evtest, no event was reported on
 
 The detailed logs are shown below.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783414200760-c4ddf500-8eda-4c49-92e5-3539ca1ecf52.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/tp/ok3588-5-10-209-forlinx-desktop-22-04-ft3518-touch-controller-adaptation-and-issue-troubleshooting-en/1783414200760_c4ddf500_8eda_4c49_92e5_3539ca1ecf52.png)
 
 For a normal tap, the logs for press and release are as follows.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783414224269-0be8b7fa-0f64-49d6-a544-3d16a2cb7c53.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/tp/ok3588-5-10-209-forlinx-desktop-22-04-ft3518-touch-controller-adaptation-and-issue-troubleshooting-en/1783414224269_0be8b7fa_0f64_49d6_a544_3d16a2cb7c53.png)
 
 By comparison, the BTN_TOUCH event report is missing.
 
@@ -71,13 +71,13 @@ However, because the new driver uses regmap (regmap_bulk_read / regmap_read / gu
 
 Let's look at how the official driver made the change at that time.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783413216292-179c8d2a-828e-4b12-aadf-4b0ce3daace9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/tp/ok3588-5-10-209-forlinx-desktop-22-04-ft3518-touch-controller-adaptation-and-issue-troubleshooting-en/1783413216292_179c8d2a_828e_4b12_aadf_4b0ce3daace9.png)
 
 See the specific changes in this commit below.
 
 [https://github.com/torvalds/linux/commit/5383e76483dc2529c2c5ca7e98cd679eb77d8327](https://github.com/torvalds/linux/commit/5383e76483dc2529c2c5ca7e98cd679eb77d8327)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783413471145-f32eab2a-a5bb-4e07-a8d5-1256f336c9b7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/tp/ok3588-5-10-209-forlinx-desktop-22-04-ft3518-touch-controller-adaptation-and-issue-troubleshooting-en/1783413471145_f32eab2a_a5bb_4e07_a8d5_1256f336c9b7.png)
 
 The ft3518 is a standard FocalTech chip using the generic FT protocol (cmd=0x0, offset=3, tplen=6). In essence, the new driver's support for ft3518 only adds a chip_data (10-point touch) entry plus a match table entry.
 

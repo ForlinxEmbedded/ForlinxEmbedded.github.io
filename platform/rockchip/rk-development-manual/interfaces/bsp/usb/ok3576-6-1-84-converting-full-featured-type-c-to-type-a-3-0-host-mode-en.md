@@ -165,4 +165,4 @@ Apply the above patch to the device tree file. Taking the 3576 Linux6.1.84 devic
 After modification, build the kernel and flash the boot.img image to verify the functionality.
 
 # II. Verification
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1779853787840-f30e76a2-5a06-4dd1-ad35-e4846e3e8348.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3576-6-1-84-converting-full-featured-type-c-to-type-a-3-0-host-mode-en/1779853787840_f30e76a2_5a06_4dd1_ad35_e4846e3e8348.png)

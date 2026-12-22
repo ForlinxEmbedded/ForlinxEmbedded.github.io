@@ -30,7 +30,7 @@ Kconfig  Makefile  built-in.o  eep.o  eep.su  menu.c  menu.o  menu.su  nxp_a1007
 
 Find the rk_board_late_init(void) function and comment out the highlighted line 32: wdt_start(dev,15000,0)
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1723603743274-1123aa21-d417-4291-982d-8c949c795a3d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3568-4-19-206-uboot-disabling-the-watchdog-en/1723603743274_1123aa21_d417_4291_982d_8c949c795a3d.png)
 
 Rebuild U-Boot separately.
 

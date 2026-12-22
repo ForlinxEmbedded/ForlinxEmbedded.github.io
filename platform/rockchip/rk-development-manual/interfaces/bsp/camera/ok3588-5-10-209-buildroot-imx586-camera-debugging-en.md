@@ -28,7 +28,7 @@ Drivers can be added via patches, and device tree modifications can be made by d
 
 Since the two rkisps are combined into one rkisp_unite node, only one camera that can call rkisp is allowed. Only the imx586 camera with the cam1 interface is configured in the device tree. If you need to use other cameras with mipi_csi interfaces, please note that rkisp cannot be called anymore, and the maximum is the link node of rkcif.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1740537975716-ef694c04-38aa-4618-b4c5-f5a0029975ee.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-5-10-209-buildroot-imx586-camera-debugging-en/1740537975716_ef694c04_38aa_4618_b4c5_f5a0029975ee.png)
 
 ### Add Driver
 Make modifications with reference to `<font style="color:rgb(51, 51, 51);background-color:rgb(243, 244, 244);">相关资料\OK3588_linux5.10.209_imx586.patch</font>`. Add the driver configuration for imx586 in defconfig, then modify the imx586.c driver file and comment out some of the resolution configurations.

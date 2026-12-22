@@ -26,7 +26,7 @@ First, go to buildroot's GitHub website ([https://github.com/buildroot/buildroot
 
 Delete the previous qt6 first.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45411062/1789611745307-460d52ab-cd2a-4283-a8bb-90bd376bdd00.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/ok3576-6-1-118-buildroot-porting-qt-6-9-1-en/1789611745307_460d52ab_cd2a_4283_a8bb_90bd376bdd00.png)
 
 Locate the following path: buildroot-2026.05.x\buildroot-2026.05.x\package\qt6 and copy it to the buildroot/package/ path of the SDK.
 
@@ -37,12 +37,12 @@ cp /mnt/c/1111/buildroot/buildroot-2026.05.x/buildroot-2026.05.x/package/qt6/ bu
 6.1.118's SDK also contains a Qt6 package file, but it is Qt6.4. If you use Qt6.4, you can use it directly without downloading the Buildroot package mentioned above.
 
 #### Source Code Modification
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45411062/1789612427718-c174868b-ce9f-4a25-b6ce-7f8991934e08.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/ok3576-6-1-118-buildroot-porting-qt-6-9-1-en/1789612427718_c174868b_ce9f_4a25_b6ce_7f8991934e08.png)
 
 #### Source Code Compilation
 Compile qt6 separately, go to buildroot/output/rockchip_ok3576-c and run make qt6base
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45411062/1789613235223-6070c114-666c-42db-8176-619a9cc48def.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/ok3576-6-1-118-buildroot-porting-qt-6-9-1-en/1789613235223_6070c114_666c_42db_8176_619a9cc48def.png)
 
 #### Generate Path
 The tar package under buildroot/output/rockchip_ok3576-c/build/qt6base-6.9.1/ is the Qt6 package.

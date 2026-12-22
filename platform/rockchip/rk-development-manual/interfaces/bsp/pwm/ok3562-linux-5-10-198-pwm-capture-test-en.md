@@ -81,9 +81,9 @@ unzip pwm.zip -d kernel-5.10/
 
 Execute ./build.sh kconfig and select the CONFIG_PWM_ROCKCHIP_ONESHOT option.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1773884870846-aa2467c0-cdbb-4467-830c-e75b895e5e87.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3562-linux-5-10-198-pwm-capture-test-en/1773884870846_aa2467c0_cdbb_4467_830c_e75b895e5e87.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1773884881506-61aa3f1d-bb4a-4067-8942-45a2cc4de8f8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3562-linux-5-10-198-pwm-capture-test-en/1773884881506_61aa3f1d_bb4a_4067_8942_45a2cc4de8f8.png)
 
 Save the configuration, execute ./build.sh kernel to recompile the kernel, and update the generated boot.img.
 

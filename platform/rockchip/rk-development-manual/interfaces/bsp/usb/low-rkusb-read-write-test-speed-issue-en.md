@@ -19,7 +19,7 @@ Regarding USB 3.0 read/write speed on Rockchip platforms and the associated USB 
 
 Rockchip documentation: docs\Common\USB\Rockchip_Developer_Guide_Linux_USB_Performance_Analysis_CN.pdf
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719741391996-63340762-1903-4c08-8f41-7495bce9e80d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/low-rkusb-read-write-test-speed-issue-en/1719741391996_63340762_1903_4c08_8f41_7495bce9e80d.png)
 
 
 Theoretical 5 Gbps = 5000 Mbps = 625 MB/s
@@ -31,4 +31,4 @@ Devices not supporting UAS: 100 MBps = 100 MB/s (about 1/6 of theoretical speed)
 
 Corresponding USB 3.0 UVC camera frame rate limitation due to USB host constraints
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719741405659-e517469a-5774-4591-a2cb-7dd9e065f197.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/low-rkusb-read-write-test-speed-issue-en/1719741405659_e517469a_5774_4591_a2cb_7dd9e065f197.png)

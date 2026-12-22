@@ -37,7 +37,7 @@ patch -p1 < 0001-OK1126B-31330-rockit-rockit-kmpp-rockit.patch
 
 If an error similar to the following occurs when applying a patch, handle it as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1786003103708-b46a02a4-3d74-43e1-8757-0e349c7d9f42.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003103708_b46a02a4_3d74_43e1_8757_0e349c7d9f42.png)
 
 The error indicates that applying the patch to buildroot/configs/rockchip_ok1126b-s_defconfig failed; check the generated .rej file.
 
@@ -45,7 +45,7 @@ The error indicates that applying the patch to buildroot/configs/rockchip_ok1126
 cat buildroot/configs/rockchip_ok1126b-s_defconfig.rej
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1786003119940-737108d3-308c-463f-91a4-c80616351859.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003119940_737108d3_308c_463f_91a4_c80616351859.png)
 
 You can see that adding the BR2_PACKAGE_ROCKIT=y option failed, so we can manually edit buildroot/configs/rockchip_ok1126b-s_defconfig.
 
@@ -55,7 +55,7 @@ vi buildroot/configs/rockchip_ok1126b-s_defconfig
 
 Search for the BR2_PACKAGE_PHP_EXT_TOKENIZER option shown above and add BR2_PACKAGE_ROCKIT=y below it.
 
-![Image](assets/image-20260805154022-nmwlmj2.png)![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1786003137660-05e99d19-bb6e-428d-9fb3-6334e86e0682.png)
+![Image](assets/image-20260805154022-nmwlmj2.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003137660_05e99d19_bb6e_428d_9fb3_6334e86e0682.png)
 
 ## 2.2 kernel Patches
 ```shell
@@ -87,7 +87,7 @@ Run find to search for the corresponding names; you will see that the relevant f
 find -name rockit*
 ```
 
-![Image](assets/image-20260805174147-41v6ebe.png)![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1786003151227-52552b65-023a-4678-a815-64ad6a613f59.png)
+![Image](assets/image-20260805174147-41v6ebe.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003151227_52552b65_023a_4678_a815_64ad6a613f59.png)
 
 5. ANNEX
 [avs.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/22794272/1786009402310-2062d3a0-ac14-46a1-bbed-0951c1fa0878.zip)[patch.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/22794272/1786003225641-5d05f028-74e5-4139-b36a-aec0ea51b3d2.zip)

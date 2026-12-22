@@ -44,7 +44,7 @@ root@FCU2601:~# lsusb
 
 <font style="color:black;background-color:#FFFFFF;"> View the device number and bus number of a specific module </font>
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471259/1741068145925-aa44b3c7-86bf-4262-a438-fa8c82f50862.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/fcu2601-4-19-206-forlinx-desktop-20-04-renaming-network-interfaces-udev-en/1741068145925_aa44b3c7_86bf_4262_a438_fa8c82f50862.png)
 
 <font style="color:black;background-color:#FFFFFF;"> The AX88772B chip information was found. This chip is followed by a 100M Ethernet module. The corresponding bus number and device number information for this device was found in the system. </font>
 
@@ -54,7 +54,7 @@ root@FCU2601:~# lsusb
 root@FCU2601:~# udevadm info -a -p $(udevadm info -q path -n /dev/bus/usb/00x/00y)
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471259/1741068146021-0cd1c632-c49c-4cb2-9e49-516aa1844058.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/fcu2601-4-19-206-forlinx-desktop-20-04-renaming-network-interfaces-udev-en/1741068146021_0cd1c632_c49c_4cb2_9e49_516aa1844058.png)
 
 <font style="color:black;background-color:#FFFFFF;"> Mainly look for the </font><font style="color:black;background-color:#FFFFFF;">KERNEL</font><font style="color:black;background-color:#FFFFFF;"> item of the top-level node. Based on this kernel identifier, create a new </font><font style="color:black;background-color:#FFFFFF;">udev</font><font style="color:black;background-color:#FFFFFF;"> rules file and rename the node.</font>
 

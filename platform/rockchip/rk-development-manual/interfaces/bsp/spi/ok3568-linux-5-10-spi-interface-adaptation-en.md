@@ -26,7 +26,7 @@ You can learn how to view the contents of the table by referring to [Detailed Gu
 
 This section uses the OK3568-C development board as an example. First, you need to check /Hardware Information/1-Manual/1-FET3568-C Pin Multiplexing Reference Table 20250331.xlsx and select the SPI pins you want to use. Here, we use adding i2c5 as an example.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770004579764-57d23d7b-fd5b-4178-b9ec-674561940ed4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770004579764_57d23d7b_fd5b_4178_b9ec_674561940ed4.png)
 
 According to the pin multiplexing table, the device tree pin names corresponding to the selected spi1 pin group are 3 RK_PA1, 3 RK_PC1, 3 RK_PC2, and 3 RK_PC3. Their default functions are UART and GPIO. To change this pin group to the SPI function, modify the device tree file.
 
@@ -152,7 +152,7 @@ After locating it, edit the device tree file OK3568-C-common.dtsi and add the &s
 };
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770010929248-3badff0b-bf95-45b5-aa36-e38757b6aa2b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770010929248_3badff0b_bf95_45b5_aa36_e38757b6aa2b.png)
 
 In addition, disable any other places that use these pins:
 
@@ -164,7 +164,7 @@ In addition, disable any other places that use these pins:
 };
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770011022417-54dc0177-4f46-4b97-a069-725a41d0b530.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770011022417_54dc0177_4f46_4b97_a069_725a41d0b530.png)
 
 After making the changes, save the configuration, recompile the kernel, and flash the newly generated boot.img to the board.
 
@@ -188,7 +188,7 @@ Enter the source path and run ./build.sh kernel-config to select the SPI slave m
 
 > Device Drivers > SPI support 
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770014390737-f42db289-b938-4145-8195-1d810843270c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770014390737_f42db289_b938_4145_8195_1d810843270c.png)
 
 Save the configuration.
 
@@ -230,7 +230,7 @@ Connect the spi1 and spi2 pins. The SPI pins used in this section are all availa
 
 <font style="color:rgb(51, 51, 51);">Pin 42 (UART5_RX) (SPI1_CLK)    -----    Pin 43 (SPI2_CLK)</font>
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770015166044-dd5dde30-e5b0-4203-8fb3-3bee2ab22918.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770015166044_dd5dde30_e5b0_4203_8fb3_3bee2ab22918.png)
 
 <font style="color:rgb(51, 51, 51);">2. Build the Test Program</font>
 
@@ -251,7 +251,7 @@ bits per word: 8
 max speed: 500000 Hz (500 KHz)
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770015839480-fd86851a-a8ef-442f-ba79-5dbdcb84c14b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770015839480_fd86851a_a8ef_442f_ba79_5dbdcb84c14b.png)
 
 Then run the SPI master device command:
 
@@ -264,7 +264,7 @@ TX | 6D 61 73 74 65 72 2D 68 65 6C 6C 6F 2D 74 6F 2D 73 6C 61 76 65 __ __ __ __ 
 RX | 73 6C 61 76 65 2D 68 65 6C 6C 6F 2D 74 6F 2D 6D 61 73 74 65 72 __ __ __ __ __ __ __ __ __ __ __  | slave-hello-to-master
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770015872214-81bc4747-39bb-4707-ac9e-05aa7c3fe2c1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770015872214_81bc4747_39bb_4707_ac9e_05aa7c3fe2c1.png)
 
 At this point, the slave side also receives the data:
 
@@ -272,4 +272,4 @@ At this point, the slave side also receives the data:
 RX | 6D 61 73 74 65 72 2D 68 65 6C 6C 6F 2D 74 6F 2D 73 6C 61 76 65 __ __ __ __ __ __ __ __ __ __ __  | master-hello-to-slave
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770015886601-9a01ef96-4465-46ae-9ff8-0e530cecdf6a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-linux-5-10-spi-interface-adaptation-en/1770015886601_9a01ef96_4465_46ae_9ff8_0e530cecdf6a.png)

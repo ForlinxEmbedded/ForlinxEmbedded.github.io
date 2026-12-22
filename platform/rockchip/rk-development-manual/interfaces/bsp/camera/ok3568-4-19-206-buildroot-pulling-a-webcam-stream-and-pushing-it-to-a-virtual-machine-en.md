@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 This article describes the method of pulling a stream from a webcam and pushing it to a virtual machine.
 
 1. vi /etc/network/interfaces  
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802183746-e08704c6-d2ee-432b-8324-ca62600c7cd0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3568-4-19-206-buildroot-pulling-a-webcam-stream-and-pushing-it-to-a-virtual-machine-en/1718802183746_e08704c6_d2ee_432b_8324_ca62600c7cd0.png)
 2. Execute gst-launch-1.0 rtspsrc location=rtsp://admin:haikang1105@192.168.1.45:554/test ! udpsink host=172.16.0.173 port=8554 sync=false on the board to push the video stream to the virtual machine.
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802179478-217b505e-896a-48d5-9a39-a1d0538efa90.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3568-4-19-206-buildroot-pulling-a-webcam-stream-and-pushing-it-to-a-virtual-machine-en/1718802179478_217b505e_896a_48d5_9a39_a1d0538efa90.png)
 3. The virtual machine executes gst-launch-1.0 udpsrc uri=udp://172.16.0.173:8554 ! application/x-rtp, media=video, clock-rate=90000,encoding-name=H264, payload=96 ! rtph264depay ! h264parse ! avdec_h264 ! videoconvert ! videoscale ! autovideosink sync=false to pull the stream.

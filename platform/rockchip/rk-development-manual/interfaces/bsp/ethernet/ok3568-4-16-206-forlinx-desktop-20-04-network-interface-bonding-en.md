@@ -34,7 +34,7 @@ forlinx@ubuntu18:~/ubuntu20.04/OK3568-linux-source$ vi kernel/arch/arm64/configs
 
 Add Line
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733283136003-862ae2c5-b5b7-4905-849a-1928fbd5f800.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-16-206-forlinx-desktop-20-04-network-interface-bonding-en/1733283136003_862ae2c5_b5b7_4905_849a_1928fbd5f800.png)
 
 Simply recompile the kernel and flash the boot.img step by step.
 
@@ -51,7 +51,7 @@ CONFIG_BONDING=y
 root@ok3568:~# vi /etc/netplan/01-netcfg.yaml
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733283509673-fe57af80-4559-42b6-918f-8ac578422c97.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-16-206-forlinx-desktop-20-04-network-interface-bonding-en/1733283509673_fe57af80_4559_42b6_918f_8ac578422c97.png)
 
 ```plain
 network:

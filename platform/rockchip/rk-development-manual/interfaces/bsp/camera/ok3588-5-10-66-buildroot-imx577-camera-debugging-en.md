@@ -22,7 +22,7 @@ This document primarily serves to introduce the adaptation and debugging of the 
 ## Hardware Interface Schematic Diagram
 The schematic diagram of the development board provides a clear visual representation of the hardware design of the mipi_csi interface on the OK3588 development board.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/45471242/1737700375999-ab066921-e2a4-40ec-a039-1c99b1ef6fec.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-5-10-66-buildroot-imx577-camera-debugging-en/1737700375999_ab066921_e2a4_40ec_a039_1c99b1ef6fec.jpeg)
 
 ## Software Kernel Configuration Section
 OK3588 Linux 5.10.66 Buildroot System IMX577 Camera Module Related Information
@@ -48,11 +48,11 @@ or:rgb(51, 51, 51);background-color:rgb(243, 244, 244);">; by default, cam3, cam
 
 For information on link configuration, please refer to the screenshots from RK's documentation below.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/45471242/1737700678135-b5bc4624-dc6f-412b-98f5-5d6f356fd004.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-5-10-66-buildroot-imx577-camera-debugging-en/1737700678135_b5bc4624_dc6f_412b_98f5_5d6f356fd004.jpeg)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/45471242/1737700689044-cd9c906f-4ac8-44aa-843d-cc34c982e478.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-5-10-66-buildroot-imx577-camera-debugging-en/1737700689044_cd9c906f_4ac8_44aa_843d_cc34c982e478.jpeg)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/45471242/1737700697659-16cd3903-20a0-43ee-b1fd-9e44ff91a35b.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok3588-5-10-66-buildroot-imx577-camera-debugging-en/1737700697659_16cd3903_20a0_43ee_b1fd_9e44ff91a35b.jpeg)
 
 ## ISP Configuration File Description
 In fact, once the driver loading and the topology configuration of the device tree are completed during the kernel stage, image data can be captured at the video node of rkisp. However, at this point, the image data has not been processed by rkisp, and the overall image should have a greenish tint. To get rkisp to work, you also need a configuration file.

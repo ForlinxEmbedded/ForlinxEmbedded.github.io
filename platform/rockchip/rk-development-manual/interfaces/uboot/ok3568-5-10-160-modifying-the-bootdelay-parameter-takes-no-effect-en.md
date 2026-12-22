@@ -23,7 +23,7 @@ Resolves the issue where modifying bootdelay when flashing U-Boot separately tak
 As described in the title: the user wants to change the U-Boot bootdelay from the default 1s to 3s.
 
 Test by directly modifying u-boot/configs/OK3568_defconfig as follows:
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1724141687283-b67b33eb-0fa2-490c-baac-7decdd1f53d8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3568-5-10-160-modifying-the-bootdelay-parameter-takes-no-effect-en/1724141687283_b67b33eb_0fa2_490c_baac_7decdd1f53d8.png)
 
 After building and flashing U-Boot separately, the change has no effect.
 

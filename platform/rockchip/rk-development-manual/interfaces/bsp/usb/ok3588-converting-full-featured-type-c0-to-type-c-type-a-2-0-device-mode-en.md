@@ -199,8 +199,8 @@ After updating boot.img on the SoM and completing the hardware changes,
 
 connect a PC to the board's typec0 interface and run the adb command to log into the development board.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1779330266965-de40e14b-84f4-4b9e-8c71-5f84e1664c59.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3588-converting-full-featured-type-c0-to-type-c-type-a-2-0-device-mode-en/1779330266965_de40e14b_84f4_4b9e_8c71_5f84e1664c59.png)
 
 You will find that the output matches the serial terminal display.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1779330989020-cce77c33-760a-45ad-b35a-57d187113dda.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3588-converting-full-featured-type-c0-to-type-c-type-a-2-0-device-mode-en/1779330989020_cce77c33_760a_45ad_b35a_57d187113dda.png)

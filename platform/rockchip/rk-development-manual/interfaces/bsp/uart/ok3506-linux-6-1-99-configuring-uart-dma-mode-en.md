@@ -22,13 +22,13 @@ This article explains how to enable the UART DMA mode on OK3506 and the related 
 1. Introduction
 By default, UART on OK3506 uses interrupt mode; to configure DMA mode, the source code must be modified. OK3506 has two DMA controllers: dma0 and dma1.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1781350361409-f84bd52b-1282-4807-be40-82def89dae6a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3506-linux-6-1-99-configuring-uart-dma-mode-en/1781350361409_f84bd52b_1282_4807_be40_82def89dae6a.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1781350375900-61cae601-e8f0-4466-8c4d-32a1e21ddef9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3506-linux-6-1-99-configuring-uart-dma-mode-en/1781350375900_61cae601_e8f0_4466_8c4d_32a1e21ddef9.png)
 
 Each DMA controller supports a fixed set of interfaces: uart0-3 (uart0 is the default debug serial port) use dma0, while uart4 and uart5 use dma1. Note also that dma0 supports up to 6 channels and dma1 supports up to 8 channels:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1781350975120-9ad7834c-53bf-4528-9126-034b5ed15547.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3506-linux-6-1-99-configuring-uart-dma-mode-en/1781350975120_9ad7834c_53bf_4528_9126_034b5ed15547.png)
 
 By default, spi0 and spi1 are enabled on dma0, already occupying 4 channels. To enable DMA mode for multiple UARTs on dma0, either disable SPI DMA or enable only RX DMA for UART. The following takes uart2 as an example to describe the code changes for both approaches.
 

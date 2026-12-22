@@ -30,9 +30,9 @@ Driver Path: /kernel-6.1/driver/media/i2c/ov13855.c
 ## 2.1 Register Analysis
 Refer to Section 4.2 of the OV13855 Official Manual (see attachment for the manual)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792115082858-b6eb9cc1-65cb-4ccc-bd00-d72ad1920370.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792115082858_b6eb9cc1_65cb_4ccc_bd00_d72ad1920370.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792115116016-9c535e91-8e71-447b-b8bb-59ee61106477.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792115116016_9c535e91_8e71_447b_b8bb_59ee61106477.png)
 
 HTS: Horizontal Total Timing VTS: Vertical Total Timing
 
@@ -40,7 +40,7 @@ TIMING_HTS (default) = 0x0462 = 1122
 
 TIMING_VTS (default) = 0x0c8e = 3214
 
-![Image](https://cdn.nlark.com/yuque/__latex/019bc6166c681b43a6a9948070df7be1.svg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/019bc6166c681b43a6a9948070df7be1.svg)
 
 <font style="color:rgb(15, 17, 21);"> At 24MHz input clock, PCLK defaults to output 135MHz pixel clock</font>
 
@@ -59,9 +59,9 @@ TIMING_VTS (default) = 0x0c8e = 3214
 ## 2.2 Driver Analysis
 Driver Path: /kernel-6.1/driver/media/i2c/ov13855.c
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792116414079-38bdb89c-31f6-42f0-bd1a-b532371c0956.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792116414079_38bdb89c_31f6_42f0_bd1a_b532371c0956.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792116420291-38ab03c1-f94c-40bc-a300-58f05a2320b3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792116420291_38ab03c1_f94c_40bc_a300_58f05a2320b3.png)
 
 The 4224x3136 30fps register is compiled by default in the driver, and 2112x1568_60fps is included under debug.
 
@@ -69,7 +69,7 @@ The debug statement needs to be commented out so that the register configuration
 
 In addition, it is necessary to comment out the configuration of resolution registers other than global and 60fps to avoid any impact.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792116971515-3bc125e6-4a52-4e7a-b9c6-5ced5587e6f6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792116971515_3bc125e6_4a52_4e7a_b9c6_5ced5587e6f6.png)
 
 The supported_modes array also needs to be modified simultaneously.
 
@@ -192,9 +192,9 @@ index da53a2757..d8ca03438 100644
 v4l2-ctl -d /dev/video23 --set-fmt-video=width=2112,height=1568,pixelformat=NV12 --stream-mmap
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792128619333-c97741ea-aea6-49b1-92e2-8c6604e4c061.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792128619333_c97741ea_aea6_49b1_92e2_8c6604e4c061.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1792128647010-7bc02a17-fdaa-4a98-98ab-a4b8ca4f4ab3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/camera/ok1126b-s-6-1-141-buildroot-ov13855-output-at-2112x1568-60-fps-en/1792128647010_7bc02a17_fdaa_4a98_98ab_a4b8ca4f4ab3.png)
 
 # 4. Additional Notes
 **1. OK1126B-S is compatible with OV13850 by default. Manual adaptation for the OV13855 camera is required according to the manual.**

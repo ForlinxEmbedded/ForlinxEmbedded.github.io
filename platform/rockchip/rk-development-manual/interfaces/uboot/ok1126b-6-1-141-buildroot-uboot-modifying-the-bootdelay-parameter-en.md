@@ -41,4 +41,4 @@ index 44da6737d..bada93f88 100644
 
 Save after modification, rebuild to generate uboot.img, and update the image for the change to take effect.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1790220380939-f375a500-471f-45c3-ad7a-0426e2d5f2af.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok1126b-6-1-141-buildroot-uboot-modifying-the-bootdelay-parameter-en/1790220380939_f375a500_471f_45c3_ad7a_0426e2d5f2af.png)

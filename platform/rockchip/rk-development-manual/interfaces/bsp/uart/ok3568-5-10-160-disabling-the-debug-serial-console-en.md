@@ -23,13 +23,13 @@ This article describes how to disable the DEBUG serial console on OK3568 series 
 
 Remove the UART base address and console-related configuration parameters from OK3568-linux-sdk5.10/kernel/arch/arm64/boot/dts/rockchip/rk3568-linux.dtsi.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45534390/1728350120715-52c0292c-dace-4dc1-8c54-9f926579c715.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-5-10-160-disabling-the-debug-serial-console-en/1728350120715_52c0292c_dace_4dc1_8c54_9f926579c715.png)
 
 Open OK3568-linux-sdk5.10/kernel/arch/arm64/boot/dts/rockchip/OK3568-C-common.dtsi, change serial-id to 0xffffffff, and remove the UART pin multiplexing configuration. Note that the fiq-
 
 debugger node must remain enabled; keeping the fiq-debugger flow is required for the system to boot normally.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45534390/1728350121012-7c236631-ee93-4774-9e48-5d90898c1a35.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-5-10-160-disabling-the-debug-serial-console-en/1728350121012_7c236631_ee93_4774_9e48_5d90898c1a35.png)
 
 Then run ./build.sh kernel to build the kernel separately, and flash the boot.img file under OK3568-linux-sdk5.10/kernel.
 

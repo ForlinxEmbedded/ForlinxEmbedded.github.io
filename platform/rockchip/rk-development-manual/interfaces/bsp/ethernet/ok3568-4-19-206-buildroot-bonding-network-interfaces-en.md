@@ -43,13 +43,13 @@ Bonding has seven operating modes
 
 We choose to compile bond into the kernel in the kernel configuration.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1722327577591-d9847d03-c74c-486d-9bfb-3a3d5abfde20.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-buildroot-bonding-network-interfaces-en/1722327577591_d9847d03_c74c_486d_9bfb_3a3d5abfde20.png)
 
 2. In order for the bond to work properly, the ifenslave tool must be installed. This tool binds two or more network interfaces to a single channel. If this tool is not installed, the bond will not be able to start and will remain in the down state.
 
 We make the following configurations in the file system:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1722327664094-9fe360bb-6836-43c5-b49c-d736f6342b48.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-buildroot-bonding-network-interfaces-en/1722327664094_9fe360bb_6836_43c5_b49c_d736f6342b48.png)
 
 Recompile the kernel and file system and flash them onto the development board.
 
@@ -141,7 +141,7 @@ rtt min/avg/max/mdev = 0.503/0.614/0.736/0.095 ms
 #### 3) This article also describes how to implement a binding policy for wireless and wired network adapters. You need to configure automatic Wi-Fi connection; see the link at the end of the article for configuration instructions.
 Based on Linux 4.19.206, the reference interface is as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1732859653090-fbb74763-d81e-48e1-b92b-d0200a1a7e88.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-buildroot-bonding-network-interfaces-en/1732859653090_fbb74763_d81e_48e1_b92b_d0200a1a7e88.png)
 
 [OK3568 4.19.206 Buildroot Configuring Static IP for WiFi and Auto-Connecting at Boot](https://forlinx-book.yuque.com/rh74yu/rkword/lfqcvv26v60xgkhr)
 
@@ -152,10 +152,10 @@ Using the iperf3 tool:
 
 3568a and 3568b are connected using a single network cable:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733465871352-2e185e81-c7ec-430b-a7b2-3a1fb4632e30.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-buildroot-bonding-network-interfaces-en/1733465871352_2e185e81_c7ec_430b_a7b2_3a1fb4632e30.png)
 
 3568a and 3568b are connected using two network cables:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733465842424-e5102706-abfb-49f7-a221-a5b1ccd9d105.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-buildroot-bonding-network-interfaces-en/1733465842424_e5102706_abfb_49f7_a221_a5b1ccd9d105.png)
 
 Visible bandwidth aggregation is achieved.

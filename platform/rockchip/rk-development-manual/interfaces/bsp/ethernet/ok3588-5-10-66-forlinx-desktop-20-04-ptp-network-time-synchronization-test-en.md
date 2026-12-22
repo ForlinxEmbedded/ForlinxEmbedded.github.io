@@ -99,9 +99,9 @@ If the customer needs a PPS signal in addition to PTP time synchronization, a PP
 
 1. Check pin multiplexing. By consulting the "FET3588_Pin Multiplexing Reference Table," it can be determined that gpio2_c4 can be multiplexed as a PPS signal.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748073644580-41e7465e-3096-4c90-a00b-9b6c75f8c8ab.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748073644580_41e7465e_3096_4c90_a00b_9b6c75f8c8ab.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1759127924170-8a9b03a0-c1cb-4f7b-a1e1-2db717e84753.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1759127924170_8a9b03a0_c1cb_4f7b_a1e1_2db717e84753.png)
 
 2. Directly refer to gmac0_ppsclk.patch to configure the pps signal of gmac0. Both development boards need to have the pps signal configured. Use the command below to confirm that the development board's PPS pin multiplexing was successful.
 
@@ -121,7 +121,7 @@ The default value of PPSCTRL is 0000, the PPS output is 1 pulse per second, and 
 
 The oscilloscope waveform after time synchronization is shown in the figure below.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748073872511-c59882b0-76d4-464a-9662-8712f091b7b5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748073872511_c59882b0_76d4_464a_9662_8712f091b7b5.png)
 
 
 # 3. Set PPS Signal Format
@@ -132,11 +132,11 @@ Requirement: The customer feedback pulse (as shown in the figure above) cannot b
 In User Documentation\Original Manufacturer Documentation\Rockchip RK3588 TRM V1.0-Part1-20220309.pdf, locate the GMAC_MAC_PPS_Control register.
 It can be seen that the default value of this register is 0x00000000. Its offset address is 0x0B70.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748074080690-b2e490ad-eebd-49e6-818c-8759bbacd077.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748074080690_b2e490ad_eebd_49e6_818c_8759bbacd077.png)
 
 Its base address is 0xFE1B0000,
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748074121384-13dc8521-132d-46fe-a723-aba2dd52ee7b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748074121384_13dc8521_132d_46fe_a723_aba2dd52ee7b.png)
 
 :::color2
 So the address of this register is 0xFE1B0B70.
@@ -145,13 +145,13 @@ So the address of this register is 0xFE1B0B70.
 
 According to the register description, it can be seen that the [4] bit of the register defaults to 0, i.e., fixed mode (the pulse waveform shown in the figure above).
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748074122879-a70e33eb-d816-4fbe-8e0f-e08d54536c98.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748074122879_a70e33eb_d816_4fbe_8e0f_e08d54536c98.png)
 
 The [3:0] bits default to 0000, which means one pulse is output per second.
 
 If the [3:0] bits are changed to 0001, there will be **one rising edge + one falling edge** per second, i.e., **one complete high-low flip**.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748074178949-6c2948b2-81f6-4c33-ae63-0d44b4044fed.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748074178949_6c2948b2_81f6_4c33_ae63_0d44b4044fed.png)
 
 ### 3.1.2 Modifying Register Configuration
 <x id="1"/>Reference Documentation
@@ -183,4 +183,4 @@ root@ok3588:/# ./aa -4 -w 0xfe1b0b70 0x00000001
 
 3. Test results can be seen
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1748074285240-727a14a3-4af5-4066-a52b-df7d70ce463b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3588-5-10-66-forlinx-desktop-20-04-ptp-network-time-synchronization-test-en/1748074285240_727a14a3_4af5_4066_a52b_df7d70ce463b.png)

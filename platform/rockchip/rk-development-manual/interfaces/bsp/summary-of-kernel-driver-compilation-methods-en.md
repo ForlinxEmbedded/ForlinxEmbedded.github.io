@@ -85,7 +85,7 @@ Disadvantage: the driver source must be placed inside the kernel tree, making it
 
 Possible issues:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1723682714018-6f8f0272-3273-4c77-9a33-89c822319d68.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/summary-of-kernel-driver-compilation-methods-en/1723682714018_6f8f0272_3273_4c77_9a33_89c822319d68.png)
 
 Solution: specify the architecture and cross-compiler in the top-level kernel Makefile.
 
@@ -111,13 +111,13 @@ clean:
 $(MAKE) -C $(KERNELDIR) M=$(CURRENT_PATH) clean
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45781369/1734572969276-15d779ae-e053-4b95-89dd-f2f3db48f0e3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/summary-of-kernel-driver-compilation-methods-en/1734572969276_15d779ae_e053_4b95_89dd_f2f3db48f0e3.png)
 
 Advantage: simply run make; only the hello.c driver file is built separately.
 
 Possible issues:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1723682714604-7a98776d-0162-44bd-8600-777b29300b24.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/summary-of-kernel-driver-compilation-methods-en/1723682714604_7a98776d_0162_44bd_8600_777b29300b24.png)
 
 Solution: specify the architecture and cross-compiler in the top-level kernel Makefile.
 

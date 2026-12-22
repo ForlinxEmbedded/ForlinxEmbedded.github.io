@@ -49,13 +49,13 @@ Flash uboot.img separately again
 
 After the flashing is complete, start the development board and use the fdisk -l command to view it. You will see the logo partition:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/60079601/1773646013635-072bea0f-c3bc-43e0-bf68-5f1382fbd7ca.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok1126b-s-6-1-141-buildroot-replacing-the-boot-logo-in-user-space-adding-a-logo-partition-en/1773646013635_072bea0f_c3bc_43e0_bf68_5f1382fbd7ca.png)
 
 # **3. Verification method, update logo**
 ### **3.1 Automatic Update Using a USB Flash Drive**
 Create a folder named "Forlinx_logo" on the USB flash drive, and place logo.bmp, logo_kernel.bmp, and 2-1280x800.png in it.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/60079601/1773646338793-5325e1f1-e751-43aa-9569-61ad952a05a9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok1126b-s-6-1-141-buildroot-replacing-the-boot-logo-in-user-space-adding-a-logo-partition-en/1773646338793_5325e1f1_e751_43aa_9569_61ad952a05a9.png)
 
 <font style="color:rgb(255,0,0);"> Pay attention to the image type and parameters (the image resolution cannot be greater than the screen resolution) </font>
 

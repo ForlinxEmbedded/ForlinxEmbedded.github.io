@@ -47,7 +47,7 @@ OK3568 4.19.206：u-boot/board/rockchip/ok3568/ok3568.c
 OK3568 5.10.160：u-boot/board/forlinx/ok3568/ok3568.c    
 similar source file location, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45387297/1739000775120-8cb2a492-6d34-42ce-a435-49618d337b5f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3568-4-19-206-uboot-controlling-gpio-en/1739000775120_8cb2a492_6d34_42ce_a435_49618d337b5f.png)
 
 If the platform you are using does not have the corresponding .c file, please contact our sales & technical support engineers to obtain a modified uboot.img for testing.
 

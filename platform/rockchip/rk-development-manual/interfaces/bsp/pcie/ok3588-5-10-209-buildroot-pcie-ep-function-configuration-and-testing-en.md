@@ -17,7 +17,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 ## Overview
 
-💡 Tip 1. The test uses RK-RC connected to RK-EP, i.e., two 3588 boards connected. 2. Test Data: OK3588-C&OK3588-C21_Linux5.10.209_User Data_R2 3. The 3588EP card **does not support the SRNS scheme, i.e., ****<font style="color:#DF2A3F;"> does not support the non-homologous clock scheme </font>** ![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741082098-f5fccbfb-a81a-432c-9a26-773ecb0974bc.png) 4. Information Package: [Rockchip_PCIE_EP_Stardard_Card_20250916.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742111453-e1b14d9a-659e-48a2-913f-f88f110fee86.zip) 5. U-Boot image: The U-Boot for EP needs to enable a defconfig configuration: [uboot.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742165719-0637da7e-9b11-4da1-be62-3f130d0d7fdc.zip)
+💡 Tip 1. The test uses RK-RC connected to RK-EP, i.e., two 3588 boards connected. 2. Test Data: OK3588-C&OK3588-C21_Linux5.10.209_User Data_R2 3. The 3588EP card **does not support the SRNS scheme, i.e., ****<font style="color:#DF2A3F;"> does not support the non-homologous clock scheme </font>** ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741082098_f5fccbfb_a81a_432c_9a26_773ecb0974bc.png) 4. Information Package: [Rockchip_PCIE_EP_Stardard_Card_20250916.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742111453-e1b14d9a-659e-48a2-913f-f88f110fee86.zip) 5. U-Boot image: The U-Boot for EP needs to enable a defconfig configuration: [uboot.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742165719-0637da7e-9b11-4da1-be62-3f130d0d7fdc.zip)
 
 # I. EP Support
 In the latest 3588 5.10.209 source code, the PCIe-EP function is already supported by default, and the software only needs to be simply adapted.
@@ -144,9 +144,9 @@ Regarding the use of clocks, 3588**<font style="color:#DF2A3F;"> does not suppor
 
 Therefore, the original clock of the EP card needs to be disconnected to avoid interference between the RC clock and the original clock of the EP card.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741223349-709b6edb-3905-4264-83fe-97cfe4d5134a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741223349_709b6edb_3905_4264_83fe_97cfe4d5134a.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/jpeg/45444988/1776741275354-ebff8158-7c96-4e0a-b2d3-e11b0afb091a.jpeg?x-oss-process=image/auto-orient,1)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741275354_ebff8158_7c96_4e0a_b2d3_e11b0afb091a.jpeg)
 
 # II. RC Support
 ## Software Modifications
@@ -205,9 +205,9 @@ The above are all the configurations that need to be done for the RC and EP boar
 ## Hardware Connection Method:
 **<font style="color:#DF2A3F;">PCIE-EP does not support hot-swapping. You must connect the RC end first before powering on the RC!</font>**
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741429506-56b508c4-fb94-4877-81b8-1751f6d340c9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741429506_56b508c4_fb94_4877_81b8_1751f6d340c9.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/jpeg/45444988/1776741413992-4d4f7ea0-f7f1-4d3c-8892-f6cc4bea24dd.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741413992_4d4f7ea0_f7f1_4d3c_8892_f6cc4bea24dd.jpeg)
 
 ## Normal phenomena at the RC terminal after power-up:
 If the hardware and software configurations are correct, you will see the following:
@@ -238,12 +238,12 @@ root@ok3588-buildroot:/# cat /sys/bus/pci/devices/0000\:01\:00.0/current_link_wi
 root@ok3588-buildroot:/#
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741814148-a6ffac50-98c7-4b9d-8690-e977944902aa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741814148_a6ffac50_98c7_4b9d_8690_e977944902aa.png)
 
 ## Normal phenomena at the EP terminal after power-on:
 `ls /dev/pcie_ep`
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741832804-0640f3d7-d61d-4e32-bd93-124982a5d2d6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741832804_0640f3d7_d61d_4e32_bd93_124982a5d2d6.png)
 
 Ensure that both boards are functioning normally, and then perform read and write speed tests.
 
@@ -254,44 +254,44 @@ As described in the RK original factory documentation, in the provided resource 
 
 There is a build.sh script in the `Rockchip_PCIE_EP_Stardard_Card_20250916\build\linux` directory. Since we are using a Linux environment, we only need to execute the script when compiling the test demo. The path of the cross-compilation tool used needs to be modified in the script.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741863701-c1a9341f-0714-4221-9800-a9bee12bd7ad.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741863701_c1a9341f_0714_4221_9800_a9bee12bd7ad.png)
 
 ```diff
 // After the modifications are complete, it can be compiled directly.
 ./build.sh
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741882039-0e892562-38a3-4f10-a47c-845300cde133.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741882039_0e892562_38a3_4f10_a47c_845300cde133.png)
 
 We're using a speed test demo.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741892349-cd9d3b68-5ecb-464d-9bc0-2c15e10eefe5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741892349_cd9d3b68_5ecb_464d_9bc0_2c15e10eefe5.png)
 
 For specific instructions on how to use the demo, refer to the README.md file located at: Rockchip_PCIE_EP_Stardard_Card_20250218/examples/pcie_speed_test.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741904207-1fd73a04-b3ee-4dbd-961d-0c0ef13bd226.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741904207_1fd73a04_b3ee_4dbd_961d_0c0ef13bd226.png)
 
 ### Actual Speed Test
 1. Only use EP-DMA. EP-DMA is used by default and does not require any modifications.
 
 RC
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741922637-27a86db9-54a7-4f4d-bc49-78e2cb9e3076.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741922637_27a86db9_54a7_4f4d_bc49_78e2cb9e3076.png)
 
 EP
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741941535-8376d6a3-f079-4d02-9e48-ea796bac2988.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741941535_8376d6a3_f079_4d02_9e48_ea796bac2988.png)
 
 2. Enable RC-DMA. Enabling RC-DMA only requires modifying the test application and does not require modifying the driver source code.
 
 In the speed test application, the source files on the RC side need to be modified.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741959262-c8c7fd66-4229-4ad2-8d15-d256e89faa6d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741959262_c8c7fd66_4229_4ad2_8d15_d256e89faa6d.png)
 
 RC
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741967549-49539c3b-6e1e-4a5f-a365-d7497c28bb9e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741967549_49539c3b_6e1e_4a5f_a365_d7497c28bb9e.png)
 
 EP
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45444988/1776741975891-48a261d6-5cd1-4e8b-ba91-7ad0d405c89b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741975891_48a261d6_5cd1_4e8b_ba91_7ad0d405c89b.png)

@@ -89,7 +89,7 @@ The PDM interface has three pin groups: M0, M1, and M2; this document uses the M
 1. After modifying the device tree, rebuild the kernel and replace it on the development board.
 2. Run `cat proc/asound/cards` to check whether a pdm sound card has been created
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1726275930174-95d5fb41-0efc-4564-bab1-63c025dd94fa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3568-linux-4-19-206-enabling-the-pdm-interface-en/1726275930174_95d5fb41_0efc_4564_bab1_63c025dd94fa.png)
 
 The presence of pdm in the figure above indicates that the sound card configuration is complete.
 
@@ -129,8 +129,8 @@ tinyplay /sdcard/rec.wav -D 1 -d 0 -p 1024
 7. If no sound is heard from the playback command, the sound card may not be enabled
 8. Use alsamixer to configure the sound card
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1726275979509-20198129-d473-4671-89d0-6af4f28caaa8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3568-linux-4-19-206-enabling-the-pdm-interface-en/1726275979509_20198129_d473_4671_89d0_6af4f28caaa8.png)
 
 9. Select the rk809 sound card, set Playback Path to HP and Capture MIC Path to Main Mic, press ESC to exit after selection, then run the playback command to listen to the recording
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1726275987393-9841ae22-6312-4a7a-9fe7-44bb49c4f58d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3568-linux-4-19-206-enabling-the-pdm-interface-en/1726275987393_9841ae22_6312_4a7a_9fe7_44bb49c4f58d.png)

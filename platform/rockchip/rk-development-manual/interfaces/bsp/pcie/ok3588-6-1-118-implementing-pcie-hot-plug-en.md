@@ -27,7 +27,7 @@ Hardware requirements
 
 Here we use the development board's default plug-in detection pin **<font style="color:#DF2A3F;">gpio4_c6</font>**
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794302202065-7e4954f2-bd89-4f48-a82a-7b936d5b0c00.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-6-1-118-implementing-pcie-hot-plug-en/1794302202065_7e4954f2_bd89_4f48_a82a_7b936d5b0c00.png)
 
 ### Tips
 Please refer to Hardware Information (Updated_20261029)\2-PDF Schematic\OK3588-C V1.4Beta.pdf, otherwise the insertion and removal detection pins may not align correctly.

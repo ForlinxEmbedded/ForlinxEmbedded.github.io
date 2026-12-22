@@ -44,12 +44,12 @@ LED2->ETH0_LED2/CFG_LDO1 (Yellow)
 Chip Datasheet Path: /User Data/Hardware Data/Datasheets/YT8521SH-CA_YT8521SC-CA_Datasheet_v1.03.pdf --> Page 35
 
 ##### LED1 (Green) --> 0xA00D changed to: 0x0040 (0100 0000)
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45201767/1764403389656-3f25568c-ba91-4bb1-9256-1f27edfb7e3f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3562-5-10-198-modifying-the-ethernet-port-led-status-en/1764403389656_3f25568c_ba91_4bb1_9256_1f27edfb7e3f.png)
 
 ##### LED2 (Yellow) --> Change 0xA00E to: 0x2670 (0010 0110 0111 0000)
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45201767/1764403401775-8ca8c437-70f6-463a-918e-70e217adbc27.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3562-5-10-198-modifying-the-ethernet-port-led-status-en/1764403401775_8ca8c437_70f6_463a_918e_70e217adbc27.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45201767/1764403415934-120cf259-98fa-478f-bbed-68661bad8736.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3562-5-10-198-modifying-the-ethernet-port-led-status-en/1764403415934_120cf259_98fa_478f_bbed_68661bad8736.png)
 
 ##  2.3 Modify the register value in the network port driver
 ```plain

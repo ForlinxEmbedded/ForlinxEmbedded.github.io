@@ -26,7 +26,7 @@ You can learn how to view the contents of the table by referring to [Detailed Gu
 
 This section uses the OK3568-C development board as an example. First, you need to check /Hardware Information/1-Manual/1-FET3568-C Pin Multiplexing Reference Table 20250331.xlsx and select the SPI pins you want to use. Here, we use adding i2c5 as an example.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769996044339-c206afe6-51c1-4aed-95f9-be7821df8fed.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-linux-5-10-uart-interface-adaptation-en/1769996044339_c206afe6_51c1_4aed_95f9_be7821df8fed.png)
 
 According to the pin multiplexing table, the device tree pin names corresponding to the two selected pins are 3 RX_PC4 and 3 RX_PC5. On the development board they default to PWM and LCD_nPWREN functions. To use these two pins as UART, the device tree must be modified.
 
@@ -95,7 +95,7 @@ After locating it, edit OK3568-C-common.dtsi and add the &uart7 node:
 };
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769997292813-a6d06e88-f63c-41ca-af10-5edaeed5abe0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-linux-5-10-uart-interface-adaptation-en/1769997292813_a6d06e88_f63c_41ca_af10_5edaeed5abe0.png)
 
 In addition, mask out other places that use this pin group:
 
@@ -105,7 +105,7 @@ In addition, mask out other places that use this pin group:
 };
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769997333829-2b970dd2-d698-4429-aced-c1661b130984.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-linux-5-10-uart-interface-adaptation-en/1769997333829_2b970dd2_d698_4429_aced_c1661b130984.png)
 
 After making the changes, save the configuration, recompile the kernel, and flash the newly generated boot.img to the board.
 
@@ -134,14 +134,14 @@ Because DMA resources are limited, UARTs are configured in interrupt mode by def
 };
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770000077624-2410d2fa-402c-4aee-b286-335562ad69f0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-linux-5-10-uart-interface-adaptation-en/1770000077624_2410d2fa_402c_4aee_b286_335562ad69f0.png)
 
 ### Kernel Modifications
 According to Section 6.1.2 of the RK Docs UART guide, if data is occasionally lost in DMA mode, try increasing the buffer size.
 
 [Rockchip_Developer_Guide_UART_FAQ_CN.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2026/pdf/22794272/1769998807354-324ca414-13b5-49eb-8f39-2e0c6243aceb.pdf)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769998876418-6b112a82-c986-4310-ac7d-bab76353edd2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-linux-5-10-uart-interface-adaptation-en/1769998876418_6b112a82_c986_4310_ac7d_bab76353edd2.png)
 
 Edit kernel/drivers/tty/serial/8250/8250_dma.c and modify the following section:
 
@@ -165,7 +165,7 @@ Enter the source path and run ./build.sh kernel-config to select the CH341 optio
 
 > Device Drivers > USB support > USB Serial Converter support 
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770001112430-fb60d824-c05e-439f-b44f-53ba9f86c4cf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3568-linux-5-10-uart-interface-adaptation-en/1770001112430_fb60d824_c05e_439f_b44f_53ba9f86c4cf.png)
 
 Save the configuration, rebuild the kernel, and update it on the development board.
 

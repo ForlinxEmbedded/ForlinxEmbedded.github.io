@@ -91,7 +91,7 @@ index 31ffd6024..4124346d2 100644
 
 # 2. PDM Interface Test
 1. After modifying the device tree, rebuild the kernel and replace it on the development board.
-2. Run `cat proc/asound/cards` to check whether a pdm sound card has been created ![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1727069553137-c106f819-b775-465b-89c0-ddf68ce5522b.png)
+2. Run `cat proc/asound/cards` to check whether a pdm sound card has been created ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3568-android-11-enabling-the-pdm-interface-en/1727069553137_c106f819_b775_465b_89c0_ddf68ce5522b.png)
 
 The presence of pdm in the figure above indicates that the sound card configuration is complete.
 
@@ -135,7 +135,7 @@ tinyplay /storage/rec.wav -D 1 -d 0 -p 1024
 tinymix -D 1
 ```
 
- ![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1727069553234-266695fa-80a6-467a-a836-f789041f7a20.png) 
+ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3568-android-11-enabling-the-pdm-interface-en/1727069553234_266695fa_80a6_467a_a836_f789041f7a20.png) 
 
 You can see that both controls are off. `Playback Path` is the audio output channel and `Capture MIC Path` is the audio input channel. We only use the playback command of this sound card, so only `Playback Path` needs to be modified.
 
@@ -161,7 +161,7 @@ Issue:
 Preliminary solution:
 
 1. The LVDS backlight defaults to PWM14, and configuring PDM requires the PWM14 pin.
-2. Move the LVDS backlight to another PWM channel; here PWM13 is used ![Image](https://cdn.nlark.com/yuque/0/2024/png/45444988/1727069553326-685d11ed-23b2-447c-88d3-dc09629ede63.png)
+2. Move the LVDS backlight to another PWM channel; here PWM13 is used ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3568-android-11-enabling-the-pdm-interface-en/1727069553326_685d11ed_23b2_447c_88d3_dc09629ede63.png)
 3. After the modification, replace boot.img and the display can enter the system.
 
 **<font style="background-color:#F8B881;">PS: Testing found that the PWM13 used above conflicts with the pdmm2_sdi3 pin of PDM. When testing PDM, PWM13 must be disabled. If an LVDS display is used, please change the PWM channel in the nodes above to a PWM channel with no pin conflict.</font>**

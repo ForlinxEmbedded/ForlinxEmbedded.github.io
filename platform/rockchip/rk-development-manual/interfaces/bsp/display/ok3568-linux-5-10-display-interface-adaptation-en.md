@@ -111,7 +111,7 @@ The configuration takes effect after reboot.
 Reference Document: User Information Source Code/docs/cn/Common/DISPLAY/Rockchip_DRM_Panel_Porting_Guide
 
 ## Display parameter content
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45387297/1760667560817-0dfa2283-f345-4277-ad4d-cc6b641a398c.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_27%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1760667560817_0dfa2283_f345_4277_ad4d_cc6b641a398c.png)
 
 ## Display Parameter Retrieval and Modification
 | Common Description | Device Tree Property | Meaning/Source |
@@ -487,11 +487,11 @@ For specific instructions, please refer to [04_Related Code Compilation](https:/
 #### 2.1.2.1 MIPI Initialization Sequence Acquisition
 Generally, screen manufacturers provide an initialization sequence for MIPI screens similar to the one shown in the figure below.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45387297/1760668981866-4fc49c08-5f13-43a8-85cd-f2dd8643a9ce.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_25%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1760668981866_4fc49c08_5f13_43a8_85cd_f2dd8643a9ce.png)
 
 We need to convert the initialization sequence to the format reserved in the RK display subsystem.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45387297/1760669245934-18846b76-5dba-4a6a-a327-2f4ef49a0737.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1760669245934_18846b76_5dba_4a6a_a327_2f4ef49a0737.png)
 
 #### 2.1.2.2 Initialization Sequence Conversion Rules
 39 00 04 ff 98 81 03  
@@ -510,7 +510,7 @@ There are three types of commands:
 
 Use VSCode or Notepad++ to achieve the effect shown in the figure below. The shortcut key is `shift+alt+鼠标点击`.
 
-#### ![Image](https://cdn.nlark.com/yuque/0/2025/gif/45387297/1760670229643-92806468-937e-4e65-abd1-ec487828d373.gif)
+#### ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1760670229643_92806468_937e_4e65_abd1_ec487828d373.gif)
 ### 2.1.3 MIPI Signal Single/Dual Channel Switching
 In the kernel/arch/arm64/boot/dts/rockchip/OK3568-C-common.dtsi device tree, find the &dsi1 node. In the `dsi,lanes = 4` device tree, an attribute value greater than 4 indicates the dual-channel mode of the MIPI signal, which can be directly modified to the lanes required by the screen.
 
@@ -709,8 +709,8 @@ For specific instructions, please refer to [04_Related Code Compilation](https:/
 
 After the update, select EDP for screen display during the U-Boot stage, and you will see the following printout:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770345280464-ece9c855-0c8c-435f-9624-9ec7c6192928.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1770345280464_ece9c855_0c8c_435f_9624_9ec7c6192928.png)
 
 After startup, the screen parameters have also taken effect:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770345322505-4d9a0331-39f4-42f9-9d35-3aa4f2681dbe.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1770345322505_4d9a0331_39f4_42f9_9d35_3aa4f2681dbe.png)

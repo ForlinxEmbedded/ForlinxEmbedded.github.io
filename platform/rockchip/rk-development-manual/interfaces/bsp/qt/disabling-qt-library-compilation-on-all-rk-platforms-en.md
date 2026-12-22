@@ -32,7 +32,7 @@ The output is empty. The program does not depend on QT and can be closed as desc
 
 The output is not empty, and only partial cropping is possible. The "Complete Closure" in this article does not apply. For example:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797228378650-2db5af79-daeb-4e34-abcf-0d210ebc735d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/disabling-qt-library-compilation-on-all-rk-platforms-en/1797228378650_2db5af79_daeb_4e34_abcf_0d210ebc735d.png)
 
 # **II. Comparison Table of Configuration Items for Each Platform**
 | Platform | Kernel Version | defconfig File | Content to be Removed | QT Space Occupied | Clean and Recompile Command |
@@ -183,11 +183,11 @@ Delete two pieces of content:
 
 Lines 25–27, three #include "qt/..." statements: QT configuration is introduced through fragment files.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797229951985-3c7f5d39-c5d6-41cd-815a-4f216b2d3f04.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/disabling-qt-library-compilation-on-all-rk-platforms-en/1797229951985_3c7f5d39_c5d6_41cd_815a_4f216b2d3f04.png)
 
 Line 43 BR2_PACKAGE_FORLINX_QT=y (QT test routine) and line 45 BR2_PACKAGE_DWKEYBOARD=y (soft keyboard).
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797230008277-10d747a1-7f4e-4b7b-a179-da66eee14406.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/disabling-qt-library-compilation-on-all-rk-platforms-en/1797230008277_10d747a1_7f4e_4b7b_a179_da66eee14406.png)
 
 Note: The font configuration snippet font/font.config is embedded in qt5.config. After removing the include, these fonts will no longer be compiled into the file system. If other components of the system still require font display, please keep the corresponding font configuration items separately in defconfig.
 
@@ -197,7 +197,7 @@ Can be located with grep:
 grep -nE '^#include "qt|^BR2_PACKAGE_FORLINX_QT=y|^BR2_PACKAGE_DWKEYBOARD=y' buildroot/configs/OK3568_defconfig
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/58711201/1797230103803-e245bf5c-a351-40b3-90dd-657ca49ea03e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/disabling-qt-library-compilation-on-all-rk-platforms-en/1797230103803_e245bf5c_a351_40b3_90dd_657ca49ea03e.png)
 
 ## 2. Clean up and reorganize
 ```bash

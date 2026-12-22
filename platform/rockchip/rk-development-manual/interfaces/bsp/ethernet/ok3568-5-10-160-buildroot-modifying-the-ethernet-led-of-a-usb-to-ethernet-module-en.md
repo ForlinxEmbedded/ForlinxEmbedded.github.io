@@ -44,7 +44,7 @@ version: v1.11.11
 root@OK3568-buildroot:~# dmesg | grep r8152 //View driver log
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786601743483-f12f04f3-feaa-41c6-a9cd-42f358afa169.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786601743483_f12f04f3_feaa_41c6_a9cd_42f358afa169.png)
 
 `<font style="color:rgb(15, 17, 21);background-color:rgb(235, 238, 242);">rtl_nic/rtl8153b-2.fw</font>`<font style="color:rgb(15, 17, 21);"> not found, so the chip version should be </font>**<font style="color:rgb(15, 17, 21);">RTL_VER_09</font>**<font style="color:rgb(15, 17, 21);"> (i.e., RTL8153B) </font>
 
@@ -65,26 +65,26 @@ ocp_write_byte(tp, MCU_TYPE_PLA, PLA_CRWECR, CRWECR_NORAML);  // Lock
 
 Recompile the image and flash it. You will see the green light stay on.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786604555033-c9b414c5-c9e6-4a5f-9318-98bea69ebe01.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786604555033_c9b414c5_c9e6_4a5f_9318_98bea69ebe01.png)
 
 ## 2.3 Customize the Network Port Indicator
 Refer to Section 6.2 of the RTL8153B Chip Manual
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786602682620-a4982449-6763-4b43-aac1-a43d6d4596d8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786602682620_a4982449_6763_4b43_aac1_a43d6d4596d8.png)
 
 The Ethernet port LED is controlled by the OCP register, with offset addresses DD90h~DD91h corresponding to the driver file macro PLA_LEDSEL.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786602945259-af8d62ce-b784-4ffb-8c7a-a370ca2d48de.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786602945259_af8d62ce_b784_4ffb_8c7a_a370ca2d48de.png)
 
 Modify DD90h~DD91h with reference to the table below
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786602611384-078c0e75-e741-4763-afab-c88d703beafb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786602611384_078c0e75_e741_4763_afab_c88d703beafb.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786603050463-e401bfcd-90cc-4985-8482-51fc390c6d69.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786603050463_e401bfcd_90cc_4985_8482_51fc390c6d69.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786603066391-99ec6130-9f67-4c2b-9c3f-113ad6e28c0e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786603066391_99ec6130_9f67_4c2b_9c3f_113ad6e28c0e.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786603082204-1937ba70-5978-429a-9f64-9b85ac85673a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786603082204_1937ba70_5978_429a_9f64_9b85ac85673a.png)
 
 Take 0x1F74 (0001 1111 0111 0100) in 2.2 as an example (data bits high~low)
 
@@ -98,7 +98,7 @@ LED0 is constantly on when the network speed is >100M.
 
 Register configuration requires reference to the hardware schematic diagram
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/67652719/1786604057273-706f26bc-eab8-47ad-adce-062ed3919bf4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-5-10-160-buildroot-modifying-the-ethernet-led-of-a-usb-to-ethernet-module-en/1786604057273_706f26bc_eab8_47ad_adce_062ed3919bf4.png)
 
 # 3. Verification Method
 Change the driver, recompile the image, load the module driver after reflashing the image, and check the status of the network port.

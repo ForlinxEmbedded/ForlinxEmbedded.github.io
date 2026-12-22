@@ -47,6 +47,6 @@ Return GPS information in the test interface:
 
 AT+QGPSLOC=0
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45471259/1721957209531-bf0760ff-5b7f-4ee0-9c3e-8a0cf9ec497a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/4g5g/using-the-gps-function-of-4g-modules-such-as-ec20-ec25-and-em05-en/1721957209531_bf0760ff_5b7f_4ee0_9c3e_8a0cf9ec497a.png)
 
 ###### Please note that this method uses GNSS cold start positioning. Even with a strong signal, it takes over 30 seconds to obtain a position. If the signal is weak, the time required will be longer, or positioning may not be possible.

@@ -20,7 +20,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 This article provides a method for adapting the XM458 WiFi module on a custom OK3576 baseboard; this solution is based on Forlinx Desktop24.04 R2 materials.
 
 # Modifying the Source Code Interface Configuration
-![Image](https://cdn.nlark.com/yuque/0/2026/png/27963280/1767921334141-b05c9d6f-e911-4f7b-9e57-b3537ce03df4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm458-module-en/1767921334141_b05c9d6f_e911_4f7b_9e57_b3537ce03df4.png)
 
 Modify the device tree according to the schematic above.
 
@@ -558,14 +558,14 @@ new mode 100755
 # Modifying the Build Script
 Add `cp kernel/drivers/net/wireless/nxp/*.ko kernel/drivers/net/wireless/rockchip_wlan/mvl88w8987/` to device/rockchip/common/scripts/mk-kernel.sh.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/27963280/1767834014039-a4a1915e-ce10-4694-ba80-9d77f1f49709.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm458-module-en/1767834014039_a4a1915e_ce10_4694_ba80_9d77f1f49709.png)
 
 # Modifying the File System
 ## Mounting the File System
-![Image](https://cdn.nlark.com/yuque/0/2026/png/27963280/1767839019781-1116b042-ce49-4fe9-a3b3-76dd390f888f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm458-module-en/1767839019781_1116b042_ce49_4fe9_a3b3_76dd390f888f.png)
 
 ## Copying the WiFi Firmware to the Relevant File System Path
-![Image](https://cdn.nlark.com/yuque/0/2026/png/27963280/1767839030612-761348ac-a5af-4807-905d-2c02d52d2cb9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm458-module-en/1767839030612_761348ac_a5af_4807_905d_2c02d52d2cb9.png)
 
 ## Configuring the Auto-Start Service
 ```bash
@@ -640,6 +640,6 @@ Then unmount and perform a full build and flash.
 nmcli device wifi connect "forlinx-wlan" password "fl03123102650" ifname wlp1s0f1
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/27963280/1767922917000-82334c09-5b82-41d1-a6e7-d1c633cd591d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm458-module-en/1767922917000_82334c09_5b82_41d1_a6e7_d1c633cd591d.png)
 
 For AP mode verification, refer to the online manual: [04_OK3576 Command-Line Tool Application and Test](https://forlinx-book.yuque.com/rh74yu/ok3576/3d40db0eadb173c14c3ec0f55e11828b#fv5Hl)

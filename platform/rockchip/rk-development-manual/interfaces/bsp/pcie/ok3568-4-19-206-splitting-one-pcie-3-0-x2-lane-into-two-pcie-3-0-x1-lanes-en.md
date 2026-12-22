@@ -25,7 +25,7 @@ Setuju
 
 File Description The 3568 PCIe Gen3 x2 lane can be split into two PCIe Gen3 x1 lanes for use, as shown in the figure below:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1722319317056-a2b045f4-2902-4903-801b-e685bd04a34c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722319317056_a2b045f4_2902_4903_801b_e685bd04a34c.png)
 
 # Device Tree Modification:
 ```diff
@@ -65,7 +65,7 @@ index 31ffd6024..58dd7368c 100644
 ```
 
 # Hardware Wiring Reference:
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1722320909546-b584dbdd-bd12-47de-9739-e54325f7c115.png)
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1722320604010-36a8d93b-9879-482c-aa22-f76a23e23f3d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722320909546_b584dbdd_bd12_47de_9739_e54325f7c115.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722320604010_36a8d93b_9879_482c_aa22_f76a23e23f3d.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1722320700887-27e37e73-f183-40a0-9e54-771abaf7b263.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722320700887_27e37e73_f183_40a0_9e54_771abaf7b263.png)

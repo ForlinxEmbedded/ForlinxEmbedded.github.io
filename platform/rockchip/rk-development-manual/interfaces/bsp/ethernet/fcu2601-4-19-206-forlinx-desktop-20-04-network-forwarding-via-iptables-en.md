@@ -67,7 +67,7 @@ The [IP information] can be set freely, as long as it is in the same subnet as t
 
 The screenshot below shows the eth0 connection and the PC's network configuration during the test:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471259/1737018390756-998850b8-dc02-41df-9ab1-47e51614b1fe.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/fcu2601-4-19-206-forlinx-desktop-20-04-network-forwarding-via-iptables-en/1737018390756_998850b8_dc02_41df_9ab1_47e51614b1fe.png)
 
 ## 2.2 Implement Network Forwarding Through iptables Configuration
 ```plain

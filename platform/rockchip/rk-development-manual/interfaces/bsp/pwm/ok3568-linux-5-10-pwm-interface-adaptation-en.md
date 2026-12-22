@@ -26,7 +26,7 @@ You can learn how to view the contents of the table by referring to [Detailed Gu
 
 This section uses the OK3568-C development board as an example. First, you need to check /Hardware Information/1-Manual/1-FET3568-C Pin Multiplexing Reference Table 20250331.xlsx and select the PWM pin you want to use. Here, we use adding PWM12 as an example.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770086739989-fee64deb-4532-477a-a829-c3c25d6edcc0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-linux-5-10-pwm-interface-adaptation-en/1770086739989_fee64deb_4532_477a_a829_c3c25d6edcc0.png)
 
 From the pin multiplexing table, it can be seen that the device tree pin name corresponding to the pin used by pwm12 is RK_PB7, which is used as the uart3_TX function by default on the development board. Now, to change it to the pwm function, the device tree needs to be modified.
 

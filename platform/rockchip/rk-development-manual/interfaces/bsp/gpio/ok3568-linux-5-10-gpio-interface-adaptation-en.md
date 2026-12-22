@@ -35,7 +35,7 @@ You can learn how to view the contents of the table by referring to [Detailed Gu
 
 This section uses the OK3568-C development board as an example. Refer to /Hardware Information/1-Manual/1-FET3568-C Pin Multiplexing Reference Table 20250331.xlsx. The pins circled in red in the figure are used as GPIO functions by default on the development board and are routed to pin P7 by default. This set of pins can be controlled directly without modifying the source code.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770004229020-99942c6f-44b2-4ac6-83de-8d7d780ebbed.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1770004229020_99942c6f_44b2_4ac6_83de_8d7d780ebbed.png)
 
 ## 2.2 Add a New GPIO
 ### 2.2.1 View the Pin Multiplexing Table
@@ -43,7 +43,7 @@ You can learn how to view the contents of the table by referring to [Detailed Gu
 
 This section uses the OK3568-C development board as an example. First, you need to check /Hardware Information/1-Manual/1-FET3568-C Pin Multiplexing Reference Table 20250331.xlsx and select the GPIO pins you want to use. Here, GPIO3_B7 and GPIO3_C0 are used as examples.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769829264303-bd42415d-7d54-4c19-972b-54bd87552e05.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1769829264303_bd42415d_7d54_4c19_972b_54bd87552e05.png)
 
 From the pin multiplexing table, it can be seen that the device tree pin names corresponding to GPIO3_B7 and GPIO3_C0 are 3RK_PB7 and 3RK_PC0, and the functions of the corresponding pins on the development board are the transmit and receive pins of uart3. Now, to use these two pins as GPIOs, the device tree file needs to be modified.
 
@@ -134,7 +134,7 @@ forlinx@ubuntu: ~/3568/OK3568_Linux_fs/kernel$ make menuconfig ARCH=arm64
 
 > Device Drivers > GPIO Support
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769838742713-636b0326-ee2d-4b5e-9de1-58dfa204cd82.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1769838742713_636b0326_ee2d_4b5e_9de1_58dfa204cd82.png)
 
 After selecting, save the configuration, execute the following command to compile the kernel, and update the compiled boot.img to the board.
 
@@ -149,18 +149,18 @@ The naming convention for GPIOs is GPIOn_xy, where x can be represented by four 
 
 The calculation formula is:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1722072304675-3e6d0e60-a0dd-4094-8e5c-c7f8928119c3.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1722072304675_3e6d0e60_a0dd_4094_8e5c_c7f8928119c3.png)
 
 Here, GPIO3_B0 is taken as an example to calculate its GPIO number.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1722072476109-6f750090-5d97-4aa8-83ee-345b26b123cc.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1722072476109_6f750090_5d97_4aa8_83ee_345b26b123cc.png)
 
 ## 3.3 Shell Command Test
 1. Hardware Principles
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769839884286-14f7eae3-12d7-4bcc-a3d1-916b3ebe065c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1769839884286_14f7eae3_12d7_4bcc_a3d1_916b3ebe065c.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769839827388-f1968d54-5247-4cc9-a2fc-c054235ccfd2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1769839827388_f1968d54_5247_4cc9_a2fc_c054235ccfd2.png)
 
 2. Command Test
 
@@ -299,11 +299,11 @@ Enter the buildroot path and execute make menuconfig ARCH=arm64 to enable GPIOD.
 
 > Toolchain
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769845362301-9f8c2ebb-f30b-411a-a3ee-02f6ea406659.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1769845362301_9f8c2ebb_f30b_411a_a3ee_02f6ea406659.png)
 
 > Target packages > Libraries > Hardware handling
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1769845496089-7a5d2432-1ced-4a46-9858-04a43f1ae162.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/gpio/ok3568-linux-5-10-gpio-interface-adaptation-en/1769845496089_7a5d2432_1ced_4a46_9858_04a43f1ae162.png)
 
 Save the configuration and execute the following command to recompile the image:
 

@@ -26,18 +26,18 @@ If the hardware circuit uses a relay control that must be pulled high at power-o
 
 Pin selection can be determined by checking the hardware pin function table and schematic, or by measuring the pin level after power-on with a multimeter or oscilloscope;
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1759211321905-dfc4e830-eb2a-44aa-ba70-946238656ec4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3576-6-1-84-pulling-a-gpio-high-in-the-uboot-stage-by-modifying-the-kernel-device-tree-en/1759211321905_dfc4e830_eb2a_44aa_ba70_946238656ec4.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1759211400786-084e0189-4958-40ab-b347-a36ec28e198b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3576-6-1-84-pulling-a-gpio-high-in-the-uboot-stage-by-modifying-the-kernel-device-tree-en/1759211400786_084e0189_4958_40ab_b347_a36ec28e198b.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1759211414218-019cb0dc-d025-420f-b177-447adace6be2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3576-6-1-84-pulling-a-gpio-high-in-the-uboot-stage-by-modifying-the-kernel-device-tree-en/1759211414218_019cb0dc_d025_420f_b177_447adace6be2.png)
 
 If module reset/pull-high or power-on enable is not implemented by a hardware scheme and requires software control of the GPIO before kernel drivers load, then this method can be used to pull the corresponding GPIO high in the U-Boot stage.
 
 # II. Modification and Verification Method
 Taking `GPIO2_B4` as an example, this is the `PCIE0_PERSTn` pin of the PCIe interface on the 3576 baseboard. With a multimeter you can probe directly on resistor R354 (between the PCIe connector and the electrolytic capacitor on the baseboard). Flash the factory image, connect the debug serial port, and you will see the pin being pulled high only after the kernel starts;
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1759212905388-0052f15e-3129-4aa8-8929-2d101b6fd3de.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/uboot/ok3576-6-1-84-pulling-a-gpio-high-in-the-uboot-stage-by-modifying-the-kernel-device-tree-en/1759212905388_0052f15e_3129_4aa8_8929_2d101b6fd3de.png)
 
 During power-on, press `CTRL+C` in the debug serial terminal to enter the U-Boot command line. U-Boot has not finished executing at this point, so control has not been handed over to the kernel for subsequent initialization. You can directly measure the pin voltage in the U-Boot stage with a multimeter;
 

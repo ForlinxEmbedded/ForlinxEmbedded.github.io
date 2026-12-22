@@ -341,8 +341,8 @@ index bb9cfe209..ca0ec05b1 100644
 # 3. Verification Method
 Disable LVDS and enable MIPI in the U-Boot menu.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788319055965-10bcd9a8-f5a6-45d6-9edf-d66273234394.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/mipi-dsi/ok3568-5-10-160-split-display-on-dual-dsi-screens-en/1788319055965_10bcd9a8_f5a6_45d6_9edf_d66273234394.png)
 
 After restarting, the two MIPI screens will display a full image.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/49293577/1788319393123-fa49e18d-162f-4eda-8b9d-00600c871526.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/mipi-dsi/ok3568-5-10-160-split-display-on-dual-dsi-screens-en/1788319393123_fa49e18d_162f_4eda_8b9d_00600c871526.png)

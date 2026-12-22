@@ -21,7 +21,7 @@ This article describes how to embed a video into a Qt window by modifying the qt
 
 Modify the path to Forlinx's qtdemo source code: /home/forlinx/3568/OK3568-linux-source/app/qplayer
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1724379193222-8af7e9e5-2dab-4aa5-b84e-345d1fbff1a0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/qt/ok3568-4-19-206-buildroot-embedding-video-in-a-qt-window-en/1724379193222_8af7e9e5_2dab_4aa5_b84e_345d1fbff1a0.png)
 
 Results achieved:
 

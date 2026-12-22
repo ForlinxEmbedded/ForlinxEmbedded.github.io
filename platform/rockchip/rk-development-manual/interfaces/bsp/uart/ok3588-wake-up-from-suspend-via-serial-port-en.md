@@ -40,7 +40,7 @@ The Forlinx SDK is configured by default in **logic power-off mode**, i.e., the 
 ****
 
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794384055168-6f0704ee-5776-4a9a-bfab-4f4c0c4367e9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3588-wake-up-from-suspend-via-serial-port-en/1794384055168_6f0704ee_5776_4a9a_bfab_4f4c0c4367e9.png)
 
   
 The PMU is an always-on Power Management Unit.
@@ -64,7 +64,7 @@ Note that you must ensure normal communication in non-suspend mode.
 
 As described in the figure below, for uart0 wake-up you likewise need to remove RKPM_SLP_PMU_PMUALIVE_32K, RKPM_SLP_PMU_DIS_OSC, and RKPM_SLP_32K_EXT.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1794387695011-d00fda59-ebaa-4f11-b9d2-c696af162f3b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/uart/ok3588-wake-up-from-suspend-via-serial-port-en/1794387695011_d00fda59_ebaa_4f11_b9d2_c696af162f3b.png)
 
 ```shell
 diff --git a/kernel-6.1/arch/arm64/boot/dts/rockchip/rk3588s.dtsi b/kernel-6.1/a

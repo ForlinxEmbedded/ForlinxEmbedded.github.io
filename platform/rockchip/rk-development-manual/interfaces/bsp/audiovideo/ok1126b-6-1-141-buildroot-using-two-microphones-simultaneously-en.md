@@ -26,7 +26,7 @@ The current RV1126B development board exposes only one microphone. Some users ne
 ## 1.2 Hardware Environment
 Default microphone circuit on the RV1126 development board:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1776214171978-c7d211d9-d49c-4a59-8e85-c1e2d43779d3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-using-two-microphones-simultaneously-en/1776214171978_c7d211d9_d49c_4a59_8e85_c1e2d43779d3.png)
 
 Route the two microphones according to the circuit above.
 
@@ -70,7 +70,7 @@ root@OK1126B-buildroot:~# arecord -D hw:0,0 -c 4 -r 44100 -f S16_LE -d 10 mic-4c
 
 Recorded audio waveform:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1776214612206-5a6ae00a-ebe2-49c6-b6bf-ef50c66a22b4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-using-two-microphones-simultaneously-en/1776214612206_5a6ae00a_ebe2_49c6_b6bf_ef50c66a22b4.png)
 
 Because ADC0 and ADC1 of RV1126B each occupy a separate I2S data line, namely SDI0 and SDI1, by default each SDI receives 2 channels of identical data. For example, the left and right channels on SDI0 both carry MIC0 data connected to ADC0, while the left and right channels on SDI1 both carry MIC1 data connected to ADC1.
 
@@ -82,7 +82,7 @@ root@OK1126B-buildroot:~# sox mic-4ch.wav ch13.wav remix 1 3
 
 Assembled audio:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1776214664279-0d03d5a0-cda0-4a9c-8aef-6b7a5fcdc20c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-using-two-microphones-simultaneously-en/1776214664279_0d03d5a0_cda0_4a9c_8aef_6b7a5fcdc20c.png)
 
 In testing, mic0 corresponds to the right ear channel and mic1 to the left ear channel.
 
@@ -92,7 +92,7 @@ To swap left and right channels, swap the channel order in the command:
 root@OK1126B-buildroot:~# sox mic-4ch.wav ch31.wav remix 3 1
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1776214733774-634af078-334a-4e5f-953a-b141824c625a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-using-two-microphones-simultaneously-en/1776214733774_634af078_334a_4e5f_953a_b141824c625a.png)
 
 To enable loopback capture on SDI0 and SDI1, configure with the following command:
 
@@ -107,4 +107,4 @@ Recording WAVE 'mic-4ch-huicai.wav' : Signed 16 bit Little Endian, Rate 44100 Hz
 
 The recorded audio waveform is shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45201767/1776215215254-447017e2-169c-4906-8c97-283e67d8d9ef.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-using-two-microphones-simultaneously-en/1776215215254_447017e2_169c_4906_8c97_283e67d8d9ef.png)

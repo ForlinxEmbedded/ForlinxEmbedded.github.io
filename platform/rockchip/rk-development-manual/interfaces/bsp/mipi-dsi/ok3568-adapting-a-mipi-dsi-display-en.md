@@ -22,7 +22,7 @@ Guide customers on how to adapt MIPI_DSI interface screens according to the scre
 ****
 
 # RK3568 chip supports RGB interface and maximum resolution
-![Image](https://cdn.nlark.com/yuque/0/2026/png/40395721/1772500796103-34077190-2de1-429e-8650-17cd24af2f4b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/mipi-dsi/ok3568-adapting-a-mipi-dsi-display-en/1772500796103_34077190_2de1_429e_8650_17cd24af2f4b.png)
 
 ```plain
 From the chip datasheet, we can see that the MIPI_DSI single-channel display supports up to 1920x1080@60Hz.
@@ -53,7 +53,7 @@ touchscreen-size-y = <1280>;
 ```
 
 # MIPI_DSI Initialization Sequence Command Introduction
-![Image](https://i-blog.csdnimg.cn/direct/282ffce3535f4f85b19c7d144962bf6e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/mipi-dsi/ok3568-adapting-a-mipi-dsi-display-en/282ffce3535f4f85b19c7d144962bf6e.png)
 
 ```plain
 Example: 13 00 02 01 00

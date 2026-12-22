@@ -186,7 +186,7 @@ Add the patch file to the ok3576-linux-source/kernel directory, apply the patch,
 # II. Hardware Changes
 To test the Type-A device function on the Forlinx baseboard, an external Type-A connector is required, connected as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1749628554868-599c9183-18c5-4527-9822-ddbf19a0360a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3576-6-1-84-converting-a-full-featured-type-c-to-type-c-type-a-2-0-device-mode-en/1749628554868_599c9183_18c5_4527_9822_ddbf19a0360a.png)
 
 Connect the external Type-A connector to the 2 wires in the red box above, plus GND.
 
@@ -195,10 +195,10 @@ After updating boot.img on the SoM and completing the hardware changes, connect 
 
 Run `lsusb` on the virtual machine to check whether the development board is detected
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1749628688411-eb698114-247b-4811-834a-ba0f7d2c0f9f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3576-6-1-84-converting-a-full-featured-type-c-to-type-c-type-a-2-0-device-mode-en/1749628688411_eb698114_247b_4811_834a_ba0f7d2c0f9f.png)
 
 You can see that the development board has been recognized
 
 Run the adb command to log into the development board.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45535139/1749628723016-1e602e92-7582-4cc1-8b93-545d2552456d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3576-6-1-84-converting-a-full-featured-type-c-to-type-c-type-a-2-0-device-mode-en/1749628723016_1e602e92_7582_4cc1_8b93_545d2552456d.png)

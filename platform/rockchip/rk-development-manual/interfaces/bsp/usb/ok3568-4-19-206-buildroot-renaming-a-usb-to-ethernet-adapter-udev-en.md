@@ -28,4 +28,4 @@ NAME="eth7" is the renamed Ethernet interface name.
 
 <font style="color:#FF0000;">Do not use eth1 or eth2 either, as renaming to any of these three names will fail. You may name the Ethernet interfaces ethernet0, ethernet1, and ethernet2 instead.</font>
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719646112945-d7012a4e-9957-4d38-8a60-65b59da56cbf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/usb/ok3568-4-19-206-buildroot-renaming-a-usb-to-ethernet-adapter-udev-en/1719646112945_d7012a4e_9957_4d38_8a60_65b59da56cbf.png)

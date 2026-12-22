@@ -33,21 +33,21 @@ The CAN box sends the data frame with frame ID 701. After receiving it, the moto
 
 When the 3588 receives data, you can see that there are dropped packets using the command "ip -d -s link show can0".
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725006701441-5ad4ab29-14b6-437c-a294-af11dddb74db.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/can/ok3588-can-issues-summary-en/1725006701441_5ad4ab29_14b6_437c_a294_af11dddb74db.png)
 
 After a period of time, the debug serial port will enter a non-responsive state.
 After stopping the motor, the serial port can be restored by debugging.
 At this time, check the 3588 status. The single-core load of the CPU is high.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725006688112-044bea4b-e1e3-4f01-b91c-3afcce494f60.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/can/ok3588-can-issues-summary-en/1725006688112_044bea4b_e1e3_4f01_b91c_3afcce494f60.png)
 
 Viewing system interruptions CAN trigger a surge in the number of interruptions, increasing by an order of magnitude of 100,000 times.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725006739469-8685a8ce-c95c-4411-a27d-7398a4c47332.png) Check CAN register status fifo_overflow
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/can/ok3588-can-issues-summary-en/1725006739469_8685a8ce_c95c_4411_a27d_7398a4c47332.png) Check CAN register status fifo_overflow
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725006786129-bd120d49-6575-4e4e-ad58-5df809f6b94c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/can/ok3588-can-issues-summary-en/1725006786129_bd120d49_6575_4e4e_ad58_5df809f6b94c.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725006794447-b997502b-5a56-4f63-9efc-1a2e47046eaa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/can/ok3588-can-issues-summary-en/1725006794447_b997502b_5a56_4f63_9efc_1a2e47046eaa.png)
 
 System-level dropped connections and frequent interruptions causing system lag or even freezes.
 

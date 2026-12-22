@@ -23,4 +23,4 @@ KERNEL is the original name.
 
 NAME is the modified name.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719646277855-fb44ad77-18f2-427f-8682-9b866c7c1d58.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3568-4-19-206-buildroot-wifi-renaming-operation-method-udev-en/1719646277855_fb44ad77_18f2_427f_8682_9b866c7c1d58.png)

@@ -25,7 +25,7 @@ Driver IC: st7735s
 Display resolution: 128x160
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/40395721/1752478272338-3b0a07d1-faeb-46f7-ac73-e49887e86faa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1752478272338_3b0a07d1_faeb_46f7_ac73_e49887e86faa.png)
 
 Hardware Connections
 ```plain
@@ -39,9 +39,9 @@ SCL -- SPI clock pin -- Connect to the spi0_clk pin on the development board
 SDA -- SPI data pin -- Connect to the spi0_mosi pin on the development board
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/40395721/1762311902233-45c4bb38-46b4-439f-9f21-e9940585e4cc.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311902233_45c4bb38_46b4_439f_9f21_e9940585e4cc.jpeg)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/40395721/1762311908281-9109670b-a4f0-44af-a875-4bf63f7fb906.jpeg)![Image](https://cdn.nlark.com/yuque/0/2025/jpeg/40395721/1762311912383-32d4e943-55e3-4b1a-91d5-0cf6a75ae55a.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311908281_9109670b_a4f0_44af_a875_4bf63f7fb906.jpeg)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311912383_32d4e943_55e3_4b1a_91d5_0cf6a75ae55a.jpeg)
 
 # Modifying the Device Tree
 ```diff
@@ -276,10 +276,10 @@ int main(int argc, char *argv[]) {
 ```
 
 # Test and Verification
-![Image](https://cdn.nlark.com/yuque/0/2025/png/40395721/1762311389993-7668ebac-4512-40bf-9292-9b497a5075d1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311389993_7668ebac_4512_40bf_9292_9b497a5075d1.png)
 
 # Display Result
-![Image](https://i-blog.csdnimg.cn/direct/5fcbe06176fc4c96827d1b6693d24ad5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/5fcbe06176fc4c96827d1b6693d24ad5.png)
 
 # Attached Patches
 [spi_lcd_linux_driver.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2025/patch/40395721/1762313330247-6a1e79b6-7e67-4a59-b3d7-e5d1d37c75b4.patch)

@@ -23,7 +23,7 @@ This article was verified on OK3568 5.10.160; the same modification method appli
 
 The functional pins of the OK3568 PCIe 2.0 interface natively support multiplexing to the SATA function. For convenience, we provide the FIT-PCIE-SATA adapter board to convert the PCIe 2.0 interface on the development board into a SATA interface.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/jpeg/45535139/1731047109582-efe9dd1f-4869-4224-97f6-bac46a856251.jpeg?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_27%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/sata/ok3568-connecting-a-sata-drive-via-a-pcie-2-0-interface-en/1731047109582_efe9dd1f_4869_4224_97f6_bac46a856251.jpeg)
 
 #### I. Device Tree Modification:
 ```plain
@@ -32,7 +32,7 @@ forlinx@ubuntu22:~/3568.5.10/OK3568-linux-sdk5.10$ vi kernel/arch/arm64/boot/dts
 
 Edit the device tree file, around line 704: change the pcie2x1 node to disabled and add a sata2 node.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733361694859-0863abb2-d4ab-4a77-86cc-509e981c8539.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/sata/ok3568-connecting-a-sata-drive-via-a-pcie-2-0-interface-en/1733361694859_0863abb2_d4ab_4a77_86cc_509e981c8539.png)
 
 #### II. Kernel Configuration Modification
 ```plain
@@ -45,7 +45,7 @@ forlinx@ubuntu22:~/3568.5.10/OK3568-linux-sdk5.10$ vi kernel/arch/arm64/configs/
 // The result is shown in the figure below
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733361882940-38271e92-b444-4f8b-8f6c-a40ad91820da.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/sata/ok3568-connecting-a-sata-drive-via-a-pcie-2-0-interface-en/1733361882940_38271e92_b444_4f8b_8f6c_a40ad91820da.png)
 
 After rebuilding the kernel, flash boot.img individually.
 
@@ -58,7 +58,7 @@ kernel/boot.img
 #### III. Testing
 Connect the hard drive, adapter board, and development board, then power on.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/46863139/1733362412287-f10da346-cb9f-4133-b100-f244de218ffd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/sata/ok3568-connecting-a-sata-drive-via-a-pcie-2-0-interface-en/1733362412287_f10da346_cb9f_4133_b100_f244de218ffd.png)
 
 ```plain
 root@OK3568-buildroot:~# cd /run/media/sda2/							// Automatically mounted under /run/media

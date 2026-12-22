@@ -111,9 +111,9 @@ A: It is part of the bluez-tools package. For Buildroot, enable it in the Buildr
 
 The application supports both central and peripheral roles. Two OK3568 development boards were used for testing, with the following results:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45387297/1747971571666-e2bdf16c-fa62-4c26-986e-cc0e70855971.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3568-5-10-160-buildroot-automatic-bluetooth-pairing-non-interactive-pairing-en/1747971571666_e2bdf16c_fa62_4c26_986e_cc0e70855971.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45387297/1747971576732-491f5a2e-6445-4df0-9133-123a8538037c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/wifi-bt/ok3568-5-10-160-buildroot-automatic-bluetooth-pairing-non-interactive-pairing-en/1747971576732_491f5a2e_6445_4df0_9133_123a8538037c.png)
 
 This method has the application client actively initiate a connection request; the pairing step can also be skipped.
 

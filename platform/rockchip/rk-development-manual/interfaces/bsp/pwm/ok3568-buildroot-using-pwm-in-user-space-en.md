@@ -33,7 +33,7 @@ OK3568-linux-source/kernel/arch/arm64/boot/dts/rockchip/OK3568-C-common.dtsi
 Commands that may be used:
 cat /sys/kernel/debug/pwm
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739737208-55cdb67e-54fd-4eca-8fe3-910ec1d65345.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-buildroot-using-pwm-in-user-space-en/1719739737208_55cdb67e_54fd_4eca_8fe3_910ec1d65345.png)
 
 
 The method of using PWM as described in the file Rockchip_Developer_Guide_Linux_PWM_CN.pdf.
@@ -50,17 +50,17 @@ echo 1 > enable
 
 
 In summary, taking the PWM used by LVDS as an example:
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739744617-0be5f809-4f24-4662-b2a1-2edc9d7d181d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-buildroot-using-pwm-in-user-space-en/1719739744617_0be5f809_4f24_4662_b2a1_2edc9d7d181d.png)
 
 Comment out PWM14 used for LVDS backlight, then execute build.sh kernel, compile the kernel separately, and flash boot.img in a single step.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739753450-31269c64-b46e-4b88-b579-d9adc747b5c7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-buildroot-using-pwm-in-user-space-en/1719739753450_31269c64_b46e_4b88_b579_d9adc747b5c7.png)
 
 It can be seen that fe700020.pwm is no longer occupied.
 
 Check the pwmchip nodes according to the original manufacturer's manual. There are three of them, and the one used by LVDS is pwmchip2.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739759454-3b60602c-59e7-4d5f-a85a-a250e5f7c972.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-buildroot-using-pwm-in-user-space-en/1719739759454_3b60602c_59e7_4d5f_a85a_a250e5f7c972.png)
 
 After switching to pwmchip2 with the cd command, you can see that its actual node is fe700020 under the platform directory, which is indeed the PWM node previously used by LVDS. Execute the command
 
@@ -75,8 +75,8 @@ echo 0 > enable				// Disable PWM
 ```
 
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739725832-009b26fc-f6ec-49c1-b76c-13d3ae41cbda.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-buildroot-using-pwm-in-user-space-en/1719739725832_009b26fc_f6ec_49c1_b76c_13d3ae41cbda.png)
 
 Actual measured waveform:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739720542-24b27c94-268d-4eda-8a02-a1973159ae90.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pwm/ok3568-buildroot-using-pwm-in-user-space-en/1719739720542_24b27c94_268d_4eda_8a02_a1973159ae90.png)

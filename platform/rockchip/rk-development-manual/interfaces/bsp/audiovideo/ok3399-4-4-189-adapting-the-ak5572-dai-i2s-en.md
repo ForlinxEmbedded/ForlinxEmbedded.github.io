@@ -251,7 +251,7 @@ static const struct snd_kcontrol_new ak5572_snd_controls[] = {
 ## IV. Test Method Using ALSA Tools
 The use of ALSA tools is not described here. Note the sampling rate of ak5572; <font style="color:rgb(51, 51, 51);">remember to set the correct sampling rate when using arecord.</font>
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45447432/1735530217763-e8a21b62-5542-491b-bb99-beb79e5e6fba.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3399-4-4-189-adapting-the-ak5572-dai-i2s-en/1735530217763_e8a21b62_5542_491b_bb99_beb79e5e6fba.png)
 
 Test results: recording at 32/48/96/192k sampling rates meets the customer's requirements. (The customer initially required only the first four sample rates; the last two also work once the correct mclk and fs are configured.)
 
@@ -314,7 +314,7 @@ root@forlinx:/# cat /sys/kernel/debug/clk/clk_summary |grep i2s1
 ### 5.4 Dynamically changing mclk according to the sampling rate
 As shown below, the customer requires 48k, 96k, and 192k to all work, while 256fs has no intersection with 192 kHz (N/A). In this case, we only need to add a bit of logic to dynamically change the MCLK/fs value according to fs.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45447432/1735530517807-2288c721-00a6-4271-9fcd-87ca660ca442.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok3399-4-4-189-adapting-the-ak5572-dai-i2s-en/1735530517807_2288c721_00a6_4271_9fcd_87ca660ca442.png)
 
 ```diff
 diff --git a/sound/soc/generic/simple-card.c b/sound/soc/generic/simple-card.c

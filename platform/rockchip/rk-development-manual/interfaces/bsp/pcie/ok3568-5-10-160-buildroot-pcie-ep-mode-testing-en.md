@@ -43,9 +43,9 @@ EP end Modify the clock generator circuit, remove R148, R157, R184, R185, and co
 
 `CLK0_CON_N -- PCIE30_REFCLK_N`；
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1765521946893-eda7b02e-e381-43a6-8412-2ac62a8c0bf8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-5-10-160-buildroot-pcie-ep-mode-testing-en/1765521946893_eda7b02e_e381_43a6_8412_2ac62a8c0bf8.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1765522358182-abdb0419-ab0a-4a01-a978-a003407cb5bf.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-5-10-160-buildroot-pcie-ep-mode-testing-en/1765522358182_abdb0419_ab0a_4a01_a978_a003407cb5bf.png)
 
 # Software Modification Method
 Download the PCIe EP standard card package from the related materials, place it in the compilation environment, and unzip it;
@@ -296,8 +296,8 @@ Press the Enter key again on the RC debugging terminal to end the read/write tes
 
 RC-side execution results
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1765526209897-b190ee81-bf40-4ce2-be49-7647c53d84c3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-5-10-160-buildroot-pcie-ep-mode-testing-en/1765526209897_b190ee81_bf40_4ce2_be49_7647c53d84c3.png)
 
 EP-side execution results
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45471242/1765526188747-7eae3470-bf17-41f9-a34a-3ef6caf33cd6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-5-10-160-buildroot-pcie-ep-mode-testing-en/1765526188747_7eae3470_bf17_41f9_a34a_3ef6caf33cd6.png)

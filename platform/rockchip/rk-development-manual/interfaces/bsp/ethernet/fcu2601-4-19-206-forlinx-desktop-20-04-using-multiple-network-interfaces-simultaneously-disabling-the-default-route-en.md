@@ -23,4 +23,4 @@ The configuration methods for Wi-Fi and Ethernet are already provided in the use
 
 The example diagram is as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45471259/1725441898159-8bcd37a8-2163-4eda-aa0e-3e5f427ea2aa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/fcu2601-4-19-206-forlinx-desktop-20-04-using-multiple-network-interfaces-simultaneously-disabling-the-default-route-en/1725441898159_8bcd37a8_2163_4eda_aa0e_3e5f427ea2aa.png)

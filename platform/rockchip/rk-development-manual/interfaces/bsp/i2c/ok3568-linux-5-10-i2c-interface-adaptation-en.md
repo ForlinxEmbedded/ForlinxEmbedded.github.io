@@ -26,7 +26,7 @@ You can learn how to view the contents of the table by referring to [Detailed Gu
 
 This section uses the OK3568-C development board as an example. First, you need to check /Hardware Information/1-Manual/1-FET3568-C Pin Multiplexing Reference Table 20250331.xlsx and select the SPI pins you want to use. Here, we use adding i2c5 as an example.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/22794272/1770019934865-57f0032e-e22d-4166-bb52-bb9f8387c4ce.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/i2c/ok3568-linux-5-10-i2c-interface-adaptation-en/1770019934865_57f0032e_e22d_4166_bb52_bb9f8387c4ce.png)
 
 From the pin multiplexing table, it can be seen that the device tree pin names corresponding to the selected group of pins i2c5 are 3 RK_PB3 and 3 RK_PB4, and the default function on the development board is GPIO. To change it to i2c5, the device tree needs to be modified.
 

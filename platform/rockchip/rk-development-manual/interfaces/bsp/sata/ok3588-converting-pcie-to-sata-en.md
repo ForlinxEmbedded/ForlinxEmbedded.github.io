@@ -22,7 +22,7 @@ Target file: kernel/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi This artic
 ## Hardware Requirements:
 FIT-PCIE-SATA V1.0 adapter board (converts PCIe 2.0 interface to dual SATA 2.0 ports)
 
-![Image](https://cdn.nlark.com/yuque/0/2024/jpeg/45535139/1731047109582-efe9dd1f-4869-4224-97f6-bac46a856251.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/sata/ok3588-converting-pcie-to-sata-en/1731047109582_efe9dd1f_4869_4224_97f6_bac46a856251.jpeg)
 
 ## Software Requirements:
 **Modify the Device Tree**
