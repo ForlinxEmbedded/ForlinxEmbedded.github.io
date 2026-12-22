@@ -67,6 +67,7 @@ SOFTWARE
 
    OK3576-UP5_Linux6_1_User_Manual
    OK3576-UP5_Linux6_1_User_Compilation_Manual
+   ok3576-up5-android14-user-manual-en
 
 
 
