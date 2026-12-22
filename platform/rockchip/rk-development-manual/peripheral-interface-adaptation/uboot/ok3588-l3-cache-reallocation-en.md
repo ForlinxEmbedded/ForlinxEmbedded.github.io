@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This document briefly describes how to reallocate the L3 Cache. It applies to OK3588 and other Rockchip models.
 
-## I. L3 Cache Description
+## L3 Cache Description
 
 The ARM Cortex-A55/Cortex-A76 architecture supports partitioning the L3 space. The L3 memory space is divided into 4 blocks, and each CPU can be configured to use which of these 4 blocks. This can be configured in `RKBOOT/RKXXXXMINIALL.ini` in `rkbin` (where `RKXXXX` is the chip number), as shown below:
 
@@ -63,7 +63,7 @@ INFO:    L3 cache partition cfg-cc33
 + If an L3 partition is not allocated to any CPU, that partition is shared by all CPUs.
 + If a CPU is not allocated any L3 partition and there is no shared L3 partition, then L3 block P0 is assigned to that CPU.
 
-## II. Usage Example
+## Usage Example
 
 For example: cpu7 exclusively uses P3, while the other cores share the remaining 3 blocks (P0, P1, P2).
 

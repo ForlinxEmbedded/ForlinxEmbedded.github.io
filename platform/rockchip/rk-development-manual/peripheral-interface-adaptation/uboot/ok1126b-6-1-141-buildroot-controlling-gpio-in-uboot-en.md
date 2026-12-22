@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This article mainly introduces the screen adaptation method for OK1126B, which is applicable to OK1126B Linux 6.1.141 R1. Other platforms can refer to it, but there will be differences between different platforms, and customers need to modify it themselves to suit their own use.
 
-## 1. Controlling GPIO in the U-Boot Stage
+## Controlling GPIO in the U-Boot Stage
 Identify the GPIO pin to control based on the hardware; here GPIO0_C7 on the 1126B development board is used as an example.
 
 Calculate the GPIO number as follows:

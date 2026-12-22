@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 During the use of eDP screens, some feedback indicates that certain eDP screens may intermittently fail to display. By checking the log information, the root cause is identified as Training failure. The issue can be resolved by modifying the configuration during the uboot phase to implement repeated Training operations.
 
-## 1. Introduction
+## Introduction
 
 Similar to HDMI display, eDP typically does not require users to manually adjust display parameters. eDP reads edid information via the AUX bus to obtain the display resolution. Before the actual display signal transmission, eDP performs a verification of the hardware pathway, which is referred to as Training. If Training fails, the SoC’s video output controller will not output video signals, resulting in the corresponding display not being lit up.
 
@@ -30,7 +30,7 @@ Since these screens are still capable of successful Training, implementing repea
 The relevant log information for the issue is as follows:  
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Interfaces/Uboot/OK3568_5_10_160_Uboot_eD_Repeated_Training/1741664249890_00d64160_2e17_41e6_a837_f474555ff6b5.png)
 
-## 2. Solution
+## Solution
 
 Apply the following patch:
 
@@ -75,7 +75,7 @@ index 70cd620f..6b9dc0be 100644
 2.34.1
 ```
 
-## 3. Verification
+## Verification
 
 After applying the modification, the log output is as follows:
 

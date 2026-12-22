@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Method for Controlling GPIO in U-Boot
 
-# Controlling GPIO in the U-Boot Stage
+## Controlling GPIO in the U-Boot Stage
 Sample code
 
 ```shell

@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Resolves the issue where modifying bootdelay when flashing U-Boot separately takes no effect.
 
-# **Solution**
+## Solution
 As described in the title: the user wants to change the U-Boot bootdelay from the default 1s to 3s.
 
 Test by directly modifying u-boot/configs/OK3568_defconfig as follows:
