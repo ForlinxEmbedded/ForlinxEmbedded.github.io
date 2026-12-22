@@ -965,8 +965,6 @@ After uploading the OTA package with ADB, restart the development board to trigg
 
 Tap **Install**.
 
-![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793568347_35138ed0_9b5d_4ac1_bb52_230f851c2067.jpg) 
-
 The debugging window prints the following information:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793568499_cd64dd67_8f70_4804_a9cc_fd572e141bd3.jpg) 
@@ -980,8 +978,6 @@ After the system restarts, a dialog confirms that the upgrade succeeded.
 Tap **Yes**.
 
 Verify that the Android system has been updated.
-
- ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793568704_812b470b_463c_4dc0_a1e5_b82119d94642.png)
 
 **Note: The firmware upgrade prompt after reboot is expected if `update.zip` is present. Remove `update.zip` if the firmware upgrade dialog is no longer required.**
 
