@@ -21,7 +21,7 @@ This article mainly introduces how to adapt the E22-400T30S LoRa module on the O
 
 ## 1. Schematic Diagram
 
-![Image](4441fb71-cd6d-48fc-a487-e83f75648013.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/4g5g/ok3568-4-19-193-adapting-the-e22-400t30s-lora-module-en/4441fb71_cd6d_48fc_a487_e83f75648013.png)
 
 ```text
 M0--Input (very weak pull-up)--Works with M1 to determine the module's 4 operating modes (cannot be left floating; if not used, it can be grounded)
@@ -72,7 +72,7 @@ Just flash the single-compiled kernel.
 
 ### 3.1 Transceiver Testing Between Two Boards
 
-![E22-400T30S Operating Modes](e22-400t30s-operating-modes-en.png)
+![E22-400T30S Operating Modes](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/4g5g/ok3568-4-19-193-adapting-the-e22-400t30s-lora-module-en/e22_400t30s_operating_modes_en.png)
 
 According to the datasheet, you only need to set both M0 and M1 to output low levels to enable transparent transmission. Since we are testing two boards, I can simply write a receive function and a send function.
 
