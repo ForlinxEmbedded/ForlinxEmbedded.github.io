@@ -19,11 +19,13 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This article provides a method for using two microphones simultaneously on RV1126 and generating stereo audio.
 
-1. Introduction
-1.1 Objectives
+## 1. Introduction
+
+### 1.1 Objectives
+
 The current RV1126B development board exposes only one microphone. Some users need two microphones for left/right channel capture, so this article provides a method to multiplex two microphones and capture left and right channels separately for reference.
 
-## 1.2 Hardware Environment
+### 1.2 Hardware Environment
 Default microphone circuit on the RV1126 development board:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-using-two-microphones-simultaneously-en/1776214171978_c7d211d9_d49c_4a59_8e85_c1e2d43779d3.png)
@@ -31,7 +33,8 @@ Default microphone circuit on the RV1126 development board:
 Route the two microphones according to the circuit above.
 
 
-# 2. Modification Method
+## 2. Modification Method
+
 Supporting two microphones simultaneously only requires modifying the device tree:
 
 ```diff
@@ -61,10 +64,11 @@ index d6b47352c..85184dfe7 100644
         /delete-property/ pinctrl-names;
 ```
 
-# 3. Verification Method
+## 3. Verification Method
+
 After power-on, record four-channel audio directly with the following command:
 
-```powershell
+```shell
 root@OK1126B-buildroot:~# arecord -D hw:0,0 -c 4 -r 44100 -f S16_LE -d 10 mic-4ch.wav
 ```
 
@@ -76,7 +80,7 @@ Because ADC0 and ADC1 of RV1126B each occupy a separate I2S data line, namely SD
 
 As shown above, channels 1 and 2 both come from mic0, and channels 3 and 4 both come from mic1. To combine mic0 and mic1 into stereo audio, use the following command to combine channels 1 and 3:
 
-```powershell
+```shell
 root@OK1126B-buildroot:~# sox mic-4ch.wav ch13.wav remix 1 3
 ```
 
@@ -88,7 +92,7 @@ In testing, mic0 corresponds to the right ear channel and mic1 to the left ear c
 
 To swap left and right channels, swap the channel order in the command:
 
-```powershell
+```shell
 root@OK1126B-buildroot:~# sox mic-4ch.wav ch31.wav remix 3 1
 ```
 
@@ -96,12 +100,15 @@ root@OK1126B-buildroot:~# sox mic-4ch.wav ch31.wav remix 3 1
 
 To enable loopback capture on SDI0 and SDI1, configure with the following command:
 
-```powershell
+```shell
 root@OK1126B-buildroot:~# amixer -c 0 cset numid=14 1
 root@OK1126B-buildroot:~# amixer -c 0 cset numid=15 1
 root@OK1126B-buildroot:~# amixer -c 0 cset numid=22 1
 root@OK1126B-buildroot:~# amixer -c 0 cset numid=23 1
 root@OK1126B-buildroot:~# arecord -D hw:0,0 -c 4 -r 44100 -f S16_LE -d 10 mic-4ch-huicai.wav
+```
+
+```text
 Recording WAVE 'mic-4ch-huicai.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Channels 4
 ```
 

@@ -33,7 +33,8 @@ Add the following environment variable and run the application again to see whic
 export QT_LOGGING_RULES="qt.qpa.input.debug=true"
 ```
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310403326_416aa582_d7b0_4539_86f2_7f457f6d4c32.png) ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310420909_16873e24_d4a6_4a90_8d10_5caee5d56844.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310403326_416aa582_d7b0_4539_86f2_7f457f6d4c32.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3506/ok3506-6-1-99-buildroot-resistive-touch-screen-issues-en/1778310420909_16873e24_d4a6_4a90_8d10_5caee5d56844.png)
 
 The TSLIB environment variable was set, but events were still reported by `evdev`. The cause is therefore that the coordinate points reported by `tslib` were not being obtained.
 

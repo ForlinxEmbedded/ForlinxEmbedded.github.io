@@ -45,4 +45,5 @@ aarch64-linux-gnu-gcc -o gpiotest gpiotest-write.c
 5. You can see that the green LED lights are on and off at intervals of 1 second.
 
 ACCESSORY
-[gpiotest-read(gpio3_a5).zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45534390/1787649846243-a57a7d93-2e98-4b52-a7af-29617905c6e6.zip)[gpiotest-write(gpio3_b0).zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45534390/1787649846215-80957bb1-7f17-4c15-9a9f-48037271e0bd.zip)
+[gpiotest-read(gpio3_a5).zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45534390/1787649846243-a57a7d93-2e98-4b52-a7af-29617905c6e6.zip)
+[gpiotest-write(gpio3_b0).zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45534390/1787649846215-80957bb1-7f17-4c15-9a9f-48037271e0bd.zip)

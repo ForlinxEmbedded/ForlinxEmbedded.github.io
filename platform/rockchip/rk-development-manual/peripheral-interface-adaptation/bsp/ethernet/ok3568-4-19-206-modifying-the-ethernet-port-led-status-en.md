@@ -44,7 +44,7 @@ Chip Datasheet Path: /User Data/Hardware Data/Datasheets/RTL8211FS(I)(-VS)-CG_Da
 ##### Change the value of register 0x10 to 0x6d00 (0110 1101 0000 0000)
 For the desired state, refer to the PHY manual and convert the corresponding data:
 
-![Image](assets/image-20251127103431-gevowpl.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-modifying-the-ethernet-port-led-status-en/1764402618056_08310333_eb54_4df2_b1ed_56be6f5e3139.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-modifying-the-ethernet-port-led-status-en/1764402618056_08310333_eb54_4df2_b1ed_56be6f5e3139.png)
 
 ##### Change 0x11 to 0x600c (0110 0000 0000 1100):
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/ethernet/ok3568-4-19-206-modifying-the-ethernet-port-led-status-en/1764402628108_a9b95d45_2f4c_41ce_a3b9_f668900c6961.png)

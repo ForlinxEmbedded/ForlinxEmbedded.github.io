@@ -19,15 +19,16 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This article mainly describes how to enable rockit, avs, and mpi support on OK1126B. It applies to OK1126B Linux6.1.141 R1 materials; other platforms can use it as a reference, but differences exist between platforms and customers need to adapt it to their own use.
 
-# 1. Building the Source Code
-Note: before applying the patches, build the source code once according to the manual.
+## 1. Building the Source Code
+**Note: before applying the patches, build the source code once according to the manual.**
 
 Build manual link: [https://forlinx-book.yuque.com/rh74yu/ok1126b/fb99f67586559c43dead6f45bc68dba2](https://forlinx-book.yuque.com/rh74yu/ok1126b/fb99f67586559c43dead6f45bc68dba2)
 
 You must delete rootfs.ext4 and then rebuild the file system separately; otherwise the file system changes in the patches below will not take effect.
 
-# 2. Applying the Patches
-## 2.1 source Patches
+## 2. Applying the Patches
+### 2.1 Source Patches
+
 Find patch.zip in the attachment, extract it, copy all patches into the OK1126B-linux-source directory, and apply them one by one.
 
 ```shell
@@ -55,15 +56,17 @@ vi buildroot/configs/rockchip_ok1126b-s_defconfig
 
 Search for the BR2_PACKAGE_PHP_EXT_TOKENIZER option shown above and add BR2_PACKAGE_ROCKIT=y below it.
 
-![Image](assets/image-20260805154022-nmwlmj2.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003137660_05e99d19_bb6e_428d_9fb3_6334e86e0682.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003137660_05e99d19_bb6e_428d_9fb3_6334e86e0682.png)
 
-## 2.2 kernel Patches
+### 2.2 Kernel Patches
+
 ```shell
 cd kernel/
 patch -p1 < ../0001-32317-enable-avsp-and-fec.patch
 ```
 
-## 2.3 external Patches
+### 2.3 External Patches
+
 ```shell
 cd external/
 patch -p1 < ../0001-OK1126B-31330-ipc_drv_ko-ipc_drv_ko.patch
@@ -71,23 +74,25 @@ patch -p1 < ../0002-OK1126B-31330-ipc_drv_ko-version.h.patch
 patch -p1 < ../0001-32317-use-newer-avs-lib.patch 
 ```
 
-Note: 0001-32317-use-newer-avs-lib.patch contains binary files, so errors when applying the patch are normal. After running the commands above, manually copy the avs folder from the attachment to replace the avs folder under external.
+**Note: 0001-32317-use-newer-avs-lib.patch contains binary files, so errors when applying the patch are normal. After running the commands above, manually copy the avs folder from the attachment to replace the avs folder under external.**
 
-# 3. Building
+## 3. Building
 Run ./build.sh to perform a full build.
 
 ```shell
 ./build.sh
 ```
 
-# 4. Verification
+## 4. Verification
 Run find to search for the corresponding names; you will see that the relevant files have been generated.
 
 ```shell
 find -name rockit*
 ```
 
-![Image](assets/image-20260805174147-41v6ebe.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003151227_52552b65_023a_4678_a815_64ad6a613f59.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/audiovideo/ok1126b-6-1-141-buildroot-enabling-rockit-avs-and-mpi-support-en/1786003151227_52552b65_023a_4678_a815_64ad6a613f59.png)
 
-5. ANNEX
-[avs.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/22794272/1786009402310-2062d3a0-ac14-46a1-bbed-0951c1fa0878.zip)[patch.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/22794272/1786003225641-5d05f028-74e5-4139-b36a-aec0ea51b3d2.zip)
+## 5. Annex
+
+- [avs.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/22794272/1786009402310-2062d3a0-ac14-46a1-bbed-0951c1fa0878.zip)
+- [patch.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/22794272/1786003225641-5d05f028-74e5-4139-b36a-aec0ea51b3d2.zip)

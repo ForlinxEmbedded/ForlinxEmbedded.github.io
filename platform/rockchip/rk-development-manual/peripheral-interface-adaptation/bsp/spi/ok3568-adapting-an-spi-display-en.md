@@ -41,7 +41,8 @@ SDA -- SPI data pin -- Connect to the spi0_mosi pin on the development board
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311902233_45c4bb38_46b4_439f_9f21_e9940585e4cc.jpeg)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311908281_9109670b_a4f0_44af_a875_4bf63f7fb906.jpeg)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311912383_32d4e943_55e3_4b1a_91d5_0cf6a75ae55a.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311908281_9109670b_a4f0_44af_a875_4bf63f7fb906.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/spi/ok3568-adapting-an-spi-display-en/1762311912383_32d4e943_55e3_4b1a_91d5_0cf6a75ae55a.jpeg)
 
 # Modifying the Device Tree
 ```diff

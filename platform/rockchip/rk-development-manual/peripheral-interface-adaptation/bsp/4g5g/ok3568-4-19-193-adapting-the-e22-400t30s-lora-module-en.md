@@ -19,10 +19,11 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This article mainly introduces how to adapt the E22-400T30S LoRa module on the OK3568 4.19.193 platform.
 
-# I. Schematic Diagram
-![Image](https://cdn2.flowus.cn/oss/26af745c-31b3-44b9-986f-f20510a60b45/image.png?time=1765439100&token=e5936792852110bc3007999bd98bb52ea6469c12eeeb6654db1e8c996a6df9bd&role=free)
+## 1. Schematic Diagram
 
-```java
+![Image](4441fb71-cd6d-48fc-a487-e83f75648013.png)
+
+```text
 M0--Input (very weak pull-up)--Works with M1 to determine the module's 4 operating modes (cannot be left floating; if not used, it can be grounded)
 M1--Input (very weak pull-up)--Works with M0 to determine the module's 4 operating modes (cannot be left floating; if not used, it can be grounded)
 TXD--Output--TTL serial output, connected to the external RXD input pin;
@@ -32,7 +33,8 @@ VCC--VCC Power Supply--Direct Connection to 5V
 GND--GND Supply--Directly Connected to GND
 ```
 
-# II. DTS
+## 2. DTS
+
 As shown in the schematic diagram, we only need to configure two GPIOs (M0, M1) and one UART10.
 
 ```diff
@@ -66,11 +68,13 @@ index aad9d6151..22c41663a 100644
 
 Just flash the single-compiled kernel.
 
-# III. Testing
-## 3.1. Transceiver Testing Between Two Boards
-![Image](https://cdn2.flowus.cn/oss/e887c3b9-f1b1-4fc0-bc82-fa8e79951358/image.png?time=1765439100&token=4dda930ced380fca8c2645b9ab8b4f33378debda998d1a1dd27e3c8b70e7d63f&role=free)
+## 3. Testing
 
-According to the datasheet, we only need to set both M0 and M1 to output low levels to enable transparent transmission. Since I'm testing two boards, I can simply write a receive function and a send function.
+### 3.1 Transceiver Testing Between Two Boards
+
+![E22-400T30S Operating Modes](e22-400t30s-operating-modes-en.png)
+
+According to the datasheet, you only need to set both M0 and M1 to output low levels to enable transparent transmission. Since we are testing two boards, I can simply write a receive function and a send function.
 
 ```shell
 #A, B plates
@@ -88,7 +92,8 @@ fltest_loraw /dev/ttyS10 0x31 0x32 0x33
 fltest_lorar /dev/ttyS10
 ```
 
-## 3.2. Read and Write of Single-Board Test Registers
+### 3.2 Read and Write of Single-Board Test Registers
+
 Write parameters to the E22 module. (Default parameter: 000000620017. For specific meanings, see "E22-400T30S_UserManual_CN_v2.2.pdf" 7.2 Register Description)
 
 ```shell
@@ -115,7 +120,7 @@ killall fltest_lorar
 
 Parameter Parsing
 
-```java
+```text
 0xc0 0x00 0x06 0x00 0x00 0x00 0x62 0x00 0x17
 
 Instruction Structure Analysis:
@@ -163,7 +168,8 @@ Frequency formula: 410.125 MHz + CH * 1 MHz.
 Result: 410.125 + 23 = 433.125 MHz.
 ```
 
-IV Annex
+## 4. Annex
+
 Includes datasheet and test tools
 
 [lora_test.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2025/zip/45447432/1765441274846-8be520f6-0d33-4bdd-adc4-893c69939a23.zip)

@@ -296,7 +296,8 @@ Note that because there is no FUSB302 to determine whether power is supplied, in
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780734834_08346013_e507_4290_8522_53cc503b98a7.png)
 
-![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780788329_81428b8e_ed04_44cc_83d8_7233e2d71a67.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780816777_26242108_307e_4fd1_9c18_d09192a4a471.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780788329_81428b8e_ed04_44cc_83d8_7233e2d71a67.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Buildroot_System/3588/ok3588-5-10-209-buildroot-typec-to-type-a-host-en/1770780816777_26242108_307e_4fd1_9c18_d09192a4a471.png)
 
 Apply the patch file to the kernel:
 
