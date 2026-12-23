@@ -37,7 +37,7 @@ obj-y += lt8912_cp.o
 
 3. Refer to `OK1126B-S-common.dtsi` and add the LT8912 node under the `i2c3` node, as shown below. The binding between the I2C controller and the device is handled in the driver; the `i2c-bus` property indicates which I2C bus it is bound to. Since the LT8912 has three I2C addresses, any one can be used here; the main I2C address is added in the driver via kernel functions.
 
-![Image](d11_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok1126b-s-6-1-141-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d11_img001.png)
 
 ```text
 		lt8912: lt8912@1 {
@@ -50,11 +50,11 @@ obj-y += lt8912_cp.o
 
 4. After the modification, the screen does not light up and the following message is displayed:
 
-![Image](d11_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok1126b-s-6-1-141-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d11_img002.png)
 
 This is because the `lt8912_cp.c` driver enables only the `1280x800` mode by default. Therefore, change `OK1126B-S-display.dtsi` to use the `1280x800` mode, as shown below:
 
-![Image](d11_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok1126b-s-6-1-141-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d11_img003.png)
 
 ```text
 		disp_timings0: display-timings {
@@ -80,4 +80,4 @@ This is because the `lt8912_cp.c` driver enables only the `1280x800` mode by def
 
 5. Build the kernel; the display should light up normally.
 
-![Image](d11_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok1126b-s-6-1-141-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d11_img004.png)

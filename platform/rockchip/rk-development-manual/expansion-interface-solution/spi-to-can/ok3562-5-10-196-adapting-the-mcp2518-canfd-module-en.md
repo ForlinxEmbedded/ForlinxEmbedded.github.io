@@ -34,11 +34,11 @@ Note: This document can also be used as a reference for adapting the MCP2518 on 
 1. The OK3562 kernel already includes the MCP2518 driver file; enable it in the configuration.
 2. Open the graphical configuration interface in the kernel directory with `make menuconfig ARCH=arm64`.
 
- ![Image](d18_img001.png)
+ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img001.png)
 
 CAN_MCP251XFD in the figure above is the driver for the MCP2518 module.
 
- ![Image](d18_img002.png)
+ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img002.png)
 
 1. Press `/` and search for `/mcp251` to locate the MCP2518 driver.
 2. Select `2` to set it to `*` (built into the kernel).
@@ -136,7 +136,7 @@ The image file `boot.img` is generated in the `kernel` directory under the sourc
 ## 4. Function Test
 Search for the CAN node on the development board using `ifconfig -a`.
 
-![Image](d18_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img003.png)
 
 You should see the generated `can0` node.
 
@@ -156,7 +156,7 @@ ifconfig can0 up 	//打开can0设备
 candump can0&		//can0设备设置成服务端
 ```
 
- ![Image](d18_img004.png)
+ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img004.png)
 
 3. Configure `can0` on the OK3568 as a client to send messages to `can0` on the OK3562.
 
@@ -167,7 +167,7 @@ ifconfig can0 up
 cansend can0 123#1122334aabbccd		//发送信息
 ```
 
- ![Image](d18_img005.png)
+ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img005.png)
 
 4. The OK3562 receives the message from the OK3568. Note: the error shown in the figure above is an MCP2518 driver message and does not affect communication in this test.
 
@@ -182,7 +182,7 @@ ifconfig can0 up
 candump can0&
 ```
 
- ![Image](d18_img006.png)
+ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img006.png)
 
 ‍
 

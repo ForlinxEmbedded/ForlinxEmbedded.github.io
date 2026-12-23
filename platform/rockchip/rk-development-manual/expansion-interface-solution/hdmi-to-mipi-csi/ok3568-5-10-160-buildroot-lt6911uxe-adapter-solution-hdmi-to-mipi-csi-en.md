@@ -28,7 +28,7 @@ Porting of the OK3568 LT6911UXE converter chip (HDMI to MIPI-CSI) and handling o
 The RK3568 needs to receive HDMI signals, but the CPU does not natively support HDMI input, so an HDMI-to-MIPI converter chip is used.
 
 ## 1. Partial Schematic Diagram
-![Image](d06_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/hdmi-to-mipi-csi/ok3568-5-10-160-buildroot-lt6911uxe-adapter-solution-hdmi-to-mipi-csi-en/d06_img001.png)
 
 ## 2. Source Code Modification
 ### 2.1 Driver
@@ -144,6 +144,6 @@ Kernel driver file (included in the default kernel; kept here for verification):
 ### 5.1 Incorrect Lane Count
 No image can be captured, and the following error occurs during preview:
 
-![Image](d06_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/hdmi-to-mipi-csi/ok3568-5-10-160-buildroot-lt6911uxe-adapter-solution-hdmi-to-mipi-csi-en/d06_img002.png)
 
 The driver loads successfully but no image is captured; re-flash the LT6911 with the 2-lane firmware.

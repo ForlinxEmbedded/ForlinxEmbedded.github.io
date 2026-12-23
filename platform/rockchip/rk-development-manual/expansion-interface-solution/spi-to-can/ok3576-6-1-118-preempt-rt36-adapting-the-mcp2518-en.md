@@ -39,7 +39,7 @@ mcp2518_clk: mcp2518_clk {
 
 ```
 
-![Image](d20_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3576-6-1-118-preempt-rt36-adapting-the-mcp2518-en/d20_img001.png)
 
 Add the SPI node and interrupt node.
 
@@ -88,9 +88,9 @@ Add the SPI node and interrupt node.
 };
 ```
 
-![Image](d20_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3576-6-1-118-preempt-rt36-adapting-the-mcp2518-en/d20_img002.png)
 
-![Image](d20_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3576-6-1-118-preempt-rt36-adapting-the-mcp2518-en/d20_img003.png)
 
 ## 2. Kernel Configuration
 Add the MCP2518 configuration to the defconfig file.
@@ -113,7 +113,7 @@ If it cannot be brought up, check whether the driver was registered successfully
 dmesg | grep -i mcp
 ```
 
-![Image](d20_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3576-6-1-118-preempt-rt36-adapting-the-mcp2518-en/d20_img004.png)
 
 If you see "failed to detect mcp2518" as shown above, check for pin multiplexing conflicts.
 
@@ -123,7 +123,7 @@ dmesg | grep -i pinctrl
 
 Check whether the I/O pin voltage is 3.3V.
 
-![Image](d20_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3576-6-1-118-preempt-rt36-adapting-the-mcp2518-en/d20_img005.png)
 
 If the pin is 1.8V, add a voltage level translator.
 

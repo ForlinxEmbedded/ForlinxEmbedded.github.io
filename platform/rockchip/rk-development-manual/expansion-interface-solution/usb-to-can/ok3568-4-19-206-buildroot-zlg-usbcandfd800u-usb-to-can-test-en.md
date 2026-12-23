@@ -32,27 +32,27 @@ Driver installation instructions: [linux_socketcan installation guide (zlg.cn)](
 Driver [download link](https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/fa044c55d852fe6e8a6841b57d5849ee)
 
 ### 1. Download the driver from the link above into the corresponding development environment, as shown below.
-![Image](d22_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img001.png)
 
 ### 2. Modify the Makefile Configuration
-![Image](d22_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img002.png)
 Change `KDIR` to the KERNEL path of the OK3568 SDK source in your current environment.
 
 ### 3. Build
 After modifying the Makefile, run `make ARCH=arm64` directly.
 
 This generates the `usbcanfd800u.ko` file.
-![Image](d22_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img003.png)
 
 ## 2. Loading and Using the USBCANFD800U Driver
 Copy `usbcanfd800u.ko` to the board and run `insmod`; the extended CAN nodes appear.
 (The board used here is not a standard development board: it already has three nodes CAN0 to CAN2, so loading the driver generates CAN3 to CAN10.)
 Before loading the driver:
-![Image](d22_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img004.png)
 
 After loading the driver:
 
-![Image](d22_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img005.png)
 
 Configure and send/receive data on the generated nodes using SocketCAN.
 
@@ -69,7 +69,7 @@ ip link set can0 up type can bitrate 1000000 sample-point 0.75 dbitrate 5000000 
 `cansend ## <dlc> <data>` sends a CANFD frame.
 
 ### CAN Frame Send/Receive Test
-![Image](d22_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img006.png)
 
 ### CANFD Frame Send/Receive Test
-![Image](d22_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-can/ok3568-4-19-206-buildroot-zlg-usbcandfd800u-usb-to-can-test-en/d22_img007.png)

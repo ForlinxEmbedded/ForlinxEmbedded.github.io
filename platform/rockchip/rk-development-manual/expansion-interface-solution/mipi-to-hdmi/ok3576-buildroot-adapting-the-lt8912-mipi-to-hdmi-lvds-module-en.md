@@ -31,9 +31,9 @@ The LT8912 adaptation solution described in this document has been tested and ve
 The test connects to the MIPI DSI interface labeled on the OK3576 board, running the OK3576 6.1.118 Buildroot system.
 
 ### OK3576 Schematic and Corresponding Reset Pin
-![Image](d15_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3576-buildroot-adapting-the-lt8912-mipi-to-hdmi-lvds-module-en/d15_img001.png)
 
-![Image](d15_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3576-buildroot-adapting-the-lt8912-mipi-to-hdmi-lvds-module-en/d15_img002.png)
 
 ### MIPI to HDMI
 #### 1. Modify the Device Tree

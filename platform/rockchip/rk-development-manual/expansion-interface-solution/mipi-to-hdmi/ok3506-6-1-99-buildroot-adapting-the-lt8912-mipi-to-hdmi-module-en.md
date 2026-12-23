@@ -58,6 +58,6 @@ index a1b47cbf8..f261f2042 100644
 
 ## 3. Testing
 + Verify using a MIPI-to-HDMI module; the hardware connection is shown below.
-+ ![Image](d12_img001.png)
++ ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3506-6-1-99-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d12_img001.png)
 
 Verified: the display lights up normally.

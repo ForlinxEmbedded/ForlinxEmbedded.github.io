@@ -27,10 +27,10 @@ Guide to Using GPIOs of the IO Expander Chip on the OK3562 5.10.198
 ## 1. Chip Information
 Chip model: PCAL6524HEAZ
 
-![Image](d25_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/expanded-io/ok3562-5-10-198-using-gpios-of-the-io-expander-chip-en/d25_img001.png)
 
 ## 2. Device Tree Information
-![Image](d25_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/expanded-io/ok3562-5-10-198-using-gpios-of-the-io-expander-chip-en/d25_img002.png)
 
 ## 3. Usage
 System GPIO number = base + chip pin offset

@@ -33,15 +33,15 @@ Run `./build.sh kconfig` in the source root directory to open the configuration 
 
 Press `/` and search for `CONFIG_USB_SERIAL_CH341`; by default the CH341 driver is not configured.
 
-![Image](d24_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-serial/ok3588-5-10-209-adapting-the-ch341-usb-to-serial-module-en/d24_img001.png)
 
 Press `1` to enter the configuration option and enable "USB Winchiphead CH341 Single Port Serial Driver".
 
-![Image](d24_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-serial/ok3588-5-10-209-adapting-the-ch341-usb-to-serial-module-en/d24_img002.png)
 
 Save and exit.
 
-![Image](d24_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-serial/ok3588-5-10-209-adapting-the-ch341-usb-to-serial-module-en/d24_img003.png)
 
 
 ## 2. Build and Flash
@@ -54,7 +54,7 @@ After boot, run the following command to check whether the configuration took ef
  zcat /proc/config.gz | grep CONFIG_USB_SERIAL_CH341
 ```
 
-![Image](d24_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-serial/ok3588-5-10-209-adapting-the-ch341-usb-to-serial-module-en/d24_img004.png)
 
 Raise the print level to the maximum to make it easier to view debug messages when plugging in the module.
 
@@ -64,7 +64,7 @@ root@ok3588:~# echo 7 > /proc/sys/kernel/printk
 
 After plugging in the module, it is recognized and `ttyUSB0` is created, but the connection is then dropped.
 
-![Image](d24_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/usb-to-serial/ok3588-5-10-209-adapting-the-ch341-usb-to-serial-module-en/d24_img005.png)
 
 From the log, this is caused by the BRLTTY service. `brltty` is a Linux background service that provides Braille display support for visually impaired users, so this service must be disabled or removed.
 

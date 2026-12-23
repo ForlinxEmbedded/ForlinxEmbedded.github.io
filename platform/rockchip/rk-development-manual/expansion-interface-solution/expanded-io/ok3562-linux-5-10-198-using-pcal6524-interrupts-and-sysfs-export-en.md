@@ -139,7 +139,7 @@ Build the image and flash it to the board.
 root@ok3562:/# cat proc/interrupts
 ```
 
-![Image](d26_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/expanded-io/ok3562-linux-5-10-198-using-pcal6524-interrupts-and-sysfs-export-en/d26_img001.png)
 
 You can see that an interrupt has been generated for `pcal6524` on `i2c1`, completing the interrupt setup.
 
@@ -157,7 +157,7 @@ Here `gpiochip487` is the `pcal6524` node.
 
 You can first check `kernel-5.10/include/dt-bindings/pinctrl/rockchip.h`.
 
-![Image](d26_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/expanded-io/ok3562-linux-5-10-198-using-pcal6524-interrupts-and-sysfs-export-en/d26_img002.png)
 
 This is the header defining the IO pin numbers. Here we want to export P04; pins occupied by the device tree cannot be exported.
 

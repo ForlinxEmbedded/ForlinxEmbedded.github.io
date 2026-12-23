@@ -29,7 +29,7 @@ Setting the default IO state of the TCA6424 on the OK3588 5.10.209 Buildroot.
 
 Configure P05 to output a high level by default.
 
-![Image](d27_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/expanded-io/ok3588-5-10-209-buildroot-setting-the-default-io-state-of-the-tca6424-en/d27_img001.png)
 
 ```shell
 extio: tca6424@23 {

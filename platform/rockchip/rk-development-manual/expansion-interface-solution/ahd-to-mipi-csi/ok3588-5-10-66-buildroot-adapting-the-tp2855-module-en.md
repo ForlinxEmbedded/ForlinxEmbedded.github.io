@@ -208,7 +208,7 @@ New clock: GstSystemClock
 
 For this case, the official Rockchip document `SDK\docs\cn\RK3588\Hardware\Rockchip_RK3588_Hardware_Design_Guide_V1.4_CN.pdf` gives the following note for the RK3588 MIPI_D/CPHY RX interface.
 
-![Image](d04_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/ahd-to-mipi-csi/ok3588-5-10-66-buildroot-adapting-the-tp2855-module-en/d04_img001.png)
 
 Note the explanation in red in the figure above: **In 4-lane mode, camera timing requirements are stricter.**
 

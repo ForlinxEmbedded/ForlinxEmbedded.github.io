@@ -38,7 +38,7 @@ Add the clock.
 
 ```
 
-![Image](d21_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img001.png)
 
 Add the SPI node and interrupt node.
 
@@ -71,19 +71,19 @@ Add the SPI node and interrupt node.
 
 ```
 
-![Image](d21_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img002.png)
 
-![Image](d21_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img003.png)
 
 The figure above uses a GPIO as the chip-select enable signal for the MCP2518. To use the native chip select, add the chip-select pin to `pinctrl`.
 
 As shown below:
 
-![Image](d21_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img004.png)
 
 Also note that the native chip select must correspond to `reg`: cs0 corresponds to `reg = 0`, cs1 corresponds to `reg = 1`.
 
-![Image](d21_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img005.png)
 
 **Note: Avoid pin multiplexing conflicts.**
 
@@ -105,7 +105,7 @@ Run `ifconfig can* up` to check whether the node can be brought up (`*` is the M
 
 dmesg | grep -i mcp
 
-![Image](d21_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img006.png)
 
 2.3 If you see "failed to detect mcp2518" as shown above, check for pin multiplexing conflicts.
 
@@ -113,7 +113,7 @@ dmesg | grep -i pinctrl
 
 2.4 Check whether the I/O pin voltage is 3.3V.
 
-![Image](d21_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3588-5-10-209-buildroot-adapting-the-mcp2518-en/d21_img007.png)
 
 If the pin is 1.8V, add a voltage level translator.
 

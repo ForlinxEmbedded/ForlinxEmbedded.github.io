@@ -145,7 +145,7 @@ gt911_14: gt911_14_ts@14 {
 
 Comment out the original `ft5x06_dsi0` node.
 
-![Image](d09_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-lt9211-and-lt9211c-shared-driver-adaptation-guide-en/d09_img001.png)
 
 Add the LT911 touch reset and IRQ definitions under the `pinctrl > tp_int` node in the device tree:
 
@@ -156,7 +156,7 @@ gt911_dsi0_gpio:gt911-dsi0-gpio {
         };
 ```
 
-![Image](d09_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-lt9211-and-lt9211c-shared-driver-adaptation-guide-en/d09_img002.png)
 
 Add the following line at the end of the `OK3588-C-Android.config` file:
 
@@ -189,7 +189,7 @@ You can trace the root cause of issues through the serial console log.
 ```
 
 #### 9211c
-![Image](d09_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-lt9211-and-lt9211c-shared-driver-adaptation-guide-en/d09_img003.png)
 
 ## 2. 3576
 The following configuration applies to: OK3576 Linux 6.1.118 / 6.1.84 and Ubuntu 24.04.
@@ -268,9 +268,9 @@ gt911_gpio:gt911_gpio {
 
 The specific adaptation is shown below:
 
-![Image](d09_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-lt9211-and-lt9211c-shared-driver-adaptation-guide-en/d09_img004.png)
 
-![Image](d09_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-lt9211-and-lt9211c-shared-driver-adaptation-guide-en/d09_img005.png)
 
 #### 2. Enable Touch Configuration in the Kernel
 Add the following line in `kernel-6.1/arch/arm64/configs/OK3576-C-linux_defconfig`:
@@ -313,7 +313,7 @@ After the modification, build the kernel separately and flash `boot.img` to the 
 ```
 
 #### 9211c
-![Image](d09_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-lt9211-and-lt9211c-shared-driver-adaptation-guide-en/d09_img006.png)
 
 ## FAQ
 ### 1. Build Error

@@ -27,7 +27,7 @@ This document describes how to adapt the LT8912B MIPI-to-HDMI converter on the O
 ## 1. Modification Method
 Refer to `OK3562-C-common.dtsi` and add the LT8912 node under the `i2c1` node, as shown below. The binding between the I2C controller and the device is handled in the driver; the `i2c-bus` property indicates which I2C bus it is bound to. Since the LT8912 has three I2C addresses, any one can be used here; the main I2C address is added in the driver via kernel functions.
 
-![Image](d13_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d13_img001.png)
 
 ```text
 	lt8912: lt8912@1 {
@@ -41,13 +41,13 @@ Refer to `OK3562-C-common.dtsi` and add the LT8912 node under the `i2c1` node, a
 
 The default I2C speed on OK3562 is 400 kHz and must be reduced to 100 kHz or below. Otherwise register writes fail and an error occurs, as shown below:
 
-![Image](d13_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d13_img002.png)
 
 Modifying `OK3562-C-common.dtsi` directly will be overridden by other configuration files, so the modified speed will not take effect. Instead, modify:
 
 `/home/forlinx/3562/OK3562-linux-source/kernel-5.10/arch/arm64/boot/dts/rockchip/OK3562-C-Linux.dts` and control the I2C1 speed at the end of the file.
 
-![Image](d13_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d13_img003.png)
 
 ```text
 &i2c1 {
@@ -58,7 +58,7 @@ Modifying `OK3562-C-common.dtsi` directly will be overridden by other configurat
 
 After changing the speed, build and flash `boot.img`, then check with `dmesg`.
 
-![Image](d13_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-to-hdmi/ok3562-5-10-198-buildroot-adapting-the-lt8912-mipi-to-hdmi-module-en/d13_img004.png)
 
 You will see that register addresses are written normally and the HDMI display lights up.
 
