@@ -37,30 +37,30 @@ CS, SCLK, and DOUT connect to the SPI bus.
 
 DB15 is pulled low to select SPI interface mode.
 
-![Image](d17_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img001.png)
 
 Disable `eth1` and multiplex GMAC1 to SPI mode.
 
-![Image](d17_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img002.png)
 
 The right-side pin header of the AD7606 adapter board connects to the SoM for SPI and control/status signals; the left-side reserved pads connect to the analog voltages to be measured.
 
-![Image](d17_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img003.png)
 
 The wiring diagram is shown below:
 
-![Image](d17_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img004.png)
 
 The wiring between the OK3576 SoM and the AD7606 module is shown below:
 
-![Image](d17_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img005.png)
 
 The reserved pads on the left are connected to 5V, 3.3V, and 1.8V for testing.
 
 ## 2. Kernel Configuration
 Kernel configuration path: `Device Drivers → Industrial I/O support → Analog to digital converters`. Select "Analog Devices AD7606 ADC driver with spi interface support" to enable SPI interface support for the AD7606.
 
-![Image](d17_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img006.png)
 
 Save the changes, build the kernel, and flash `boot.img` to the board.
 
@@ -319,7 +319,7 @@ zcat /proc/config.gz | grep AD7606
 ls /sys/bus/iio/devices/iio:device0/ | grep in_voltage
 ```
 
-![Image](d17_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img007.png)
 
 ### GPIO-Triggered Test
 **1. Single-Point Read**
@@ -374,7 +374,7 @@ ls -l test_8ch.bin
 
 Read the ADC value of each channel before testing for verification.
 
-![Image](d17_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-adc/ok3576-ubuntu-24-04-spi-to-adc-adaptation-for-the-ad7606-en/d17_img008.png)
 
 Channel 1 reads `0x0ad4`, i.e. 2772 in decimal; ... and channel 8 reads `0x2eeb`, i.e. 12011 in decimal. The data is correct.
 

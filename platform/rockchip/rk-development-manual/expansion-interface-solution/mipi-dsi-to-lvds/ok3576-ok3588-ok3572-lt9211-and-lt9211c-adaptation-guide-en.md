@@ -43,7 +43,7 @@ This document uses the I2C2 bus as an example.
 ### Pin Assignment
 During configuration, modify the reset pin and touch interrupt pin in the device tree according to the actual MIPI interface connected.
 
-![Image](d07_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img001.png)
 
 For the specific pin numbers, refer to the OK3588 pin multiplexing table; for usage instructions, see [How to Use the Hardware Pin Multiplexing Table](https://forlinx-book.yuque.com/rh74yu/rkword/btsg8gbzf8h377r0).
 
@@ -171,7 +171,7 @@ gt911_14: gt911_14_ts@14 {
 
 Comment out the original `ft5x06_dsi0` node.
 
-![Image](d07_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img002.png)
 
 Add the LT911 touch reset and IRQ definitions under the `pinctrl > tp_int` node in the device tree:
 
@@ -182,7 +182,7 @@ gt911_dsi1_gpio:gt911-dsi0-gpio {
         };
 ```
 
-![Image](d07_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img003.png)
 
 Add the following line at the end of the `OK3588-C-Android.config` file:
 
@@ -315,7 +315,7 @@ gt911_14: gt911_14_ts@14 {
 
 Comment out the original `ft5x06_dsi0` node.
 
-![Image](d07_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img002.png)
 
 Add the LT911 touch reset and IRQ definitions under the `pinctrl > tp_int` node in the device tree:
 
@@ -326,7 +326,7 @@ gt911_dsi0_gpio:gt911-dsi0-gpio {
         };
 ```
 
-![Image](d07_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img004.png)
 
 Add the following line at the end of the `OK3588-C-Android.config` file:
 
@@ -337,11 +337,11 @@ CONFIG_TOUCHSCREEN_GOODIX=y
 After the modification, build the kernel and flash `boot.img` separately.
 
 #### Test Results
-![Image](d07_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img005.png)
 
 ## 3. 3576
 ### Pin Assignment
-![Image](d07_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img006.png)
 
 For the specific pin numbers, refer to the OK3588 pin multiplexing table; for usage instructions, see [How to Use the Hardware Pin Multiplexing Table](https://forlinx-book.yuque.com/rh74yu/rkword/btsg8gbzf8h377r0).
 
@@ -441,9 +441,9 @@ gt911_gpio:gt911_gpio {
 
 Comment out the original `ft5x06` node, as shown below:
 
-![Image](d07_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img007.png)
 
-![Image](d07_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img008.png)
 
 ##### 2. Enable Touch Configuration in the Kernel
 ```bash
@@ -556,9 +556,9 @@ gt911_gpio:gt911_gpio {
 
 The specific adaptation is shown below:
 
-![Image](d07_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img007.png)
 
-![Image](d07_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img008.png)
 
 ##### 2. Enable Touch Configuration in the Kernel
 ```bash
@@ -566,11 +566,11 @@ CONFIG_TOUCHSCREEN_GOODIX=y
 ```
 
 #### Test Results
-![Image](d07_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img005.png)
 
 ## 4. 3572
 ### Pin Assignment
-![Image](d07_img009.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img009.png)
 
 For the specific pin numbers, refer to the OK3572 pin multiplexing table; for usage instructions, see [How to Use the Hardware Pin Multiplexing Table](https://forlinx-book.yuque.com/rh74yu/rkword/btsg8gbzf8h377r0).
 
@@ -673,9 +673,9 @@ gt911_gpio:gt911_gpio {
 
 Comment out the original `ft5x06` touch node.
 
-![Image](d07_img010.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img010.webp)
 
-![Image](d07_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img008.png)
 
 ##### 2. Enable Touch Configuration in the Kernel
 ```bash
@@ -683,9 +683,9 @@ CONFIG_TOUCHSCREEN_GOODIX=y
 ```
 
 #### Test Results
-![Image](d07_img011.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img011.png)
 
-![Image](d07_img012.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img012.png)
 
 
 ## FAQ
@@ -700,9 +700,9 @@ Solution:
 
 2. The message "LT9211 pcr unstable!!" is printed.
 
-![Image](d07_img013.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img013.png)
 
-![Image](d07_img014.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img014.png)
 
 Solution: Modify the panel parameters in the driver and device tree, and enable the reset pin in the node.
 
@@ -716,11 +716,11 @@ lt9211: lt9211@2d {
 ```
 
 
-![Image](d07_img015.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img015.png)
 
 Issue 3: The display works normally, but the serial console continuously prints Bluetooth-related errors.
 
-![Image](d07_img016.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/mipi-dsi-to-lvds/ok3576-ok3588-ok3572-lt9211-and-lt9211c-adaptation-guide-en/d07_img016.png)
 
 Solution: Perform a full build and flash the complete image.
 

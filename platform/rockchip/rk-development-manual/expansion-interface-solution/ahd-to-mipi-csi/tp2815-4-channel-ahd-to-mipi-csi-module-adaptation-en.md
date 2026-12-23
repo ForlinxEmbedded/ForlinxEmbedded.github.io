@@ -95,10 +95,10 @@ If the output is as shown below, the TP2815 chip has been recognized and the dri
 
 The module and wiring diagram are shown below:
 
-![Image](d05_img001.jpg)
-![Image](d05_img002.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/ahd-to-mipi-csi/tp2815-4-channel-ahd-to-mipi-csi-module-adaptation-en/d05_img001.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/ahd-to-mipi-csi/tp2815-4-channel-ahd-to-mipi-csi-module-adaptation-en/d05_img002.jpg)
 
-![Image](d05_img003.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/ahd-to-mipi-csi/tp2815-4-channel-ahd-to-mipi-csi-module-adaptation-en/d05_img003.jpg)
 
 Wiring requirements:
 
