@@ -21,7 +21,7 @@ This manual consists of five chapters:
 + Chapter 4 describes image updates and flashing methods for storage devices;
 + Chapter 5 covers OTA upgrade testing.
 
-The following symbols and formats are used in this manual:
+Additionally, the manual includes explanations of some symbols and formats.
 
 | **Format** | **Meaning** |
 | :---- | --- |

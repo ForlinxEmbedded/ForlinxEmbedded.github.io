@@ -35,7 +35,7 @@ There are eight main chapters:
 - Chapter 7. is product display interface testing, covering display interface support capabilities and related commands for display interface testing;
 - Chapter 8. details methods for updating the image to storage devices, allowing you to choose the appropriate flashing method based on your actual needs.
 
-Additionally, the manual includes explanations of some symbols and formats.、
+Additionally, the manual includes explanations of some symbols and formats.
 
 | Format| **Meaning**|
 |:--------:|----------|
