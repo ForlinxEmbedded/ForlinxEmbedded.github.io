@@ -25,7 +25,7 @@ This document introduces methods and reasoning for debugging network issues.
 
 Run `ethtool eth0` to check the link status. Typical output:
 
-![ethtool eth0 normal link status](https://cdn.nlark.com/yuque/0/2024/png/45387297/1728609009663-7d590bdb-a4db-4a95-ae6a-b1b229145e84.png)
+![ethtool eth0 normal link status](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/network-related-information-en/1728609009663_7d590bdb_a4db_4a95_ae6a_b1b229145e84.png)
 
 If the low-level status reports a link, the system has detected the Ethernet cable; a connection failure at this point is generally a software configuration issue rather than a hardware issue. Conversely, if the low-level status reports `no`, the cable connection is not detected by software; a connection failure at this point is generally a hardware issue rather than a software issue.
 

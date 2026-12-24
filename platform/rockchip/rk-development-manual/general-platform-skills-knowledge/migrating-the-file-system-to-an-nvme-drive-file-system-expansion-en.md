@@ -25,7 +25,7 @@ This document describes how to migrate the file system on an RK platform to an N
 
 Connect an NVMe drive to the PCIe 2.0 interface on the OK3588 development board using an adapter board.
 
-![OK3588 PCIe to NVMe adapter](https://cdn.nlark.com/yuque/0/2024/png/45471242/1731134871260-7b9acff6-7296-4eed-a3bc-0430c02eb979.png)
+![OK3588 PCIe to NVMe adapter](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/migrating-the-file-system-to-an-nvme-drive-file-system-expansion-en/1731134871260_7b9acff6_7296_4eed_a3bc_0430c02eb979.png)
 
 ## 2. Format the Drive and Copy the File System Image
 

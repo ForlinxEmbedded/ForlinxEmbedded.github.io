@@ -70,7 +70,7 @@ Obtain `Flash total write` and `Host total write` from the eMMC health informati
 
 Taking Longsys as an example, CMD56 returns eMMC health information:
 
-![Longsys eMMC health information via CMD56](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725957561809-9d315c6d-7e19-4782-b329-d07c51044e1c.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_13%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Longsys eMMC health information via CMD56](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/calculating-emmc-service-life-en/1725957561809_9d315c6d_7e19_4782_b329_d07c51044e1c.png)
 
 `WAI = Flash total write / Host total write`
 
@@ -81,7 +81,7 @@ Forlinx provides applications for reading eMMC health information:
 
 Sample output:
 
-![eMMC health tool output](https://cdn.nlark.com/yuque/0/2024/png/45387297/1725957457049-4d1d7791-50c9-40a9-9294-56295bd49273.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_12%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![eMMC health tool output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/calculating-emmc-service-life-en/1725957457049_4d1d7791_50c9_40a9_9294_56295bd49273.png)
 
 `WAI = 7972 / 1718 = 4.64`
 

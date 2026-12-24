@@ -23,7 +23,7 @@ This document explains USB 3.0 read/write speed on Rockchip platforms and the as
 
 Reference: Rockchip documentation `docs/Common/USB/Rockchip_Developer_Guide_Linux_USB_Performance_Analysis_CN.pdf`.
 
-![Rockchip USB performance analysis](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719741391996-63340762-1903-4c08-8f41-7495bce9e80d.png)
+![Rockchip USB performance analysis](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/usb/low-usb-read-write-test-throughput-on-the-rk-platform-en/1719741391996_63340762_1903_4c08_8f41_7495bce9e80d.png)
 
 Theoretical USB 3.0 bandwidth: 5 Gbps = 5000 Mbps = 625 MB/s.
 
@@ -32,4 +32,4 @@ Theoretical USB 3.0 bandwidth: 5 Gbps = 5000 Mbps = 625 MB/s.
 
 Due to USB host limitations, USB 3.0 UVC camera frame rate is also constrained:
 
-![USB 3.0 UVC camera frame rate limits](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719741405659-e517469a-5774-4591-a2cb-7dd9e065f197.png)
+![USB 3.0 UVC camera frame rate limits](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/usb/low-usb-read-write-test-throughput-on-the-rk-platform-en/1719741405659_e517469a_5774_4591_a2cb_7dd9e065f197.png)

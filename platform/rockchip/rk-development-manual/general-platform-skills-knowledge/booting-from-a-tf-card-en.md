@@ -45,9 +45,9 @@ RK_MISC=blank-misc.img
 
 3. Use the SD card creation tool and select the boot card option. The tool is in the documentation package under `Tools -> SDDiskTool_v1.69.zip` (or `Linux -> Tools -> SDDiskTool_v1.69.zip`).
 
-![SDDiskTool boot card selection](https://cdn.nlark.com/yuque/0/2025/png/45444988/1744165535889-744e59f6-915c-4b9f-8a7a-3acebb482814.png)
+![SDDiskTool boot card selection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/booting-from-a-tf-card-en/1744165535889_744e59f6_915c_4b9f_8a7a_3acebb482814.png)
 
-![SD card creation tool](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739976359-95cd5ef1-711f-4ba2-b5fb-a65591d6d356.png)
+![SD card creation tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/booting-from-a-tf-card-en/1719739976359_95cd5ef1_711f_4ba2_b5fb_a65591d6d356.png)
 
 4. After creating the card, insert the TF card, hold the MaskRom button to disable eMMC, and boot from the SD card.
 
@@ -80,4 +80,4 @@ index 8ea12034..fd10152c 100644
 
 From `docs/Linux/Recovery/Rockchip_Developer_Guide_Linux_Recovery_CN.pdf`:
 
-![Rockchip documentation description of the misc partition](https://cdn.nlark.com/yuque/0/2024/png/45387297/1727684515503-7ef4823f-7e20-4a68-be26-17c85b5bd10a.png)
+![Rockchip documentation description of the misc partition](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/booting-from-a-tf-card-en/1727684515503_7ef4823f_7e20_4a68_be26_17c85b5bd10a.png)

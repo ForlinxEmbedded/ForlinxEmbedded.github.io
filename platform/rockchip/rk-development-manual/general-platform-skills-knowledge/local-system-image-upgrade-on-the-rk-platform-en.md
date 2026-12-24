@@ -29,7 +29,7 @@ On OK3588 Ubuntu, the tool must be rebuilt from source.
 
 Obtain the `rktoolkit` source:
 
-![rktoolkit source package](https://cdn.nlark.com/yuque/0/2026/png/45535139/1770254683545-a35fb35d-5143-425b-b11a-096abfeb2650.png)
+![rktoolkit source package](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/local-system-image-upgrade-on-the-rk-platform-en/1770254683545_a35fb35d_5143_425b_b11a_096abfeb2650.png)
 
 Copy the source to the development board and run `make`:
 

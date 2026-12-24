@@ -33,23 +33,23 @@ git format-patch HEAD^
 - `HEAD`: the current commit.
 - `>`: redirects the `git diff` output to a file; `patchfile.patch` is the output file name.
 
-![Generating a patch with git diff](https://cdn.nlark.com/yuque/0/2024/jpeg/45781369/1725432039454-65988e03-8351-476c-8d99-01c3a3d19ae6.jpeg)
+![Generating a patch with git diff](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725432039454_65988e03_8351_476c_8d99_01c3a3d19ae6.jpeg)
 
 ## 2. Inspecting a Patch
 
 ```text
 cat patchfile.patch
 ```text
-![Patch file contents](https://cdn.nlark.com/yuque/0/2024/png/45781369/1725432060356-73b5a340-3e93-4513-8678-32f380141323.png)
+![Patch file contents](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725432060356_73b5a340_3e93_4513_8678_32f380141323.png)
 
 Header fields:
 
-![Patch header fields](https://cdn.nlark.com/yuque/0/2024/png/45781369/1725432094579-10fe2689-0120-4a06-b400-c0e863ce1cd5.png)
+![Patch header fields](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725432094579_10fe2689_0120_4a06_b400_c0e863ce1cd5.png)
 
 - `---` indicates the original file name.
 - `+++` indicates the modified file name.
 
-![Patch hunk header](https://cdn.nlark.com/yuque/0/2024/png/45781369/1725432917929-c9370318-8d24-48e4-9372-ec8778b029f3.png)
+![Patch hunk header](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725432917929_c9370318_8d24_48e4_9372_ec8778b029f3.png)
 
 - `-15,9` means: starting from line 15 of the original file, 9 lines differ.
 - `+15,9` means: starting from line 15 of the modified file, 9 lines differ.
@@ -65,7 +65,7 @@ If the source tree is not managed by Git, change to the directory where the patc
 ```text
 patch -p1 < patchfile.patch
 ```text
-![Applying a patch with patch -p1](https://cdn.nlark.com/yuque/0/2024/png/45781369/1725436957617-318551e2-daef-4130-8d1f-874b71541feb.png)
+![Applying a patch with patch -p1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725436957617_318551e2_daef_4130_8d1f_874b71541feb.png)
 
 To reverse (unapply) the patch:
 

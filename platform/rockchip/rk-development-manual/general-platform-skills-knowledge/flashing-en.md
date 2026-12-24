@@ -37,16 +37,16 @@ RK platform devices support OTG flashing using a PC-side development tool. The t
 3. Run `reboot loader` in U-Boot.
 4. Click "Switch" in the flashing tool when an ADB device is detected.
 
-![Switch button in the flashing tool](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739533665-741a5ac5-0e74-4a3e-bb2d-25112f4a0645.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_25%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Switch button in the flashing tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1719739533665_741a5ac5_0e74_4a3e_bb2d_25112f4a0645.png)
 
-![ADB device detected by the flashing tool](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719739549615-9dbe6b45-8578-4569-80da-8d4c989999b0.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_21%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![ADB device detected by the flashing tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1719739549615_9dbe6b45_8578_4569_80da_8d4c989999b0.png)
 
 ### 1.2 Two Ways to Enter MaskRom Mode
 
 1. Press the MaskRom button (or boot button) while powering on.
 2. Newer versions of the flashing tool can switch from Loader mode to a MaskRom device using a function button.
 
-![Switching to MaskRom in the flashing tool](https://cdn.nlark.com/yuque/0/2024/png/45387297/1727677611102-3a6d3eba-92e0-4f32-9f34-e41761c41e11.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_17%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Switching to MaskRom in the flashing tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1727677611102_3a6d3eba_92e0_4f32_9f34_e41761c41e11.png)
 
 ### 1.3 Flashing an Individual Partition in MaskRom Mode
 
@@ -54,11 +54,11 @@ Compared with flashing an individual partition in Loader mode, MaskRom mode addi
 
 Once `parameter.txt` is selected, the addresses of the corresponding partitions are populated:
 
-![Selecting parameter.txt in MaskRom mode](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719738462949-62ad1046-ce5e-4427-a23b-68314f3e3fb1.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_16%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Selecting parameter.txt in MaskRom mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1719738462949_62ad1046_ce5e_4427_a23b_68314f3e3fb1.png)
 
 Select those three entries together to overwrite only the `boot` partition image in MaskRom mode:
 
-![Overwriting the boot partition in MaskRom mode](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719738524494-e321d2ce-0f00-4673-9ee9-8c44c558011d.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Overwriting the boot partition in MaskRom mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1719738524494_e321d2ce_0f00_4673_9ee9_8c44c558011d.png)
 
 ## 2. Flashing Partitions from the Command Line
 
@@ -71,7 +71,7 @@ Write the corresponding partition image to its partition. Query partitions with:
 ```text
 fdisk -l
 ```text
-![Partition list from fdisk -l](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718722592880-e51a346d-8e43-419f-ab09-f9da93b99d61.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_12%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Partition list from fdisk -l](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1718722592880_e51a346d_8e43_419f_ab09_f9da93b99d61.png)
 
 Example mapping: `uboot -> mmcblk0p1`, `boot -> mmcblk0p3`. To flash `boot.img`:
 
@@ -127,7 +127,7 @@ fastboot flash boot boot.img
 # Include the full path to boot.img, or run from the directory containing boot.img
 fastboot reboot            # Boot normally after flashing completes
 ```text
-![Fastboot flashing](https://cdn.nlark.com/yuque/0/2024/png/45387297/1719738722792-321d73d1-2272-4067-a55e-75736aba039e.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_16%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![Fastboot flashing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1719738722792_321d73d1_2272_4067_a55e_75736aba039e.png)
 
 > **RK3399: Unlocking Fastboot**
 >
