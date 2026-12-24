@@ -343,7 +343,7 @@ Start Qt Creator:
 
 ```bash
 forlinx@ubuntu: ~/Qt5.15.8/Tools/QtCreator/bin $ sudo ./qtcreator
-[sudo] password for forlinx: forlinx                         //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx                         // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
@@ -375,7 +375,7 @@ forlinx@ubuntu: /opt/arm-buildroot-linux-gnueabi_sdk-buildroot $ ./relocate-sdk.
 First, open the Qt Creator software.
 
 ```bash
-Enter the actual installation directory of Qt Creator/home/forlinx/Qt5.15.8/Tools/QtCreator/bin/directory：
+Enter the actual installation directory of Qt Creator/home/forlinx/Qt5.15.8/Tools/QtCreator/bin/directory:
 ```
 
 Execute:
@@ -531,7 +531,7 @@ A development environment, defined as the required software and hardware platfor
 
 + Virtual Machine Software: VMware 15.1.0
 + Recommended Development OS: Ubuntu 22.04 64-bit
-+ Cross-toolchain: gcc-linaro-5.3.1-2016.05-x86\_64\_arm-linux-gnueabi（kernel）  arm-buildroot-linux-gnueabi\_sdk-buildroot（application）
++ Cross-toolchain: gcc-linaro-5.3.1-2016.05-x86\_64\_arm-linux-gnueabi(kernel)  arm-buildroot-linux-gnueabi\_sdk-buildroot(application)
 + Bootloader Version: u-boot-2023.04
 + Kernel Version: linux-5.10.198
 + Development Board QT Version: qt5.15.8
@@ -855,7 +855,7 @@ forlinx@ubuntu:~/work/OKT153-linux-sdk$ ./build.sh uboot
 forlinx@ubuntu:~/work/OKT153-linux-sdk$ ./build.sh pack
 ```
 
-After compilation, a boot.fex file will be generated in the 在OKT153-linux-sdk/out/t153\_linux\_okt153\_uart0\*.img.
+After compilation, a boot.fex file will be generated in OKT153-linux-sdk/out/t153\_linux\_okt153\_uart0\*.img.
 
 When finished, restart the board, that is, replace the uboot.
 

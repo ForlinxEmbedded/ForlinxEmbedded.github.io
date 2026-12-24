@@ -488,7 +488,7 @@ Tap “exit”to close the app.
 
 ### 3.3 Music Playback Test
 
-“Musicplayer（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868396801_2946af6a_1029_46dc_a20b_ef717153f983.png)）” is a simple audio test application that can be used to test whether the sound card functions normally and also serves as a simple audio,：
+“Musicplayer(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868396801_2946af6a_1029_46dc_a20b_ef717153f983.png))” is a simple audio test application that can be used to test whether the sound card functions normally and also serves as a simple audio,:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868397002_3058accc_9de8_4876_b59c_9a92a64c2548.png)
 
@@ -500,7 +500,7 @@ Click the “Open” button in the bottom left-hand corner and select the test a
 
 ### 3.4 4G Test
 
-The “4G（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868397441_b4683422_49e5_4a9b_8477_92ac3def8412.png)）” test program is used to test the OK-MX93 external 4G module (EC20). Before testing, please switch off the development board, connect the external module, insert the SIM card (a China Unicom SIM card was used for this test), and then switch on the development board and open the test application.
+The “4G(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868397441_b4683422_49e5_4a9b_8477_92ac3def8412.png))” test program is used to test the OK-MX93 external 4G module (EC20). Before testing, please switch off the development board, connect the external module, insert the SIM card (a China Unicom SIM card was used for this test), and then switch on the development board and open the test application.
 
 Click the connect button, and the program will automatically enter the dial-up process and obtain IP settings, DNS, etc..
 
@@ -514,7 +514,7 @@ Click the “Exit” button to exit the test.
 
 ### 3.5 WIFI Test
 
-“WIFI（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868398178_81f1eb90_2217_4dae_abbb_3fc4bc4ca09b.png)）” is a tool for configuring WiFi and can test the STA mode of WiFi.
+“WIFI(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868398178_81f1eb90_2217_4dae_abbb_3fc4bc4ca09b.png))” is a tool for configuring WiFi and can test the STA mode of WiFi.
 
 **This feature is not currently supported.**
 
@@ -538,7 +538,7 @@ Select the network card device to be configured in the Interface. Enter the desi
 
 ### 3.7 Ping Test
 
-Ping（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868399732_94918491_b4b1_4e73_997f_9316dbcc2240.png)）” is an interface version of the commonly used network test command ping. The interface is as follows:
+Ping(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868399732_94918491_b4b1_4e73_997f_9316dbcc2240.png))” is an interface version of the commonly used network test command ping. The interface is as follows:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868400078_165cdd99_c534_4fb8_bc15_17f171696af9.png)
 
@@ -546,7 +546,7 @@ Enter the target IP address you wish to ping in the “hostname” field. Once y
 
 ### 3.8 Watchdog Test
 
-“WatchDog（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868400311_1f676a74_6193_4c49_a55c_82d986f86ae0.png)）” is an application used to test whether the watchdog function is normal. The interface is as follows:
+“WatchDog(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868400311_1f676a74_6193_4c49_a55c_82d986f86ae0.png))” is an application used to test whether the watchdog function is normal. The interface is as follows:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868400567_9509a9ab_6fe9_4c35_8948_c053f2023e75.png)
 
@@ -556,7 +556,7 @@ Uncheck “feed dog”, click the “open watchdog” button, and the watchdog f
 
 ### 3.9 RTC Test
 
-“RTC（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868400846_ac3b98fb_74ac_4f91_9467_503a04b8f8dc.png)）” test software to view and set the current system System Developer Clock, as shown below:
+“RTC(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868400846_ac3b98fb_74ac_4f91_9467_503a04b8f8dc.png))” test software to view and set the current system System Developer Clock, as shown below:
 
 Click "Set" to configure the time, then click "Save" to apply the changes.
 
@@ -564,7 +564,7 @@ With the RTC backup battery installed, you can reboot the development board to c
 
 ### 3.10 Serial Port Test
 
-“Terminal（![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868401297_4b7fdea6_1817_4d64_88d5_1924466d48d0.png)）”, this feature is not available.
+“Terminal(![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868401297_4b7fdea6_1817_4d64_88d5_1924466d48d0.png))”, this feature is not available.
 
 ### 3.11 Backlight Test
 
@@ -632,7 +632,7 @@ The test program used in the test in this section has been integrated in the Dem
 
 ### 4.1 System Information Query
 
-To view kernel and cpu information, enter the following command:：
+To view kernel and cpu information, enter the following command::
 
 ```bash
 root@ok-mx93:~# uname -a
@@ -1095,7 +1095,7 @@ The fact that the ping is successful indicates that the network is now functioni
 
 RTC Test, Mainly use the date and hwclock tools to set the software and hardware time. Test whether the software clock is synchronized with the RTC clock when the development board is powered off and then powered on. (Note: Ensure that a button battery is installed on the board and the battery voltage is normal.)
 
-Set the time with the following command：
+Set the time with the following command:
 
 ```bash
 root@ok-mx93:~# date -s "2023-09-23 14:55:10" 
@@ -1323,7 +1323,7 @@ UVC Camera (046d:0825) (usb-ci_hdrc.1-1.2):
         /dev/media0
 ```
 
-Check Supported Formats and Resolutions：
+Check Supported Formats and Resolutions:
 
 ```bash
 root@ok-mx93:~# v4l2-ctl --list-formats-ext -d /dev/video0
@@ -1396,7 +1396,7 @@ FSL Capture Media Device (platform:mxc-md):
         /dev/media0
 ```
 
-Check Supported Formats and Resolutions：
+Check Supported Formats and Resolutions:
 
 ```bash
 root@ok-mx93:~# v4l2-ctl --list-formats-ext -d /dev/video0
@@ -1531,7 +1531,7 @@ Before carrying out the recording test, please plug the prepared microphone into
 root@ok-mx93:~# arecord -c 2 -r 44100 -f cd mic.wav
 [  522.407507] nau8822 0-001a: pll_int=7 pll_frac=86c226 mclk_scaler=2 pre_factor=1
 Recording WAVE 'mic.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo
-^CAborted by signal Interrupt...     //ctrl+c 停止录音
+^CAborted by signal Interrupt...     // Press Ctrl+C to stop the recording
 ```
 
 You can now start recording; press Ctrl + C to stop recording. You will find the resulting audio file, mic.wav, in the current directory.
@@ -1804,7 +1804,7 @@ DHCP=yes
 
 ### 4.17 Web Service
 
-The OK-MX9352-UP4 development board comes pre-installed with a lighttpd web server, and the service starts automatically at system boot. Enter the development board’s IP（ IP address in a browser to access the web pages on the board’s web server, as shown below:
+The OK-MX9352-UP4 development board comes pre-installed with a lighttpd web server, and the service starts automatically at system boot. Enter the development board’s IP( IP address in a browser to access the web pages on the board’s web server, as shown below:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok-mx9352-up4/OK-MX9352-UP4_Linux6_1_36_User_Manual/1718868580021_087a9622_28f6_43db_9694_28bd181b2bed.png)
 
@@ -2206,7 +2206,7 @@ The temperature value is 45.350℃.
 
 ### 5.1 SDK Compilation
 
-**Note: Please do not skip this paragraph：**
+**Note: Please do not skip this paragraph:**
 
 **The development environment refers to the software and hardware platforms required by developers during the development process. A development environment is not a fixed format; here, we explain in detail how to set up an embedded Linux development environment. If you encounter any usage issues, you can search for related information on major Linux forums and websites in China to resolve them. If you encounter errors due to differences from the environment described in this manual, you can search for relevant information on major Linux forums and websites in China to resolve the issue. This manual introduces the environment setup methods and development environments provided by Forlinx, which have undergone thorough testing. For users who are not very familiar with embedded development, it is recommended to follow Forlinx’s methods for environment setup or directly use the environment provided by Forlinx (login account: forlinx, password: forlinx).**
 

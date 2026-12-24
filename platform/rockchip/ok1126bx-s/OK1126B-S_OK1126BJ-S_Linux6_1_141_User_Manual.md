@@ -214,7 +214,7 @@ Open the putty software and make the following settings (the actual IP shall pre
 
 OK1126B-S/OK1126BJ-S development board supports FTP service and automatically starts when powered on. Once you’ve set the IP address, it can be used as an FTP server. The following describes how to utilize the FTP tool for file transfer.
 
-+ Path: OK1126B-S/OK1126BJ-S（Linux）User’s profile\\tools\\FileZilla
++ Path: OK1126B-S/OK1126BJ-S(Linux)User’s profile\\tools\\FileZilla
 
 Install the file Zilla tool on windows and set it up as shown in the following figure.
 
@@ -542,14 +542,14 @@ The userspace indicates user mode, in which other users' programs can adjust the
 
 2\. To view the frequency gear supported by the current CPU
 
-Commercial level CPU（RV1126B）：
+Commercial level CPU(RV1126B):
 
 ```bash
 root@OK1126B-buildroot:/# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies
 594000 816000 1008000 1200000 1296000 1416000 1512000 1608000
 ```
 
-Industrial grade CPU（RV1126BJ）：
+Industrial grade CPU(RV1126BJ):
 
 ```bash
 root@OK1126B-buildroot:/# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies
@@ -927,7 +927,7 @@ hci0 new_settings: powered connectable bondable ssp br/edr le secure-conn
 hci0 new_settings: powered connectable discoverable bondable ssp br/edr le secure-conn 
 Changing discoverable on succeeded
 [CHG] Controller 78:BE:81:20:30:65 Discoverable: yes
-[NEW] Device C4:FE:5B:17:C7:78 OPPO Reno3 元气版 5G
+[NEW] Device C4:FE:5B:17:C7:78 OPPO Reno3 Vitality Edition 5G
 [CHG] Device C4:FE:5B:17:C7:78 Modalias: bluetooth:v001Dp1200d1436
 [CHG] Device C4:FE:5B:17:C7:78 UUIDs: 00001105-0000-1000-8000-00805f9b34fb
 [CHG] Device C4:FE:5B:17:C7:78 UUIDs: 0000110a-0000-1000-8000-00805f9b34fb
@@ -939,7 +939,7 @@ E:5B:17:C7:78 UUIDs: 0000111f-0000-1000-8000-00805f9b34fbb34fb
 [CHG] Device C4:FE:5B:17:C7:78 UUI-8000-00805f9b34fb
 [CHG] Device C4:FE:5B:17:C7:78-1000-8000-00805f9b34fb
 [CHG] Device C4:FE:5B:17:C7:700-1000-8000-00805f9b34fb
-[OPPO Reno3 元气版 5G]#vice C4:FE:5B:17:C7:78 UUIDs: 0000aa15-0000-1000-8000-008[CHG] Device C4:FE:5B:17:C7:95c-9f4f-bb80a90cdf00
+[OPPO Reno3 Vitality Edition 5G]#vice C4:FE:5B:17:C7:78 UUIDs: 0000aa15-0000-1000-8000-008[CHG] Device C4:FE:5B:17:C7:95c-9f4f-bb80a90cdf00
 ice C4:FE:5B:17:C7:78 ServicesResolved: yes
 [CHG] Device C4:FE:5B:17:C7:78 Paired: yes
 [CHG] Controller 36:DC:25:54:7C:CB Discoverable: no
@@ -1055,7 +1055,7 @@ root@OK1126B-buildroot:/# dd if=/dev/zero of=/run/media/sda1/test.bin bs=1M coun
 //The write speed is limited to the specific storage device.
 ```
 
-Read test：
+Read test:
 
 ```bash
 root@OK1126B-buildroot:/# dd if=/run/media/sda1/test.bin of=/dev/null bs=1M iflag=direct
@@ -1207,7 +1207,7 @@ Redistribute latency...
 0:00:06.3 / 0:00:06.3       
 Reached end of play list.
 root@OK1126B-buildroot:/# arecord -c 2 -r 44100 -f cd mic.wav
-//Recording test, ctrl + C key to stop recording。
+//Recording test, ctrl + C key to stop recording.
 Recording WAVE 'mic.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo
 Aborted by signal Interrupt...
 root@OK1126B-buildroot:/# ls						//The generated recording file can be seen in the current directory.
@@ -1219,7 +1219,7 @@ busybox.fragment  dev	info  lib	 linuxrc  media       mnt      opt  rockchip-tes
 
 OK1126B-S/OK1126BJ-S Linux platform supports sleep wakeup.
 
-Press the power button （PWRON）for a short time to enter hibernation, and the printed information is as follows:
+Press the power button (PWRON)for a short time to enter hibernation, and the printed information is as follows:
 
 ```bash
 root@OK1126B-buildroot:/# INFO:    BL31: v2.12(release):v2.12.0-54-g46bfa4121:derrick.huang, fwver: v1.07
@@ -1947,7 +1947,7 @@ Setting pipeline to READY ...
 Setting pipeline to NULL ...
 Freeing pipeline ...
 root@OK1126B-buildroot:/# ls
-//查看是否生成pic.jpg，可拷贝到pc查看
+// Check whether pic.jpg was generated; it can be copied to a PC to view
 bin		  data	etc   klogd.pid  lib64	  lost+found  mnt  opt	    proc	   root  sbin  syslogd.pid  target    tmp	usr  vendor
 busybox.fragment  dev	info  lib	 linuxrc  media       oem  pic.jpg  rockchip-test  run	 sys   system  userdata	var
 ```
@@ -2019,7 +2019,7 @@ gst-launch-1.0 filesrc location=/userdata/media/1080p_30fps_h265.mp4 ! qtdemux !
 
 #### 6.1.1 OTG Driver Installation
 
-+ **Path：OK1126B-S（Linux）user information\\Linux\\tool\\DriverAssitant\_v5.13.zip**
++ **Path:OK1126B-S(Linux)user information\\Linux\\tool\\DriverAssitant\_v5.13.zip**
 
 Extract the above path file to any directory and run it with administrator privileges
 
@@ -2035,7 +2035,7 @@ Click "Driver Installation”.
 
 ##### 6.1.2.1 RKDevTool Flashing Test
 
-+ Path: OK1126B-S（Linux）user information\\Linux\\tool\\RKDevTool\_Release\_v3.37.zip
++ Path: OK1126B-S(Linux)user information\\Linux\\tool\\RKDevTool\_Release\_v3.37.zip
 
 This is a development tool provided by Rockchip. Before use, decompress it to the full English path, connect the development board and the host with the Type-C cable, press the UPDATE key of the development board and do not release it, then press the RESET key to reset the system, and release the UPDATE key after about two seconds. There will be prompts on the Rockchip development tool: MASKROM device found
 

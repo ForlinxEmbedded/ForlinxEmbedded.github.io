@@ -118,7 +118,7 @@ Hardware preparations before powering on the system:
 
 **Software requirements: For Windows systems, the PC needs to have HyperTerminal software installed. There are various HyperTerminal alternatives available; one can use their preferred serial terminal software, such as PUTTY or MobaXterm.**
 
-Terminal Setup Using PuTTY （User profile\\3-tools\\putty-64-bit\_x86.exe） as an Example:
+Terminal Setup Using PuTTY (User profile\\3-tools\\putty-64-bit\_x86.exe) as an Example:
 
 1\. Connect the development board and PC using a serial cable. Confirm the serial port number connected to the computer by checking in "Device Manager". The actual serial port number recognized by the computer shall prevail. Select "XR21V1414 USB UART Ch A".
 
@@ -183,8 +183,8 @@ After clicking “Open”, a dialog box will appear. Click “Yes” to proceed 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/OK536x-C_Linux5_10_198_User_Manual/1718852834871_326d584b_b5d2_47ff_a6bc_2f4c325934fc.png)
 
 ```plain
-Login as：root
-root@192.168.0.232's password:               //按照提示输入开发板root账户的密码root
+Login as:root
+root@192.168.0.232's password:               // Enter the development board root password as prompted
 root@OK536:~$
 ```
 
@@ -500,11 +500,11 @@ Click the icon![Image](https://assets.forlinx.net/docs_assets/images/platform/al
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/OK536x-C_Linux5_10_198_User_Manual/1740982137590_8a0a6a92_befd_499a_980b_3085ace10aa9.png)
 
-Set OnDemand Governor：Dynamically adjust the main frequency on demand.
+Set OnDemand Governor:Dynamically adjust the main frequency on demand.
 
-Set Userspace Governor：Set the main frequency in user space.
+Set Userspace Governor:Set the main frequency in user space.
 
-Set Frequency CPU0-3：Set the small core main frequency.
+Set Frequency CPU0-3:Set the small core main frequency.
 
 Take setting the small core frequency as an example: First click “Set Userspace Governor”, click “RUN” in the pop-up dialog, 
 
@@ -1542,7 +1542,7 @@ root@OK536:/# echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_go
 2\. Dhrystone test
 
 ```plain
-root@ OK536:/# echo 50000000 | dhrystone        //运行50000000次Dhrystone测试
+root@ OK536:/# echo 50000000 | dhrystone        // Run 50,000,000 Dhrystone iterations
 
 Dhrystone Benchmark, Version 2.1 (Language: C)
 
@@ -1717,8 +1717,8 @@ Using PA3 as an example: GPIO number formula: (A-1)\*32 + nr. For PA3, A=1, nr=3
 ```plain
 root@OK536:/# echo 3 > /sys/class/gpio/export 
 root@OK536:/# echo out > /sys/class/gpio/gpio3/direction
-root@OK536:/# echo 1 > /sys/class/gpio/gpio3/value      //输出高电平
-root@OK536:/# echo 0 > /sys/class/gpio/gpio3/value      //输出低电平
+root@OK536:/# echo 1 > /sys/class/gpio/gpio3/value      // Output a high level
+root@OK536:/# echo 0 > /sys/class/gpio/gpio3/value      // Output a low level
 root@OK536:/# echo 3 > /sys/class/gpio/unexport 
 ```
 
@@ -1727,9 +1727,9 @@ root@OK536:/# echo 3 > /sys/class/gpio/unexport
 ```plain
 root@OK536:/# echo 3 > /sys/class/gpio/export 
 root@OK536:/# echo in > /sys/class/gpio/gpio3/direction
-root@OK536:/# cat /sys/class/gpio/gpio3/value             //引脚悬空
+root@OK536:/# cat /sys/class/gpio/gpio3/value             // Pin left floating
 1        
-root@OK536:/# cat /sys/class/gpio/gpio3/value      //短接P46 7脚
+root@OK536:/# cat /sys/class/gpio/gpio3/value      // Short pin 7 of P46
 0
 root@OK536:/# echo 3 > /sys/class/gpio/unexport 
 ```
@@ -2024,11 +2024,11 @@ Discovery stopped
 [CHG] Device 7C:71:13:5F:A3:8F RSSI is nil
 [CHG] Device 7B:01:59:ED:69:50 RSSI is nil
 [CHG] Controller E8:FB:1C:66:FA:A6 Discovering: no
-[bluetooth]# pair 2C:DB:07:C7:4F:F6        //与指定设备配对
+[bluetooth]# pair 2C:DB:07:C7:4F:F6        // Pair with the specified device
 Attempting to pair with 14:16:9E:62:39:BD
 [CHG] Device 14:16:9E:62:39:BD Connected: yes
 Request confirmation
-[agent] Confirm passkey 807166 (yes/no): yes        //确认密钥
+[agent] Confirm passkey 807166 (yes/no): yes        // Confirm the passkey
 [CHG] Device 14:16:9E:62:39:BD Modalias: bluetooth:v000Fp1200d1436
 [CHG] Device 14:16:9E:62:39:BD UUIDs: 00001105-0000-1000-8000-00805f9b34fb
 ......
@@ -2489,7 +2489,7 @@ Connect the USB0 of the development board to the host using a Type-A to Type-C c
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/OK536x-C_Linux5_10_198_User_Manual/1740982145056_1f7e6a8d_b921_4eab_addd_2b974c463009.png)
 
-2）OTG Flashing Kernel Image and Device Tree DTB File
+2)OTG Flashing Kernel Image and Device Tree DTB File
 
 In the following interface, check the checkbox "Single or multi-partition download (select this option, the flashing tool will download the partitions you have selected)", then check "BOOT-RESOURCE" and "BOOT".
 
@@ -2503,7 +2503,7 @@ Connect the USB0 of the development board to the host using a Type-A to Type-C c
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/OK536x-C_Linux5_10_198_User_Manual/1740982145443_ac61d194_a674_4800_b932_886750d459e5.png)
 
-3 ）OTG System Flashing
+3 )OTG System Flashing
 
 In the following interface, check the checkbox "Single or multi-partition download (select this option, the flashing tool will download the partitions you have selected)", then check "ROOTFS".
 

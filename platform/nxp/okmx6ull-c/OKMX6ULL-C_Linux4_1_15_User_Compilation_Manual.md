@@ -479,7 +479,7 @@ Qt is a cross-platform graphics development library, which supports many operati
 
 ##### **3.3.3.1 Configuration of the Cross-compiler**
 
-1\. Click Qt Creator Tools ->Options->Build \& Run->Compilers， and then click Add ->GCC;
+1\. Click Qt Creator Tools ->Options->Build \& Run->Compilers, and then click Add ->GCC;
 
 2\. Name enters GCC;
 
@@ -509,7 +509,7 @@ Qt is a cross-platform graphics development library, which supports many operati
 
 Kits is a build kit for building and selecting development build environments useful for projects with multiple QT libraries. Add the previously added cross-compiler and QT Version to Kits to build a compilation environment suitable for the development board.
 
-1\. Click Qt Creator 的Tools ->Options->Build \& Run->Kits，and then click Add; the configuration section appears;
+1\. In Qt Creator, click Tools -> Options -> Build \& Run -> Kits, and then click Add; the configuration section appears;
 
 2\. Name input qt5.6.2;
 
@@ -530,7 +530,7 @@ Kits is a build kit for building and selecting development build environments us
 
 Method:
 
-1\) Add mirror sources to sources.list in etc/apt, use sudo vi /etc/apt/sources.list to open the file and add them at the end: deb http://archive.ubuntu.com/ubuntu/ trusty main universe restricted multiverse；
+1\) Add mirror sources to sources.list in etc/apt, use sudo vi /etc/apt/sources.list to open the file and add them at the end: deb http://archive.ubuntu.com/ubuntu/ trusty main universe restricted multiverse;
 
 2) Inform Ubuntu to enable the new update source: sudo apt-get update
 
@@ -585,7 +585,7 @@ Click "Options", enable "Shared Folders", set the shared directory on the Window
 
 After the virtual machine's file sharing is set up, put the following items for testing: the kernel source code linux-4.1.15.tar.bz2, the file system (rootfs-console.tar.bz2 is used as an example in this section), the command line test program wdttest.c, and the QT test program audio into the shared folder on the Windows host.
 
-The shared folder is in the mount directory /mnt/hgfs/share in ubuntu；view the files in the mount directory
+The shared folder is in the mount directory /mnt/hgfs/share in ubuntu;view the files in the mount directory
 
 ```plain
 forlinx@ubuntu:~$ ls /mnt/hgfs/share/

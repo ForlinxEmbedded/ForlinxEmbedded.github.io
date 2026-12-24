@@ -189,7 +189,7 @@ Click "Open", the following dialog box will appear, click "Yes" to enter the log
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935014680_395f6649_986a_4f8c_9797_38f4199bfe19.png)
 
 ```plain
-Login as：root
+Login as:root
 root@192.168.0.232's password:               //Enter development board account no. root and password root as prompted
 root@forlinx~/root$
 ```
@@ -241,10 +241,10 @@ Where the disp \_ lcd type (describing the type of LCD interface) represents the
 
 | **Parameter** | **Meaning**                             |
 | :-----------: | --------------------------------------- |
-|       4       | 7＂ 800x480 resistive touch screen      |
-|       3       | 7＂ 800x480 capacitive touch screen     |
-|       2       | 7＂ 1024x600 capacitive touch screen    |
-|       1       | 10.1＂ 1280x800 capacitive touch screen |
+|       4       | 7" 800x480 resistive touch screen      |
+|       3       | 7" 800x480 capacitive touch screen     |
+|       2       | 7" 1024x600 capacitive touch screen    |
+|       1       | 10.1" 1280x800 capacitive touch screen |
 
 **Examples:**
 
@@ -369,7 +369,7 @@ The menu function options are listed in the table below:
 
 5\. Select the display mode type in the secondary menu
 
-After selecting 5 in the primary menu, configure the menu for the display mode as follow：
+After selecting 5 in the primary menu, configure the menu for the display mode as follow:
 
 ```plain
 ---------------------------------------------
@@ -484,7 +484,7 @@ The desktop is displayed as follows after the development board is booted:
 
 ### 3.2 Audio and Video Playback Experience
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935027670_942d1873_f831_4205_9897_a2cdc7a9562b.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935027670_942d1873_f831_4205_9897_a2cdc7a9562b.png)
 
 Click on the audio and video playback icon to enter the video player, which allows you to play both music and videos. The default sound is output from Line Out (optional output interface), and Line Out can be connected to headphones or speakers.
 
@@ -504,7 +504,7 @@ Click the audio player icon on the right side
 
 ### 3.3 OpenGL Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935029363_f324376d_884c_40e5_9680_6791bd0e7371.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935029363_f324376d_884c_40e5_9680_6791bd0e7371.png)
 
 OKT507 supports up to OpenGL ESv3.2. Please click on the OpenGL icon to perform the test.
 
@@ -519,7 +519,7 @@ Click on "File" in the top left corner and select "Exit” and return to the mai
 + **The default factory setting is to configure only the eth0 network interface in STATIC mode, while the eth1 network interface is not configured;**
 + **The IP and network configuration will be stored in the system file (/etc/network/interfaces), ensuring the settings persist across system restarts.**
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935029816_a9ac65f5_619d_48dc_a614_df6f46ada805.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935029816_a9ac65f5_619d_48dc_a614_df6f46ada805.png)
 
 Clicking on the network configuration icon will open a interface program that supports two modes: STATIC and DHCP.
 
@@ -546,7 +546,7 @@ Check DHCP, select the NIC device needing to be configured, and click “Apply a
 
 ### 3.5 Browser Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935030522_128af5df_ee6e_4af5_a300_eac4352165ac.jpeg)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935030522_128af5df_ee6e_4af5_a300_eac4352165ac.jpeg)
 
 Click the browser icon and ensure a smooth network connection with available DNS before accessing external sites. Upon browser startup, it defaults to visiting Forlinx Embedded's official website, as shown below:
 
@@ -556,7 +556,7 @@ Click the browser icon and ensure a smooth network connection with available DNS
 
 ### 3.6 4G Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935031094_34e37d8a_e0a3_49ae_9b40_11b2855e33b1.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935031094_34e37d8a_e0a3_49ae_9b40_11b2855e33b1.png)
 
 The "4G" test program is used to test the OKT507 external 4G module (ME909S and EC20). Before testing, power off the development board, insert the SIM card into the 4G module (ensure correct SIM direction), and launch the test application. This test employs the EC20 module as a reference.
 
@@ -568,7 +568,7 @@ Click the CONNECT button then the program will automatically enter the dialing p
 
 ### 3.7 UART Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935031783_572d6933_6b3a_4260_be6f_a718e0bef5b2.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935031783_572d6933_6b3a_4260_be6f_a718e0bef5b2.png)
 
 This test uses UART5 (ttyS5) to perform serial port test by sending and receiving data between the development board's UART and the computer's serial port tool software.
 
@@ -613,7 +613,7 @@ The data received by the serial port tool on the computer side:
 
 ### 3.8 ADC Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935034365_84e76029_0e99_4416_83f1_ce18b83c17f2.png)
 
@@ -623,7 +623,7 @@ On the carrier board of OKT507-C, GPADC, 3 channels are connected to a variable 
 
 ### 3.9 WIFI Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935034830_bd2f850d_52f8_4637_bee4_ba8ce9df15ee.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935034830_bd2f850d_52f8_4637_bee4_ba8ce9df15ee.png)
 
 "WIFI" is a tool for configuring and testing the STA (station) mode of Wi-Fi.
 
@@ -639,7 +639,7 @@ Click on the icon to enter the test interface. From the dropdown menu, select th
 
 **Note: Ensure button cell batteries are installed \& voltage is normal.**
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935035726_d073b352_fa62_4513_9b18_675c9c1cde7d.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935035726_d073b352_fa62_4513_9b18_675c9c1cde7d.png)
 
 RTC test includes setting time, power cycling, rerunning test software, and verifying RTC sync.
 
@@ -651,7 +651,7 @@ After SET, you can set the time and click Save to finish the settings. After pow
 
 ### 3.11 Key Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935036205_d09c2668_f9d9_4559_9040_9f83e3aa83ea.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935036205_d09c2668_f9d9_4559_9040_9f83e3aa83ea.png)
 
 "Keypad" tests platform buttons' availability by checking if pressed buttons turn blue. Interface shown below.
 
@@ -663,7 +663,7 @@ The OKT507 platform has five physical buttons: VOL-, VOL+, MENU, ENTER, and HOME
 
 ### 3.12 Watchdog Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935036648_1c1c3cfd_f9a2_4017_861f_28b060316bb0.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935036648_1c1c3cfd_f9a2_4017_861f_28b060316bb0.png)
 
 “WatchDog" tests the functionality of the watchdog feature. Interface as follows:
 
@@ -675,7 +675,7 @@ Unchecking "Feed Dog" \& clicking "Activate Watchdog” starts watchdog function
 
 ### 3.13 Ping Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935037195_6236cc9e_c637_4949_9778_334d87678a2f.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935037195_6236cc9e_c637_4949_9778_334d87678a2f.png)
 
 "Ping" is a graphical tool for network testing, offering a user-friendly interface for ping operations.
 
@@ -685,7 +685,7 @@ In the hostname, enter the target IP address you wish to ping. After clicking th
 
 ### 3.14 Camera Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935037674_544af84d_9cd7_4938_a870_b7f2a9682c63.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935037674_544af84d_9cd7_4938_a870_b7f2a9682c63.png)
 
 Click the icon to enter the camera test program. The test program is compatible with MIPI and DVP interfaces. .
 
@@ -715,7 +715,7 @@ Click "Picture" to take photos and save them in /root/. Use Windows built-in ima
 
 ### 3.15 Backlight Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935038807_21987aa6_0f55_4df5_a578_7aaede9280f3.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935038807_21987aa6_0f55_4df5_a578_7aaede9280f3.png)
 
 "BackLight" is an LCD backlight adjustment App with a left-right progress bar for brightness control. Click to open the interface as follows:
 
@@ -725,7 +725,7 @@ Drag the slider in the interface to set the LCD backlight brightness, 0 level fo
 
 ### 3.16 Recording Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935039213_1d2c7f64_b628_45c0_87ce_bf61c402ed00.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935039213_1d2c7f64_b628_45c0_87ce_bf61c402ed00.png)
 
 Before conducting the audio recording test, please insert the prepared microphone into the mic port. Click the icon to enter the recording test application, which can be used to check if the sound card recording function is working properly.
 
@@ -745,7 +745,7 @@ Click the desktop icon![Image](https://assets.forlinx.net/docs_assets/images/pla
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935040447_afa1d909_b0da_44cb_8de7_b1d66f8a99ea.jpeg)
 
-Set OnDemand Governor：Dynamically adjust the main frequency on demand.
+Set OnDemand Governor:Dynamically adjust the main frequency on demand.
 
 Set Userspace Governor: Set the clock in user mode
 
@@ -759,7 +759,7 @@ Select the desired frequency for configuration based on the needs.
 
 ### 3.18 SQLite3 Database Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935040880_15c2bcbd_7dad_464f_9c8a_0e0e7e95a149.jpeg)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/OKT507-C_Linux4_9_170_User_Manual/1718935040880_15c2bcbd_7dad_464f_9c8a_0e0e7e95a149.jpeg)
 
 Click on the icon to access the database testing interface.
 
@@ -1094,7 +1094,7 @@ root@forlinx~/$ dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 25.2707 s, 20.7 MB/s
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1226,7 +1226,7 @@ root@forlinx~/$ vi /etc/network/interfaces
 
 Content as follows (slight differences may occur after software version updates; users should refer to actual information):
 
-iface：Used to specify a network card that requires a fixed IP;
+iface:Used to specify a network card that requires a fixed IP;
 
 address: Used to specify an IP address that needs to be fixed;
 
@@ -1364,9 +1364,9 @@ The meanings of the related parameters in the command are as follows:
 
 | **Parameter** | **Meaning**                                                  |
 | :-----------: | ------------------------------------------------------------ |
-|      -i       | Wifi device name：wlan0                                      |
+|      -i       | Wifi device name:wlan0                                      |
 |      -s       | Actual wifi hotspot connected                                |
-|      -p       | -p：followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE. |
+|      -p       | -p:followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE. |
 
 The serial port prints as follows:
 
@@ -1656,7 +1656,7 @@ round-trip min/avg/max = 63.331/64.283/64.882 ms
 
 ### 4.20 Play/Record Test
 
-OKT507 offers four 3.5mm audio jacks and two XH-2.54mm speaker connectors. The LINE IN and LINE OUT interfaces are derived from the CPU's built-in codec. The MIC and HeadPhone and speaker jacks are led from an external codec on the carrier board. The carrier board uses the WM8960 audio chip, which supports left and right channels to play sound and MIC recording. WM8960 chip has a built-in Class D amplifier, and the Speaker interface can drive an 8Ω speaker with a maximum output power of 1W. If you need to connect a larger amplifier, you can only obtain the signal from the headphone jack, and not from the speaker interface. The on-chip headphone driver has an output power of 40mW（16Ω).
+OKT507 offers four 3.5mm audio jacks and two XH-2.54mm speaker connectors. The LINE IN and LINE OUT interfaces are derived from the CPU's built-in codec. The MIC and HeadPhone and speaker jacks are led from an external codec on the carrier board. The carrier board uses the WM8960 audio chip, which supports left and right channels to play sound and MIC recording. WM8960 chip has a built-in Class D amplifier, and the Speaker interface can drive an 8Ω speaker with a maximum output power of 1W. If you need to connect a larger amplifier, you can only obtain the signal from the headphone jack, and not from the speaker interface. The on-chip headphone driver has an output power of 40mW(16Ω).
 
 Before conducting the audio playback test, please insert the prepared headphones into the earpiece interface or connect the speaker to the corresponding slot on the carrier board. Then, use the command "fltest\_audioplayer" to initiate the test. Press the spacebar to pause or resume audio playback, press the up arrow key to switch the sink, press the down arrow key to pause playback, press the left arrow key to rewind by 4 seconds, and press the right arrow key to fast-forward by 4 seconds.
 
@@ -1681,7 +1681,7 @@ root@forlinx~/$ fltest_audioplayer /forlinx/media/test.mp3 -d hdmi  //Play the a
 #### 4.20.2 LINEOUT Audio Playback
 
 ```plain
-root@forlinx~/$ fltest_audioplayer /forlinx/media/test.mp3 -d codec //播放音频文件test.mp3
+root@forlinx~/$ fltest_audioplayer /forlinx/media/test.mp3 -d codec // Play the audio file test.mp3
 ======================================
 |Space  key | start or pause    |
 |Down   key | stop            	|

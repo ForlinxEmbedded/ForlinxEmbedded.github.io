@@ -363,7 +363,7 @@ The desktop is displayed as follows after the board booting:
 + **By factory default, only the eth0 network card is set to STATIC mode;**
 + **The set IP and other information will be saved to the relevant configuration file (/etc/systemd/network directory) of the system, so the network information set this time will be used every time the system is restarted.**
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270159_26f2c097_4552_4d8d_8a81_0b7b8c278906.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270159_26f2c097_4552_4d8d_8a81_0b7b8c278906.png)
 
 Clicking on the network configuration icon will open a interface program that supports two modes: STATIC and DHCP.
 
@@ -391,9 +391,9 @@ Select DHCP, select the network card device to be configured in Interface, and c
 
 ### 3.3 OpenGL Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270614_ee1ca143_3190_4495_a960_f32669f498a8.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270614_ee1ca143_3190_4495_a960_f32669f498a8.png)
 
-OK-MX9596-C supports EGL 1.5，OpenGL ES2.
+OK-MX9596-C supports EGL 1.5,OpenGL ES2.
 
 Click the icon to enter the OpenGL test interface.
 
@@ -401,9 +401,9 @@ Click the icon to enter the OpenGL test interface.
 
 ### 3.4 4G/5G Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270784_799358de_3de6_4977_a7cd_258f9c926a7a.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270784_799358de_3de6_4977_a7cd_258f9c926a7a.png)
 
-The 4G test program is used to test the external 4G module (EC20) on the OK-MX95xx-C. Before the test, please power off the development board, connect the module and insert the SIM card (pay attention to the direction of the SIM card), and start the development board Test：
+The 4G test program is used to test the external 4G module (EC20) on the OK-MX95xx-C. Before the test, please power off the development board, connect the module and insert the SIM card (pay attention to the direction of the SIM card), and start the development board Test:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903270876_fda5b862_3b63_4662_be10_cb4f1ddafe09.png)
 
@@ -413,7 +413,7 @@ Click the CONNECT button then the program will automatically enter the dialing p
 
 ### 3.5 UART Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903271069_a3934db0_27b3_4e9b_92e7_cd998068f01f.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903271069_a3934db0_27b3_4e9b_92e7_cd998068f01f.png)
 
 In this test, ttyLP5 and ttyLP7 are used to test the serial port by short-circuiting pins 1 and 5, pins 2 and 6, pins 3 and 7 of P48 respectively.
 
@@ -475,7 +475,7 @@ Router name, enter the router password in the PAWD column, click "connect" to co
 
 **Note: Ensure button cell batteries are installed \& voltage is normal.**
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272081_563f9ec0_4696_47b8_9042_ab87264d3a95.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272081_563f9ec0_4696_47b8_9042_ab87264d3a95.png)
 
 RTC test includes setting time, power cycling, rerunning test software, and verifying RTC sync.
 
@@ -487,7 +487,7 @@ Click “set” to adjust the time settings, then click “save” to finish the
 
 ### 3.8 Watchdog Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272280_2859e84b_22c3_4310_8f0e_9bee7cfca385.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272280_2859e84b_22c3_4310_8f0e_9bee7cfca385.png)
 
 “Watchdog" tests the functionality of the watchdog feature. Interface as follows:
 
@@ -499,7 +499,7 @@ Unchecking "Feed Dog" \& clicking "Activate Watchdog” starts watchdog function
 
 ### 3.9 Ping Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272499_bbc30104_4df8_4a6f_8cf1_3b4eb8986fb0.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272499_bbc30104_4df8_4a6f_8cf1_3b4eb8986fb0.png)
 
 "Ping" is a graphical tool for network testing, offering a user-friendly interface for ping operations.
 
@@ -513,7 +513,7 @@ As shown in the figure, the network connection is smooth.
 
 ### 3.10 Camera Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272823_298ac0d0_4425_46e7_9f54_b3e22ada553f.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903272823_298ac0d0_4425_46e7_9f54_b3e22ada553f.png)
 
 Click the icon to enter the camera test program and insert the USB camera.
 
@@ -539,7 +539,7 @@ Click the Picture button to take a photo. The file is saved in /home/root/in jpg
 
 ### 3.11 Backlight Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903273332_e16c74c9_4eb5_4b31_94d5_181539bf1046.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903273332_e16c74c9_4eb5_4b31_94d5_181539bf1046.png)
 
 "BackLight" is an LCD backlight adjustment App with a left-right progress bar for brightness control. Click to open the interface as follows:
 
@@ -547,7 +547,7 @@ Drag the slider for the corresponding screen to adjust the backlight brightness.
 
 ### 3.12 Play/Record Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903273620_ec8a47e0_b9c8_4842_9752_782d36389991.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903273620_ec8a47e0_b9c8_4842_9752_782d36389991.png)
 
 Before starting the recording test, plug a prepared headset into the carrier board's headphone jack. The carrier board mic and headset mic correspond to the left and right recording channels. Click the icon to open the recording test application to check if the sound card recording function is working properly.
 
@@ -581,7 +581,7 @@ There is currently a problem with the Select Sound button, which may cause the i
 
 ### 3.14 QML Video Playback Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903274388_cc91239b_6516_4ace_8e6c_40859e461400.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903274388_cc91239b_6516_4ace_8e6c_40859e461400.png)   
 **Note: Currently, only Video Modes are supported. Camera Modes are not supported.**   
 Qml Video supports video playback in H264 and H265 formats, with a maximum of 4k 60fps.   
 The qml video test program can play video based on qml. Click the icon to enter the test program interface.
@@ -596,7 +596,7 @@ Click Full Screen-inverted to start playing the video in full screen.
 
 ### 3.15 Browser Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903274842_2f917d84_c9b0_44c0_b773_730617b5dff3.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9596-c/OK-MX9596-C_Linux6_6_3_User_Manual/1754903274842_2f917d84_c9b0_44c0_b773_730617b5dff3.png)
 
 **Note: Before testing, check whether the time of the development board is accurate, and check the network situation. Note: If the development board time is abnormal, it will cause certificate problems.**
 
@@ -971,7 +971,7 @@ root@ok-mx95-c:~# dd if=/dev/zero of=/data.img bs=100M count=5 conv=fsync oflag=
 524288000 bytes (524 MB, 500 MiB) copied, 3.66049 s, 143 MB/s
 ```
 
-Read test：   
+Read test:   
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
 ```bash
@@ -1036,7 +1036,7 @@ Boot-mmcblk0p1  sda1
 ```
 
 sda1 is the first partition of the first connected USB storage device, and so on.  
-3\. View the contents of the USB flash drive.：：
+3\. View the contents of the USB flash drive.::
 
 ```bash
 root@ok-mx95-c:~# ls -l /run/media/sda1
@@ -1175,7 +1175,7 @@ Content as follows (slight differences may occur after software version updates;
 + Address is used to specify the IP address to be fixed;
 + netmask: Used to set the subnet mask;
 + gateway: Used to specify the gateway;
-+ DNS： Used to specify DNS
++ DNS: Used to specify DNS
 
 Set eth0 to get IP automatically, just delete /etc/systemd/network/10-eth.network. The 10-eth. network can also be modified to follow the 11-eth. network.
 
@@ -1588,10 +1588,10 @@ root@ok-mx95-c:~# arecord -D hw:1,0 -c2 -f cd -d 10 /home/root/mic0.wav
 Recording WAVE 'mic0.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo
 ```
 
-+ -D hw:2,0 use card2，device0 device
-+ -c2，dual channel
-+ -f cd，16 bit little endian, 44100, stereo
-+ \- d 10，record for 10 seconds
++ -D hw:2,0 use card2,device0 device
++ -c2,dual channel
++ -f cd,16 bit little endian, 44100, stereo
++ \- d 10,record for 10 seconds
 
 The recording will collect the carrier board mic and the earphone mic as the left and right channels of the recording.
 
@@ -1628,9 +1628,9 @@ Supported events:
     Event code 48 (KEY_B)
 Properties:
 Testing ... (interrupt to exit)
-Event: time 1719894047.968528, type 1 (EV_KEY), code 30 (KEY_A), value 1//按下按键
+Event: time 1719894047.968528, type 1 (EV_KEY), code 30 (KEY_A), value 1// Press the key
 Event: time 1719894047.968528, -------------- SYN_REPORT ------------
-Event: time 1719894048.164475, type 1 (EV_KEY), code 30 (KEY_A), value 0//松开按键
+Event: time 1719894048.164475, type 1 (EV_KEY), code 30 (KEY_A), value 0// Release the key
 Event: time 1719894048.164475, -------------- SYN_REPORT ------------
 Event: time 1719894048.950342, type 1 (EV_KEY), code 48 (KEY_B), value 1
 Event: time 1719894048.950342, -------------- SYN_REPORT ------------
@@ -1720,7 +1720,7 @@ The maximum bitrate supported is 1m
 
 Short H, L, and GND of can2 and can3, respectively, to test. The register address corresponding to can1 is larger, so can1, can2, can3, can4, and can5 correspond to the kernel device numbers can4, can0, can1, can2, and can3, respectively. Other can interface test methods are the same and will not be repeated here.
 
-Set the Can service：
+Set the Can service:
 
 ```bash
 root@ok-mx95-c:~# ifconfig can0 down
@@ -1852,7 +1852,7 @@ root@ok-mx95-c:~# ip -details -statistics link show can0
 
 The OK-MX9596-C platform supports IPv6, and the test command is as follows:
 
-The [www.baidu.com](http://www.baidu.com域名目前支持IPv6，可以通过ping此域名来验证是否支持IPv6。) domain name currently supports IPv6. You can verify IPv6 support by pinging this domain name.
+The [www.baidu.com](http://www.baidu.com) domain name currently supports IPv6. You can verify IPv6 support by pinging this domain name.
 
 ```bash
 root@ok-mx95-c:~# ping www.baidu.com
@@ -2275,7 +2275,7 @@ root@ok-mx95-c:~# gst-play-1.0 /home/forlinx/video/4k_60fps_h264-30S.mp4
 
 Gst-launch is a common debugging tool for developers in the development phase. Compared with gplay, it is more flexible and relatively complex to use.
 
-Play video only：
+Play video only:
 
 ```bash
 root@ok-mx95-c:~# gst-launch-1.0 filesrc location=/home/forlinx/audio/30s.mp3 \

@@ -59,7 +59,7 @@ docker-ce | 18.06.3~ce~3-0~ubuntu | http://mirrors.aliyun.com/docker-ce/linux/ub
 ```
 
 + forlinx@ubuntu: the username is forlinx and the hostname is ubuntu, indicating that the user forlinx is used on the development environment ubuntu for operations.
-+  //：Explanation of the instruction, no input required.
++  //:Explanation of the instruction, no input required.
 + <font style="color:#0000FF;"><font style="color:blue;background-color:#e5e5e5;">ls</font></font>: Blue font on a gray background, indicating the relevant commands that need to be manually entered.
 + **docker-ce | 18.06.3~ce~3-0~ubuntu:** The black font with gray background is the output information after the input command, and the bold font is the key information.
 
@@ -539,7 +539,7 @@ Modify source code file group
 ```plain
 forlinx@ubuntu:~/work/$ sudo chown 1000:1000 -R OK3588-android-source
 forlinx@ubuntu:~/work/$ ls -l
-drwxr-xr-x 4 forlinx forlinx        4096  4月 19 10:50 OK3588-android-source
+drwxr-xr-x 4 forlinx forlinx        4096  Apr 19 10:50 OK3588-android-source
 ```
 
 4. Add the Java runtime environment variable at the end of the.bashrc environment variable file in the user's home directory:
@@ -601,7 +601,7 @@ This chapter explains how to set up the Android application development environm
 
 ### 5.1 Android Application Development Environment Setup
 
-#### 5.1.1 JDK（Java SE Development Kit）Download and Installation
+#### 5.1.1 JDK(Java SE Development Kit)Download and Installation
 
 Since the Android application code is written in Java, you need to install the JDK on Windows first. The JDK can be downloaded as follows:
 
@@ -695,11 +695,11 @@ When the installation is complete, click“Finish”.
 
 #### 5.1.3 Helloworld Project Creation
 
-1. Select “start a new android studio project”：
+1. Select “start a new android studio project”:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_User_Compilation_Manual/32819.png)
 
-2. Choose “Empty Activity”：
+2. Choose “Empty Activity”:
    
    ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_User_Compilation_Manual/32941.png)
 

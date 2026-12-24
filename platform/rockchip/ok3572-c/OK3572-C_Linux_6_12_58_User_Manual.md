@@ -1758,10 +1758,10 @@ Taking the GPIO\_P17 pin as an example for testing:
 
 ```bash
 root@ok3572-buildroot:/# cat /sys/kernel/debug/gpio  | grep i2c
-gpiochip6: GPIOs 515-538, parent: i2c/2-0023, 2-0023, can sleep:	//识别到io扩展芯片
+gpiochip6: GPIOs 515-538, parent: i2c/2-0023, 2-0023, can sleep:	// IO expansion chip detected
 
-root@ok3572-buildroot:/# fltest_extgpio.sh GPIO_P17 1	//GPIO_P17 拉高 
-root@ok3572-buildroot:/# fltest_extgpio.sh GPIO_P17 0	//GPIO_P17 拉低
+root@ok3572-buildroot:/# fltest_extgpio.sh GPIO_P17 1	// Pull GPIO_P17 high 
+root@ok3572-buildroot:/# fltest_extgpio.sh GPIO_P17 0	// Pull GPIO_P17 low
 ```
 
 Please note: fltest\_extgpio.sh can only test the pins of the I/O expansion chip; please use the fltest\_gpio.sh script to test the GPIO pins of the OK3572 SoC.
@@ -2294,9 +2294,9 @@ In the U-Boot menu, the camera settings are as follows:
 
 **<font style="color:#000000;">Node corresponding to the camera</font>**
 
-+ CAM1 ：rkcif-mipi-lvds ,  
++ CAM1 :rkcif-mipi-lvds ,  
 rkisp-vir0
-+ CAM4 ：rkcif-mipi-lvds2 ,  
++ CAM4 :rkcif-mipi-lvds2 ,  
 rkisp-vir1
 
 CAM1 and CAM4 are connected to the OV13855; taking CAM1 as an example.
@@ -2490,8 +2490,8 @@ In the U-Boot menu, the camera settings are as follows:
 
 **Node corresponding to the camera**
 
-+ CAM2 ：rkcif-mipi-lvds1
-+ CAM3 ：rkcif-mipi-lvds3
++ CAM2 :rkcif-mipi-lvds1
++ CAM3 :rkcif-mipi-lvds3
 
 CAM1 and CAM3 are connected to the OV5645; taking CAM3 as an example..
 

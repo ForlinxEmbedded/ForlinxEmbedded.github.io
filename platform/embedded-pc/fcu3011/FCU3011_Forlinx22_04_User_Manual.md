@@ -259,7 +259,7 @@ The FCU3011 is equipped with four USB HOST interfaces, as indicated by the red b
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3011/FCU3011_Forlinx22_04_User_Manual/1787722361495_5f820408_8830_45e9_b519_1b01457d31c6.png)
 
-Read-write Speed Test：
+Read-write Speed Test:
 
 Write test:
 
@@ -598,7 +598,7 @@ Password: 123456785
 
 ```plain
 forlinx@forlinx-desktop:~$ sudo nmcli device wifi connect bjfl password "123456785." ifname wlan0
-（Enter sudo password）
+(Enter sudo password)
 ```
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu3011/FCU3011_Forlinx22_04_User_Manual/1787722363284_1d1b9dd9_e4b5_489c_b008_a6fb261d002c.png)
@@ -655,8 +655,8 @@ Use the built-in bash test on the FCU3011.
 
 ```plain
 forlinx@forlinx-desktop:~$sudo stty -F /dev/ttyS0 ispeed 115200 ospeed 115200 cs8
-forlinx@forlinx-desktop:~$sudo bash -c "cat /dev/ttyTHS1"            (收)
-forlinx@forlinx-desktop:~$sudo bash -c "echo xxx > /dev/ttyTHS1"     (发)
+forlinx@forlinx-desktop:~$sudo bash -c "cat /dev/ttyTHS1"            (Receive)
+forlinx@forlinx-desktop:~$sudo bash -c "echo xxx > /dev/ttyTHS1"     (Transmit)
 ```
 
 Connect the A and B wires to the pins of a USB-to-485 module. On the PC side, open the serial port tool, select the COM port recognized by the PC, set the baud rate to 115200, data bits to 8, stop bits to 1, no parity, no flow control, and set it to send the string abcdefg at 1-second intervals. After configuring the parameters, open the serial port.
@@ -1310,7 +1310,7 @@ Note: FCU3011 does not support hardware encoding. During testing, you need to te
 
 ### 5.1 Video Decoding
 
-Video decoding utilises NVIDIA hardware acceleration：
+Video decoding utilises NVIDIA hardware acceleration:
 
 Taking the videos on the CD-ROM as an example:
 
@@ -1569,8 +1569,8 @@ forlinx@forlinx-desktop:~$ systemctl status autorun
    Active: inactive (dead) since Thu 2021-08-26 18:08:39 CST; 5min ago
  Main PID: 5571 (code=exited, status=0/SUCCESS)
 
-8月 26 18:08:39 forlinx-desktop systemd[1]: Started auto run something.
-8月 26 18:08:39 forlinx-desktop autorun.sh[5571]: autorun script, put your code below
+Aug 26 18:08:39 forlinx-desktop systemd[1]: Started auto run something.
+Aug 26 18:08:39 forlinx-desktop autorun.sh[5571]: autorun script, put your code below
 ```
 
 ### 6.5 Logo Replacement

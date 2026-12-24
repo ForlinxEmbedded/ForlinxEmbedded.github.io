@@ -190,9 +190,9 @@ index ae10248..e7eaf0e 100755
      {I2C_ADDR_MAIN, 0x42, 0x05, 20},
  };
 
--/* HDMI 开启配置 */
+-/* HDMI enable configuration */
 -static struct lt8912_reg_cfg lt8912_hdmi_enable[] = {
--	{I2C_ADDR_MAIN, 0x44, 0x31, 0}, // 0x31 = HDMI Enable (原本 LVDS 是 0x30)
+-	{I2C_ADDR_MAIN, 0x44, 0x31, 0}, // 0x31 = HDMI Enable (originally LVDS was 0x30)
 -};
 -
 -// static struct lt8912_reg_cfg lt8912_lvds_power_up[] = {
@@ -218,9 +218,9 @@ index ae10248..e7eaf0e 100755
 -//     {I2C_ADDR_MAIN, 0x03, 0xfb, 0}, //lvds tx module reset
 -//     {I2C_ADDR_MAIN, 0x03, 0xff, 0},
 -//     {I2C_ADDR_MAIN, 0x44, 0x30, 500},//enbale lvds output
-+// /* HDMI 开启配置 */
++// /* HDMI enable configuration */
 +// static struct lt8912_reg_cfg lt8912_hdmi_enable[] = {
-+// 	{I2C_ADDR_MAIN, 0x44, 0x31, 0}, // 0x31 = HDMI Enable (原本 LVDS 是 0x30)
++// 	{I2C_ADDR_MAIN, 0x44, 0x31, 0}, // 0x31 = HDMI Enable (originally LVDS was 0x30)
  // };
 
 +static struct lt8912_reg_cfg lt8912_lvds_power_up[] = {
@@ -253,19 +253,19 @@ index ae10248..e7eaf0e 100755
      int ret = 0;
 @@ -528,10 +528,13 @@ void lt8912_reg_init(struct lt8912 *lt8912)
      i2c_write(I2C_ADDR_MAIN, 0x02, 1, 0xff, 1);
-     mdelay(100); // 等待芯片醒来
+     mdelay(100); // Wait for the chip to wake up
 
--    // 5. 开启 HDMI 输出
--    // 【千万不要】再调用 lt8912_lvds_power_up 了！那个会把芯片切到 LVDS 模式！
+-    // 5. Enable HDMI output
+-    // [IMPORTANT] Do NOT call lt8912_lvds_power_up again! It switches the chip to LVDS mode!
 -    printk("LT8912: Enabling HDMI...\n");
 -    lt8912_write_array(lt8912_hdmi_enable, sizeof(lt8912_hdmi_enable));
-+    // // 5. 开启 HDMI 输出
-+    // // 【千万不要】再调用 lt8912_lvds_power_up 了！那个会把芯片切到 LVDS 模式！
++    // // 5. Enable HDMI output
++    // // [IMPORTANT] Do NOT call lt8912_lvds_power_up again! It switches the chip to LVDS mode!
 +    // printk("LT8912: Enabling HDMI...\n");
 +    // lt8912_write_array(lt8912_hdmi_enable, sizeof(lt8912_hdmi_enable));
 +
 +	printk("LT8912: Enabling LVDS...\n");
-+	lt8912_write_array(lt8912_lvds_power_up, sizeof(lt8912_lvds_power_up));  //LVDS模式
++	lt8912_write_array(lt8912_lvds_power_up, sizeof(lt8912_lvds_power_up));  // LVDS mode
      // =================================================
 
      printk("LT8912: Init Done.\n");

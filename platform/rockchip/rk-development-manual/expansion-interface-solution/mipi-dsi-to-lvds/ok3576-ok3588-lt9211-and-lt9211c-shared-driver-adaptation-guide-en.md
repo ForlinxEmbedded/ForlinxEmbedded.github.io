@@ -25,9 +25,9 @@ All services provided by Forlinx Embedded Co., Ltd. are intended to assist users
 **The driver described in this document supports two converter chips: Lontium LT9211 (9211_U5) and LT9211C (9211c_U2)**, providing MIPI-DSI/CSI to LVDS conversion.
 Adaptation Notes:
 When switching converter modules, you only need to modify the `compatible` property and the `display-timings` panel-timing node in the device tree. The driver distinguishes chip models by the `compatible` field:
-+ LT9211：`compatible = "lontium,lt9211";`
++ LT9211:`compatible = "lontium,lt9211";`
 You can reference `display-timings` via `panel-timing` under this node to configure panel parameters. If `panel-timing` is not configured, the driver loads the built-in `video_1280x800_60Hz` timing by default for the Forlinx 10.1-inch LVDS display.
-+ LT9211C：`compatible = "lontium,lt9211c";`
++ LT9211C:`compatible = "lontium,lt9211c";`
 Panel parameters are also configured by pointing `panel-timing` to the `display-timings` node; simply specify the corresponding timing node in the LT9211C device tree node without modifying the driver source code. LT9211C has no built-in default panel timing.
 The configurations below apply to: all OK3588 systems, and OK3576 Linux 6.1.118 / 6.1.84 / Ubuntu 24.04.
 
@@ -55,7 +55,7 @@ Add the LT9211 node under the I2C2 node, and modify the name in `compatible` acc
 
 ```bash
 lt9211: lt9211@2d {
-        compatible = "lontium,lt9211";  // 9211c_U2转换芯片修改为"lontium,lt9211c"; 即可
+        compatible = "lontium,lt9211";  // For the 9211c_U2 converter chip, change to "lontium,lt9211c"
         reg = <0x2d>;
         panel-timing = <&panel0_7_1280x800>;
         // reset‐gpio = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;
@@ -105,11 +105,11 @@ Modify the touch resolution under the `gt9xx_dsi0` touch node in the device tree
         reg = <0x14>;
         pinctrl-names = "gt9xx_default";
         pinctrl-0 = <&gt911_dsi0_gpio>;
-        interrupt-parent = <&gpio3>;  //开启中断
+        interrupt-parent = <&gpio3>;  // Enable interrupts
         interrupts = <RK_PC0 IRQ_TYPE_EDGE_FALLING>;
         irq-gpio = <&gpio3 RK_PC0 GPIO_ACTIVE_HIGH>;
         reset-gpio = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;
-        touchscreen-size-x = <1280>;  //按照分辨率修改触摸范围
+        touchscreen-size-x = <1280>;  // Adjust the touch area according to the resolution
         touchscreen-size-y = <800>;
           touchscreen-swapped-x-y;
                 is-mutex;
@@ -200,7 +200,7 @@ Add the LT9211 node under the I2C2 node, and modify the name in `compatible` acc
 
 ```bash
 lt9211: lt9211@2d {
-        compatible = "lontium,lt9211";  // 9211c_U2转换芯片修改为"lontium,lt9211c"; 即可
+        compatible = "lontium,lt9211";  // For the 9211c_U2 converter chip, change to "lontium,lt9211c"
         reg = <0x2d>;
         panel-timing = <&panel0_7_1280x800>;
         // reset‐gpio = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;
@@ -327,7 +327,7 @@ drivers/gpu/drm/bridge/lt9211.c:1460:13: error: incompatible function pointer ty
 Solution: Modify the driver.
 
 ```bash
-static void lt9211_remove(struct i2c_client *client)   //void修改为int
+static void lt9211_remove(struct i2c_client *client)   // Change void to int
 {
 int chip = lt9211_get_chip(&client->dev);
 
@@ -339,7 +339,7 @@ lt_info("LT9211C driver removed\n");
 } else {
 dev_info(&client->dev, "lt9211: driver removed\n");
 }
-//add2:添加return 0;
+// add2: Add return 0;
 }
 
 ```
@@ -354,7 +354,7 @@ Fix: Modify the driver.
 
 ```bash
 static int lt9211_probe(struct i2c_client *client, const struct i2c_device_id *id)
-//修改为
+// Change to
 static int lt9211_probe(struct i2c_client *client)
 ```
 

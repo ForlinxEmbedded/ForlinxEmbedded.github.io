@@ -842,7 +842,7 @@ root@ok3588:~# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_freque
 408000 600000 816000 1008000 1200000 1296000 1416000 1608000 1704000
 ```
 
-3. Set to user mode and modify the frequency to 1704000：
+3. Set to user mode and modify the frequency to 1704000:
 
 ```plain
 root@ok3588:~# echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
@@ -1059,7 +1059,7 @@ root@ok3588:/sys/bus/iio/devices/iio:device0# cat in_voltage2_raw
 ```plain
 root@ok3588:~# mount | grep "mmcblk1p1"
 /dev/mmcblk1p1 on /run/media/mmcblk1p1 type vfat 
-(rw,relatime,gid=6,fmask=0007,dmask=0007,allow_utime=0020,codepage=936，iocharset=utf8, shortname=mixed,errors=remount-ro)
+(rw,relatime,gid=6,fmask=0007,dmask=0007,allow_utime=0020,codepage=936,iocharset=utf8, shortname=mixed,errors=remount-ro)
 ```
 
 3\. Write test:
@@ -1484,7 +1484,7 @@ root@ok3588:~# lsusb
 Bus 006 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
 Bus 003 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 005 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
-//EC05的VID和PID
+// VID and PID of the EC05
 Bus 002 Device 003: ID 2c7c:0125	 Quectel Wireless Solutions Co., Ltd. EC25 LTE modem                                
 Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 004 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
@@ -1984,9 +1984,9 @@ Input-params 3A parameter setting
 
 The corresponding nodes of OV13855 camera are as follows:
 
-CAM1：platform:rkisp0-vir0
+CAM1:platform:rkisp0-vir0
 
-CAM2：platform:rkisp0-vir1
+CAM2:platform:rkisp0-vir1
 
 1. View the device nodes;
 
@@ -2087,11 +2087,11 @@ forlinx@ok3588:~$ gst-launch-1.0 v4l2src device=/dev/video55 ! video/x-raw,forma
 
 The corresponding nodes of OV5645 camera are as follows:
 
-CAM3 ：rkcif-mipi-lvds2
+CAM3 :rkcif-mipi-lvds2
 
-CAM4 ：rkcif-mipi-lvds4
+CAM4 :rkcif-mipi-lvds4
 
-CAM5 ：rkcif-mipi-lvds5
+CAM5 :rkcif-mipi-lvds5
 
 1. Query the device node;
 

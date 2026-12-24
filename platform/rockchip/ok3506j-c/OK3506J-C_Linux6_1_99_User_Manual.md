@@ -47,9 +47,9 @@ OK3506_Linux_Source  OK3506_Linux_Source.tar.bz2.00 OK3506_Linux_Source.tar.bz2.
 ```
 
 + <font style="color:#000000;">forlinx@ubuntu: the username is forlinx and the hostname is ubuntu, indicating that the operation is performed in the development environment ubuntu.</font>
-+ <font style="color:#000000;">// ：Explanation of operation commands is required, but command input is not needed.</font>
++ <font style="color:#000000;">// :Explanation of operation commands is required, but command input is not needed.</font>
 + <font style="color:#0000ff;">ls</font> <font style="color:#000000;">blue font on a gray background, indicating relevant commands that need to be entered manually.</font>
-+ **OK3506\_Linux\_Source：**<font style="color:#000000;">The bottom black font represents the output information after entering the command, with the bold font indicating the key information, and the packed file system is here.</font>
++ **OK3506\_Linux\_Source:**<font style="color:#000000;">The bottom black font represents the output information after entering the command, with the bold font indicating the key information, and the packed file system is here.</font>
 
 ## Revision History
 
@@ -232,7 +232,7 @@ Click "Open", the following dialog box will appear, click "Yes" to enter the log
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3506j-c/OK3506J-C_Linux6_1_99_User_Manual/1720417654059_94355051_1e28_4cfd_8a4b_f559d4ff136a.png)
 
 ```plain
-Login as：root
+Login as:root
 forlinx@ok3506-buildroot:~#
 ```
 
@@ -722,7 +722,7 @@ key115 Released
 
 ### 4.8 UART Test
 
-OK3506-S/ OK3506-C development board is equipped with 2 x UART, which are labeled on the board as follows：
+OK3506-S/ OK3506-C development board is equipped with 2 x UART, which are labeled on the board as follows:
 
 | **UART**| **Device Nodes**| **Description**
 |:----------:|:----------:|:----------
@@ -829,7 +829,7 @@ root@ok3506-buildroot:/# dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 23.8119 s, 22.0 MB/s
 ```
 
-Read test：
+Read test:
 
 ```plain
 root@ok3506-buildroot:/# dd if=/test of=/dev/null bs=1M iflag=direct
@@ -865,7 +865,7 @@ root@ok3506-buildroot:/# dd if=/dev/zero of=/userdata/test bs=1M count=20 conv=f
 20971520 bytes (21 MB, 20 MiB) copied, 0.651586 s, 32.2 MB/s
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure accurate data, restart the board and test the read speed.**
 
@@ -1252,7 +1252,7 @@ At the same time the printing message displays on the development board as follo
 
 ```plain
 hci0 14:99:3E:03:1B:E4 type BR/EDR connected eir_len 25
-[NEW] Device 14:99:3E:03:1B:E4 滑天下之大稽
+[NEW] Device 14:99:3E:03:1B:E4 Bluetooth Device
 Request confirmation
 [agent] Confirm passkey 216676 (yes/no): yes
 hci0 new_link_key 14:99:3E:03:1B:E4 type 0x05 pin_len 0 store_hint 1
@@ -1306,7 +1306,7 @@ SetDiscoveryFilter success
 hci0 type 7 discovering on
 Discovery started
 [CHG] Controller 78:22:88:03:AB:76 Discovering: yes
-[NEW] Device 14:99:3E:03:1B:E4 滑天下之大稽
+[NEW] Device 14:99:3E:03:1B:E4 Bluetooth Device
 [bluetooth]# scan off		                                         	 	//Stop searching
 [bluetooth]# pair 14:99:3E:03:1B:E4                                 //Pair the bluetooth
 Attempting to pair with 14:99:3E:03:1B:E4

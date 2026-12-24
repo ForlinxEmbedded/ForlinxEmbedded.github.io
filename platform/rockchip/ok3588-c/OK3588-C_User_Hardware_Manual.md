@@ -145,8 +145,8 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 |                       | Storage Environment   |      -40      | 25          | +125        | ℃        |                  |
 |                       | Operating Environment |      -40      | 25          | +85         | ℃        | Industrial-grade |
 |                       | Storage Environment   |      -40      | 25          | +125        | ℃        |                  |
-|       Humidity        | Operating Environment |      10       | \-          | 90          | ％RH     | No condensation  |
-|                       | Storage Environment   |       5       | \-          | 95          | ％RH     |                  |
+|       Humidity        | Operating Environment |      10       | \-          | 90          | %RH     | No condensation  |
+|                       | Storage Environment   |       5       | \-          | 95          | %RH     |                  |
 
 #### 2.3.4 SoM Interface Speed
 
@@ -183,7 +183,7 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 | MIPI DC PHY<br/>(DPHY/CPHY) <sup>\*1</sup>| 2| • Supports DPHY or CPHY;<br/>• 4-lane MIPI DPHY V2.0, with a maximum data rate of 4.5 Gbps per lane;<br/>• 3-lane MIPI CPHY V1.1, with a maximum data rate of 2.5 Gbps per lane;|
 | MIPI CSI DPHY<sup>\*1</sup>| 4| • 2-lane MIPI DPHY V1.2, with a maximum data rate of 2.5 Gbps per lane; <br/>• Every two 2-lane DPHY can be combined into a single 4-lane DPHY for use with a parallel display interface, supporting a maximum resolution of WUXGA (1920 x 1200@60fps, with a 165 MHz pixel clock).|
 | DVP| 1| •8/10/12/16-bit standard DVP interface, maximum data input of 150MHz;<br/>•Support BT.601/BT.656 and BT.1120 VI interface; |
-| HDMI RX| 1| •Supports 3.4Gbps~6Gbps HDMI 2.0；<br/>•Supports 250Mbps~3.4Gbps HDMI 1.4b；<br/>•Supports HDCP2.3及HDCP1.4； |
+| HDMI RX| 1| • Supports 3.4 Gbps–6 Gbps HDMI 2.0;<br/>• Supports 250 Mbps–3.4 Gbps HDMI 1.4b;<br/>• Supports HDCP 2.3 and HDCP 1.4; |
 | HDMI/eDP TX| ≤2| • Supports 2 x combined HDMI/eDP TX interfaces (HDMI and eDP cannot operate simultaneously), with each interface supporting x1, x2, and x4 configurations;<br/>• HDMI supports a resolution of 7680x4320@60Hz, bandwidths of 3, 6, 8, 10, and 12 Gbps, and HDCP 2.3; <br/>• eDP supports a resolution of 4K@60Hz, bandwidths of 1.62 Gbps, 2.7 Gbps, and 5.4 Gbps, and HDCP 1.3; |
 | DP TX| 2| • Supports 2 x DP TX 1.4a interfaces, which can be connected to USB 3.1 Gen1 and support 1/2/4 lanes; <br/>• Resolution up to 7680x4320@30Hz; <br/>• Supports DP Alt Mode under USB Type-C; |
 | MIPI DSI| 2| •Supports 2 x MIPI DPHY 2.0 or CPHY 1.1, with a resolution up to 4K@60Hz;<br/>·Supports dual MIPI displays in left - right mode and RGB/YUV formats (up to 10 bits); |
@@ -398,11 +398,11 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 |  55  | E31  |           GPIO1\_C3           |  GPIO1\_C3\_d  | 1.8V | I2S bit clock                    |    I2S0\_SCLK\_TX    |
 |  57  | G26  |           GPIO1\_D5           |  GPIO1\_D5\_d  | 1.8V | HDMIIRX insertion detection      |   HDMIIRX\_DET\_L    |
 |  59  | D28  |           GPIO1\_D4           |  GPIO1\_D4\_d  | 1.8V | I2S data input                   |      I2S0\_SDI0      |
-|  61  | E28  |           GPIO1\_D3           |  GPIO1\_D3\_d  | 1.8V | UART4 receiving data：           |    UART4\_RX\_M0     |
+|  61  | E28  |           GPIO1\_D3           |  GPIO1\_D3\_d  | 1.8V | UART4 receiving data:           |    UART4\_RX\_M0     |
 |  63  | E30  |           GPIO1\_C4           |  GPIO1\_C4\_d  | 1.8V | 4G/5G Reset                      |  4G/5G\_RESET\_1V8   |
 |  65  | F30  |           GPIO1\_C2           | GPIO1\_C2\_\_d | 1.8V | I2S main clock                   |      I2S0\_MCLK      |
 |  67  | B25  |           GPIO1\_A4           |  GPIO1\_A4\_d  | 1.8V | IIC interrupt                    |    IIC\_GPIO\_INT    |
-|  69  | A24  |           GPIO1\_A0           |  GPIO1\_A0\_d  | 1.8V | UART6 receiving data：           |    UART6\_RX\_M1     |
+|  69  | A24  |           GPIO1\_A0           |  GPIO1\_A0\_d  | 1.8V | UART6 receiving data:           |    UART6\_RX\_M1     |
 |  71  | B26  |           GPIO1\_A5           |  GPIO1\_A5\_d  | 1.8V | HDMI Sending link detection      |  HDMITX0\_HPDIN\_M0  |
 |  73  | A25  |           GPIO1\_A1           |  GPIO1\_A1\_d  | 1.8V | UART6 Sending data               |    UART6\_TX\_M1     |
 |  75  | C27  |           GPIO1\_B0           |  GPIO1\_B0\_u  | 1.8V | TYPEC0 Interrupt                 |     TYPEC0\_INT      |
@@ -474,7 +474,7 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 |  98  | \-   |              GND              |  \-  |  \-  | Ground                    |             GND              |
 | 100  |      |           RESET\_L            |  \-  |  \-  | Reset                     |           RESET\_L           |
 
-**Table 5 Right\_UP（P3） Connector Interface(Odd) Pin Definition**
+**Table 5 Right\_UP(P3) Connector Interface(Odd) Pin Definition**
 
 | **NUM** | **BALL** | **Signal Name**       | **GPIO** | **VOL** | **Pin Description**                      | **Default Function**  |
 | :-----: | :------: | --------------------- | :------: | :-----: | ---------------------------------------- | :-------------------: |
@@ -529,7 +529,7 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 |   97    |          | VCC_DCIN              |    \-    |   \-    | 5V-12V power input                       |       VCC_DCIN        |
 |   99    |          | VCC_DCIN              |    \-    |   \-    | 5V-12V power input                       |       VCC_DCIN        |
 
-**Table 6 Right\_UP（P3） Connector Interface(Even) Pin Definition**
+**Table 6 Right\_UP(P3) Connector Interface(Even) Pin Definition**
 
 | NUM  | BALL | Signal Name            |     GPIO     | VOL  | Pin Description                   |    Default Function    |
 | :--: | :--: | ---------------------- | :----------: | :--: | --------------------------------- | :--------------------: |
@@ -584,7 +584,7 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 |  98  |      | VCC_DCIN               |      \-      |  \-  | 5V-13V power input                |        VCC_DCIN        |
 | 100  |      | VCC_DCIN               |      \-      |  \-  | 5V-13V power input                |        VCC_DCIN        |
 
-**Table7 LEFT\_UP（P4） Connector Interface(Odd) Pin Definition**
+**Table7 LEFT\_UP(P4) Connector Interface(Odd) Pin Definition**
 
 | **NUM** | **BALL** | **Signal Name**       |   **GPIO**   | **VOL** | **Pin Description**              |   **Default Function**   |
 | :-----: | :------: | --------------------- | :----------: | :-----: | -------------------------------- | :----------------------: |
@@ -639,7 +639,7 @@ You can refer to the development board design and use M2, L=1.5mm patch nuts on 
 |   97    |   AM31   | MIPI\_CSI1\_RX\_CLK1P |      \-      |   \-    | CSI1 clock 1+                    |  MIPI\_CSI1\_RXCLK1\_P   |
 |   99    |    \-    | GND                   |      \-      |   \-    | Ground                           |           GND            |
 
-**Table8 LEFT\_UP（P4） Connector Interface(Even) Pin Definition**
+**Table8 LEFT\_UP(P4) Connector Interface(Even) Pin Definition**
 
 | **NUM** | **BALL** |    **Signal Name**    |   **GPIO**   | **VOL** | **Pin Description**     | **Default Function**  |
 | :-----: | :------: | :-------------------: | :----------: | :-----: | ----------------------- | :-------------------: |
@@ -792,8 +792,8 @@ A - B - C + D E F : G - H
 | PCIe3.0| 1| •1x 4lanes PCIe signals  led out via PCIe X 4 slots;<br/>•Supports 2.5g bps (PCIe 1.1), 5Gbps (PCIe 2.1), 8Gbps (PCIe 3.0); |
 | PCIe2.0| 1| •Led out via PCIe X 1 slot;<br/>•Supports 5Gbps speed; |
 | Ethernet| 2| •Led out via 2 x RJ45 interfaces;<br/>•Support 10/100/1000 Mbps data transmission rate; |
-| TF card| 1| •TF card is available, rate up to 150MHz，support SDR104 mode; |
-| Audio| 1| •Codec chip on board, support headphone output, MIC input level Speaker； |
+| TF card| 1| •TF card is available, rate up to 150MHz,support SDR104 mode; |
+| Audio| 1| •Codec chip on board, support headphone output, MIC input level Speaker; |
 | RS485| 1| •1 x RS485 CAN bus led out through RS485 transceiver; |
 | UART| 1| •Led out via 2.54 mm pitch;<br/>•Up to 4Mbps baud rate; |
 | 4G/5G| 1| •Supports 4G/5G modules packaged in M.2 format; |
@@ -991,7 +991,7 @@ The carrier board supports dual 1000/100/10M Ethernet interfaces, which are led 
 
 **Table 3.5.11.1 RK3588 RGMII/RMII Interface**
 
-|       **Signal**        | **IO Type**<br/>**（Chip-side）** |    **RGMII Interface**    |                    **Signal Description**                    |           **RMII Interface**            |                **Signal Description**                |
+|       **Signal**        | **IO Type**<br/>**(Chip-side)** |    **RGMII Interface**    |                    **Signal Description**                    |           **RMII Interface**            |                **Signal Description**                |
 | :---------------------: | :-------------------------------: | :-----------------------: | :----------------------------------------------------------: | :-------------------------------------: | :--------------------------------------------------: |
 |    GMACx\_TXD\[3:0]     |              Output               |      RGMIIxTXD\[3:0]      |                         Data sending                         |            RMIIx\_TXD\[1:0]             |                     Data sending                     |
 |      GMACx\_TXCLK       |              Output               |       RGMIIx\_TXCLK       |               Reference clock for data sending               |                   --                    |                          --                          |
@@ -1088,7 +1088,7 @@ Configuration I: Type-C 4Lane (with DP function)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_User_Hardware_Manual/1731064049001_2c74bc56_cb59_4e38_9b33_b010f4c41491.png)
 
-Configuration II: USB2.0 OTG+DP 4Lane（Swap OFF）
+Configuration II: USB2.0 OTG+DP 4Lane(Swap OFF)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_User_Hardware_Manual/1731064064523_cff31c83_4cbc_4c45_a49f_becc623d4be5.png)
 
@@ -1096,11 +1096,11 @@ Configuration III: USB2.0 OTG+DP 4Lane(Swap ON)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_User_Hardware_Manual/1731064078250_4037d4bb_2bca_4190_b500_0a38f0e6b724.png)
 
-Configuration IV: USB3.0 OTG0+DP 2Lane（Swap OFF）
+Configuration IV: USB3.0 OTG0+DP 2Lane(Swap OFF)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_User_Hardware_Manual/1731064087737_49cffcab_5c63_45cb_a875_cf176246f8d7.png)
 
-Configuration V: USB3.0 OTG+DP 2Lane（Swap ON）
+Configuration V: USB3.0 OTG+DP 2Lane(Swap ON)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_User_Hardware_Manual/1731064103954_1a0ca44f_7705_459f_98c9_125c0e858f94.png)
 
@@ -1148,9 +1148,9 @@ USB2.0 HOST controller, using USB2.0 HOST0PHY, the signals in the box below make
 
 - **ESD devices must be added to all signals of the TYPE - C socket and should be placed close to the USB connector during layout. For the SSTXP/N and SSRXP/N signals, the parasitic capacitance of the ESD shall not exceed 0.3pF;** 
 
-- **The differential impedance of USB 2.0 control signals should be 90 ohms ± 10%, and the maximum time delay within the differential pair should be ＜10mil;**
+- **The differential impedance of USB 2.0 control signals should be 90 ohms ± 10%, and the maximum time delay within the differential pair should be <10mil;**
 
-- **The differential impedance of USB 3.0 control signals should be 90 ohms ± 10%, and the maximum time delay within the differential pair should be＜3mil.** 
+- **The differential impedance of USB 3.0 control signals should be 90 ohms ± 10%, and the maximum time delay within the differential pair should be<3mil.** 
 
 #### 3.5.16 SATA3.0 Circuit
 
@@ -1206,15 +1206,15 @@ Among them, SATA\_CP\_DET, SATA\_MP\_SWITCH, and SATA\_CP\_POD are shared interf
 
 The RK3588 has 5 PCIe 3.0 controllers: (DM stands for Dual Mode and RC stands for Root Complex.)
 
-1. Controller 0(4L)，PCIe3.0x4 Controller x4 Lane(DM)
+1. Controller 0(4L),PCIe3.0x4 Controller x4 Lane(DM)
 
-2. Controller 1(2L)，PCIe3.0x2 Controller x2 Lane(Only RC)
+2. Controller 1(2L),PCIe3.0x2 Controller x2 Lane(Only RC)
 
-3. Controller 2(1L0)，PCIe3.0x1\_0 Controller x1 Lane(Only RC)
+3. Controller 2(1L0),PCIe3.0x1\_0 Controller x1 Lane(Only RC)
 
-4. Controller 3(1L1)，PCIe3.0x1\_1 Controller x1 Lane(Only RC)
+4. Controller 3(1L1),PCIe3.0x1\_1 Controller x1 Lane(Only RC)
 
-5. Controller 4(1L2)，PCIe3.0x1\_2 Controller x1 Lane(Only RC)
+5. Controller 4(1L2),PCIe3.0x1\_2 Controller x1 Lane(Only RC)
 
 2 PCIe3.0 PHY, data bit 2Lane, PCIe3.0 PHY0 and PCIe3.0 PHY1.
 
@@ -1521,11 +1521,11 @@ The OK3588 is configured with 5 Camera interfaces by default: MIPI\_DPHY0\_RX 4L
 - **Differential trace impedance requirement: 100 Ω ± 10%;**
 - **Single-ended trace impedance requirement: 50 Ω ± 10%;**
 - **Maximum time - delay difference within differential pair: \< 3mil;**
-- **Equal length between clock and data:＜6mil;**
+- **Equal length between clock and data:<6mil;**
 - **Spacing between differential pairs should be > 4 x MIPI trace, and at a minimum, it should be 3 times the MIPI trace;**
-- **Spacing between MIPI and other signals should be＞4 x MIPI trace, and at a minimum, it should be 3 times the MIPI trace;**
-- **For CPHY configuration, maximum delay difference within the group (TRIO \_ A \\ TRIO \_ B \\ TRIO \_ C):＜3mil;**
-- **Length matching requirement between groups (TRIO0\\TRIO1\\TRIO2) should be ＜50mil.**
+- **Spacing between MIPI and other signals should be>4 x MIPI trace, and at a minimum, it should be 3 times the MIPI trace;**
+- **For CPHY configuration, maximum delay difference within the group (TRIO \_ A \\ TRIO \_ B \\ TRIO \_ C):<3mil;**
+- **Length matching requirement between groups (TRIO0\\TRIO1\\TRIO2) should be <50mil.**
 
 ##### **3.5.18.3 CIF**
 
@@ -1539,7 +1539,7 @@ CIF support format:
 
 - Support RAW 8/10/12bit input;
 
-- Support BT1120 YCbCr 422 8/16bit input， single/dual-edge sampling;
+- Support BT1120 YCbCr 422 8/16bit input, single/dual-edge sampling;
 
 - Support 2/4 mixed BT656/BT1120 YCbCr 422 8/16bit input;
 
@@ -1619,17 +1619,17 @@ The CIF interface pull-up and pull-down, and matching design recommendations are
 
 **MCLK Clock Source Options:**
 
-**（1）CIF\_CLKOUT**
+**(1)CIF\_CLKOUT**
 
-**（2）MIPI\_CAMERA0\_CLK**
+**(2)MIPI\_CAMERA0\_CLK**
 
-**（3）MIPI\_CAMERA1\_CLK**
+**(3)MIPI\_CAMERA1\_CLK**
 
-**（4）MIPI\_CAMERA2\_CLK**
+**(4)MIPI\_CAMERA2\_CLK**
 
-**（5）MIPI\_CAMERA3\_CLK**
+**(5)MIPI\_CAMERA3\_CLK**
 
-**（6）MIPI\_CAMERA4\_CLK**
+**(6)MIPI\_CAMERA4\_CLK**
 
 - **The clock level must match the Camera IO level. If not, the level must be matched by level conversion or resistance voltage division;**
 
@@ -1775,7 +1775,7 @@ ESD parasitic capacitance for other signals is recommended to use no more than 1
 
 - **Maximum Skew Within Differential Pair: \< 3mil;**
 
-- **Equal Length Requirement Between Differential Pairs＜200mil;**
+- **Equal Length Requirement Between Differential Pairs<200mil;**
 
 - **Spacing Between Differential Pairs: no less than 7 times the width of the HDMI trace;**
 
@@ -1805,7 +1805,7 @@ eDP\_TX0\_D0P/D0N, eDP\_TX0\_D1P/D1N, eDP\_TX0\_D2P/D2N, eDP\_TX0\_D3P/D3N need 
 **Design Considerations:**
 
 - **The differential impedance of the traces should be controlled within 85 ohms ± 10%;**
-- **The maximum delay difference within each differential pair should be ＜3mil;**
+- **The maximum delay difference within each differential pair should be <3mil;**
 - **The spacing between differential pairs should be at least 4 times the EDP trace width;**
 
 - **The spacing between EDP signals and other signals should be at least 4 times the EDP trace width;**
@@ -1858,7 +1858,7 @@ MIPI D/C-PHY1 support (In C-PHY time mode):
 
 - **Maximum Skew Within Differential Pair: \< 3mil;**
 
-- **Equal length between clock and data＜6mil;**
+- **Equal length between clock and data<6mil;**
 
 - **Recommended equal length between differential pairs: ≥ 4 times the MIPI trace width, and ≥ 3 times the MIPI trace width;**
 
@@ -1899,9 +1899,9 @@ Please refer to section 3.5.15 for the USB pin multiplexing.
 
 - **The trace impedance should be controlled at a differential 100 ohm ± 10% (when used only as a DP interface without multiplexing), and a differential 95 ohm ± 10% (when USB3.0/DP1.4 is multiplexed);**
 
-- **The delay difference within the differential pair should be ＜3mil;**
+- **The delay difference within the differential pair should be <3mil;**
 
-- **Equal Length Requirement Between Differential Pairs＜500mil;**
+- **Equal Length Requirement Between Differential Pairs<500mil;**
 
 - **Spacing Between Differential Pairs:no less than 6 times the width of the DP trace;**
 
@@ -1919,7 +1919,7 @@ The OK3588 multiplexes this group of signals into other functions such as GPIO. 
 
 The BT1120 and BT656 multiplexing relationships are as follows:
 
-|   Pin Name    | BT656（8bit） | BT1120（16bit） |
+|   Pin Name    | BT656(8bit) | BT1120(16bit) |
 | :-----------: | :-----------: | :-------------: |
 | BT1120_CLKOUT |    CLKOUT     |     CLKOUT      |
 |  BT1120_D15   |      --       |       D15       |
@@ -1988,7 +1988,7 @@ Carrier board Connector Dimension:
 
 Table1. Android System Consumption
 
-| **No.** |             **Test Item**              | **SoM Power (W)** | **Development board power（W）** |
+| **No.** |             **Test Item**              | **SoM Power (W)** | **Development board power(W)** |
 | :-----: | :------------------------------------: | :---------------: | :------------------------------: |
 |    1    |      No-load starting peak power       |       7.09        |              10.08               |
 |    2    |       No-load standby peak power       |       1.63        |               4.10               |
@@ -1998,7 +1998,7 @@ Table1. Android System Consumption
 
 Table 2. Linux system power consumption
 
-| **No.** |                   **Test Item**                   | **SoM Power (W)** | **Development board power（W）** |
+| **No.** |                   **Test Item**                   | **SoM Power (W)** | **Development board power(W)** |
 | :-----: | :-----------------------------------------------: | :---------------: | :------------------------------: |
 |    1    |            No-load starting peak power            |       9.00        |               9.60               |
 |    2    |            No-load standby peak power             |       2.37        |               3.60               |

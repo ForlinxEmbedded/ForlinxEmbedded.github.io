@@ -243,7 +243,7 @@ Click **Open**, then click **Yes** in the dialog to access the login prompt.
 Click **Open**, then click **Yes** in the dialog to access the login prompt.
 
 ```text
-Login as：root
+Login as:root
 -sh: /home/root: Is a directory
 root@fl-imx6ull:~#
 ```
@@ -264,7 +264,7 @@ U-Boot main menu options:
 
 | No. | Function |
 | --- | --- |
-| 1 | Display selection (factory default: 7-inch LCD, 1024 脳 600) |
+| 1 | Display selection (factory default: 7-inch LCD, 1024 × 600) |
 | 2 | Touchscreen calibration settings |
 | 9 | U-Boot command line |
 | 0 | Reset |
@@ -778,7 +778,7 @@ root@fl-imx6ull:~# rmmod g_mass_storage
 
 4. Capture YUV images and preview them on the LCD.
 
-   `-d`: device file; `-f`: YUV format; `-s`: 800 脳 448 resolution; `-i`: 25 fps.
+   `-d`: device file; `-f`: YUV format; `-s`: 800 × 448 resolution; `-i`: 25 fps.
 
    ```text
    root@fl-imx6ull:~# fltest_cmd_luvcivew -d /dev/video2 -f yuv -s 800x448 -i 25 	//Select an image size appropriate for the display.
@@ -798,7 +798,7 @@ root@fl-imx6ull:~# rmmod g_mass_storage
 
 5. Capture MJPEG images and preview them on the LCD. Recording occurs simultaneously; the AVI file is saved in the current directory and can be played with a standard media player.
 
-   `-d`: device file; `-f`: JPG format; `-s`: 800 脳 448 resolution; `-i`: 30 fps.
+   `-d`: device file; `-f`: JPG format; `-s`: 800 × 448 resolution; `-i`: 30 fps.
 
    ```text
    root@fl-imx6ull:~# fltest_cmd_luvcivew -d /dev/video2 -f jpg -s 800x448 -i 30
@@ -1024,7 +1024,7 @@ root@fl-imx6ull:~# fec 20b4000.ethernet eth0: Link is Up - 100Mbps/Full - flow c
 - **Default account: `root`, with no password.**
 - **Default `eth0` IP address: 192.168.0.232.**
 
-Verify network connectivity before testing. See Section 3.1.3, Ethernet Tests. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.3  鏈夌嚎缃戠粶娴嬭瘯>)
+Verify network connectivity before testing. See Section 3.1.3, Ethernet Tests.
 
 1. Set the `root` password. This example uses `forlinx`.
 
@@ -1159,7 +1159,7 @@ The following procedure tests wireless connectivity in station (STA) mode:
    Successfully initialized wpa_supplicant
    rfkill: Cannot open RFKILL controRTL871X: set bssid:00:00:00:00:00:00
    l device
-   RTL871X: set ssid [g鈻抜sQ鈻扟鈻?秃鈻掆枓鈻掆枓F|鈻扵鈻掆枓vZ.c3鈻捝氿瀸?鈻掆枓鈻掆枓] fw_state=0x00000008
+   RTL871X: set ssid [<SSID>] fw_state=0x00000008
    ioctl[SIOCSIWAP]: Operation not permitted
    ioctl[SIOCGIWSCAN]: Resource temporarily unavailable
    ioctl[SIOCGIWSCAN]: Resource temporarily unavailable
@@ -1738,7 +1738,7 @@ root@fl-imx6ull:~# fltest_cmd_wdt /dev/watchdog settimeout 60 &
 
 The timeout is configurable. For a 10-second timeout, replace 60 with 10. The minimum configurable reset interval is 2 s.
 
-**Periodic Watchdog Servicing Test** 鈥?Configure a reset if the watchdog is not serviced within 10 s. With `keepalive`, the test services the watchdog every 2 s. Terminating the background `wdttest` process causes a timeout reset within 10 s.
+**Periodic Watchdog Servicing Test** — Configure a reset if the watchdog is not serviced within 10 s. With `keepalive`, the test services the watchdog every 2 s. Terminating the background `wdttest` process causes a timeout reset within 10 s.
 
 ```text
 root@fl-imx6ul:~# fltest_cmd_wdt /dev/watchdog keepalive 10 &
@@ -1877,7 +1877,7 @@ Playing WAVE 'record.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo
 
 ##### 3.1.8.2 Speaker Test
 
-The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, CON16 and CON17. They can drive two 8 惟 speakers with a maximum output power of 1 W. For a higher-power external amplifier, use the headphone output, not the speaker output. Disconnect headphones before testing the speakers:
+The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, CON16 and CON17. They can drive two 8 Ω speakers with a maximum output power of 1 W. For a higher-power external amplifier, use the headphone output, not the speaker output. Disconnect headphones before testing the speakers:
 
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/34.jpeg)
@@ -1897,7 +1897,8 @@ Playing /forlinx/audio/test.mp3.
 libavformat version 57.25.100 (internal)
 Audio only file format detected.
 Load subtitles in /forlinx/audio/
-鈥︹€?```
+...
+```
 
 ##### 3.1.8.3 Video Playback Test
 
@@ -1905,7 +1906,7 @@ The CPU has no hardware multimedia decoder and limited processing resources, res
 
 `-fs`: full-screen playback; `-vo fdbdev`: framebuffer video driver (as stated in the source); `/forlinx/video/test.mp4`: video file. Run `mplayer --help` for details.
 
-​```text
+```text
 root@fl-imx6ull:~# mplayer -fs -vo fbdev /home/root/test.mp4
 Creating config file: /home/root/.mplayer/config
 MPlayer 1.3.0-5.3.0 (C) 2000-2016 MPlayer Team
@@ -1959,7 +1960,7 @@ Press Ctrl+C to stop playback, or wait until `Exiting... (End of file)` appears.
 
 **Note:**
 
-- **The OKMX6ULL supports OV9650 resolutions of 320 脳 240 and 640 脳 480, but not 1280 脳 1024.**
+- **The OKMX6ULL supports OV9650 resolutions of 320 × 240 and 640 × 480, but not 1280 × 1024.**
 - **Image capture and preview are supported; autofocus is not supported.**
 - **The `ov9650.c` source is not currently released. The kernel module and application are provided in the Linux/test programs directory (`Linux/test program`).**
 
@@ -2126,7 +2127,7 @@ This example tests UART2 by exchanging data between the board and a PC serial te
 
    ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-manual-en/39.png)
 
-4. Follow the procedure in Section 3.1.10, UART Test. [Source reference](<https://forlinx-book.yuque.com/okypkp/mqahl1/dobwbkp048bk4ipa#_3.1.10  UART涓插彛娴嬭瘯>)
+4. Follow the procedure in Section 3.1.10, UART Test.
 
 #### 3.1.12 FlexCAN Test
 
@@ -2224,12 +2225,12 @@ List input devices:
 ```text
 root@fl-imx6ull:~# export DISPLAY=:0.0
 root@fl-imx6ull:~# DISPLAY=:0 xinput list
-鈳?Virtual core pointer                          id=2    [master pointer  (3)]
-鈳?  鈫?Virtual core XTEST pointer                id=4    [slave  pointer  (2)]
-鈳?  鈫?iMX6UL TouchScreen Controller             id=6    [slave  pointer  (2)]
-鈳?  鈫?goodix-ts                                 id=7    [slave  pointer  (2)]
-鈳?Virtual core keyboard                         id=3    [master keyboard (2)]
-    鈫?Virtual core XTEST keyboard               id=5    [slave  keyboard (3)]
+⎡ Virtual core pointer                          id=2    [master pointer  (3)]
+├   ↳ Virtual core XTEST pointer                id=4    [slave  pointer  (2)]
+├   ↳ iMX6UL TouchScreen Controller             id=6    [slave  pointer  (2)]
+├   ↳ goodix-ts                                 id=7    [slave  pointer  (2)]
+⎣ Virtual core keyboard                         id=3    [master keyboard (2)]
+    ↳ Virtual core XTEST keyboard               id=5    [slave  keyboard (3)]
 ```
 
 Display information for device ID 6 (resistive touchscreen):
@@ -2265,7 +2266,7 @@ Device 'iMX6UL TouchScreen Controller':
         Evdev Drag Lock Buttons (257):  0
 ```
 
-**Note:** **The 8-inch and 10.4-inch resistive touchscreens (both 800 脳 600) have different touch orientations when calibrated with `xinput_calibrate`. The 8-inch orientation is the default. For the 10.4-inch display, swap the X and Y axes as follows.**
+**Note:** **The 8-inch and 10.4-inch resistive touchscreens (both 800 × 600) have different touch orientations when calibrated with `xinput_calibrate`. The 8-inch orientation is the default. For the 10.4-inch display, swap the X and Y axes as follows.**
 
 Run:
 
@@ -2440,28 +2441,28 @@ The board supports command-line CPU frequency adjustment.
 #### 3.1.17 CPU Temperature
 
 **Notes:**
-- **The CPU junction temperature setting in U-Boot is 105 掳C.**
-- **With default kernel settings, the CPU reduces its frequency above 85 掳C and restarts above 105 掳C.**
+- **The CPU junction temperature setting in U-Boot is 105 °C.**
+- **With default kernel settings, the CPU reduces its frequency above 85 °C and restarts above 105 °C.**
 
 Read the current CPU temperature:
 
 ```text
 root@fl-imx6ull:~# cat /sys/class/thermal/thermal_zone0/temp
-51890                                 //Temperature: 51.890 掳C (51890/1000).
+51890                                 //Temperature: 51.890 °C (51890/1000).
 ```
 
 Read the kernel CPU throttling temperature threshold:
 
 ```text
 root@fl-imx6ull:~#  cat /sys/devices/virtual/thermal/thermal_zone0/trip_point_0_temp
-85000		                               //Temperature: 85 掳C
+85000		                               //Temperature: 85 °C
 ```
 
 Read the kernel CPU restart temperature threshold:
 
 ```text
 root@fl-imx6ull:~#  cat /sys/devices/virtual/thermal/thermal_zone0/trip_point_1_temp
-105000		                                //Temperature: 105 掳C
+105000		                                //Temperature: 105 °C
 ```
 
 #### 3.1.18 Bluetooth Test
@@ -2635,7 +2636,7 @@ IMG_20210710_103755.jpg
 root@imx6ulevk:~# obexctl	                                   //Start the obexd daemon
 [NEW] Client /org/bluez/obex
 [obex]# connect BC:2E:F6:57:30:68		                           //Connect to the target Bluetooth device
-鈥︹€?rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+... rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
 [NEW] Session /org/bluez/obex/client/session0 [default]
 [NEW] ObjectPush /org/bluez/obex/client/session0
 Connection successful
@@ -2783,7 +2784,7 @@ Click **record**, speak into the microphone for several seconds, and click **sto
 
 **Playback Test**
 
-The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, P5 and P6. They can drive two 8 惟 speakers with a maximum output power of 1 W. Use the headphone output, not the speaker output, to connect a higher-power external amplifier.
+The WM8960 integrated Class-D amplifier outputs are routed to two white XH2.54-2P connectors, P5 and P6. They can drive two 8 Ω speakers with a maximum output power of 1 W. Use the headphone output, not the speaker output, to connect a higher-power external amplifier.
 
 Connect headphones or speakers, click **add** to select an audio file, and click **play**. Audible playback confirms operation.
 
@@ -3244,13 +3245,14 @@ root@fl-imx6ull:~# nandwrite -p /dev/mtd4 /run/media/sda1/target/zImage
 Writing data to block 0 at offset 0x0
 Writing data to block 1 at offset 0x20000
 Writing data to block 2 at offset 0x40000
-鈥?```
+...
+```
 
 **Device Tree Update**
 
 256 MB NAND configuration:
 
-​```text
+```text
 root@fl-imx6ull:~# flash_erase /dev/mtd3 0 0
 Erasing 128 Kibyte @ 2e0000 -- 100 % complete
 root@fl-imx6ull:~# nandwrite -s 0x80000 -p /dev/mtd3 /run/media/sda1/target/okmx6ull-s-nand.dtb

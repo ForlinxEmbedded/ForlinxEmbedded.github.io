@@ -269,7 +269,7 @@ Click "Open", the following dialog box will appear, click "Yes" to enter the log
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Linux5_10_209_User_Manual/1718954728936_f3f3edb5_5891_4323_b079_34f7601d46b9.png)
 
 ```plain
-Login as：forlinx
+Login as:forlinx
 root@192.168.0.232's password:          //Follow the prompts to enter the account "forlinx" and the password "forlinx"
 root@ok3588-buildroot:~#
 ```
@@ -882,7 +882,7 @@ root@ok3588-buildroot:~# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_availa
 408000  600000  816000  1008000  1200000  1416000  1608000  1800000
 ```
 
-2. Set to user mode and modify the frequency to 1800000：
+2. Set to user mode and modify the frequency to 1800000:
 
 ```plain
 root@ok3588-buildroot:/# echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
@@ -1270,7 +1270,7 @@ root@ok3588-buildroot:/# dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 3.29881 s, 159 MB/s
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1626,7 +1626,7 @@ Connection successful
 + **Some IoT cards require a dedicated account number and password when dialing, and users adjust the commands according to the situation;**
 + **The Quectel CM --help command allows you to see the meaning of the relevant parameters.**
 
-OK3588 supports 4G module EM05 and 5G RM500U RM500Q； before the development board startup， access the 4G/5G m, insert the SIM card, and start the development board.
+OK3588 supports 4G module EM05 and 5G RM500U RM500Q; before the development board startup, access the 4G/5G m, insert the SIM card, and start the development board.
 
 1. After connecting the module and powering up the board and module, check the USB status through the lsusb command.
 
@@ -1925,7 +1925,7 @@ root@ok3588-buildroot:/# fltest_extgpio.sh GPIO_P17 1	//GPIO_P17 pull up
 root@ok3588-buildroot:/# fltest_extgpio.sh GPIO_P17 0	//GPIO_P17 pull down
 ```
 
-**Note: fltest\_extgpio.sh can only test IO extended chip pins， OK3588 soc GPIO pins should be tested using the fltest\_gpio.sh script.**
+**Note: fltest\_extgpio.sh can only test IO extended chip pins, OK3588 soc GPIO pins should be tested using the fltest\_gpio.sh script.**
 
 ### 4.26 Adding Boot-up Scripts
 
@@ -2421,9 +2421,9 @@ Input-params 3A parameter setting
 
 The test methods for the OV13855 are essentially the same as those for the UVC Camera. This section takes OV13855 as an example for testing
 
-CAM1：platform:rkisp0-vir0
+CAM1:platform:rkisp0-vir0
 
-CAM2：platform:rkisp0-vir1
+CAM2:platform:rkisp0-vir1
 
 ##### **5.4.2.1 Camera Recognition Detection and Format Support Queries**
 
@@ -2583,11 +2583,11 @@ Freeing pipeline ...
 
 **Camera Corresponding Node**
 
-**CAM3 ：rkcif-mipi-lvds2**
+**CAM3 :rkcif-mipi-lvds2**
 
-**CAM4 ：rkcif-mipi-lvds4**
+**CAM4 :rkcif-mipi-lvds4**
 
-**CAM5 ：rkcif-mipi-lvds5**
+**CAM5 :rkcif-mipi-lvds5**
 
 **Take testing CAM5 as an example.**
 
@@ -2677,7 +2677,7 @@ rkcif-mipi-lvds (platform:rkcif):
 Format Support Queries
 
 ```plain
-root@ok3588-buildroot:/# v4l2-ctl --list-formats-ext -d /dev/video73//查看HDMI RX支持的格式
+root@ok3588-buildroot:/# v4l2-ctl --list-formats-ext -d /dev/video73// Check the formats supported by HDMI RX
 ioctl: VIDIOC_ENUM_FMT
         Type: Video Capture Multiplanar
 
@@ -2732,7 +2732,7 @@ OK3588-C development board currently supports both OTG and TF card programming. 
 
 #### 6.1.1 OTG Driver Installation
 
-️<font style="color:#000000;"> Path：OK3588-C（Linux）user information\\Linux\\tool</font>DriverAssitant\_v5.11.zip</font>
+️<font style="color:#000000;"> Path:OK3588-C(Linux)user information\\Linux\\tool</font>DriverAssitant\_v5.11.zip</font>
 
 Extract the above path file to any directory and run it with administrator privileges
 
@@ -2748,7 +2748,7 @@ Click "Driver Installation”
 
 ##### **6.1.2.1 RKDevTool Flashing Test**
 
-<font style="color:#000000;"> Path：OK3588-C（Linux）user information\\Linux\\tool</font>RKDevTool\_Release\_v2.84.zip</font>
+<font style="color:#000000;"> Path:OK3588-C(Linux)user information\\Linux\\tool</font>RKDevTool\_Release\_v2.84.zip</font>
 
 It is a development tool provided by Rockchip Micro. Unzip it to a full English path before use, connect the TYPE-C0 port of the development board and the host computer with a Type-C cable, press and hold the recovery key of the development board and don't release it, then press the reset key to reset the system, and release the recovery key after about two seconds. There will be prompts on the Rockchip development tool : loader device found
 

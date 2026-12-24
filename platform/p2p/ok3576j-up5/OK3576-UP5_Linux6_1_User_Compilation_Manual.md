@@ -575,7 +575,7 @@ forlinx@ubuntu:~/work/OK3576-linux-source$ tree -L 1
 | File| Path|
 |----------|----------|
 | U-Boot Default Configuration File:| OK3576-linux-source/u-boot/configs/OK3576-C\_defconfig|
-| Camera Configuration Device Tree File：| OK3576-linux-source/kernel-6.1/arch/arm64/boot/dts/rockchip/OK3576-UP5-cam.dtsi|
+| Camera Configuration Device Tree File:| OK3576-linux-source/kernel-6.1/arch/arm64/boot/dts/rockchip/OK3576-UP5-cam.dtsi|
 | Configuration Device Tree File:| OK3576-linux-source/kernel-6.1/arch/arm64/boot/dts/rockchip/OK3576-UP5-common.dtsi|
 | Top-level Device Tree File:| OK3576-linux-source/kernel-6.1/arch/arm64/boot/dts/rockchip/OK3576-UP5-linux.dts|
 | Kernel Configuration File| OK3576-linux-source/kernel-6.1/arch/arm64/configs/OK3576-UP5-linux\_defconfig|
@@ -795,7 +795,7 @@ Interface Operation:
 |----------|----------|
 | **Direction keys ↑↓**| Move the cursor up and down|
 | **Enter**| Enter submenu / Select item|
-| **Space**| Toggle option status （`[ ]` → `[*]` → `< >` → \`\`）|
+| **Space**| Toggle option status (`[ ]` → `[*]` → `< >` → \`\`)|
 | **Esc Esc**| Return to upper menu / Exit|
 | **/**| Search configuration items (enter keywords)|
 | **?**| Display help information for the current option|
@@ -811,7 +811,7 @@ Meaning of Symbols
 | `--->`| With sub-menu|
 | `(NEW)`| Newly added configuration item:|
 
-Menu Categories：
+Menu Categories:
 
 ```bash
 Target options          # Target architecture (ARM/x86/MIPS, etc.), CPU model
@@ -1097,10 +1097,10 @@ After the connection is successful, you can start debugging officially.
 
 | File | Select the debugging file |
 |----------|----------|
-| list（l） | List source code |
-| break（b) | Set breakpoint |
-| info breakpoints（info b) | List breakpoints |
-| continue（c) | Resume program execution until a breakpoint is triggered or the program ends |
+| list(l) | List source code |
+| break(b) | Set breakpoint |
+| info breakpoints(info b) | List breakpoints |
+| continue(c) | Resume program execution until a breakpoint is triggered or the program ends |
 | print(p) | Print a variable or variable address |
 | quit(q) | Exit GDB mode |
 
@@ -1292,7 +1292,7 @@ Once the Build progress bar in the bottom-right corner has completed, this indic
 ```bash
 forlinx@ubuntu:~/work/OK3576-linux-source/app/forlinx/flapp_out/debug/bin $ ls
 total 64
--rwxrwxr-x 1 forlinx forlinx 63120 11月 4 19:15 fltest_qt_watchdog
+-rwxrwxr-x 1 forlinx forlinx 63120 Nov  4 19:15 fltest_qt_watchdog
 ```
 
 Copy the compiled executable file to the board via a USB drive, FTP, or other methods. Once copied to the development board, run the test.

@@ -90,7 +90,7 @@ In addition to the above basic functions, the extended version of FCU1501 embedd
 | Software Support | Description|
 |----------|----------|
 | OS| Linux-6.1.99|
-| Filesystem| Forlinx Base22.04 （Ubuntu22.04）|
+| Filesystem| Forlinx Base22.04 (Ubuntu22.04)|
 | GCC| 11.4.0|
 | RS485/RS232| With 485 test examples|
 | Network Protocols| TCP/IP, UDP,DHCP,TFTP,FTP, SSH, Web, Nginx, HTTP, IPtables, SQLite|
@@ -152,7 +152,7 @@ The terminal definitions are as follows:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/resources/solutions/FCU1501_User_Manual_FlBase22_04/1787715235752_8b1fd0cb_bb5f_4eff_8aac_c5ff15bfa757.png)
 
-9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V；
+9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V;
 
 The terminal definitions are as follows:
 
@@ -188,7 +188,7 @@ FCU1501 Front Interface Diagram (Basic Version)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/resources/solutions/FCU1501_User_Manual_FlBase22_04/1787715236287_4f784df0_94ab_4d55_92d1_1be54b813e88.png)
 
-FCU1501 Front Interface Diagram（Extended Version）
+FCU1501 Front Interface Diagram(Extended Version)
 
 **Note: The Standard Version does not include the upper-row interfaces shown on the front panel of the Extended Version. Therefore, the Extended Version is used as the example in this document.**
 
@@ -238,13 +238,13 @@ The terminal definitions are as follows:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/resources/solutions/FCU1501_User_Manual_FlBase22_04/1787715237197_7b7a97cc_595f_4c1c_b5c8_d096e01aeed0.png)
 
-1 x multiplexed RS485/RS232, 3.81 mm pitch；
+1 x multiplexed RS485/RS232, 3.81 mm pitch;
 
 The terminal definitions are as follows:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/resources/solutions/FCU1501_User_Manual_FlBase22_04/1787715237271_2ce9900e_3ca8_439d_aa7e_25951ba33223.png)
 
-1 x multiplexed RS485/RS232, 3.81 mm pitch；
+1 x multiplexed RS485/RS232, 3.81 mm pitch;
 
 The terminal definitions are as follows:
 
@@ -802,7 +802,7 @@ Modify the MAC address
 
 ```plain
 root@FCU1501:/#  ifconfig eth0 down
-root@FCU1501:/# ifconfig eth0 hw ether 08:90:90:90:90:90  //eth0 mac设为08:90:90:90:90:90   
+root@FCU1501:/# ifconfig eth0 hw ether 08:90:90:90:90:90  // Set the eth0 MAC address to 08:90:90:90:90:90   
 root@FCU1501:/# ifconfig eth0
 eth0      Link encap:Ethernet  HWaddr 08:90:90:90:90:90
           inet addr:192.168.1.120  Bcast:192.168.1.255  Mask:255.255.255.0
@@ -928,7 +928,7 @@ http {
 
 After completing the above configuration adjustments, when the backend service is running normally, accessing the URL 
 
-[http://192.168.1.232/api/test](http://192.168.1.232/api/test，即请求被转发到http://127.0.0.1:3000/test，返回后端服务的响应。) in the browser will forward the request to http://127.0.0.1:3000/test, and return the response from the backend service.
+[http://192.168.1.232/api/test](http://192.168.1.232/api/test) in the browser will forward the request to http://127.0.0.1:3000/test and return the response from the backend service.
 
 #### 2.13.6 FTP Service
 
@@ -964,7 +964,7 @@ rtk_btusb              54530  0
 If 8733bu does not show up in the lsmod output, indicating the module is not loaded, use the following commands to load it manually:
 
 ```plain
-root@FCU1501:/# insmod /lib/modules/$(uname -r)/kernel/drivers/net/wireless/realtek/rtl8733BU/8733bu.ko     /*加载8733bu*/
+root@FCU1501:/# insmod /lib/modules/$(uname -r)/kernel/drivers/net/wireless/realtek/rtl8733BU/8733bu.ko     /* Load 8733bu */
 ```
 
 2.14.1.3 Configure Wi-Fi
@@ -1122,16 +1122,16 @@ Authorize service
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): yes
 Authorize service
 [agent] Authorize service 0000110d-0000-1000-8000-00805f9b34fb (yes/no): yes
-[2526534850的Xiaomi 14]#
+[Xiaomi 14 (2526534850)]#
 ```
 
 View and remove connected devices:
 
 ```plain
 [bluetooth]# devices								//View connected Bluetooth device
-Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
 [bluetooth]# remove FC:5B:8C:1A:A8:66                 //Remove the device
-[DEL] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+[DEL] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
 Device has been removed
 ```
 
@@ -1150,7 +1150,7 @@ Discovery started
 [NEW] Device 46:4D:03:3A:D3:FE 46-4D-03-3A-D3-FE
 [CHG] Device 46:4D:03:3A:D3:FE RSSI: -84
 [NEW] Device 55:0F:2A:2D:1B:AC 55-0F-2A-2D-1B-AC
-[NEW] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14 
+[NEW] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850) 
 [bluetooth]# scan off		                                         //Stop searching
 [bluetooth]# pair FC:5B:8C:1A:A8:66                                 //Paired bluetooth
 Attempting to pair with FC:5B:8C:1A:A8:66
@@ -1593,7 +1593,6 @@ Hello World from Python 3.11!
 The FCU1501 file system has built-in support libraries for QT5. The specific view operation is as follows:
 
 ```plain
-​```plain
 root@FCU1501:/# find -name qt5  // Search the entire system recursively for all paths named "qt5", and return the following 4 matching directories
 ./usr/include/arm-linux-gnueabihf/qt5  // Qt5 header file directory for 32-bit ARM hard-float architecture, storing all Qt component development header files
 ./usr/share/qt5  // Qt5 public resource directory, holding cross-architecture shared data such as documentation, configuration templates and auxiliary scripts
@@ -1611,7 +1610,6 @@ xcbglintegrations  # XCB platform OpenGL graphic rendering integration plug-ins,
 egldeviceintegrations         # EGL device platform integration plug-ins, adapted for the hardware rendering environment of embedded no-display (headless) devices
 platformthemes         # Platform theme plug-ins, used to adapt the Qt interface to the system native theme style and style configuration
 sqldrivers         # Database driver plug-ins, providing Qt SQL modules with access capabilities for different databases such as SQLite and MySQL
-​```
 ```
 
 ### 2.28 MQTT
@@ -1633,7 +1631,7 @@ Usage: mosquitto [-c config_file] [-d] [-h] [-p port]
       any logging options given in the config file.
 
 See https://mosquitto.org/ for more information.
-root@FCU1501:/# ls /usr/bin/ | grep mosquitto   #所支持MQTT客户端工具
+root@FCU1501:/# ls /usr/bin/ | grep mosquitto   # Supported MQTT client tools
 mosquitto_ctrl
 mosquitto_passwd
 mosquitto_pub

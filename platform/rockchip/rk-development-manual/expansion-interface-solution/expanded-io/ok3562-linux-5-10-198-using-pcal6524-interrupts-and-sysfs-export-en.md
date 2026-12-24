@@ -37,8 +37,8 @@ index f978daea4..4e0570d29 100644
 @@ -285,6 +285,7 @@ CONFIG_GPIO_SYSFS=y
  CONFIG_GPIO_GENERIC_PLATFORM=y
  CONFIG_GPIO_SYSCON=y
- CONFIG_GPIO_PCA953X=y                         //原有配置
-+CONFIG_GPIO_PCA953X_IRQ=y                     //新添配置
+ CONFIG_GPIO_PCA953X=y                         // Existing configuration
++CONFIG_GPIO_PCA953X_IRQ=y                     // Newly added configuration
  CONFIG_POWER_RESET_GPIO=y
  CONFIG_POWER_RESET_GPIO_RESTART=y
  CONFIG_SYSCON_REBOOT_MODE=y

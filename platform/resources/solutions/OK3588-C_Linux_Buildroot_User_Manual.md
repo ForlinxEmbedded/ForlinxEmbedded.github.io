@@ -46,7 +46,7 @@ Key Differences:
 | GPU                                                   | Mali-G610 MC4                                                | Mali-G610 MP4                                                | Suffixes differ (MC4 vs MP4), but both feature a quad-core configuration. |
 | Memory Support                                        | LPDDR4/LPDDR4X/LPDDR5 | LPDDR4/LPDDR4X/LPDDR5/LPDDR5X | RK3588S2 supports **LPDDR5X**                                |
 | USB                                                   | • USB OTG0 3.1/2.0/Typec   <br />• USB OTG1 3.1/2.0/Typec <br />  • 2x USB Host 2.0 | • USB OTG 3.1/2.0/Typec   <br />• 2x USB Host 2.0 | Only 1 x USB OTG interface is retained on RK3588S2.          |
-| PCIe/SATA | • SATA3/PCIe2.1/USB3Host（1group）  <br />• 2x SATA3/PCIe2.1   <br />• **PCIe3.0（independent）** | • SATA3/PCIe2.1/USB3Host（1 Group）  <br/>• SATA3/PCIe2.1（1 Group）  <br/>• **No independent PCIe3.0** | 1 x SATA/PCIe combined interface and the independent PCIe 3.0 controller are removed from the RK3588S2. |
+| PCIe/SATA | • SATA3/PCIe2.1/USB3Host(1group)  <br />• 2x SATA3/PCIe2.1   <br />• **PCIe3.0(independent)** | • SATA3/PCIe2.1/USB3Host(1 Group)  <br/>• SATA3/PCIe2.1(1 Group)  <br/>• **No independent PCIe3.0** | 1 x SATA/PCIe combined interface and the independent PCIe 3.0 controller are removed from the RK3588S2. |
 | Ethernet                                              | 2x Giga-Ethernet | 1x Giga-Ethernet | 1 x single Gigabit Ethernet MAC is reserved on the RK3588S2. |
 | Multimedia Interfaces                                 | • 2x MIPI-CSI D/CPHY   <br />• 2x MIPI-DSI DPHY   <br />• 2x HDMI2.1 TX/eDP1.3   <br />• 2x DP1.4 (Combo with USB3)   <br />• **HDMI RX 2.0** | • 1x MIPI-CSI DPHY 4L/CPHY 3L  <br /> • 4x MIPI-CSI DPHY 2L   <br />• 2x MIPI-DSI DPHY 4 Lane  <br /> • HDMI2.1 TX/eDP1.3 4 Lane   <br />• DP1.4 4 Lane (Combo with USB3)   <br />• No HDMI RX | The RK3588 features a unique HDMI RX input function, which is not supported on the RK3588S2.  <br/>There are differences in the combination of CSI/DSI interfaces. |
 
@@ -81,9 +81,9 @@ FET3588J-C and FET3588J-C2 SoM frequency description:
 | | Normal Mode| Overclock Mode|
 |----------|----------|----------|
 | Maximum CPU A76 Frequency (GHz)| 1.6| 2.0|
-| Maximum CPU A55 Frequency (GHz） | 1.3| 1.7|
-| Maximum GPU Frequency（MHz） | 700| 850|
-| Maximum NPU Frequency（MHz） | 800| 950|
+| Maximum CPU A55 Frequency (GHz) | 1.3| 1.7|
+| Maximum GPU Frequency(MHz) | 700| 850|
+| Maximum NPU Frequency(MHz) | 800| 950|
 
 **Normal Mode** indicates that the chip operates within safe voltage and frequency parameters. For industrial applications, it is advisable to maintain Normal Mode to ensure long-term chip reliability.
 
@@ -151,7 +151,7 @@ Login methods: Serial login and network login.
 
 ##### 3.2.1 Serial Port Debug
 
-The OK3588 platform features a Type-C port for serial debugging and an on-board USB-to-UART chip. No additional USB-to-serial debugging tool is required（ CP210x）, making the setup simple and convenient.
+The OK3588 platform features a Type-C port for serial debugging and an on-board USB-to-UART chip. No additional USB-to-serial debugging tool is required( CP210x), making the setup simple and convenient.
 
 + Settings: Baud rate 115200, 8 data bits, 1 stop bit, no parity/flow;
 + Software Requirements:  A serial terminal application must be installed on the PC Windows. There are various terminal programs available, and you may choose any one you are familiar with;
@@ -357,7 +357,7 @@ If you encounter an issue, check the USB connection and restart the device; veri
 Before flashing firmware via USB OTG, please prepare:
 
 + Type-C cable
-+ TF card（16G）
++ TF card(16G)
 + 12V DC power supply
 
 Please download from the Resource Download ([https://www.forlinx.net/resources/download-center.html](https://www.forlinx.net/resources/download-center.html)). Navigate to either the “OK3588-C/C2” or “OK3588S2-C” section based on your SoM model, . There is “SDDiskTool\_v1.78.zip” under "TOOLS"->“Flashing Tool”. Download the zip package and extract it to the current directory.
@@ -896,7 +896,7 @@ Using libraw as an example, navigate within the menuconfig interface to Target p
 
 Run the following command to compile buildroot individually:
 
-buildroot：
+buildroot:
 
 ```plain
 ./build.sh buildroot
@@ -933,7 +933,7 @@ Navigate to the home directory of your compilation environment and obtain thecro
 wget 'https://github.com/FLembedded/buildroot_dl/releases/download/buildroot_sdk/buildroot-sdk.tar.gz'
 ```
 
-Extract`buildroot-sdk.tar.gz`：
+Extract`buildroot-sdk.tar.gz`:
 
 ```plain
 forlinx@ubuntu:~$ tar -zvxf  buildroot-sdk.tar.gz
@@ -975,7 +975,7 @@ Some tips:
 * To build CMake-based projects, use the "cmake" alias
 ```
 
-- Cross compile, take the Forlinx watchdog test program as an example, and enter the directory  `OK-linux-source/app/forlinx/forlinx_cmd/fltest_watchdog`：
+- Cross compile, take the Forlinx watchdog test program as an example, and enter the directory  `OK-linux-source/app/forlinx/forlinx_cmd/fltest_watchdog`:
 
 
 ```plain
@@ -1570,7 +1570,7 @@ root@OK3588-C-buildroot:/# systemctl restart systemd-networkd
 
 **3.1.2 Static IP**
 
-You can modify the default IP address by modifying the following configuration file:`/etc/systemd/network/10-eth0.network`。
+You can modify the default IP address by modifying the following configuration file:`/etc/systemd/network/10-eth0.network`.
 
 ```plain
 root@OK3588-C-buildroot:/# vi /etc/systemd/network/10-eth0.network  
@@ -1591,7 +1591,7 @@ Gateway is used to specify the gateway.
 
 DNS is used to specify the name resolution server.
 
-Restart the network service after the setup is completed。
+Restart the network service after the setup is completed.
 
 ```plain
 root@OK3588-C-buildroot:/# systemctl restart systemd-networkd
@@ -1753,8 +1753,8 @@ The RK3588 uses a small and large core architecture and integrates four Cortex-A
 
 | SoM Type                 | SoM No.     | Frequency modulation strategy                                |
 | ------------------------ | ----------- | ------------------------------------------------------------ |
-| Cortex-A55（small core） | cpu0 ~ cpu3 | Share the same frequency domain, adjust any core frequency, and change the other three cores synchronously. |
-| Cortex-A76（large core） | cpu4 ~ cpu7 | Independent frequency modulation of each core without mutual influence |
+| Cortex-A55(small core) | cpu0 ~ cpu3 | Share the same frequency domain, adjust any core frequency, and change the other three cores synchronously. |
+| Cortex-A76(large core) | cpu4 ~ cpu7 | Independent frequency modulation of each core without mutual influence |
 
 **⚠️Note: The A55 small core must operate at a frequency equal to or greater than that of the A76 large core; please keep this constraint in mind when configuring the system.**
 
@@ -1768,17 +1768,17 @@ root@OK3588-C-buildroot:~# cat /sys/devices/system/cpu/cpu4/cpufreq/scaling_avai
 interactive conservative ondemand userspace powersave performance schedutil
 ```
 
-**interactive**：Designed for mobile devices such as Android.
+**interactive**:Designed for mobile devices such as Android.
 
-**ondemand**：Dynamically adjust based on current CPU usage.
+**ondemand**:Dynamically adjust based on current CPU usage.
 
-**conservative**：Similar to ondemand, but the frequency adjustment is smoother. The frequency is stepped up or down rather than jumping directly to the highest.
+**conservative**:Similar to ondemand, but the frequency adjustment is smoother. The frequency is stepped up or down rather than jumping directly to the highest.
 
-**userspace**：Delegate frequency control to userspace programs.
+**userspace**:Delegate frequency control to userspace programs.
 
-**powersave**：Set the CPU frequency to the minimum fixed value.
+**powersave**:Set the CPU frequency to the minimum fixed value.
 
-**performance**：Set the CPU frequency to the maximum fixed value.
+**performance**:Set the CPU frequency to the maximum fixed value.
 
 **schedutil**: Tightly integrated with the Linux scheduler (such as CFS), it dynamically adjusts frequency by leveraging the CPU utilization information (util\_avg) provided by the scheduler.
 
@@ -1870,13 +1870,13 @@ gt9xx_dsi0: gt9xx@14 {
 };
 ```
 
-**interrupt-parent**：Specifies the GPIO3 module as the interrupt controller.
+**interrupt-parent**:Specifies the GPIO3 module as the interrupt controller.
 
-**interrupts**：Interrupt number and trigger type. RK\_PC0 denotes the PC0 pin of GPIO3, with the interrupt triggered by a falling edge.
+**interrupts**:Interrupt number and trigger type. RK\_PC0 denotes the PC0 pin of GPIO3, with the interrupt triggered by a falling edge.
 
-**irq-gpio**：Specifies the GPIO pin for the interrupt.
+**irq-gpio**:Specifies the GPIO pin for the interrupt.
 
-**pinctrl node**：\<3 RK\_PB7 RK\_FUNC\_GPIO \&pcfg\_pull\_none> indicates that GPIO3\_B7 is configured for I/O functionality.
+**pinctrl node**:\<3 RK\_PB7 RK\_FUNC\_GPIO \&pcfg\_pull\_none> indicates that GPIO3\_B7 is configured for I/O functionality.
 
 ###### 2.2 Extend GPIO
 
@@ -1884,14 +1884,14 @@ The OK3588-C carrier board features a TCA6424 chip acting as an I/O expander, wh
 
 The device tree nodes for the GPIO expansion are located at:
 
-OK3588-C/3588-C2 ：`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`
+OK3588-C/3588-C2 :`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`
 
-OK3588S2-C：`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
+OK3588S2-C:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
 ```plain
 &i2c2 {
 	status = "okay";
-	// extend GPIO：TCA6424
+	// extend GPIO:TCA6424
 	extio: tca6424@23 {
 		compatible = "ti,tca6424";
 		reg = <0x23>;
@@ -1922,7 +1922,7 @@ Select the "OK3588-C/C2" or "OK3588S2-C" page according to the model no., then g
 
 **3.1.1 Pin Calculation Method**
 
-RK3588 have 5 GPIO bank：GPIO0~GPIO4，Each group was numbered A0~A7, B0~B7, C0~C7, and D0~D7.
+RK3588 have 5 GPIO bank:GPIO0~GPIO4,Each group was numbered A0~A7, B0~B7, C0~C7, and D0~D7.
 
 The naming convention for GPIOs is GPIOn\_xy, where x can be A, B, C, or D. In the GPIO numbering calculation, A corresponds to 1, B to 2, C to 3, and D to 4.
 
@@ -2026,7 +2026,7 @@ I2C tools (commonly written as i2c-tools) is a toolkit specifically designed for
 
 ###### 3.1 i2cdetect
 
-Scan the I2C bus and detects connected device addresses, displaying them in a table format. `--`：No device present.`UU`:The address is occupied by a kernel driver; for example, to view devices on the I2C5 bus:
+Scan the I2C bus and detects connected device addresses, displaying them in a table format. `--`:No device present.`UU`:The address is occupied by a kernel driver; for example, to view devices on the I2C5 bus:
 
 ```plain
 root@OK3588-C-buildroot:~# i2cdetect -y 5
@@ -2075,11 +2075,11 @@ The on-board eMMC storage chip on the OK3588 platform is connected to a dedicate
 
 | **Feature**| **Description**|
 |----------|----------|
-| Bus Type| SDHCI（Dedicated High-Speed Bus）|
+| Bus Type| SDHCI(Dedicated High-Speed Bus)|
 | Data Width| 8 bit|
 | Specification| eMMC 5.1|
 | Supported Speed Mode| HS400 (Up to 200MHz, theoretical bandwidth ~200MB/s)|
-| Command Queue Engine| Supported （CQE）|
+| Command Queue Engine| Supported (CQE)|
 | Device Nodes| /dev/mmcblk0|
 | Comparison with TF Card| Higher throughput, more stable read/write performance, serves as the primary system storage medium.|
 
@@ -2136,7 +2136,7 @@ sdhci: mmc@fe2e0000 {
 
 It is not enabled by default, and you need to open MMC in the corresponding device tree:
 
-OK3588-C/3588-C2:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`。
+OK3588-C/3588-C2:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`.
 
 OK3588S2-C:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
@@ -2492,7 +2492,7 @@ After inserting the card, the kernel generates corresponding device nodes in `/d
 
 where X is the partition number (1 to the maximum supported). Each partition can be formatted with any filesystem type and supports standard operations like mount/unmount.
 
-The default mount path is:`/run/media/mmcblk1p1`。
+The default mount path is:`/run/media/mmcblk1p1`.
 
 ###### 1.2 Actual Configuration
 
@@ -2536,8 +2536,8 @@ DTS features description:
 | `max-frequency`| The maximum clock frequency is 150MHz, and the actual operating frequency does not exceed this value.|
 | `no-sdio` + `no-mmc`| Note: This card slot is dedicated to SD cards;|
 | `bus-width`| 4-bit mode, only set to 1 or 4 is supported (other values are considered illegal and forced to work as 1-bit);|
-| `cap-sd-highspeed`| SD High Speed mode（50MHz）;|
-| `sd-uhs-sdr104`| Supports UHS-I SDR104 mode（up to 208MHz limited by max-frequency）;|
+| `cap-sd-highspeed`| SD High Speed mode(50MHz);|
+| `sd-uhs-sdr104`| Supports UHS-I SDR104 mode(up to 208MHz limited by max-frequency);|
 | `disable-wp`| Disable write protect detection, TF card holder normally has no write protect pin;|
 | `vqmmc-supply`| IO power supply with 3.3 V ↔ 1.8 V automatic switching (required for UHS mode);|
 | `sdmmc_det`| SD card insertion/removal detection pin (CD pin), supports hot-swapping.|
@@ -2852,14 +2852,14 @@ OK3588-C features two Type-C interfaces and supports DP display. Type-C1 only su
 
 | Comparison Item                               | Type-C0                                      | Type-C1                       |
 | --------------------------------------------- | -------------------------------------------- | ----------------------------- |
-| USB maximum rate                              | USB 3.1 Gen1（5Gbps）                        | USB 3.1 Gen1（5Gbps）         |
+| USB maximum rate                              | USB 3.1 Gen1(5Gbps)                        | USB 3.1 Gen1(5Gbps)         |
 | OTG supported                                 | ✅ Supports (Host/Device automatic switching) | ❌ Only Host mode              |
-| Device mode（ADB/flashing）                   | ✅ Yes                                        | ❌ No                          |
+| Device mode(ADB/flashing)                   | ✅ Yes                                        | ❌ No                          |
 | Host mode (USB flash disk/keyboard and mouse) | ✅ Yes                                        | ✅ Yes                         |
-| DP Alt mode video output                      | ✅  Support（up to 4K@60Hz）                  | ✅ Support（up to 4K@60Hz）    |
-| Type-C PD protocol                            | ✅ Support（require FUSB302）                 | ✅ Support（require FUSB302）  |
+| DP Alt mode video output                      | ✅  Support(up to 4K@60Hz)                  | ✅ Support(up to 4K@60Hz)    |
+| Type-C PD protocol                            | ✅ Support(require FUSB302)                 | ✅ Support(require FUSB302)  |
 | Plug Orientation Detection                    | ✅ Support (via CC detection)                 | ✅  Support (via CC detection) |
-| USB Flashing                                  | ✅ Support（default flashing port）           | ❌ No                          |
+| USB Flashing                                  | ✅ Support(default flashing port)           | ❌ No                          |
 
 **⚠️Note: Since the RK3588S2 chip itself reduces the number of Type-C controllers, the OK3588S2-C board only has one Type-C interface (TypeC0). Port P23 is unavailable.**
 
@@ -3096,7 +3096,7 @@ uart4: serial@feb70000 {
 
 It is not enabled by default, and you need to open UART in the corresponding device tree:
 
-OK3588-C/3588-C2 :`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`。
+OK3588-C/3588-C2 :`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`.
 
 OK3588S2-C:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
@@ -3264,7 +3264,7 @@ Location of the USB 2.0 interface:
 
 ##### 2\. Device Tree
 
-Location of OK3588-C/3588-C2 USB2.0 device Tree：`arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`
+Location of OK3588-C/3588-C2 USB2.0 device Tree:`arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`
 
 ```plain
 // USB2.0 HOST0 EHCI Controller (USB2.0 protocol)
@@ -3295,12 +3295,12 @@ According to Section 3.5 (USB Peripheral CONFIG) of the official Rockchip Linux 
 |----------|----------|----------|
 | Mass Storage| Mass Storage Devices| USB flash drive, portable hard drive, card reader|
 | HID (Keyboard/Mouse)| HMI| USB keyboard, USB mouse, game controller|
-| UVC（Camera）| USB video class devices| USB camera, video capture card|
-| UAC（Audio）| USB audio class devices| USB sound card, USB microphone, USB headset|
-| USB serial（3G/4G Modem）| USB-to-serial (Modem) | 3G/4G wireless module|
-| USB Serial（PL2303）| PL2303 USB-to-serial converter| PL2303 adapter cable|
-| USB Net（Bluetooth）| USB Bluetooth adapter| USB Bluetooth Dongle|
-| USB Net（Ethernet）| USB NIC| USB Gigabit/100 Mbps network card|
+| UVC(Camera)| USB video class devices| USB camera, video capture card|
+| UAC(Audio)| USB audio class devices| USB sound card, USB microphone, USB headset|
+| USB serial(3G/4G Modem)| USB-to-serial (Modem) | 3G/4G wireless module|
+| USB Serial(PL2303)| PL2303 USB-to-serial converter| PL2303 adapter cable|
+| USB Net(Bluetooth)| USB Bluetooth adapter| USB Bluetooth Dongle|
+| USB Net(Ethernet)| USB NIC| USB Gigabit/100 Mbps network card|
 | USB Hub| USB Hub| USB Hub|
 
 The default kernel configuration includes support for common drivers. To enable or remove specific drivers, refer to Section 3.2.2.2 in the OS Development guide for configuring and compiling the kernel.
@@ -3654,7 +3654,7 @@ wdt: watchdog@feaf0000 {
 
 By default, the watchdog is disabled. To enable it, open the watchdog in the corresponding device tree by setting:
 
-OK3588-C/3588-C2:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`。
+OK3588-C/3588-C2:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`.
 
 OK3588S2-C:`kernel-6.1/arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
@@ -4481,9 +4481,9 @@ root@OK3588-C-buildroot:~# grep "" /sys/class/video4linux/video*/name
 
 The testing method for OV13855 is basically the same as for the UVC camera. This section uses the CAM1 interface as an example:
 
-`CAM1：`platform:rkisp0-vir0
+`CAM1:`platform:rkisp0-vir0
 
-`CAM2：`platform:rkisp0-vir1
+`CAM2:`platform:rkisp0-vir1
 
 **3.2.1 Camera Detection and Format Support Query**
 
@@ -4597,11 +4597,11 @@ Node corresponding to the camera
 
 Camera corresponding nodes
 
-`CAM3 ：`rkcif-mipi-lvds2
+`CAM3 :`rkcif-mipi-lvds2
 
-`CAM4 ：`rkcif-mipi-lvds4
+`CAM4 :`rkcif-mipi-lvds4
 
-`CAM5 ：`rkcif-mipi-lvds5
+`CAM5 :`rkcif-mipi-lvds5
 
 Take testing CAM3 as an example:
 
@@ -4838,7 +4838,7 @@ The MIPI DSI0 and MIPI DSI1 interfaces are located on the back side of the board
 
 Compared to the RK3588, the RK3588S2 has trimmed/cut down the following display interfaces:
 
-| **Interface** | **RK3588（OK3588-C）** | **RK3588S2（OK3588S2-C）** |
+| **Interface** | **RK3588(OK3588-C)** | **RK3588S2(OK3588S2-C)** |
 | :------------ | :--------------------- | :------------------------- |
 | HDMI0         | ✅ Available            | ✅ Available                |
 | HDMI1         | ✅ Available            | ❌ Not Available            |
@@ -5239,7 +5239,7 @@ The device tree nodes related to the NPU are located at:`arch/arm64/boot/dts/roc
 
 The control node for the NPU provided by Forlinx is located at:`arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`
 
-It is recommended to modify the NPU settings within this node if changes are required.。
+It is recommended to modify the NPU settings within this node if changes are required..
 
 ```plain
 &rknpu {
@@ -5309,20 +5309,20 @@ Reading the JPG image uses the OpenCV interface.
 
 The core steps are:
 
-+ cv::imread(...)：Read jpg file
-+ cv::cvtColor(...)：Convert OpenCV's default BGR input to RGB.
-+ cv::resize(...)：Scale the image to the model input dimensions.
++ cv::imread(...):Read jpg file
++ cv::cvtColor(...):Convert OpenCV's default BGR input to RGB.
++ cv::resize(...):Scale the image to the model input dimensions.
 
 **The RKNN model is called using the RKNN Runtime interface.**
 
  The core is:
 
-+ rknn\_init(...)：Load .rknn model
-+ rknn\_query(...)：Query model input/output information.
-+ rknn\_create\_mem(...)：Request input/output tensor memory.
-+ rknn\_set\_io\_mem(...)：Bind the memory to the model inputs and outputs.
-+ rknn\_run(...)：Execute inference.
-+ rknn\_destroy\_mem(...) / rknn\_destroy(...)：Free resources.
++ rknn\_init(...):Load .rknn model
++ rknn\_query(...):Query model input/output information.
++ rknn\_create\_mem(...):Request input/output tensor memory.
++ rknn\_set\_io\_mem(...):Bind the memory to the model inputs and outputs.
++ rknn\_run(...):Execute inference.
++ rknn\_destroy\_mem(...) / rknn\_destroy(...):Free resources.
 
 In summary, the image reading and conversion in this demo are implemented using OpenCV, while the recognition and inference are implemented using RKNN.
 
@@ -5907,12 +5907,12 @@ After completing the compilation according to the above method, the required lib
 ```plain
 $ ls -l install/lib64/
 total 824
--rw-r--r-- 1 forlinx forlinx 513206  4月  2 17:42 libgomp.a
--rwxr-xr-x 1 forlinx forlinx   1071  4月  2 17:42 libgomp.la
-lrwxrwxrwx 1 forlinx forlinx     16  4月  2 17:42 libgomp.so -> libgomp.so.1.0.0
-lrwxrwxrwx 1 forlinx forlinx     16  4月  2 17:42 libgomp.so.1 -> libgomp.so.1.0.0
--rwxr-xr-x 1 forlinx forlinx 316176  4月  2 17:42 libgomp.so.1.0.0
--rw-r--r-- 1 forlinx forlinx    169  4月  2 17:42 libgomp.spec
+-rw-r--r-- 1 forlinx forlinx 513206  Apr  2 17:42 libgomp.a
+-rwxr-xr-x 1 forlinx forlinx   1071  Apr  2 17:42 libgomp.la
+lrwxrwxrwx 1 forlinx forlinx     16  Apr  2 17:42 libgomp.so -> libgomp.so.1.0.0
+lrwxrwxrwx 1 forlinx forlinx     16  Apr  2 17:42 libgomp.so.1 -> libgomp.so.1.0.0
+-rwxr-xr-x 1 forlinx forlinx 316176  Apr  2 17:42 libgomp.so.1.0.0
+-rw-r--r-- 1 forlinx forlinx    169  Apr  2 17:42 libgomp.spec
 ```
 
 You can see that the generated library files are all linked to`libgomp.so.1.0.0`. You only need to copy this library file to the appropriate`/usr/lib/libgomp.so.1`location on the board.

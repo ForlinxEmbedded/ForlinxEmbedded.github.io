@@ -47,8 +47,8 @@ mlan                  466944  1 moal
 
 + forlinx @ ok3576: The user name is root and the host name is forlinx, which means that the root user is used to operate on the development board.
 + // : Interpretation of command operations or printed information without input;
-+ <font style="color:blue;">lsmod</font>：Blue font on a gray background indicates relevant commands that need to be entered manually;
-+ **<font style="background-color:#e5e5e5;">moal                  602112  0</font>**：The black font with gray background is the output information after the input command, and the bold font is the key information, which indicates that the NXP AW9098 module driver has been loaded.
++ <font style="color:blue;">lsmod</font>:Blue font on a gray background indicates relevant commands that need to be entered manually;
++ **<font style="background-color:#e5e5e5;">moal                  602112  0</font>**:The black font with gray background is the output information after the input command, and the bold font is the key information, which indicates that the NXP AW9098 module driver has been loaded.
 
 ## Application Scope
 
@@ -483,7 +483,7 @@ root@localhost:~# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_fre
 408000  600000  816000  1008000  1200000  1416000  1608000  1800000
 ```
 
-Set to user mode and modify the frequency to 1800000：
+Set to user mode and modify the frequency to 1800000:
 
 ```plain
 root@localhost:~# echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
@@ -639,7 +639,7 @@ root@localhost:~# dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 3.04244 s, 172 MB/s
 ```
 
-Read test：
+Read test:
 
 Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.
 
@@ -1161,7 +1161,7 @@ Authorize service
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): [DEL] Device D4:BB:E6:8E:BB:B0 mywifi
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): [DEL] Device 4C:50:77:0F:3B:2C huawei111
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): [DEL] Device 24:DA:33:C9:10:86 CON
-[agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): yes  //输入yes
+[agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): yes  // Enter yes
 ```
 
 When the development board is connected to the smartphone, it appears as a Bluetooth headset.
@@ -1176,7 +1176,7 @@ At the same time, we can also send the files on the development board to the mob
 
 The OK3576-C platform has two CAN bus interfaces and connection methods: Connection of the H terminal of CAN to other CAN devices; connection of the L terminal of CAN to other CAN devices.
 
-Short-circuit CAN0 and CAN1, as shown：
+Short-circuit CAN0 and CAN1, as shown:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Forlinx_Desktop24_04_User_Manual/1752624410942_cdbb3d26_47c1_4690_9254_70de757cdb6a.png)
 
@@ -1385,7 +1385,7 @@ udhcpc: lease of 10.19.76.92 obtained from 10.19.76.93, lease time 7200
 3. Ping domain test.
 
 ```plain
-root@ok3576:/# ping -I wwan0 www.forlinx.com -c 3   //指定wwan0网卡ping3次
+root@ok3576:/# ping -I wwan0 www.forlinx.com -c 3   // Ping 3 times using the wwan0 interface
 PING s-526319.gotocdn.com (211.149.226.120) from 10.19.76.92 wwan0: 56(84) bytes of data.
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=1 ttl=48 time=79.2 ms
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=2 ttl=48 time=64.1 ms
@@ -1779,13 +1779,13 @@ Redistribute latency...
 
 **Camera Corresponding Nodes**
 
-CAM2 ：rkcif-mipi-lvds1
+CAM2 :rkcif-mipi-lvds1
 
-CAM3 ：rkcif-mipi-lvds2
+CAM3 :rkcif-mipi-lvds2
 
-CAM4 ：rkcif-mipi-lvds4
+CAM4 :rkcif-mipi-lvds4
 
-CAM5 ：rkcif-mipi-lvds3
+CAM5 :rkcif-mipi-lvds3
 
 Take testing CAM5 as an example.
 
@@ -1890,7 +1890,7 @@ OK3576-C development board currently supports the OTG flashing method. The appro
 
 #### 6.1.1 OTG Driver Installation
 
-+ Path：OK3576-C（Linux）user information\\Linux\\tool\\DriverAssitant\_v5.11.zip
++ Path:OK3576-C(Linux)user information\\Linux\\tool\\DriverAssitant\_v5.11.zip
 
 Extract the above path file to any directory and run it with administrator privileges
 

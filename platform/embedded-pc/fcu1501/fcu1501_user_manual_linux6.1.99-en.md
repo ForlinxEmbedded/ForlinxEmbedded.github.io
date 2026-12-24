@@ -54,7 +54,7 @@ The functions of the FCU1501 Embedded Control Unit (Basic Edition) are as shown 
 
 | Device| Description|
 |----------|----------|
-| Memory\&Storage Configuration:| eMMC version: DDR3 512MB, eMMC 8GB   NAND version: DDR3 256MB，NAND 256MB|
+| Memory\&Storage Configuration:| eMMC version: DDR3 512MB, eMMC 8GB   NAND version: DDR3 256MB,NAND 256MB|
 | 4G (Optional)| |
 | DO| 2 x, electromagnetically isolated, contact rating: 5A 30VDC / 250VAC Interface: 3.81mm pitch green terminals|
 | DI| 2 x, optocoupler quarantine, using 3.81mm pitch green terminal|
@@ -149,7 +149,7 @@ The terminal definitions are as follows:
 
 <img src="https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_5.png" alt="Image" width="800" height="341">
 
-9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V；
+9–36V wide-voltage output, with the output voltage the same as the input voltage; the default output is DC 12V;
 
 The terminal definitions are as follows:
 
@@ -185,7 +185,7 @@ FCU1501 Front Interface Diagram (Basic Version)
 
 <img src="https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_10.png" alt="Image" width="800" height="293">
 
-FCU1501 Front Interface Diagram（Extended Version）
+FCU1501 Front Interface Diagram(Extended Version)
 
 **Note: The Standard Version does not include the upper-row interfaces shown on the front panel of the Extended Version. Therefore, the Extended Version is used as the example in this document.**
 
@@ -609,7 +609,7 @@ root@FCU1501:/# evtest  /dev/input/eventx     // evtest + event node to be teste
 Using the event detection tool evtest to detect the RESET button event is shown below:
 
 ```plain
-root@FCU1501:/# evtest  /dev/input/event1   //RESET按键事件节点为 /dev/input/event1
+root@FCU1501:/# evtest  /dev/input/event1   // The RESET key event node is /dev/input/event1
 Input driver version is 1.0.1
 Input device ID: bus 0x19 vendor 0x1 product 0x1 version 0x100
 Input device name: "adc-keys"
@@ -829,7 +829,7 @@ Modify the MAC address
 
 ```plain
 root@FCU1501:/#  ifconfig eth0 down
-root@FCU1501:/# ifconfig eth0 hw ether 08:90:90:90:90:90  //eth0 mac设为08:90:90:90:90:90   
+root@FCU1501:/# ifconfig eth0 hw ether 08:90:90:90:90:90  // Set the eth0 MAC address to 08:90:90:90:90:90   
 root@FCU1501:/# ifconfig eth0
 eth0      Link encap:Ethernet  HWaddr 08:90:90:90:90:90
           inet addr:192.168.1.120  Bcast:192.168.1.255  Mask:255.255.255.0
@@ -955,7 +955,7 @@ http {
 
 After completing the above configuration adjustments, when the backend service is running normally, accessing the URL
 
-[http://192.168.1.232/api/test or http://localhost/api/test; that is, the request is forwarded to http://127.0.0.1:3000/test, which returns a response from the backend service.](http://127.0.0.1:3000/test，返回后端服务的响应。)
+[http://192.168.1.232/api/test](http://192.168.1.232/api/test) or http://localhost/api/test; the request is forwarded to http://127.0.0.1:3000/test, which returns a response from the backend service.
 
 #### 2.12.6 SFTP Service
 
@@ -1414,7 +1414,7 @@ root@FCU1501:/# echo 0 > /sys/class/leds/do0/brightness #off
 Method for testing DO software port continuity:
 
 ```plain
-root@FCU1501：/# cat /sys/class/leds/do0/brightness  # 1 is on and 0 is off.
+root@FCU1501:/# cat /sys/class/leds/do0/brightness  # 1 is on and 0 is off.
 ```
 
 Method for testing DO hardware port continuity: Set the multimeter to the “Buzzer / Continuity” range. Connect the two probes as follows: one to the DO terminal and one to the COM (common) terminal.

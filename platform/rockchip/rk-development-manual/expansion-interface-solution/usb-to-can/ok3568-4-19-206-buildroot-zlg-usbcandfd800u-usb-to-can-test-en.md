@@ -58,9 +58,9 @@ Configure and send/receive data on the generated nodes using SocketCAN.
 
 ### CAN & CANFD Initialization
 ```c
-#标准can初始化
+# Standard CAN initialization
 ip link set can0 type can bitrate 500000
-#canFD初始化
+# CAN FD initialization
 ip link set can0 up type can bitrate 1000000 sample-point 0.75 dbitrate 5000000 dsample-point 0.8 fd on
 ```
 

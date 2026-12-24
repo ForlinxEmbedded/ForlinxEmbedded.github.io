@@ -223,7 +223,7 @@ After clicking “Open”, a dialog box will appear. Click “Yes” to proceed 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417654059_94355051_1e28_4cfd_8a4b_f559d4ff136a.png)
 
 ```bash
-Login as：forlinx
+Login as:forlinx
 forlinx@192.168.0.232's password:               //Follow the prompts to enter the password "forlinx"  and the account "forlinx".
 forlinx@OK-x-UP4:~#
 ```
@@ -671,9 +671,9 @@ Click the desktop Power icon to enter the CPU frequency settings page:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417681462_a08c0939_ae79_4034_8ea4_4da675d8f09b.jpeg)
 
-Set Userspace Governor：Set the main clock in user space.
+Set Userspace Governor:Set the main clock in user space.
 
-Set FrequencyCPU0-3：Set the main clock.
+Set FrequencyCPU0-3:Set the main clock.
 
 Take setting the main frequency as an example. If you need to set a fixed frequency, first click Set Userspace Governor, then click Run. Afterward, return to the interface shown above and click Set Frequency CPU0-3 to configure the desired frequency.
 
@@ -1259,7 +1259,7 @@ root@OK-x-UP4:~# umount /run/media/sda1
 
 **4.1.15.2 USB OTG Mode**
 
-Modify the “usbdrd\_dwc3” node in the device tree file “arch/arm64/boot/dts/rockchip/OK-x-UP4-common.dtsi”, as shown in the figure below：
+Modify the “usbdrd\_dwc3” node in the device tree file “arch/arm64/boot/dts/rockchip/OK-x-UP4-common.dtsi”, as shown in the figure below:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3562j-up4/OK3562J-UP4_Linux5_10_198_User_Manual/1720417684997_25146b9b_12f9_40f2_a6e2_3938db623bb8.png)
 
@@ -1368,7 +1368,7 @@ root@OK-x-UP4:~# ifup -a
 
 **Note: Due to varying network environments, please configure according to your actual situation when conducting this experiment.**
 
-The OK3562-UP4 platform supports the Wi-Fi and Bluetooth combo module： AW-CM358.
+The OK3562-UP4 platform supports the Wi-Fi and Bluetooth combo module: AW-CM358.
 
 + **STA Mode**
 
@@ -1623,7 +1623,7 @@ Bus 002 Device 001: ID 1d6b:0001
 Bus 002 Device 003: ID 2c7c:0125	                             //EC20 VID and PID
 ```
 
-Check the device node status under /dev.：
+Check the device node status under /dev.:
 
 ```bash
 root@OK-x-UP4:~# ls /dev/ttyUSB*
@@ -2087,7 +2087,7 @@ New clock: GstSystemClock
 
 ```bash
 root@OK-x-UP4:/# gst-launch-1.0 filesrc location=/userdata/media/test.mp3 ! id3demux ! mpegaudioparse ! mpg123audiodec ! alsasink device=plughw:0,0
-//仅播放音频，由耳机放音测试，
+// Audio-only playback test through the headphones
 Setting pipeline to PAUSED ...
 Pipeline is PREROLLING ...
 Redistribute latency...
@@ -2617,7 +2617,7 @@ arm_release_ver: g13p0-01eac0, rk_so_ver: 10
 =======================================================
                                   glmark2 Score: 587
 =======================================================
-root@OK-x-UP4:/#  glmark2-es2-wayland --visual-config='a=0:buf=24' --annotate    //正常显示测试
+root@OK-x-UP4:/#  glmark2-es2-wayland --visual-config='a=0:buf=24' --annotate    // Normal display test
 arm_release_ver: g13p0-01eac0, rk_so_ver: 10
 =======================================================
     glmark2 2023.01

@@ -37,7 +37,7 @@ A description of some of the symbols and formats associated with this manual:
 | **Format**| **Meaning**|
 |:----------:|----------|
 | //| Interpretation of input instructions or output information|
-| Username@Hostname| root@forlinx： Development board login account information,                                                                                          forlinx@ubuntu Development environment: Ubuntu account information.                                                                                Users can use this information to determine the environment for functional operations. |
+| Username@Hostname| root@forlinx: Development board login account information,                                                                                          forlinx@ubuntu Development environment: Ubuntu account information.                                                                                Users can use this information to determine the environment for functional operations. |
 
 For example, when copying source code, you can use the “ls” command to view the source code files:
 
@@ -171,7 +171,7 @@ Step 2: Select the compatibility of the corresponding VMware version. The versio
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Compilation_Manual/9511048de2d74f7a83950821cef9cb79.png)
 
-Select “Install program from disc image file”, then click “Next”；
+Select “Install program from disc image file”, then click “Next”;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Compilation_Manual/e5167620f7bc445192780138cdc7719c.png)
 
@@ -382,7 +382,7 @@ Go to the /home/forlinx/Qt5.12.9/Tools/QtCreator/bin/ directory of the actual qt
 forlinx@ubuntu:~$ cd /home/forlinx/Qt5.12.9/Tools/QtCreator/bin/
 ```
 
-Boot Qt Creator ：
+Boot Qt Creator :
 
 ```plain
 forlinx@ubuntu:~/Qt5.12.9/Tools/QtCreator/bin $ sudo./qtcreator
@@ -425,11 +425,11 @@ Go to the /home/forlinx/Qt5.12.9/Tools/QtCreator/bin/ directory of the actual qt
 forlinx@ubuntu:~$ cd /home/forlinx/Qt5.12.9/Tools/QtCreator/bin/
 ```
 
-Boot Qt Creator ：
+Boot Qt Creator :
 
 ```plain
 forlinx@ubuntu:~/Qt5.12.9/Tools/QtCreator/bin $ sudo./qtcreator
-[sudo] password for forlinx: forlinx                         //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx                         // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
@@ -500,7 +500,7 @@ WMI must start first.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Compilation_Manual/c350c7e6c2cb49e6a5b5501d59205fd5.png)
 
-Error 4：Failed to install the hcmon driver
+Error 4:Failed to install the hcmon driver
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Compilation_Manual/dc11008b5c1e4f2890bb265e2b879287.png)
 
@@ -514,7 +514,7 @@ Solution:
 
 ①Enter the BIOS screen while booting (F2 or F12)
 
-②configuration--》intel virtual technology--》--"change disabled to enabled--"save the setting, exit and reboot.
+②configuration-->intel virtual technology-->--"change disabled to enabled--"save the setting, exit and reboot.
 
 ③Reopen VMware and turn on the virtual machine.
 
@@ -544,11 +544,11 @@ Solution:
 
 ①Go to the virtual machine's storage directory
 
-②Delete.vmem.lck，.vmdk.lck，\*.vmx.lck
+②Delete.vmem.lck,.vmdk.lck,\*.vmx.lck
 
 ③Reopen the VM, you can enter the VM normally
 
-Error 8：The virtual machine could not be started because there was not enough memory available on the host.
+Error 8:The virtual machine could not be started because there was not enough memory available on the host.
 
 Solution:
 
@@ -577,7 +577,7 @@ Recommended Development Environment OS: Ubuntu 20.04 64-bit
 Cross toolchain: gcc-arm-10.3-2021.07-x86 \_ 64-aarch64-none-linux-gnu (kernel)
 
 ```plain
-aarch64-buildroot-linux-gnu_sdk-buildroot（Application）
+aarch64-buildroot-linux-gnu_sdk-buildroot(Application)
 ```
 
 Bootloader version: u-boot-2018.07

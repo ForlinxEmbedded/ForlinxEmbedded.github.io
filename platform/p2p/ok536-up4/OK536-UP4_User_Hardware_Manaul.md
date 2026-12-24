@@ -93,8 +93,8 @@ Plate making process: 1.6mm thickness, 10-layer immersion gold PCB.
 | | | **Minimum**| **Typical** | **Maximum**| **Unit**||
 | Operating Temperature| Working Environment| -40| 25| +85| ℃| Industrial Level|
 | | Storage Environment| -40| 25| +125| ℃||
-| Humidity| Working Environment| 10| —| 90| ％RH| No Condensation|
-| | Storage Environment| 5| —| 95| ％RH| |
+| Humidity| Working Environment| 10| —| 90| %RH| No Condensation|
+| | Storage Environment| 5| —| 95| %RH| |
 
 #### 2.3.4 ESD Features
 
@@ -116,12 +116,12 @@ Plate making process: 1.6mm thickness, 10-layer immersion gold PCB.
 | **Function**| **Quantity**| **Parameter**|
 |:----------:|:----------:|----------|
 | MIPI CSI| 4| 8M@30fps RAW12 2F-WDR, up to 3264(H) x 2448(V), supporting  4+4-lane, 4+2+2-lane, or 2+2+2+2-lane|
-| MIPI DSI| 1| Supports 4-lane MIPI DSI，1920x1200@60fps|
-| LVDS| 1| Supports dual link 1920 x 1080@60fps，single link 1366 x 768@60fps；|
+| MIPI DSI| 1| Supports 4-lane MIPI DSI,1920x1200@60fps|
+| LVDS| 1| Supports dual link 1920 x 1080@60fps,single link 1366 x 768@60fps;|
 | SDIO| 2| SMHC0 for SD SMHC1 for SDIO interface, 1.8 V mode only|
 | Audio| 1| Built-in audio codec, supporting one differential LINE OUT channel|
 | I2S| 1| Supports master/slave mode, with sampling rates ranging from 8 kHz to 384 kHz|
-| USB3.1| 1| USB3.1 OTG，5Gbps|
+| USB3.1| 1| USB3.1 OTG,5Gbps|
 | USB2.0 HOST| 1| Main mode only, supporting High-Speed, 480Mbps|
 | GMAC| 2| Support RMII/RGMII interface and rate 10/100/1000 Mbit/s|
 | CAN-FD| 2| Supports CAN-FD and CAN 2.0B|
@@ -138,16 +138,16 @@ Plate making process: 1.6mm thickness, 10-layer immersion gold PCB.
 |:----------:|:----------:|----------|
 | Parallel CSI| ≤1| It supports 8/10/12/16-bit widths, ITU-R BT.656 up to 4\_720P@30fps, and ITU-R BT.1120 up  to 4\_1080P@30fps.||
 | MIPI CSI| ≤4| 8M@30fps RAW12 2F-WDR, up to 3264(H) x 2448(V), supporting  4+4-lane, 4+2+2-lane, or 2+2+2+2-lane|
-| MIPI DSI(1)| ≤1| Supports 4-lane MIPI DSI，1920x1200@60fps|
-| RGB LCD(1)| ≤1| DE/SYNC mode，1920x1200@60fps|
-| LVDS(1)| ≤2| Supports dual link 1920 x 1080@60fps，single link 1366 x 768@60fps；|
+| MIPI DSI(1)| ≤1| Supports 4-lane MIPI DSI,1920x1200@60fps|
+| RGB LCD(1)| ≤1| DE/SYNC mode,1920x1200@60fps|
+| LVDS(1)| ≤2| Supports dual link 1920 x 1080@60fps,single link 1366 x 768@60fps;|
 | SDIO| ≤2| SMHC0 for SD SMHC1 for SDIO interface, 1.8 V mode only|
 | Audio| ≤1| Built-in audio codec, supporting one differential LINE OUT channel|
 | I2S| ≤4| Supports master/slave mode, with sampling rates ranging from 8 kHz to 384 kHz|
 | DMIC| ≤1| Supports 8-channel with sampling rate from 8kHz to 48kHz|
 | OWA IN/OUT| ≤1| Single-wire audio|
-| USB3.1(2)| ≤1| USB3.1 OTG，5Gbps|
-| PCIe2.1(2)| ≤1| Supports RC and EP，1-lane，5Gbps|
+| USB3.1(2)| ≤1| USB3.1 OTG,5Gbps|
+| PCIe2.1(2)| ≤1| Supports RC and EP,1-lane,5Gbps|
 | USB2.0 DRD| 1| Supports master-slave configuration and High-Speed mode, 480 Mbps|
 | USB2.0 HOST| 1| Main mode only, supporting High-Speed, 480Mbps|
 | GMAC| ≤2| Support RMII/RGMII interface and rate 10/100/1000 Mbit/s|
@@ -410,7 +410,7 @@ A-B-C+D E F :G-H
 
 #### 3.5.1 Carrier Board Power
 
-As shown, the power supply for the development board is 12V DC （from P28). VDD\_5V supplies power to the SoM. Once the SoM is powered up, it outputs PMIC\_EXT\_EN to enable U32 and U33 on the carrier board, and VCC\_5V, VCC\_3V3, and VCC\_1V8 supply power to the devices on the carrier board. The STANDBY pin controls VCC\_3V3\_S to enable or disable the power supply for the development board, achieving reduced power consumption.
+As shown, the power supply for the development board is 12V DC (from P28). VDD\_5V supplies power to the SoM. Once the SoM is powered up, it outputs PMIC\_EXT\_EN to enable U32 and U33 on the carrier board, and VCC\_5V, VCC\_3V3, and VCC\_1V8 supply power to the devices on the carrier board. The STANDBY pin controls VCC\_3V3\_S to enable or disable the power supply for the development board, achieving reduced power consumption.
 
 PMIC\_EXT\_EN ensure to power on the SoM first, followed by the carrier board, to prevent latch-up effects that could damage the CPU.
 
@@ -513,7 +513,6 @@ The P6 port supports 4lane MIPI-CSI connection and multiplexes a signal line wit
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok536-up4/OK536-UP4_User_Hardware_Manaul/1784252867651_e54a83b5_bf1b_4ed1_9ed3_085acf5c1e41.png)
 
-!\[](images\\屏幕截图 2025-02-12 163045.png)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok536-up4/OK536-UP4_User_Hardware_Manaul/1784252867756_96a02b42_8f78_4b97_b35c_d35109f16054.png)
 

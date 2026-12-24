@@ -90,7 +90,7 @@ In addition to the above basic functions, the extended version of FCU1501 embedd
 | Software Support | Description|
 |----------|----------|
 | OS| Linux-6.1.99|
-| Filesystem| Forlinx Base22.04 （Ubuntu22.04）|
+| Filesystem| Forlinx Base22.04 (Ubuntu22.04)|
 | GCC| 11.4.0|
 | RS485/RS232| With 485 test examples|
 | Network Protocols| TCP/IP, UDP,DHCP,TFTP,FTP, SSH, Web, Nginx, HTTP, IPtables, SQLite|
@@ -188,7 +188,7 @@ FCU1501 Front Interface Diagram (Basic Version)
 
 <img src="https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/image_1796187742820.png" alt="Image" width="600">
 
-FCU1501 Front Interface Diagram（Extended Version）
+FCU1501 Front Interface Diagram(Extended Version)
 
 **Note: The Standard Version does not include the upper-row interfaces shown on the front panel of the Extended Version. Therefore, the Extended Version is used as the example in this document.**
 
@@ -238,13 +238,13 @@ The terminal definitions are as follows:
 
 <img src="https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_linux6.1.99-en/1796091032808_18.png" alt="Image" width="376" height="156">
 
-1 x multiplexed RS485/RS232, 3.81 mm pitch；
+1 x multiplexed RS485/RS232, 3.81 mm pitch;
 
 The terminal definitions are as follows:
 
 <img src="https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_user_manual_flbase22.04-en/translated_table_2_1796188979066.png" alt="Image" width="500" height="150">
 
-1 x multiplexed RS485/RS232, 3.81 mm pitch；
+1 x multiplexed RS485/RS232, 3.81 mm pitch;
 
 The terminal definitions are as follows:
 
@@ -802,7 +802,7 @@ Modify the MAC address
 
 ```plain
 root@FCU1501:/#  ifconfig eth0 down
-root@FCU1501:/# ifconfig eth0 hw ether 08:90:90:90:90:90  //eth0 mac设为08:90:90:90:90:90   
+root@FCU1501:/# ifconfig eth0 hw ether 08:90:90:90:90:90  // Set the eth0 MAC address to 08:90:90:90:90:90   
 root@FCU1501:/# ifconfig eth0
 eth0      Link encap:Ethernet  HWaddr 08:90:90:90:90:90
           inet addr:192.168.1.120  Bcast:192.168.1.255  Mask:255.255.255.0
@@ -928,7 +928,7 @@ http {
 
 After completing the above configuration adjustments, when the backend service is running normally, accessing the URL 
 
-[http://192.168.1.232/api/test](http://192.168.1.232/api/test，即请求被转发到http://127.0.0.1:3000/test，返回后端服务的响应。) in the browser will forward the request to http://127.0.0.1:3000/test, and return the response from the backend service.
+[http://192.168.1.232/api/test](http://192.168.1.232/api/test) in the browser will forward the request to http://127.0.0.1:3000/test and return the response from the backend service.
 
 #### 2.13.6 FTP Service
 
@@ -1129,9 +1129,9 @@ View and remove connected devices:
 
 ```plain
 [bluetooth]# devices								//View connected Bluetooth device
-Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
 [bluetooth]# remove FC:5B:8C:1A:A8:66                 //Remove the device
-[DEL] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+[DEL] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
 Device has been removed
 ```
 
@@ -1150,7 +1150,7 @@ Discovery started
 [NEW] Device 46:4D:03:3A:D3:FE 46-4D-03-3A-D3-FE
 [CHG] Device 46:4D:03:3A:D3:FE RSSI: -84
 [NEW] Device 55:0F:2A:2D:1B:AC 55-0F-2A-2D-1B-AC
-[NEW] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14 
+[NEW] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850) 
 [bluetooth]# scan off		                                         //Stop searching
 [bluetooth]# pair FC:5B:8C:1A:A8:66                                 //Paired bluetooth
 Attempting to pair with FC:5B:8C:1A:A8:66
@@ -1589,7 +1589,6 @@ Hello World from Python 3.11!
 The FCU1501 file system has built-in support libraries for QT5. The specific view operation is as follows:
 
 ```plain
-​```plain
 root@FCU1501:/# find -name qt5  // Search the entire system recursively for all paths named "qt5", and return the following 4 matching directories
 ./usr/include/arm-linux-gnueabihf/qt5  // Qt5 header file directory for 32-bit ARM hard-float architecture, storing all Qt component development header files
 ./usr/share/qt5  // Qt5 public resource directory, holding cross-architecture shared data such as documentation, configuration templates and auxiliary scripts
@@ -1607,7 +1606,6 @@ xcbglintegrations  # XCB platform OpenGL graphic rendering integration plug-ins,
 egldeviceintegrations         # EGL device platform integration plug-ins, adapted for the hardware rendering environment of embedded no-display (headless) devices
 platformthemes         # Platform theme plug-ins, used to adapt the Qt interface to the system native theme style and style configuration
 sqldrivers         # Database driver plug-ins, providing Qt SQL modules with access capabilities for different databases such as SQLite and MySQL
-​```
 ```
 
 ### 2.28 MQTT

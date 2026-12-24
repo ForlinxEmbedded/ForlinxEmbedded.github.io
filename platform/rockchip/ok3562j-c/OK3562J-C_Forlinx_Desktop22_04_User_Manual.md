@@ -182,7 +182,7 @@ The following startup message indicates a successful start, allowing a new comma
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3562j-c/OK3562J-C_Forlinx_Desktop22_04_User_Manual/1749198991322_c1ffe076_1793_48ba_9c3c_02bdbcc4f32b.png)
 
 ```plain
-ForlinxDesktop系统已有用户：
+Existing users in the Forlinx Desktop system:
 ```
 
 | User’s name | forlinx | root |
@@ -485,7 +485,7 @@ root@ok3562:~# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_freque
 408000  600000  816000  1008000  1200000  1416000  1608000  1800000  2016000
 ```
 
-3. Set to user mode and modify the frequency to 1200000：
+3. Set to user mode and modify the frequency to 1200000:
 
 ```plain
 root@ok3562:~# echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
@@ -684,7 +684,7 @@ root@ok3562:~# dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 2.93708 s, 179 MB/s
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -740,7 +740,7 @@ root@ok3562:~# dd if=/dev/zero of=/run/media/sda1/test bs=1M count=500 conv=fsyn
 524288000 bytes (524 MB, 500 MiB) copied, 26.1422 s, 20.1 MB/s
 ```
 
-5. Read test：
+5. Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1134,7 +1134,7 @@ At this point, a phone or computer can search for the Wi-Fi hotspot "OK3562\_WIF
 
 #### 3.2.18 Bluetooth Test
 
-6221A-SRC（RTL8821CS）module on the OK3562 carrier board integrates Bluetooth. This section demonstrates data transfer via Bluetooth between a cell phone and the development board. It can support Bluetooth up to 4.2.
+6221A-SRC(RTL8821CS)module on the OK3562 carrier board integrates Bluetooth. This section demonstrates data transfer via Bluetooth between a cell phone and the development board. It can support Bluetooth up to 4.2.
 
 1\. Bluetooth Configuration;
 
@@ -1607,7 +1607,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/4k_30fps_h265-30S
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0 - 01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element “autovideosink0”;
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element “autovideosink0”;
 The pipeline has been PREROLLED… 0 (0.0 %)
 Setting the pipeline to PLAYING…
 Redistributing latency…
@@ -1638,7 +1638,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/4k_30fps_h265-30S
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0 - 01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
 Redistributing latency…
 Redistributing latency…
 The pipeline has been PREROLLED… 0 (0.0 %)
@@ -1682,7 +1682,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/1080p_60fps_h264-
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0-01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
 The pipeline has been PREROLLED… 0 (0.0 %)
 Setting the pipeline to PLAYING…
 Redistributing latency…
@@ -1697,7 +1697,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/1080p_60fps_h264-
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0-01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
 Redistributing latency…
 Redistributing latency…
 The pipeline has been PREROLLED… 0 (0.0 %)
@@ -1715,7 +1715,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/4k_30fps_h265-30S
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0-01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
 The pipeline has been PREROLLED… 0 (0.0 %)
 Setting the pipeline to PLAYING…
 Redistributing latency…
@@ -1731,7 +1731,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/4k_30fps_h265-30S
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0-01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
 Redistributing latency…
 Redistributing latency…
 The pipeline has been PREROLLED… 0 (0.0 %)
@@ -1748,7 +1748,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/4k_30fps_vp9-30S.
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0-01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0; 
 The pipeline has been PREROLLED… 0 (0.0 %)
 Setting the pipeline to PLAYING…
 Redistributing latency…
@@ -1763,7 +1763,7 @@ root@ok3562:~# gst-launch-1.0 filesrc location=/userdata/media/4k_30fps_vp9-30S.
 Setting the pipeline to PAUSED…
 arm_release_ver: g13p0-01eac0, rk_so_ver: 3
 The pipeline is PREROLLING…
-Obtain context：gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0;
+Obtain context:gst.gl.GLDisplay=context, gst.gl.GLDisplay=(GstGLDisplay)"\(GstGLDisplayGBM\)\ gldisplaygbm0" from element autovideosink0;
 Redistributing latency…
 Redistributing latency…
 The pipeline has been PREROLLED… 0 (0.0 %)

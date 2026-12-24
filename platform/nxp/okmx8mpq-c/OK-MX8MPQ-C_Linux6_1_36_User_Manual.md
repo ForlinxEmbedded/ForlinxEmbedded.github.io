@@ -76,7 +76,7 @@ The connection of OK-MX8MPX-C SoM and the carrier board is board-to-board, and t
 
 **Back**![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908626905_40e3abd0_4cc4_47dc_bdf7_743d1d729e38.png)
 
-**Note：**
+**Note:**
 
 **Hardware parameters are no longer described in this software manual. Before referring to this manual for software development, please read the "OK-MX8MPX-C Hardware Manual” to understand the product naming rules and the hardware configuration information of the product you are using, which will help you to use this product.**
 
@@ -260,7 +260,7 @@ root@OK-MX8MPX-C:~#
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908629320_934dd0cc_11a0_478f_b5cf_d46e540c63a7.png)
 
 ```plain
-Login as：root //No password required for root login                      
+Login as:root //No password required for root login                      
 root@OK-MX8MPX-C:~# 
 ```
 
@@ -408,7 +408,7 @@ The desktop is displayed as follows after the board booting:
 + **By default, only the eth0 network interface (GBE1 port on the carrier board) is set to STATIC mode;**
 + **The set IP and other information will be saved to the relevant configuration file (/etc/systemd/network directory) of the system, so the network information set this time will be used every time the system is restarted.**
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908631090_8a712dac_0c30_4a03_85a5_accb861a7f51.png)
 
@@ -443,18 +443,18 @@ Restart the development board, and you can see that the network configuration is
 
 OK-MX8MPX-C supports OpenGL ES3.2, click the desktop icon for OpenGL test.
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908631397_5581bef3_94d5_4a7a_89f9_533c9617f5da.png)
 
-OK-MX8MPX-C supports EGL 1.5，OpenGL ES2.0.   
+OK-MX8MPX-C supports EGL 1.5,OpenGL ES2.0.   
 Click the icon to enter the OpenGL test interface.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908631497_4f3ed29c_f0e7_4fbd_a0d1_aa5f62c37324.png)
 
 ### 3.4 4G/5G Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908631813_2be48c1b_ead5_4ca6_a227_1a7c4a5e0b8b.png)
 
@@ -468,7 +468,7 @@ Click the CONNECT button then the program will automatically enter the dialing p
 
 ### 3.5 UART Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908632225_59ce1a94_95c4_4194_ae0a_064a94dccce2.png)
 
@@ -523,7 +523,7 @@ root@OK-MX8MPX-C:~# fltest_uarttest -d /dev/ttymxc2  -r		rx_0: 12345678901234567
 
 ### 3.7 RTC Test
 
-**Note: Ensure that button cell batteries are installed on the board and the battery voltage is normal Icon：**
+**Note: Ensure that button cell batteries are installed on the board and the battery voltage is normal Icon:**
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908632742_835fab74_76c5_4411_ad6e_301f3f18787b.png)
 
@@ -536,7 +536,7 @@ Click “set” to adjust the time settings, then click “save” to finish the
 
 ### 3.8 Watchdog Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908632914_4afffdf5_7cd7_42cc_b7c2_dc78bb22038f.png)
 
@@ -548,7 +548,7 @@ Check feed dog and click the open watchdog key, then the watchdog will be activa
 
 ### 3.9 Ping Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908633087_9e74fa75_046e_46ff_9ede_84a608f0f10f.png)
 
@@ -563,7 +563,7 @@ As shown in the figure, the network connection is smooth.
 
 ### 3.10 Camera Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908633293_be4e7d27_9f8f_4067_b821_0ba412e9e016.png)
 
@@ -589,7 +589,7 @@ After Start, click the picture button to take a picture, the file save directory
 
 ### 3.11 Backlight Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908633569_d1c1e3ac_1b29_4787_a041_8d0557be757d.png)
 
@@ -601,7 +601,7 @@ You can set the backlight brightness of the corresponding screen by dragging the
 
 ### 3.12 Play/Record Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908633748_e1894519_d98c_4905_8d12_395a8bbe9cd8.png)
 
@@ -614,7 +614,7 @@ Click the Record button to test the recording. The recording file is saved to th
 
 ### 3.13 Music Playback Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908633897_abce7818_1aed_4210_8b05_e8a7824c1c68.png)
 
@@ -624,7 +624,7 @@ Icon：
 
 ### 3.14 Qml Video Playback Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908634040_24559968_bbc2_4b81_8504_712576e1f714.png)
 
@@ -643,7 +643,7 @@ Click Full Screen-inverted to start playing the video in full screen.
 
 ### 3.15 Browser Test
 
-Icon：
+Icon:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Linux6_1_36_User_Manual/1745908634389_89a34a8a_2b07_4ae5_9486_4b1826841153.png)
 
@@ -796,7 +796,7 @@ root@OK-MX8MPX-C:~# cat \
 1200000 1600000
 ```
 
-4. Set to user mode and modify the frequency to 1600000：
+4. Set to user mode and modify the frequency to 1600000:
 
 ```plain
 root@OK-MX8MPX-C:~# echo userspace > \
@@ -2079,7 +2079,7 @@ Set send queue length:
 ```plain
 root@OK-MX8MPX-C:~# ip link set dev can0 txqueuelen 100
 root@OK-MX8MPX-C:~# ip -details -statistics link show can0
-4: can0: <NOARP,ECHO> mtu 72 qdisc pfifo_fast state DOWN mode DEFAULT group default qlen 100                                              //设置队列长度为100
+4: can0: <NOARP,ECHO> mtu 72 qdisc pfifo_fast state DOWN mode DEFAULT group default qlen 100                                              // Set the queue length to 100
     link/can  promiscuity 0  allmulti 0 minmtu 0 maxmtu 0 
     can <FD> state STOPPED (berr-counter tx 0 rx 0) restart-ms 100 
           bitrate 500000 sample-point 0.875
@@ -2281,7 +2281,7 @@ Enable serial port wake-up:
 root@OK-MX8MPX-C:~# echo enabled > /sys/class/tty/ttymxc1/power/wakeup
 ```
 
-Sleep Test：
+Sleep Test:
 
 ```plain
 root@OK-MX8MPX-C:~# echo mem > /sys/power/state 
@@ -2295,7 +2295,7 @@ root@OK-MX8MPX-C:~# echo mem > /sys/power/state
 [12842.364357] printk: Suspending console(s) (use no_console_suspend to debug)
 ```
 
-Wake-up Test：
+Wake-up Test:
 
 ```plain
 [  903.218278] wlan: Received disassociation request on mlan0, reason: 3
@@ -2326,8 +2326,8 @@ PING ipw.cn(2408:8719:3000:a:41::18 (2408:8719:3000:a:41::18)) 56 data bytes
 
 Some application layer software for audio and video on the OK-MX8MPX-C platform uses Gstreamer, which supports hardware codecs. All examples in this section based on the GStreamer command line form. If users need a player with an interface, they can also use qt's multimedia classes, which also support codecs, see the Qt Tests chapter.   
 The OK-MX8MPX-C platform has an internal video processing unit, the VPU, which supports hard codecs for video in the following formats:   
-Video Decoding: H264, H265, VP8, VP9，maximum support 1080p 60fps  
-Video Encoding： H264, H265, up to 1080p 60fps 
+Video Decoding: H264, H265, VP8, VP9,maximum support 1080p 60fps  
+Video Encoding: H264, H265, up to 1080p 60fps 
 
 OK-MX8MPX-C platform hardware codec parameter table:
 

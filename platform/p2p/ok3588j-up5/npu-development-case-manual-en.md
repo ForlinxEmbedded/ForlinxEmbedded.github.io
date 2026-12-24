@@ -551,8 +551,8 @@ if ret != 0:
 
 # Build model
 dataset = "./data_quant.json"
-# Json file format, please note to add prompt in the input，like this:
-# [{"input":"Human: 你好！\nAssistant: ", "target": "你好！我是人工智能助手KK！"},...]
+# Json file format, please note to add prompt in the input,like this:
+# [{"input":"Human: Hello!\nAssistant: ", "target": "Hello! I am the AI assistant KK!"},...]
 # Different quantization methods are optimized for different algorithms:
 # w8a8/w8a8_gx   is recommended to use the normal algorithm.
 # w4a16/w4a16_gx is recommended to use the grq algorithm.

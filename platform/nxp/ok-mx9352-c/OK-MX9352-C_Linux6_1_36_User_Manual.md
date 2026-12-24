@@ -168,7 +168,7 @@ Case 3: Device Manager does not recognize the port:
 
   Serial port driver is not installed. Try to install it.
 
-+ Path: OK-MX9352-C（Linux）User’s Manual\\Tool\\CH343CDC.EXE
++ Path: OK-MX9352-C(Linux)User’s Manual\\Tool\\CH343CDC.EXE
 
 ### 2.3 Network Login Methods
 
@@ -302,7 +302,7 @@ User partition:
 
 **Note: Uboot only needs to be stored in either the Boot partition or the User partition. If u-boot exists in both the Boot and User partitions, the u-boot in the Boot partition will be prioritized for booting.**
 
-Use the df command to view disk usage on a system. df -m displays file system disk space usage in MB. The following image depicts the default disk usage of a factory-installed system （using the qt file system). Please note that the information provided is for reference only, and actual parameters may vary.
+Use the df command to view disk usage on a system. df -m displays file system disk space usage in MB. The following image depicts the default disk usage of a factory-installed system (using the qt file system). Please note that the information provided is for reference only, and actual parameters may vary.
 
 ```plain
 root@ok-mx93:~# df -m
@@ -440,7 +440,7 @@ If you need to perform the calibration again, you can delete the /etc/udev/rules
 
 + QT test program source code path: OK-MX9352-C (Linux) user profile / Linux / source code / OKMX93-linux-sdk.tar.bz2
 
-Unzipped to：OKMX93-linux-sdk/appsrc/forlinx-qt
+Unzipped to:OKMX93-linux-sdk/appsrc/forlinx-qt
 
 The Qt routines provided by Forlinx are mainly for hardware interface call reference; Qt components, special effects, etc. are recommended to refer to the official Qt routines.
 
@@ -575,7 +575,7 @@ Click[](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718868402126-20458398-4
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/OK-MX9352-C_Linux6_1_36_User_Manual/1718868402393_ec96c046_2913_4e1b_95bc_0bc94069accf.png)
 
 After setting up, click Apply
-Click ( https://cdn.nlark.com/yuque/0/2024/png/44591882/1718868402599-843919c0-2e15-4031-a7b8-17828e21f5cd.png ）on the main interface! Open the serial port.
+Click ( https://cdn.nlark.com/yuque/0/2024/png/44591882/1718868402599-843919c0-2e15-4031-a7b8-17828e21f5cd.png )on the main interface! Open the serial port.
 
 Click on the black window to pop up the virtual keyboard or use the USB interface keyboard to enter the characters forlinx. Found serial print ffoorrlliinnxx. This indicates that the serial port loopback test was successful.
 
@@ -633,7 +633,7 @@ The OK-MX9352-C platform has various built-in command line tools available to us
 
 + Command line test program source code path: OK-MX9352-C (Linux) user profile / Linux / source code / OKMX93-linux-sdk.tar.bz2
 
-Unzipped to：OKMX93-linux-sdk/appsrc/forlinx-cmd
+Unzipped to:OKMX93-linux-sdk/appsrc/forlinx-cmd
 
 + Path to the test program in the development board file system: /usr/bin/fltest\_\*
 
@@ -1164,9 +1164,9 @@ The meanings of the related parameters in the command are as follows:
 
 | **Parameter**| **Meaning**
 |:----------:|----------
-| -i| Wifi device name：wlan0
+| -i| Wifi device name:wlan0
 | -s| Actual wifi hotspot connected
-| -p| -p：followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE.
+| -p| -p:followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE.
 
 The serial port prints as follows:
 
@@ -1203,7 +1203,7 @@ Being able to ping indicates that the network can be used normally at this time.
 
 #### 4.9.2 AP Mode
 
-    - **Note: Before conducting this test, it is necessary to ensure that the gigabit Ethernet card eth0 is connected to the network and the network is functioning properly (refer to 4.18 Ethernet Configuration)；**
+    - **Note: Before conducting this test, it is necessary to ensure that the gigabit Ethernet card eth0 is connected to the network and the network is functioning properly (refer to 4.18 Ethernet Configuration);**
 
 1. Configure Hotspots:
 
@@ -1583,7 +1583,7 @@ Switch S1-8 is set to off, and USB0 exits HOST mode.
 
 Set the switch S1-8 to off, connect USB0 to the MicroC to USB-A (male) cable, connect it to the PC host, use OTG as the USB2.0 DEVICE end for testing, and map the first partition of eMMC as the U disk and mount it on the PC.
 
-Mount the module driver：
+Mount the module driver:
 
 ```plain
 root@ok-mx93:~# modprobe g_mass_storage file=/dev/mmcblk0p1 removable=1
@@ -1787,7 +1787,7 @@ New clock: GstSystemClock
 [  228.945414] output fmt YUYV
 [  229.279201] dwc-mipi-csi2-host 4ae00000.csi: enter enable=1
 Redistribute latency...
-^Chandling interrupt.        //CTRL+C停止预览
+^Chandling interrupt.        // Press Ctrl+C to stop the preview
 Interrupt: Stopping pipeline ...
 Execution[  236.026798] dwc-mipi-csi2-host 4ae00000.csi: enter enable=0
  ended after 0:00:07.106646087
@@ -1856,7 +1856,7 @@ Before the recording test, please insert the prepared microphone into the mic in
 root@ok-mx93:~# arecord -c 2 -r 44100 -f cd mic.wav
 [  522.407507] nau8822 0-001a: pll_int=7 pll_frac=86c226 mclk_scaler=2 pre_factor=1
 Recording WAVE 'mic.wav' : Signed 16 bit Little Endian, Rate 44100 Hz, Stereo
-^CAborted by signal Interrupt...     //ctrl+c 停止录音
+^CAborted by signal Interrupt...     // Press Ctrl+C to stop the recording
 ```
 
 You can start recording by pressing Ctrl + C to stop the recording, press Ctrl + C again. Once the recording is stopped, you can find the generated audio file "mic.wav" in the current directory.
@@ -2022,7 +2022,7 @@ root@ok-mx93:~# dd if=/dev/zero of=/run/media/boot-mmcblk1p1/test bs=1M count=50
 524288000 bytes (524 MB, 500 MiB) copied, 49.8258 s, 10.5 MB/s
 ```
 
-2. Read test：
+2. Read test:
 
 ```plain
 root@ok-mx93:~# dd if=/run/media/boot-mmcblk1p1/test of=/dev/null bs=1M iflag=direct
@@ -2129,7 +2129,7 @@ DHCP=yes
 
 ### 4.19 Web Services
 
-The OK-MX93 board comes with the lighttpd (Web server) pre-installed，and the lighttpd service is automatically started at boot time. Enter the IP address of the board into the PC browser (the IP address should be in the same network segment) to browse the web pages in the webserver of the board, as shown in the following figure:
+The OK-MX93 board comes with the lighttpd (Web server) pre-installed,and the lighttpd service is automatically started at boot time. Enter the IP address of the board into the PC browser (the IP address should be in the same network segment) to browse the web pages in the webserver of the board, as shown in the following figure:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/OK-MX9352-C_Linux6_1_36_User_Manual/1718868580021_087a9622_28f6_43db_9694_28bd181b2bed.png)
 
@@ -2142,7 +2142,7 @@ OK-MX93 supports 4G modules EC20 and EC25. Before starting the development board
 + **The 4G module needs to be connected to the antenna, and the EC20 and EC25 have only one antenna interface;**
 + **Pay attention to the insertion direction of the SIM card. The orientation of the SIM card should be consistent with the silk screen of the carrier board.**
 
-EC25 Module Test：
+EC25 Module Test:
 
 Connect the EC25 module to the OK-MX93 platform. After power-up, the USB status can be viewed through the lsusb command.
 
@@ -2195,7 +2195,7 @@ RTNETLINK answers: File exists
 
 ```
 
-Ping test：
+Ping test:
 
 ```plain
 root@OK-MX93:~# ping www.baidu.com
@@ -2260,7 +2260,7 @@ Use the chmod +x test.shcommand to add execution permissions to the file.
 
 2. Add the newly created shell script to the OK-MX93 root file system autorun.sh file.
 
-Path in source code of autorun.sh：OKMX93-linux-fs/rootfs/etc/autorun.sh.
+Path in source code of autorun.sh:OKMX93-linux-fs/rootfs/etc/autorun.sh.
 
 Add a shell statement to the autorun.sh file before exit 0:/usr/bin/test.sh\&.
 
@@ -2591,7 +2591,7 @@ Execute the following command to perform a video playback test:
 
 ### 5.1 SDK Compilation
 
-**Note: Please do not skip this paragraph：**
+**Note: Please do not skip this paragraph:**
 
 **A development environment refers to the software and hardware platforms that developers need during the development process. The development environment is not fixed. Here, a method for setting up an embedded Linux development environment will be introduced in detail. If you are already very familiar with embedded development, you can set up the environment according to your own needs. If errors occur due to differences from the environment described in this manual, you can search for relevant information on some large domestic Linux forums and websites to solve the problems. The environment setup method introduced in this manual and the provided development environment have been tested by Forlinx. For those who are not very familiar with embedded development, it is recommended that you set up the environment according to the method provided by Forlinx or use the environment provided by Forlinx (Login account: forlinx, Password: forlinx).**
 

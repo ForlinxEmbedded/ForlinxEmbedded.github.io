@@ -51,11 +51,11 @@ A description of some of the symbols and formats associated with this manual:
 
 root@okmx8mm: The user name is root and the host name is OK-MX8MPX-C, indicating that the root user is used for operations on the development board;
 
-//：Explanation of the instruction, no input required;
+//:Explanation of the instruction, no input required;
 
 <font style="color:rgb(0,0,255);background-color:rgb(127,127,127);"> </font><font style="color:rgb(0,0,255);background-color:rgb(127,127,127);">lls /run/media</font><font style="color:rgb(0,0,0);">:</font> Blue text on a gray background indicates relevant commands that need to be manually input;
 
-<font style="color:rgb(0,0,0);background-color:rgb(127,127,127);">mmcblk2p1  </font>**<font style="color:rgb(0,0,0);background-color:rgb(127,127,127);">sda1 </font><font style="color:rgb(0,0,0);">：</font>**The black font with gray background is the output information after the command is input, and the bold font is the key information, which indicates the mounting directory of the TF card.
+<font style="color:rgb(0,0,0);background-color:rgb(127,127,127);">mmcblk2p1  </font>**<font style="color:rgb(0,0,0);background-color:rgb(127,127,127);">sda1 </font><font style="color:rgb(0,0,0);">:</font>**The black font with gray background is the output information after the command is input, and the bold font is the key information, which indicates the mounting directory of the TF card.
 
 ## 1\. Vmware Installation
 
@@ -129,31 +129,31 @@ In the virtual machine, when the VMware virtual network card is set to NAT mode,
 
 If you are using TFTP, the SFTP virtual machine's network connection is “Bridge”.
 
-Step 1：Click on the "Settings" option under the VM menu, and if it is a server, then you will need to configure the settings. This will open the virtual machine settings dialog box, as shown in the following image；
+Step 1:Click on the "Settings" option under the VM menu, and if it is a server, then you will need to configure the settings. This will open the virtual machine settings dialog box, as shown in the following image;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457889737_2373d64f_c315_4731_9437_ef88246ca419.png)
 
-Step 2：Connect the mode and set it；
+Step 2:Connect the mode and set it;
 
-Step 3：After entering the virtual machine system, set the IP and other parameters of the virtual machine according to the "Set Network Parameters".
+Step 3:After entering the virtual machine system, set the IP and other parameters of the virtual machine according to the "Set Network Parameters".
 
 ##### 1.3.2.2 Ubuntu Network Settings
 
 The following describes the steps to set the network in the virtual machine:
 
-Step 1: Start Ubuntu, the root user logs in the system, click the drop-down button at the top right of the desktop, and the following options will pop up；
+Step 1: Start Ubuntu, the root user logs in the system, click the drop-down button at the top right of the desktop, and the following options will pop up;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457889978_9ef27645_1215_420a_a652_1b00e53f3ccb.png)
 
-Step 2: Click "Network" to enter the network settings；
+Step 2: Click "Network" to enter the network settings;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457890185_e31dc24c_e874_4c9d_812b_4df9142490ec.png)
 
-Step 3: Click IPv4, select “Manual”, enter your IP address, subnet mask, gateway, and DNS, and click “Apply” to save. The network settings are successful；
+Step 3: Click IPv4, select “Manual”, enter your IP address, subnet mask, gateway, and DNS, and click “Apply” to save. The network settings are successful;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457890400_93f1813a_39e3_4327_8917_2b8287af8fc2.png)
 
-Step 4: Restart network services, close and reopen Wired；
+Step 4: Restart network services, close and reopen Wired;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457890596_c728aad1_4a4b_45d3_ae5d_b5f388449c2a.png)
 
@@ -179,13 +179,13 @@ First, download the development environment provided by Forlinx. There is MD5 ve
 
 Select the zip and right-click to extract it to OKMX8MP-Android11.0-VM 15\_1\_0-ubuntu18\_04.
 
-After unzipping, the OK8MP-Android11.0-VM 15\_1\_0-ubuntu18\_04文件夹中的OK8MP Android11.0 folder is the file to be opened by the virtual machine.
+After unzipping, the OK8MP Android11.0 folder inside OK8MP-Android11.0-VM 15\_1\_0-ubuntu18\_04 is the file to be opened by the virtual machine.
 
 Open the installed virtual machine.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457836154_bd008ab1_ca4f_4833_8542_23b87ee1ad88.png)
 
-Navigate to the directory where the recently extracted OKMX8MPQ-C-Linux5.4.70-VM15.1.0-ubuntu18.04 virtual machine file is located, and double-click on the startup file to open it：
+Navigate to the directory where the recently extracted OKMX8MPQ-C-Linux5.4.70-VM15.1.0-ubuntu18.04 virtual machine file is located, and double-click on the startup file to open it:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457836351_03144a7a_c1a7_400b_bdfe_e718cfd45fb5.png)
 
@@ -197,7 +197,7 @@ The provided development environment account is: forlinx and the password is: fo
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457836821_89ebd518_5dec_438b_8dd3_b016e780d09e.png)
 
-So far, the development environment provided by Forlinx has been successfully entered, and you can put the source code in the user information folder into the development environment to start compiling and other operations（**See 4. Linux Compilation)**.
+So far, the development environment provided by Forlinx has been successfully entered, and you can put the source code in the user information folder into the development environment to start compiling and other operations(**See 4. Linux Compilation)**.
 
 ## 3\. Building the Development Environment Manually
 
@@ -235,7 +235,7 @@ Step 2: Select the compatibility of the corresponding VMware version. The versio
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457853957_bcea17d6_5dc3_41c1_ad66_849f693f3baa.png)
 
-Select “Install program from disc image file”, then click “Next”；
+Select “Install program from disc image file”, then click “Next”;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457854180_dba3fc6a_a781_45a2_81d7_241ea8f8de34.png)
 
@@ -363,11 +363,11 @@ Solution:
 2. Delete. Vmem. Lck. Vmdk. Lck, *. Vmx. Lck;
 3. Reopen the virtual machine to enter the virtual machine normally. 
 
-Error 8：The virtual machine could not be started because there was not enough memory available on the host.
+Error 8:The virtual machine could not be started because there was not enough memory available on the host.
 
 Solution:
 
-The virtual machine does not have enough memory to run the image's maximum requirements； increase the virtual machine's memory and reboot the virtual machine
+The virtual machine does not have enough memory to run the image's maximum requirements; increase the virtual machine's memory and reboot the virtual machine
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457859960_8e61a4d9_48a3_49c5_b283_d13fba4a381a.png)
 
@@ -492,7 +492,7 @@ For example, there is only one version of the above print information, which can
 
 1. Please confirm the size of the swap partition of the current system. If the swap partition is insufficient, the compilation of the Android source code will fail. The recommended size is 4G;
 
-Confirm the swap partition：
+Confirm the swap partition:
 
 ```plain
 forlinx@ubuntu:~$ cat /proc/swaps
@@ -783,11 +783,11 @@ Since the Android application code is written in Java, you need to install the J
 
 Visit [<u>http://www.oracle.com/technetwork/java/javase/downloads/index.html</u>](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-Click java archive：
+Click java archive:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457873155_b51e2b89_ec03_4059_b17f_21478dcdaa51.png)
 
-Click java SE（8u211 and later）：
+Click java SE(8u211 and later):
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457873398_f2928a92_ef46_4d14_bad5_49778378d196.png)
 
@@ -853,7 +853,7 @@ When the installation is complete, click “Finish”.
 
 #### 5.1.3 Helloworld Project Creation
 
-1. Select “start a new android studio project”：
+1. Select “start a new android studio project”:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457876500_3a3a41c9_30fc_4c0a_a00b_653a476fa1bc.png)
 
@@ -993,7 +993,7 @@ Open any android studio project, and add the shared UID at the corresponding pos
 
 **android: sharedUserId="android.uid.system**" >
 
-Click “File”->“project structure”：
+Click “File”->“project structure”:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-c/OK-MX8MPQ-C_Android11_User_Compilation_Manual/1719457881346_2e10c222_9d66_4d9e_b2aa_4c19d33c3e53.png)
 

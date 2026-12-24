@@ -12,7 +12,7 @@ The drivers and utilities used for the components are subject to the copyrights 
 
 | **Date**| **Version**| **Revision History**|
 |:----------:|:----------:|:----------:|
-| 24/09/2025 | V1.0| User’s Manual Initial Version；|
+| 24/09/2025 | V1.0| User’s Manual Initial Version;|
 
 ## Overview
 
@@ -96,7 +96,7 @@ The interfaces are as follows:
 + **Login: Username root, no password;**
 + **Software requirements: For Windows systems, the PC needs to have HyperTerminal software installed. There are various HyperTerminal alternatives available; one can use their preferred serial terminal software, such as PUTTY or MobaXterm.**
 
-Terminal Setup Using PuTTY （User profile\\3-tools\\putty-64-bit\_x86.exe）as an Example:
+Terminal Setup Using PuTTY (User profile\\3-tools\\putty-64-bit\_x86.exe)as an Example:
 
 **1. Connection Steps:**
 
@@ -133,7 +133,7 @@ Cable Quality: To avoid garbled characters during communication, it is recommend
 
 **Note:**
 
-+ **The default IP address for the eth0 interface is 192.168.0.232；**
++ **The default IP address for the eth0 interface is 192.168.0.232;**
 + **The computer and the development board need to be in the same network segment during the test.**
 
 Before logging in to the network, you need to ensure that the network connection between the computer and the development board is normal. You can test the connection status between the computer and the development board through the ping command. 
@@ -162,8 +162,8 @@ Data is returned, indicating that the network connection is normal.
 
 **Note:**
 
-+ **The default account for SSH login is “root” without password；**
-+ **The default IP address for the eth0 interface is 192.168.0.232；**
++ **The default account for SSH login is “root” without password;**
++ **The default IP address for the eth0 interface is 192.168.0.232;**
 + **You can use the scp command for file transfers.**
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/OK153-S_Linux5_10_198_User_Manual/1718850025481_c241181e_70ac_40c8_a851_967057b38fb5.png)
@@ -173,7 +173,7 @@ After clicking “Open”, a dialog box will appear. Click “Yes” to proceed 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/OK153-S_Linux5_10_198_User_Manual/1718850025692_57de0033_480a_4d47_8976_ad5d88857de4.png)
 
 ```bash
-Login as：root 							//Follow the prompts to enter the development board account root.
+Login as:root 							//Follow the prompts to enter the development board account root.
 root@OKT153:~$
 ```
 
@@ -650,7 +650,7 @@ Click the icon to enter the SPI test interface. Short the P3 SPI1\_MOSI and SPI1
 
 The OK153-S platform comes with a rich set of command-line tools for users to utilize.
 
-+ Test program source code：OKT153-linux-sdk/platform/thirdparty/forlinx/forlinx\_cmd\_demo/
++ Test program source code:OKT153-linux-sdk/platform/thirdparty/forlinx/forlinx\_cmd\_demo/
 + Local test program path: /usr/bin
 
 ### 4.1 System Information Query
@@ -2304,7 +2304,7 @@ In addition to passive pairing, it is also possible to send an active pairing re
 ```bash
 [bluetooth]# scan on								//Search for discoverable Bluetooth
 Device F8:9E:94:AC:F3:95 LIUSU
-Device DC:6A:E7:19:DA:76 Mashiro的Xiaomi 13
+Device DC:6A:E7:19:DA:76 Xiaomi 13 (Mashiro)
 Device 6C:EB:82:B8:13:A1 6C-EB-82-B8-13-A1
 Device 5A:D0:01:DF:D2:19 DESKTOP-EDODVS1
 Device 52:4F:57:71:69:F7 52-4F-57-71-69-F7
@@ -2529,7 +2529,7 @@ Connect the development board and the host using a Type-A to Type-C cable, power
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/OK153-S_Linux5_10_198_User_Manual/1758703951994_afc48e31_67df_4eb4_8619_c5f5df322f45.png)
 
-2）OTG Flashing Kernel Image and Device Tree DTB File
+2)OTG Flashing Kernel Image and Device Tree DTB File
 
 In the following interface, check the checkbox "Single or multi-partition download (select this option, the flashing tool will download the partitions you have selected)", then check "BOOT-RESOURCE" and "BOOT". 
 The kernel image is placed in the "BOOT" partition, and the device tree dtb file and uboot are placed in the "BOOT-RESOURCE" partition.
@@ -2542,7 +2542,7 @@ Connect the development board and the host using a Type-A to Type-C cable, power
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/OK153-S_Linux5_10_198_User_Manual/1758703952175_d9801b0c_3e4f_446f_bcee_e5dc8417a024.png)
 
-3 ）OTG System Flashing
+3 )OTG System Flashing
 
 In the following interface, check the checkbox "Single or multi-partition download (select this option, the flashing tool will download the partitions you have selected)", then check "ROOTFS".
 

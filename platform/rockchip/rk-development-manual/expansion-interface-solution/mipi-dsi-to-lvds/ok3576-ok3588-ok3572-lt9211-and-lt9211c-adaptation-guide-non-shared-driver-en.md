@@ -122,7 +122,7 @@ static struct video_timing video_1280x800_60Hz   = {10, 100, 10, 1280,  1400, 1,
 //                                                    hfp, hs, hbp, hact, htotal, vfp, vs, vbp, vact, vtotal, pixclk
 //static struct video_timing video_1024x600_60Hz     ={40, 48, 48, 1024, 1160, 40, 4, 48, 600, 700, 45000};
 
-#305行与306行
+# Lines 305 and 306
 pVideo_Format = &video_1280x800_60Hz;
 LT9211_SetVideoTiming(&video_1280x800_60Hz);
 ```
@@ -137,11 +137,11 @@ Modify the touch resolution under the `gt9xx_dsi0` touch node in the device tree
         reg = <0x14>;
         pinctrl-names = "gt9xx_default";
         pinctrl-0 = <&gt911_dsi0_gpio>;
-        interrupt-parent = <&gpio3>;  //reset,irq引脚取消注释
+        interrupt-parent = <&gpio3>;  // Uncomment the reset and irq pins
         interrupts = <RK_PC0 IRQ_TYPE_EDGE_FALLING>;
         irq-gpio = <&gpio3 RK_PC0 GPIO_ACTIVE_HIGH>;
         reset-gpio = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;
-        touchscreen-size-x = <1280>;  //按照分辨率修改触摸范围
+        touchscreen-size-x = <1280>;  // Adjust the touch area according to the resolution
         touchscreen-size-y = <800>;
           touchscreen-swapped-x-y;
                 is-mutex;
@@ -232,9 +232,9 @@ The reset pin is hardware-connected to the GT911 reset pin; resetting the GT911 
 ##### 1. Add the LT9211 Node
 ```bash
 lt9211: lt9211@2d {
-        compatible = "lontium,lt9211c";  //注意名称
+        compatible = "lontium,lt9211c";  // Note the name
         reg = <0x2d>;
-    panel-timing = <&panel0_7_1280x800>;  //根据屏参中设置的节点名称进行修改
+    panel-timing = <&panel0_7_1280x800>;  // Modify according to the node name set in the panel parameters
         // reset‐gpio = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;
         status = "okay";
     };
@@ -281,11 +281,11 @@ Modify the touch resolution under the `gt9xx_dsi0` touch node in the device tree
         reg = <0x14>;
         pinctrl-names = "gt9xx_default";
         pinctrl-0 = <&gt911_dsi0_gpio>;
-        interrupt-parent = <&gpio3>;  //开启中断
+        interrupt-parent = <&gpio3>;  // Enable interrupts
         interrupts = <RK_PC0 IRQ_TYPE_EDGE_FALLING>;
         irq-gpio = <&gpio3 RK_PC0 GPIO_ACTIVE_HIGH>;
         reset-gpio = <&gpio3 RK_PB7 GPIO_ACTIVE_HIGH>;
-        touchscreen-size-x = <1280>;  //按照分辨率修改触摸范围
+        touchscreen-size-x = <1280>;  // Adjust the touch area according to the resolution
         touchscreen-size-y = <800>;
           touchscreen-swapped-x-y;
                 is-mutex;
@@ -413,7 +413,7 @@ static struct video_timing video_1280x800_60Hz   = {10, 100, 10, 1280,  1400, 1,
 //                                                    hfp, hs, hbp, hact, htotal, vfp, vs, vbp, vact, vtotal, pixclk
 //static struct video_timing video_1024x600_60Hz     ={40, 48, 48, 1024, 1160, 40, 4, 48, 600, 700, 45000};
 
-#305行与306行
+# Lines 305 and 306
 pVideo_Format = &video_1280x800_60Hz;
 LT9211_SetVideoTiming(&video_1280x800_60Hz);
 ```
@@ -496,9 +496,9 @@ The reset pin is hardware-connected to the GT911 reset pin; resetting the GT911 
 ##### 1. Add the LT9211 Node
 ```bash
 lt9211: lt9211@2d {
-        compatible = "lontium,lt9211c";  //注意名称
+        compatible = "lontium,lt9211c";  // Note the name
         reg = <0x2d>;
-    panel-timing = <&panel0_7_1280x800>;  //根据屏参中设置的节点名称进行修改
+    panel-timing = <&panel0_7_1280x800>;  // Modify according to the node name set in the panel parameters
         // reset‐gpio = <&gpio0 RK_PD0 GPIO_ACTIVE_HIGH>;
         status = "okay";
     };
@@ -645,7 +645,7 @@ static struct video_timing video_1280x800_60Hz   = {10, 100, 10, 1280,  1400, 1,
 //                                                    hfp, hs, hbp, hact, htotal, vfp, vs, vbp, vact, vtotal, pixclk
 //static struct video_timing video_1024x600_60Hz     ={40, 48, 48, 1024, 1160, 40, 4, 48, 600, 700, 45000};
 
-#305行与306行
+# Lines 305 and 306
 pVideo_Format = &video_1280x800_60Hz;
 LT9211_SetVideoTiming(&video_1280x800_60Hz);
 ```
@@ -721,7 +721,7 @@ Solution: Modify the panel parameters in the driver and device tree, and enable 
 lt9211: lt9211@2d {
         compatible = "lontium,lt9211";
         reg = <0x2d>;
-        reset‐gpio = <&gpio0 RK_PD0 GPIO_ACTIVE_HIGH>;  //打开复位引脚
+        reset‐gpio = <&gpio0 RK_PD0 GPIO_ACTIVE_HIGH>;  // Enable the reset pin
         status = "okay";
     };
 ```

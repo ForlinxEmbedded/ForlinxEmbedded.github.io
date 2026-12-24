@@ -607,7 +607,7 @@ root@OK1126B-C-buildroot:/# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_ava
 594000 816000 1008000 1200000 1296000 1416000 1512000 1608000
 ```
 
-Industrial-grade CPU（ RV1126BJ）:
+Industrial-grade CPU( RV1126BJ):
 
 ```bash
 root@OK1126B-C-buildroot:/# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies
@@ -1072,7 +1072,7 @@ root@OK1126B-C-buildroot:/# dd if=/dev/zero of=/test bs=1M count=500 conv=fsync 
 500+0 records in
 500+0 records out
 524288000 bytes (524 MB, 500 MiB) copied, 3.22593 s, 163 MB/s
-root@OK1126B-C-buildroot:/# dd if=/test of=/dev/null bs=1M iflag=direct //读取测试
+root@OK1126B-C-buildroot:/# dd if=/test of=/dev/null bs=1M iflag=direct // Read test
 500+0 records in
 500+0 records out
 524288000 bytes (524 MB, 500 MiB) copied, 3.02095 s, 174 MB/s

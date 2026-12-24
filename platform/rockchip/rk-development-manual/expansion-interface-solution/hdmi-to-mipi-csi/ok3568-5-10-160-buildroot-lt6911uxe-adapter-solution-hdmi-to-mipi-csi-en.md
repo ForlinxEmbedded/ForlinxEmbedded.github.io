@@ -49,10 +49,10 @@ The device tree changes are as follows:
 		clock-output-names = "CLK_CAMERA_24MHZ";
 		#clock-cells = <0>;
    	};
-//在根节点下添加时钟描述
+// Add the clock description under the root node
 }
 
-//在设备树总线节点下添加设备描述
+// Add the device description under the device tree bus node
 &i2c5 {
 	status = "okay";
 
@@ -132,9 +132,9 @@ LT6911 firmware: [LT6911UXE_CSI_YUV422_8BIT_MipiClkBurst_2Lane_Ver24053001.zip](
 After the driver is loaded, a `video` node is created; test it with the `gst-launch` command.
 
 ```text
-media-ctl -p -d /dev/media0  /*查看拓扑*/
+media-ctl -p -d /dev/media0  /* Check the topology */
 gst-launch-1.0 v4l2src device=/dev/video16  io-mode=2 ! videoconvert ! video/x-raw,format=NV12, width=1920, height=1080,framerate=30/1  ! autovideosink
-/*查看到虚拟节点后 通过gst预览节点图像*/
+/* After locating the virtual node, preview the node image with gst */
 ```
 
 ## 4. Annex

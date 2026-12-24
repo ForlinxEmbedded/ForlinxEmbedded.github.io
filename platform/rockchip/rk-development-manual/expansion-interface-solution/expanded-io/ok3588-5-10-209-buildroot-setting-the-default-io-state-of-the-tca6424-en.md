@@ -43,10 +43,10 @@ extio: tca6424@23 {
 		#gpio-cells = <2>;
 		status = "okay";
 		hog5 {
-			gpio-hog;                        // 标记为 hog
+			gpio-hog;                        // Mark as hog
 			gpios = <5 GPIO_ACTIVE_HIGH>;
-			output-high;                     // 输出高
-			line-name = "dsi-power";         // 可选，自定义名称
+			output-high;                     // Output high
+			line-name = "dsi-power";         // Optional custom name
     	};
 	};
 ```

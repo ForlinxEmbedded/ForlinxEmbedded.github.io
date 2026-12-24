@@ -223,7 +223,7 @@ Click "Open", the following dialog box will appear, click "Yes" to enter the log
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/OKMX6ULL-C_Linux4_1_15_User_Manual/1715069948834_a31d6c5e_16c4_4717_ae6f_16d89377f97b.png)
 
 ```plain
-Login as：root
+Login as:root
 -sh: /home/root: Is a directory
 root@fl-imx6ull:~#
 ```
@@ -541,7 +541,7 @@ The print information is as follows. It can be seen that the newly added device 
 
 3\. Enter commands to view the resolutions and frame rates supported by the camera
 
-Run the test program luvcview，-d is the corresponding device file，-L is a valid image format for the query
+Run the test program luvcview,-d is the corresponding device file,-L is a valid image format for the query
 
 ```plain
 root@fl-imx6ull:~# fltest_cmd_luvcivew -d /dev/video2 -L
@@ -919,7 +919,7 @@ Configuration information:
 
 The IP setting of the development board is: 192.168.0.232.
 
-Linux host IP address:192.168.0.149    The account name is**forlinx**，The hostname is**ubuntu**
+Linux host IP address:192.168.0.149    The account name is**forlinx**,The hostname is**ubuntu**
 
 Access to Linux host from development board.
 
@@ -1223,7 +1223,7 @@ Mobile terminals such as mobile phones can be connected to the AP hotspot of the
 
 Hotspot Name: forlinxtest Password: 1234567890
 
-Step 4: Uninstall the modules that have been added to the：
+Step 4: Uninstall the modules that have been added to the:
 
 ```plain
 root@fl-imx6ull:~# rmmod 8723du
@@ -1753,13 +1753,13 @@ root@fl-imx6ull:~# candump can1  &
 [1] 755
 ```
 
-CAN1 sending data：
+CAN1 sending data:
 
 ```plain
 root@fl-imx6ull:~# cansend can0 123#1234567891234567
 ```
 
-CAN2 receiving data：
+CAN2 receiving data:
 
 ```plain
 root@fl-imx6ull:~#   can1  123   [8]  12 34 56 78 91 23 45 67
@@ -2491,7 +2491,7 @@ sdb1  sdb2   sdb3
 
 ################################################################################
 
-Would you like to re-partition the drive anyways [y/n] : y		//输入y，回车，等待制卡完成
+Would you like to re-partition the drive anyways [y/n] : y		// Enter y and press Enter, then wait for flashing to finish
 
 Now partitioning sdb ...
 

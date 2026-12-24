@@ -373,7 +373,7 @@ Start Qt Creator:
 
 ```bash
 forlinx@ubuntu:~/Qt5.12.9/Tools/QtCreator/bin $ sudo./qtcreator
-[sudo] password for forlinx: forlinx                         //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx                         // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
@@ -418,7 +418,7 @@ Start Qt Creator:
 
 ```bash
 forlinx@ubuntu:~/Qt5.12.9/Tools/QtCreator/bin $ sudo./qtcreator
-[sudo] password for forlinx: forlinx                         //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx                         // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
@@ -796,7 +796,7 @@ This operation removes all intermediate files but does not affect the source fil
 
 ```bash
 forlinx@ubuntu:~$ cd /home/forlinx/work/OKT527-linux-sdk
-forlinx@ubuntu:~/work/OKT527-linux-sdk1.3$ ./build.sh clean                            //执行清除命令
+forlinx@ubuntu:~/work/OKT527-linux-sdk1.3$ ./build.sh clean                            // Run the clean command
 ```
 
 #### 4.2.7 Changing the Boot Logo

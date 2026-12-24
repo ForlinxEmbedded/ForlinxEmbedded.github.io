@@ -63,7 +63,7 @@ Module                  Size  Used by
 8821cs               2793472  0
 ```
 
-+ root@ok3562：user name: root，host name: forlinx, meaning root user is used on the development board.
++ root@ok3562:user name: root,host name: forlinx, meaning root user is used on the development board.
 + // : Interpretation of command operations or printed information without input.
 + <font style="color:#0000FF;"><font style="color:blue;background-color:#e5e5e5;">ls</font></font>: Blue font on a gray background indicates relevant commands that need to be entered manually.
 + **8821cs  2793472  0**: The black font on gray background is the output information after the input command; bold text is crucial information; here, it means that the 6221A module driver is loaded.
@@ -234,7 +234,7 @@ Click "Open", the following dialog box will appear, click "Yes" to enter the log
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3562j-c/OK3562J-C_Linux5_10_198_User_Manual/1720417654059_94355051_1e28_4cfd_8a4b_f559d4ff136a.png)
 
 ```plain
-Login as：forlinx
+Login as:forlinx
 forlinx@192.168.0.232's password:               //Follow the prompts to enter the password forlinx for the board's forlinx account
 forlinx@ok3562:~#
 ```
@@ -604,25 +604,25 @@ Click on the desktop icon![Image](https://assets.forlinx.net/docs_assets/images/
 
 In the "disp\_type" tab, you can select the screen display.
 
-    none：Do not turn on the screen display
+    none:Do not turn on the screen display
     
-    mipi：Enable mipi 1024 * 600 screen display
+    mipi:Enable mipi 1024 * 600 screen display
     
-    lvds：Enable LVDS 1280 * 800 screen display
+    lvds:Enable LVDS 1280 * 800 screen display
 
 In the “amp\_start” tab, you can choose whether to enable amp.
 
-    off：Off
+    off:Off
     
-    on：On
+    on:On
 
 In the “combphy\_type” tab, you can choose the USB and PCIe multiplexing function.
 
-    none：Close combphy
+    none:Close combphy
     
-    usb：combphy multiplexed as USB function
+    usb:combphy multiplexed as USB function
     
-    pcie：combphy multiplexed as pcie function
+    pcie:combphy multiplexed as pcie function
 
 After successfully making the changes, please ensure to save the settings and restart the development board to apply the configuration.
 
@@ -703,7 +703,7 @@ Click the "Power" icon on the desktop to enter the CPU clock frequency setting p
 
 Set the CPU frequency in the user space.
 
-Set FrequencyCPU0-3：Set frequency
+Set FrequencyCPU0-3:Set frequency
 
 Taking setting the CPU frequency as an example, if you need to set a fixed frequency, first click “Set Userspace Governor”, then click “run”. After that, return to the operation interface in the above figure and click “Set Frequency CPU0 - 3” to make the setting.
 
@@ -713,7 +713,7 @@ Select the corresponding frequency for setting based on your requirements.
 
 #### 3.1.22 Record Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3562j-c/OK3562J-C_Linux5_10_198_User_Manual/1720417681925_8a69aa3a_5bf4_4727_87c2_035e69ef3ce5.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3562j-c/OK3562J-C_Linux5_10_198_User_Manual/1720417681925_8a69aa3a_5bf4_4727_87c2_035e69ef3ce5.png)
 
 Before conducting the audio recording test, please insert the prepared microphone into the mic port. Click the icon to enter the recording test application, which can be used to check if the sound card recording function is working properly.
 
@@ -727,7 +727,7 @@ Click the Record button to test the recording. The recording file is saved in th
 
 #### 3.1.23 SPI Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3562j-c/OK3562J-C_Linux5_10_198_User_Manual/1720417682440_b869fc6d_7106_4ff7_b299_c35c55dc0c37.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3562j-c/OK3562J-C_Linux5_10_198_User_Manual/1720417682440_b869fc6d_7106_4ff7_b299_c35c55dc0c37.png)
 
 Click on the icon to enter the SPI testing interface. Short-circuit the SPI2\_MOSI\_M0 and SPI2\_MISO\_M0 pins, then click “send” below to receive the data sent out and complete the test.
 
@@ -821,10 +821,10 @@ interactive  conservative  ondemand  userspace  powersave  performance  scheduti
 ```plain
 root@ok3562:~# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies
 408000  600000  816000  1008000  1200000  1416000  1608000  1800000  2016000
-//注 工业级CPU频率最高支持1.2GHZ
+// Note: The industrial-grade CPU supports a maximum frequency of 1.2 GHz
 ```
 
-3. Set to user mode and modify the frequency to 1200000：
+3. Set to user mode and modify the frequency to 1200000:
 
 ```plain
 root@ok3562:~# echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
@@ -1118,7 +1118,7 @@ root@ok3562:~# dd if=/dev/zero of=/run/media/sda1/test bs=1M count=500 conv=fsyn
 524288000 bytes (524 MB, 500 MiB) copied, 28.8323 s, 18.2 MB/s
 ```
 
-5. Read test：
+5. Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1438,7 +1438,7 @@ The meanings of the related parameters in the command are as follows:
 |:----------:|----------|
 | -I| Different wifi modules use different parameters, and specify the WIFI device name.|
 | -s| Actual wifi hotspot connected|
-| -p| -p：followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE.|
+| -p| -p:followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE.|
 
 The serial port prints as follows:
 
@@ -1553,7 +1553,7 @@ Starting dnsmasq (via systemctl): dnsmasq.service.
 
 #### 4.1.19 Bluetooth Test
 
-6221A-SRC（RTL8821CS）module on the OK3562 carrier board integrates Bluetooth. This section demonstrates data transfer via Bluetooth between a cell phone and the development board. It can support Bluetooth up to 4.2.
+6221A-SRC(RTL8821CS)module on the OK3562 carrier board integrates Bluetooth. This section demonstrates data transfer via Bluetooth between a cell phone and the development board. It can support Bluetooth up to 4.2.
 
 1\. Bluetooth Configuration
 
@@ -1795,7 +1795,7 @@ root@ok3562:~# gst-play-1.0 /userdata/media/test.mp3
 
 By default, the audio is played through the speaker; inserting headphones automatically mutes the speaker.
 
- MIC input：
+ MIC input:
 
 ```plain
 root@ok3562:~# arecord -l 
@@ -2668,7 +2668,7 @@ arm_release_ver: g13p0-01eac0, rk_so_ver: 10
 =======================================================
                                   glmark2 Score: 587
 =======================================================
-root@ok3562:/#  glmark2-es2-wayland --visual-config='a=0:buf=24' --annotate    //正常显示测试
+root@ok3562:/#  glmark2-es2-wayland --visual-config='a=0:buf=24' --annotate    // Normal display test
 arm_release_ver: g13p0-01eac0, rk_so_ver: 10
 =======================================================
     glmark2 2023.01

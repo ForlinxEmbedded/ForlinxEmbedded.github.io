@@ -52,7 +52,7 @@ root@OK527: The username is ''root'', the hostname is ''OK527'', indicating oper
 
 ## Application Scope
 
-This software manual applies to the Forlinx<font style="color:rgb(0,0,0);">OK527 （V1.3） platform Linux5.15.147 operating system.</font>
+This software manual applies to the Forlinx<font style="color:rgb(0,0,0);">OK527 (V1.3) platform Linux5.15.147 operating system.</font>
 
 ## Revision History
 
@@ -68,7 +68,7 @@ This software manual applies to the Forlinx<font style="color:rgb(0,0,0);">OK527
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/06c53e4a05ac401f98dfa0199879ae61.png)
 
-**Note：**
+**Note:**
 
 **The hardware parameters are not described in this software manual. Before referring to this manual for software development, please read "OK527N-C \_ Hardware Manual" under the path of "U disk Path: User Data \\ Hardware Data \\ 1-Manual" to understand the product naming rules and the hardware configuration information of the product you use, which is helpful for you to use this product.**
 
@@ -204,7 +204,7 @@ Click "Open", the following dialog box will appear, click "Yes" to enter the log
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/326d584bb5d247ffa6bc2f4c325934fc.png)
 
 ```plain
-Login as：root
+Login as:root
 root@192.168.0.232's password:               //Enter the password "root" for the root account of the development board as prompted.
 root@OK527:~$
 ```
@@ -275,7 +275,7 @@ To switch to screens like **"lvds 1280x800"** and **"hdmi,"** enter the Uboot me
 
 **Note:** 
 
-- **The current version does not support DP 2560x1440 resolution or HDMI 3840×2160 resolution；** 
+- **The current version does not support DP 2560x1440 resolution or HDMI 3840×2160 resolution;** 
 
 - **DP screens cannot function as the primary display.**
 
@@ -334,7 +334,7 @@ The command ‘‘reboot’‘ can be used to restart the development board. You
 
 Long-pressing the K2 (PWRON) button on the development board can turn off the device, and long-pressing K2 again can turn it on.
 
-**Note：If the user-designed product using the SoM experiences an unexpected shutdown due to power loss during operation, power-down protection measures can be included in the design to prevent this issue.**
+**Note:If the user-designed product using the SoM experiences an unexpected shutdown due to power loss during operation, power-down protection measures can be included in the design to prevent this issue.**
 
 ## 3\. OK527 Platform Interface Function Use and Test
 
@@ -370,7 +370,7 @@ Video Player is not supported in the current version
 
 **The IP and network configuration will be stored in the system file (/etc/network/interfaces), ensuring the settings persist across system restarts.**
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/8c4ed03d40d74850bf31dbac258f1ed8.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/8c4ed03d40d74850bf31dbac258f1ed8.png)
 
 Clicking on the network configuration icon will open a interface program that supports two modes: STATIC and DHCP.
 
@@ -398,7 +398,7 @@ Check DHCP, select the NIC device needing to be configured, and click “Apply a
 
 ### 3.3 Browser Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/4fdf6ce0e5a945068ca0af853ae7cda9.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/4fdf6ce0e5a945068ca0af853ae7cda9.png)
 
 Click the browser icon and ensure a smooth network connection with available DNS before accessing external sites. Upon browser startup, it defaults to visiting Forlinx Embedded's official website, as shown below:
 
@@ -408,7 +408,7 @@ Click the browser icon and ensure a smooth network connection with available DNS
 
 ### 3.4 4G Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/13cbef6336ce49f4a9c02543f92e5a08.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/13cbef6336ce49f4a9c02543f92e5a08.png)
 
 The "4G" test program is used to test the OK527 external 4G module (EC20). Before testing, power off the development board, insert the SIM card into the 4G module (ensure correct SIM direction), and launch the test application. This test employs the EC20 module as a reference.
 
@@ -420,7 +420,7 @@ Click the CONNECT button then the program will automatically enter the dialing p
 
 ### 3.5 UART Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/319b367812c04550ba6b0a7f9c3dc5dd.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/319b367812c04550ba6b0a7f9c3dc5dd.png)
 
 This test uses UART4 (ttyAS4) and conducts serial port testing through the serial tool.
 
@@ -457,7 +457,7 @@ This test uses UART4 (ttyAS4) and conducts serial port testing through the seria
 
 ### 3.6 ADC Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/f1617a1cbcf9416ba23bf07e8083d78e.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/f1617a1cbcf9416ba23bf07e8083d78e.png)
 
 OK527 supports 24 x, and 14 x GPADC are led out from the OK527 carrier board. By default, all channels are floated. The value of the potentiometer can be measured by shorting the corresponding pin. Max value of 4096 corresponds to a voltage of 1.8V.
 
@@ -473,7 +473,7 @@ OK527 supports 24 x, and 14 x GPADC are led out from the OK527 carrier board. By
 
 1\. Click icon![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/385fdc5821e243f3a949e0c26d7873b9.png)to enter test interface, select module from dropdown, enter SSID for Wi-Fi connection.
 
-Enter router name \& password in PAWD, click "connect" to WiFi；
+Enter router name \& password in PAWD, click "connect" to WiFi;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/a9c7ff0405bd4de8a0f9a6470ad95792.png)
 
@@ -497,7 +497,7 @@ Click "set" to set the time. After setting, click the save button to save the se
 
 ### 3.9 Key Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/583f89cff0cf4ebd8db8a3baf67aefe2.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/583f89cff0cf4ebd8db8a3baf67aefe2.png)
 
 "Keypad" tests platform buttons' availability by checking if pressed buttons turn blue. Interface shown below.
 
@@ -507,7 +507,7 @@ There are 6 physical buttons USER, VOL +, VOL-, HOME, MENU and ENTER on the side
 
 ### 3.10 Watchdog Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/01580cc9162a46b99b05bc277e34fc0a.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/01580cc9162a46b99b05bc277e34fc0a.png)
 
 “WatchDog" tests the functionality of the watchdog feature. 
 
@@ -521,7 +521,7 @@ Unchecking "Feed Dog" \& clicking "Activate Watchdog” starts watchdog function
 
 ### 3.11 Ping Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/e2d8ef4843d7428497a04aa1209744f8.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/e2d8ef4843d7428497a04aa1209744f8.png)
 
 "Ping" is a graphical tool for network testing, offering a user-friendly interface for ping operations.
 
@@ -535,7 +535,7 @@ As shown in the figure, the network connection is smooth.
 
 ### 3.12 Camera Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/41af9788e1d541048ceeb0fb17f2f67a.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/41af9788e1d541048ceeb0fb17f2f67a.png)
 
 Click the icon to enter the camera test program, which supports MIPI CSI interface and UVC camera. During the test, the UVC camera or mipi ov5645 needs to be inserted first, the device name corresponding to the UVC is/dev/video1, and the device name of the MIPI OV5645 at the P48 position of the carrier board is/dev/video0. Carrier board P49 location MIPI OV5645 device name is/dev/video4. 
 
@@ -582,7 +582,7 @@ Uncomment TP2855 and comment out OV13855 at the same time, recompile the image a
 
 ### 3.13 Backlight Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/a3360044cf194d89af094fb38842e517.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/a3360044cf194d89af094fb38842e517.png)
 
 "BackLight" is an LCD backlight adjustment App with a left-right progress bar for brightness control. 
 
@@ -594,7 +594,7 @@ Drag the slider in the interface to set the LCD backlight brightness. 1 is the d
 
 ### 3.14 Play/Record Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/2b35bce12a7c40c9b7d001af8eb1b902.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/2b35bce12a7c40c9b7d001af8eb1b902.png)
 
 Before conducting the audio recording test, please insert the prepared microphone into the mic port. Click the icon to enter the recording test application, which can be used to check if the sound card recording function is working properly.
 
@@ -632,7 +632,7 @@ Click the desktop icon![Image](https://assets.forlinx.net/docs_assets/images/pla
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/0d761d48f870491da7d2e4c4437417e8.png)
 
-Set OnDemand Governor：Dynamically adjust the main frequency on demand;
+Set OnDemand Governor:Dynamically adjust the main frequency on demand;
 
 Set Userspace Governor: Set CPU frequency in user mode;
 
@@ -652,7 +652,7 @@ Select the desired frequency for configuration based on the needs.
 
 ### 3.17 SQLite3 Database Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/c8d4cf91c8b5429fa6fa06f1382c4b54.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/c8d4cf91c8b5429fa6fa06f1382c4b54.png)
 
 Click on the icon to access the database testing interface.
 
@@ -664,7 +664,7 @@ Select the column that needs to be modified, and click on an empty area after ma
 
 ### 3.18 SPI Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/17530712eb84466fafaa35c8d4ba53a4.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/17530712eb84466fafaa35c8d4ba53a4.png)
 
 Click on the icon to enter the SPI testing interface. Short-circuit the SPI0\_MOSI and SPI0\_MISO pins, then click “send” below to receive the data sent out and complete the test.
 
@@ -674,7 +674,7 @@ Short-circuit the SPI0\_MOSI and SPI0\_MISO pins, then click "send" below to rec
 
 ### 3.19 Switching Display Screen
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/9e9946140b224a0ca3c6951bcf7752bb.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/9e9946140b224a0ca3c6951bcf7752bb.png)
 
 Click the icon to enter the interface, click the corresponding button to modify the display settings, and click “Apply” to save the configuration, which will take effect in the next restart.
 
@@ -698,7 +698,7 @@ c)    HDMI automatically configures resolution based on edid.
 
 ### 3.20 OpenGL
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/92008941182a4bc48b3e4e13084f0bc8.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/92008941182a4bc48b3e4e13084f0bc8.png)
 
 The current frame rate is only 20 frames.
 
@@ -706,7 +706,7 @@ The current frame rate is only 20 frames.
 
 ### 3.21 Video Player
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/7d833c2e88dd4f0e96519b5400b138d6.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/7d833c2e88dd4f0e96519b5400b138d6.png)
 
 Click "open file" to select the test video to play.
 
@@ -716,9 +716,9 @@ Click "open file" to select the test video to play.
 
 ### 3.22 CAN Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/c2698aeace1e4683824264f3833a6aa7.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/c2698aeace1e4683824264f3833a6aa7.png)
 
-Configure can0 as shown in the figure below：
+Configure can0 as shown in the figure below:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/4a72a646b3514a1f933f7ae0af0bc182.png)
 
@@ -735,7 +735,7 @@ Configure can1 on the command line of the development board to send, and observe
 
 ### 3.23 NPU\_AI\_CAMERA
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/ce8c9af435aa42a180f7aa51130d092b.png)
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/ce8c9af435aa42a180f7aa51130d092b.png)
 
 Insert the UVC camera and click the start button.
 
@@ -900,7 +900,7 @@ root@OK527:/# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequen
 408000 672000 792000 936000 1008000 1104000 1224000 1320000 1416000
 ```
 
-3. Set to user mode and modify the frequency to<font style="background-color:#c0c0c0;"> 936000</font>：
+3. Set to user mode and modify the frequency to<font style="background-color:#c0c0c0;"> 936000</font>:
 
 ```plain
 root@OK527:/# echo userspace > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
@@ -1116,7 +1116,7 @@ root@OK527:/# [   93.708671] usb 1-1.2: new full-speed USB device number 4 using
 [   94.208693] xr_usb_serial_common: Exar USB UART (serial port) driver
 ```
 
-<font style="color:black;">2</font>. <font style="color:black;">View</font>usb</font><font style="color:black;"> device status through</font><font style="color:black;">lsusb</font><font style="color:black;">：</font>
+<font style="color:black;">2</font>. <font style="color:black;">View</font>usb</font><font style="color:black;"> device status through</font><font style="color:black;">lsusb</font><font style="color:black;">:</font>
 
 ```plain
 root@OK527:/# lsusb
@@ -1282,7 +1282,7 @@ root@OK527:/#dd if=/dev/zero of=/run/media/mmcblk0p5/data.img bs=1M count=500 co
 524288000 bytes (524 MB, 500 MiB) copied, 4.39941 s, 119 MB/s
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1517,7 +1517,7 @@ root@OK527:/#vi /etc/network/interfaces
 
 Content as follows (slight differences may occur after software version updates; users should refer to actual information):
 
-iface：Used to specify a network card that requires a fixed IP;
+iface:Used to specify a network card that requires a fixed IP;
 
 address: Used to specify an IP address that needs to be fixed;
 
@@ -1569,7 +1569,7 @@ D:\iperf-3.1.3-win64\iperf-3.1.3-win64>iperf3.exe -s
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/06c8eebdc99a425093101b437aaa0257.png)
 
-<font style="color:black;">Development board</font><font style="color:black;">eth0</font><font style="color:black;"></font><font style="color:black;">ip</font><font style="color:black;">is</font><font style="color:black;">192.168.1.11</font><font style="color:black;">，</font><font style="color:black;">windows</font><font style="color:black;"></font><font style="color:black;">IP</font><font style="color:black;">is</font><font style="color:black;">192.168.1.39</font><font style="color:black;">, </font><font style="color:black;"> </font><font style="color:black;">input at the OK527 serial port debugging terminal</font>.
+<font style="color:black;">Development board</font><font style="color:black;">eth0</font><font style="color:black;"></font><font style="color:black;">ip</font><font style="color:black;">is</font><font style="color:black;">192.168.1.11</font><font style="color:black;">,</font><font style="color:black;">windows</font><font style="color:black;"></font><font style="color:black;">IP</font><font style="color:black;">is</font><font style="color:black;">192.168.1.39</font><font style="color:black;">, </font><font style="color:black;"> </font><font style="color:black;">input at the OK527 serial port debugging terminal</font>.
 
 ```plain
 root@OK527:/# iperf3 -c 192.168.1.39            //Test upload bandwidth
@@ -1618,9 +1618,9 @@ root@OK527:/#
 
 <font style="color:black;">OK527-C </font><font style="color:black;">Gigabit network bandwidth is</font><font style="color:black;">:</font>
 
-Eth0 upload speed 787Mbps，download speed 930Mbps
+Eth0 upload speed 787Mbps,download speed 930Mbps
 
-Eth1 upload speed 948Mbps， download speed 945Mbps
+Eth1 upload speed 948Mbps, download speed 945Mbps
 
 ### 4.17 Network Services
 
@@ -1672,7 +1672,7 @@ The meanings of the related parameters in the command are as follows:
 |:----------:|----------
 | -i| Wireless NIC Node Name
 | -s| Actual wifi hotspot connected
-| -p| -p：followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE.
+| -p| -p:followed by the parameter Password refers to the password of the actual wifi hotspot to be connected. If the current hotspot does not have a password, the parameter after -p is NONE.
 
 The serial port prints as follows:
 
@@ -2193,7 +2193,7 @@ Short H, L, and GND of can0 and can1, respectively, to test.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/13284de838064254b7312a29092d7d3a.png)
 
-Set the Can service：
+Set the Can service:
 
 ```plain
 root@OK527:/# ip link set awlink0 up type can bitrate 500000
@@ -2295,8 +2295,8 @@ Set PJ24 output high level
 root@OK527:/# echo 8 > /sys/class/pwm/pwmchip0/export
 root@OK527:/# echo 10000000 > /sys/class/pwm/pwmchip0/pwm8/period
 root@OK527:/# echo 5000000 > /sys/class/pwm/pwmchip0/pwm8/duty_cycle
-root@OK527:/# echo 1 > /sys/class/pwm/pwmchip0/pwm8/enable    //使能蜂鸣器
-root@OK527:/# echo 0 > /sys/class/pwm/pwmchip0/pwm8/enable    //关闭蜂鸣器
+root@OK527:/# echo 1 > /sys/class/pwm/pwmchip0/pwm8/enable    // Enable the buzzer
+root@OK527:/# echo 0 > /sys/class/pwm/pwmchip0/pwm8/enable    // Disable the buzzer
 root@OK527:/# echo 8 > /sys/class/pwm/pwmchip0/unexport
 ```
 
@@ -2376,7 +2376,7 @@ Available devices:
 /dev/input/event15:     sunxi-gpadc1/channel8/input0
 /dev/input/event16:     axp2202-pek
 /dev/input/event17:     audiocodec Headphones
-Select the device event number [0-17]: 1      //选择sunxi_ir_recv对应的event编号
+Select the device event number [0-17]: 1      // Select the event number corresponding to sunxi_ir_recv
 Input driver version is 1.0.1
 Input device ID: bus 0x19 vendor 0x1 product 0x1 version 0x100
 Input device name: "sunxi_ir_recv"
@@ -3111,11 +3111,11 @@ This occurs because some Windows systems disallow unsigned drivers to ensure sys
 - Solution to the problem that the third-party INF does not contain digital signature information.
 
 
-1）<font style="color:black;">First press and hold Shift + to restart</font>
+1)<font style="color:black;">First press and hold Shift + to restart</font>
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/8e077ae99f5c45499a2e0d5549cd10c2.png)
 
-2）<font style="color:black;">At startup, select Troubleshooting -- Advanced Options -- Startup Settings</font>
+2)<font style="color:black;">At startup, select Troubleshooting -- Advanced Options -- Startup Settings</font>
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/OK527N-C_Linux5.15.47_User_Manual/8a469de93ad145a9929cfa82a67562a1.png)
 

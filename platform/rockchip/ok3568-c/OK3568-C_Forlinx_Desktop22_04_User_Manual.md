@@ -126,14 +126,14 @@ Disk label type: gpt
 Disk identifier: A0500000-0000-4954-8000-6CC7000054F2
 
 Device             Start       End   Sectors  Size  Type
-/dev/mmcblk0p1    16384    24575     8192    4M 未知
-/dev/mmcblk0p2    24576    32767     8192    4M 未知
-/dev/mmcblk0p3    32768   163839   131072   64M 未知
-/dev/mmcblk0p4   163840   425983   262144  128M 未知
-/dev/mmcblk0p5   425984   491519    65536   32M 未知
-/dev/mmcblk0p6   491520 25657343 25165824   12G 未知
-/dev/mmcblk0p7 25657344 25919487   262144  128M 未知
-/dev/mmcblk0p8 25919488 60620735 34701248 16.5G 未知
+/dev/mmcblk0p1    16384    24575     8192    4M Unknown
+/dev/mmcblk0p2    24576    32767     8192    4M Unknown
+/dev/mmcblk0p3    32768   163839   131072   64M Unknown
+/dev/mmcblk0p4   163840   425983   262144  128M Unknown
+/dev/mmcblk0p5   425984   491519    65536   32M Unknown
+/dev/mmcblk0p6   491520 25657343 25165824   12G Unknown
+/dev/mmcblk0p7 25657344 25919487   262144  128M Unknown
+/dev/mmcblk0p8 25919488 60620735 34701248 16.5G Unknown
 ```
 
 ## 2\. Fast Startup
@@ -727,8 +727,8 @@ Step 3: View the contents of the USB flash disk:
 
 ```markdown
 forlinx@ok3568:~$ sudo ls /run/media/sda1/ -l
-总计 32
-drwxrwx--- 2 root disk 32768  1月 10 18:00 'System Volume Information'
+Total 32
+drwxrwx--- 2 root disk 32768  Jan 10 18:00 'System Volume Information'
 ```
 
 Write test:
@@ -740,7 +740,7 @@ forlinx@ok3568:~$ sudo dd if=/dev/zero of=/run/media/sda1/test bs=1M count=50 co
 52428800 bytes (52 MB, 50 MiB) copied, 2.7815 s, 18.8 MB/s // The write speed is limited by the specific storage device.
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1571,7 +1571,7 @@ ioctl: VIDIOC_ENUM_FMT
                         Interval: Discrete 0.067s (15.000 fps)
                         Interval: Discrete 0.100s (10.000 fps)
                         Interval: Discrete 0.200s (5.000 fps)
-                        ————————————————（The following information is omitted）
+                        ————————————————(The following information is omitted)
 ```
 
 ##### 4.3.1.2 USB Camera Preview

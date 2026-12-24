@@ -21,7 +21,7 @@ There are total seven parts:
 + Chapter 3. is QT interface function test of the product;
 + Chapter 4. is the command line operation of the product for functional testing;
 + Chapter 5. is the multimedia test of the product, including the playback test of the camera and the video hardware codec test;
-+ Chapter 6. is system configuration；
++ Chapter 6. is system configuration;
 + Chapter 7. describes the image update for the product, mainly detailing the method of updating the image to the storage device. Users can choose the corresponding flashing method according to their actual situation.
 
 A description of some of the symbols and formats in the manual:
@@ -43,7 +43,7 @@ root@ok-mx8mpq-smarc:~# ls /run/media    //List files in the/run/media directory
 Boot-mmcblk2p1  boot-mmcblk1p1
 ```
 
-+ root@ok-mx8mpq-smarc：The user name is root, and the host name is ok-mx8mpq-smarc, indicating that the root user is used for operations on the development board.
++ root@ok-mx8mpq-smarc:The user name is root, and the host name is ok-mx8mpq-smarc, indicating that the root user is used for operations on the development board.
 + // : Explanation of ls /run/media operation, no input required.
 + <font style="color:blue;">ls /run/media</font>: Blue font on a gray background indicating the relevant commands that need to be manually entered.
 + boot-mmcblk1p1: The black font with gray background is the output information after the command is input, and the bold font is the key information, which indicates the mounting directory of the TF card.
@@ -67,7 +67,7 @@ The SoM comes in two options: 2GB LPDDR4 with 16GB eMMC, and 4GB LPDDR4 with 32G
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/a9804aee43214dd0b33e88968e4896ce.png)
 
-**Note：**   
+**Note:**   
 
 **This software manual does not cover hardware specifications. Before using it for software development, please read the hardware manual in the “02-User Documents\\03-Hardware Documents\\02-Manual\\” directory to understand the product naming rules and hardware configuration. This will help you better use the product.**
 
@@ -342,20 +342,20 @@ Select DHCP, then choose the network card device to be configured in the "interf
 
 ### 3.3 OpenGL Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/66713b0eb0d343a198dfcfc18082b674.png)   
-OK-MX8MPQ-SMARC supports EGL 1.5，OpenGL ES2.0.   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/66713b0eb0d343a198dfcfc18082b674.png)   
+OK-MX8MPQ-SMARC supports EGL 1.5,OpenGL ES2.0.   
 Click the icon to enter the OpenGL test interface.![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/b08b70fb18954c80b3011c9ade6df31f.png)
 
 ### 3.4 4G/5G Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/c302b37888bc466b93657f9cb0416cea.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/c302b37888bc466b93657f9cb0416cea.png)   
 "4G" test program is used to test the OK-MX8MPQ-SMARC external 4G module (EM05-CE), 5G module (RM500U-CN, RM500Q-GL). Before the test, please power off the development board, connect the module, insert the SIM card (pay attention to the direction of the SIM card), toggle the switch (S4) to select the 4G, 5G mode, and start the development board to open the test application. This test takes 4G as an example:   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/bf6d23106c734d989d656caf36b1eb84.png)  
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/1d8815feb87144f8987b180399645410.png)Click the "connect" button, the program will automatically enter the dial-up process and get the IP settings DNS, etc., wait a few seconds, and click the ping button to test.
 
 ### 3.5 UART Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/0ca48fd94c5a4d6797b2ebe24e630caf.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/0ca48fd94c5a4d6797b2ebe24e630caf.png)   
 In this test, the carrier board uart3 (ttymxc0) and the carrier board USB to UART (/dev/ttyCH343USB) are used, and the pins 1 and 2 of the pin header of the development board P27 are short-circuited with pins 4 and 5 respectively to conduct the serial port test.
 
 1. Click the UART test icon to enter the test application interface, click the gear icon![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/59930d73d0c14871b257e506207cd55f.png)setting button in the upper left corner, and set the serial port parameters as shown in the figure below:
@@ -406,27 +406,27 @@ root@ok-mx8mpq-smarc:~#
 
 **Note: Ensure that button cell batteries are installed on the board and the battery voltage is normal.** 
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/7be334d098f242b9898431e794dd0783.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/7be334d098f242b9898431e794dd0783.png)   
 RTC test includes setting time, power cycling, rerunning test software, and verifying RTC sync.   
 Run the RTC test software to view and set the current system time with the following interface:   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/c3471066d6174a94a3f3ad733c707bc2.png)After SET, users can set the time and click Save to finish the settings. After powering off and waiting, reboot and rerun the RTC test software to synchronize and confirm the RTC test is normal.
 
 ### 3.8 Watchdog Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/8f7452581d4449eba74adcdca46891d1.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/8f7452581d4449eba74adcdca46891d1.png)   
 "WatchDog” tests the functionality of the watchdog feature. Interface as follows:   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/2ca60485c1ee426abf97af970461bd8d.png)Check ” feed dog and click the open watchdog key, then the watchdog will be activated, the program will carry out the feeding operation, and the system will not reboot under normal circumstances; when unchecking ” feed dog and clicking open watchdog key, the watchdog function will be activated, the program will not carry out the feeding operation, and the system enters into a reboot after the watchdog is activated for about 10s, which indicates that the watchdog function is normal.
 
 ### 3.9 Ping Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/8f4272babe6e4561b56cd71515c91f5a.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/8f4272babe6e4561b56cd71515c91f5a.png)   
 "Ping" is a graphical tool for network testing, offering a user-friendly interface for ping operations.   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/6cd5805bca584d97b3924104ae32c991.png)Write the target ip needing ping in the hostname field;  after clicking the ping button, the RESULT column will indicate the result, click stop to end the ping test and clear to clean the information in the result.   
 As shown in the figure, the network connection is smooth.![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/5795aa925d9848d1b4eb0bf0ee27f2ea.png)
 
 ### 3.10 Camera Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/9d10749908254e669faff8fb5c0eabca.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/9d10749908254e669faff8fb5c0eabca.png)   
 Click the icon to enter the camera test program and insert the USB camera.   
 **Note: if the CSI ov5645 camera is used, please disconnect the power and plug it; the current test program does not support basler \_ camera.**  
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/85bc01f11d844f52ace7ed9bcb0a22d3.png)  
@@ -436,13 +436,13 @@ Take the Logitech UVC camera as an example to conduct the camera test.
 
 ### 3.11 Backlight Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/2bfb421a89ee427cbe3201fdd16db27f.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/2bfb421a89ee427cbe3201fdd16db27f.png)   
 "BackLight" is an LCD backlight adjustment App with a left-right progress bar for brightness control. Click to open the interface as follows:   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/5fea84effaf049d68df3c8588579c537.png)Drag the slider corresponding to the screen in the interface to set the Lcd backlight brightness, level 1 is the lowest brightness, and 255 is the highest brightness. Forlinx has made restrictions on this application. It is not allowed to use the QT application to completely turn off the backlight. If you want to completely turn off the backlight, please use the command line program or modify the QT test routine.
 
 ### 3.12 Play/Record Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/6db02299ab7542e8a584562c43e5e54c.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/6db02299ab7542e8a584562c43e5e54c.png)   
 Before conducting the audio recording test, please insert the prepared microphone into the mic port. Click the icon to enter the recording test application, which can be used to check if the sound card recording function is working properly.   
 Select the location to save the recording file, press the "Start" button to start recording, press the "Stop" button to stop recording, click the Audio Codec radio box to select "Wave", click the FILE Container radio box to select "Wave File", click the Channels radio box to select 2, and the interface is as follows:   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/cd5162461b5045689677082f51b43b32.png)Click the Record button to test the recording. The recording file is saved to the/tmp/record \_ \*.wav file in the root directory.   
@@ -450,7 +450,7 @@ Note: The/TMP directory is tmpfs and the files in it are not saved after reboot.
 
 ### 3.13 Music Play Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/b34e77692264471988527cb2e87c698f.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/b34e77692264471988527cb2e87c698f.png)   
 "music player" is a simple audio test application that can be used to test the function of the sound card or as a simple audio player.   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/cfafef1663614d7bbffc52da985b7274.png)  
 Application interface 
@@ -461,7 +461,7 @@ Please note the audio device during playback, which is HDMI by default.
 
 ### 3.14 Qml Video Playback Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/7774e619f1ce44648ec60323aabdd162.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/7774e619f1ce44648ec60323aabdd162.png)   
 Qml Video supports video playback in H264 and H265 formats, with a maximum of 1080p 60fps.   
 The qml video test program can play video based on qml. Click the icon to enter the test program interface.   
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/c488930e0a724fae94b5dc493fde735b.png)Click Select File 1 at the top to select the video file. The path of the test video file is shown in the following figure:   
@@ -469,15 +469,15 @@ The qml video test program can play video based on qml. Click the icon to enter 
 
 ### 3.15 Browser Test
 
-Icon：![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/bf0c78842aaf42dfbf900dcbf0d61e97.png)   
+Icon:![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/bf0c78842aaf42dfbf900dcbf0d61e97.png)   
 **Note: Before testing, check whether the time of the development board is accurate. If the time of the development board is abnormal, it will cause certificate problems. Check the network.**   
 Click the icon to enter the browser interface and enter the official website of forlinx by default.![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Linux_User_Manual/dc6bbab62dd9405f83aff56fb9446a90.png)
 
 ## 4. Command Line Tool Application and Test
 
 OK-MX8MPQ-SMARC platform has a wealth of built-in command line tools and FORLINX test programs available to users.   
-FORLINX test program source code path：okmx8mp-smarc-appsrc.tar.zst  
-test program path：/usr/bin
+FORLINX test program source code path:okmx8mp-smarc-appsrc.tar.zst  
+test program path:/usr/bin
 
 ### 4.1 System Information Query
 
@@ -814,7 +814,7 @@ root@ok-mx8mpq-smarc:~# dd if=/dev/zero of=/data.img bs=1M count=500 conv=fsync 
 524288000 bytes (524 MB, 500 MiB) copied, 4.43111 s, 118 MB/s
 ```
 
-Read test：   
+Read test:   
 **Note: To make sure the data is accurate, please restart the development board and test the reading speed**.
 
 ```plain
@@ -871,7 +871,7 @@ Boot-mmcblk2p1  sda1
 
 sda1 is the first partition of the first connected USB storage device, and so on.  
 
-3. View the contents of the USB flash drive.：
+3. View the contents of the USB flash drive.:
 
 ```plain
 root@ok-mx8mpq-smarc:~# ls -l /run/media/sda1
@@ -937,7 +937,7 @@ Boot-mmcblk2p1  sda1
 
 sda1 is the first partition of the first connected USB storage device, and so on.  
 
-3. View the contents of the USB flash drive.：：
+3. View the contents of the USB flash drive.::
 
 ```plain
 root@ok-mx8mpq-smarc:~# ls -l /run/media/sda1
@@ -1161,7 +1161,7 @@ As shown in the following figure:![Image](https://assets.forlinx.net/docs_assets
 
 #### 4.13.2 SFTP
 
-See <font style="color:blue;">[2.3.2 SSH Server](../02_快速开机启动/02_快速开机启动.md#chapter2_2.3.2)</font>
+See <font style="color:blue;">[2.3.2 SSH Server](#chapter2_2.3.2)</font>
 
 ### 4.14 WIFI Bluetooth Test
 
@@ -1232,7 +1232,7 @@ connect ok
 2. Check whether it can ping the external network and enter the following command in the terminal:
 
 ```plain
-root@ok-mx8mpq-smarc:~# ping -I mlan0 qq.com -c 3    //指定mlan0网卡ping3次
+root@ok-mx8mpq-smarc:~# ping -I mlan0 qq.com -c 3    // Ping 3 times using the mlan0 interface
 PING qq.com (157.255.219.143) from 192.168.1.26 mlan0: 56(84) bytes of data.
 64 bytes from 157.255.219.143 (157.255.219.143): icmp_seq=1 ttl=52 time=47.3 ms
 64 bytes from 157.255.219.143 (157.255.219.143): icmp_seq=2 ttl=52 time=123 ms
@@ -1683,7 +1683,7 @@ root@ok-mx8mpq-smarc:~# echo 255 > /sys/class/backlight/lvds1_backlight/brightne
 
 There are 2 x CAN buses on the carrier board, both supporting CAN FD, routed to the P27 connector. The maximum bitrate supported is 1m   
 Short H, L, and GND of can0 and can1, respectively, to test.   
-Set the Can service：
+Set the Can service:
 
 ```plain
 root@ok-mx8mpq-smarc:~# ip link set can0 up type can bitrate 1000000
@@ -1942,7 +1942,7 @@ Serial port input and enter to wake up:
 [  907.360827] PM: suspend exit
 ```
 
-The system can also be woken up by a short press of the carrier board Power key or the K3 key.。
+The system can also be woken up by a short press of the carrier board Power key or the K3 key..
 
 ### 4.25 IPv6 Test
 
@@ -1960,8 +1960,8 @@ PING ipw.cn(2408:8719:3000:a:41::18 (2408:8719:3000:a:41::18)) 56 data bytes
 Some application layer software for audio and video on the OK-MX8MPQ-SMARC platform uses Gstreamer, which supports hardware codecs. All examples in this section based on the GStreamer command line form. If users need a player with an interface, they can also use qt's multimedia classes, which also support codecs, see the Qt Tests chapter.
 
 The OK-MX8MPQ-SMARC platform has an internal video processing unit, the VPU, which supports hard codecs for video in the following formats:   
-Video Decoding: H264, H265, VP8, VP9，maximum support 1080p 60fps  
-Video Encoding： H264, H265; maximum support 1080p 60fps.
+Video Decoding: H264, H265, VP8, VP9,maximum support 1080p 60fps  
+Video Encoding: H264, H265; maximum support 1080p 60fps.
 
 Table of hardware codec parameters for the OK-MX8MPQ-SMARC platform:
 
@@ -1978,7 +1978,7 @@ Table of hardware codec parameters for the OK-MX8MPQ-SMARC platform:
 
 1. Use the Gplay player
 
-Gplay is an audio - video player implemented based on Gstreamer. It can automatically select appropriate plugins for audio - video playback according to the hardware. It is also very simple to run；
+Gplay is an audio - video player implemented based on Gstreamer. It can automatically select appropriate plugins for audio - video playback according to the hardware. It is also very simple to run;
 
 ```plain
 root@ok-mx8mpq-smarc:~# gst-play-1.0 /home/forlinx/video/1080p_60fps_h264-30S.mp4
@@ -2777,16 +2777,16 @@ There is a pre-configured device tree file in the kernel, named ok-mx8mp-smarc-l
 ### 6.7 Separate Compilation of U-Boot and Kernel
 
 The OK-MX8MP-SMARC uses Yocto for compilation by default, but U-Boot, the kernel, and other components can also be compiled separately.   
-Uboot ：  
-config：okmx8mp-smarc\_defconfig  
-Cross-compilation：aarch64-linux-gnu-gcc  
-Arch：arm
+Uboot :  
+config:okmx8mp-smarc\_defconfig  
+Cross-compilation:aarch64-linux-gnu-gcc  
+Arch:arm
 
-Kernel：   
-Config：ok-mx8mp-smarc\_defconfig  
-Dts：ok-mx8mp-smarc.dts、ok-mx8mp-smarc-2gb.dts  
-Cross-compilation：aarch64-linux-gnu-gcc  
-Arch：arm64
+Kernel:   
+Config:ok-mx8mp-smarc\_defconfig  
+Dts:ok-mx8mp-smarc.dts, ok-mx8mp-smarc-2gb.dts  
+Cross-compilation:aarch64-linux-gnu-gcc  
+Arch:arm64
 
 ## 7. System Flashing
 

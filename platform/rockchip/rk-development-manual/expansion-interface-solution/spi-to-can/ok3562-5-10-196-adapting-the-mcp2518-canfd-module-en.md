@@ -152,8 +152,8 @@ ip link set can0 type can bitrate 500000
 2. Bring up `can0` and configure it as a server to receive data.
 
 ```bash
-ifconfig can0 up 	//打开can0设备
-candump can0&		//can0设备设置成服务端
+ifconfig can0 up 	// Bring up the can0 device
+candump can0&		// Configure the can0 device as the server
 ```
 
  ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img004.png)
@@ -164,7 +164,7 @@ candump can0&		//can0设备设置成服务端
 ifconfig can0 down
 ip link set can0 up type can bitrate 500000
 ifconfig can0 up
-cansend can0 123#1122334aabbccd		//发送信息
+cansend can0 123#1122334aabbccd		// Send a message
 ```
 
  ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3562-5-10-196-adapting-the-mcp2518-canfd-module-en/d18_img005.png)

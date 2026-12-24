@@ -77,7 +77,7 @@ The functions of the FCU3502 Embedded Control Unit (Basic Edition) are as shown 
 | OS| Forlinx Desktop 22.04|
 | GCC| 10.3.1|
 | RS485/RS232| With 485 test examples|
-| Network Protocols| TCP/IP, UDP, DHCP, TFTP, FTP, SSH, Web, Nginx, HTTP, IPtables、SQLite|
+| Network Protocols| TCP/IP, UDP, DHCP, TFTP, FTP, SSH, Web, Nginx, HTTP, IPtables, SQLite|
 | Ethernet| 10M/ 10M/1000M auto-negotiating Ethernet, supports static and dynamic IP address allocation, and supports MAC address modification|
 | WiFi| Supports STA, AP|
 | Bluetooth| With test examples|
@@ -481,7 +481,7 @@ The terminal will output the following prompt message, enter ''yes to confirm.''
 
 ```plain
 hci0 FC:5B:8C:1A:A8:66 type BR/EDR connected eir_len 29
-[NEW] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+[NEW] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
 Request confirmation14]#
 [agent] Confirm passkey 866438 (yes/no): yes
 hci0 new_link_key FC:5B:8C:1A:A8:66 type 0x05 pin_len 0 store_hint 1
@@ -521,9 +521,9 @@ View and remove connected devices:
 
 ```plain
 [bluetooth]# devices						//View connected Bluetooth devices
-Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
  [bluetooth]# remove FC:5B:8C:1A:A8:66           //Remove device
-[DEL] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14
+[DEL] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850)
 Device has been removed
 ```
 
@@ -537,7 +537,7 @@ SetDiscoveryFilter success
 hci0 type 7 discovering on
 Discovery started
 [CHG] Controller 88:49:2D:18:4B:99 Discovering: yes 
-[NEW] Device FC:5B:8C:1A:A8:66 2526534850的Xiaomi 14 
+[NEW] Device FC:5B:8C:1A:A8:66 Xiaomi 14 (2526534850) 
 [bluetooth]# scan off		         //Stop searching                                   
 [bluetooth]# pair FC:5B:8C:1A:A8:66              //Pair via Bluetooth
 Attempting to pair with FC:5B:8C:1A:A8:66
@@ -1073,7 +1073,7 @@ Update the package list and download the libmodbus5 source code.
 sudo apt update && apt source libmodbus5
 ```
 
-If the following error occurs during download（W: Download is performed unsandboxed as root as file 'libmodbus\_3.1.6-2.dsc' couldn't be accessed by user '\_apt'. - pkgAcquire::Run (13: Permission denied)）
+If the following error occurs during download(W: Download is performed unsandboxed as root as file 'libmodbus\_3.1.6-2.dsc' couldn't be accessed by user '\_apt'. - pkgAcquire::Run (13: Permission denied))
 
 Please try the following command:
 

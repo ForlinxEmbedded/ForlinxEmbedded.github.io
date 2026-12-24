@@ -36,8 +36,8 @@ iptables -t nat -A POSTROUTING -s 192.168.42.0/24 -o usb0 -j SNAT --to-source 19
 ip rule add from all lookup main pref 9000
 # If it is an Android system, a default route also needs to be added. The Android system will not add a default route.
 busybox route del default
-busybox route add default gw <wlan0的网关> dev wlan0
-busybox route add default gw <usb0的网关> dev usb0
+busybox route add default gw <gateway of wlan0> dev wlan0
+busybox route add default gw <gateway of usb0> dev usb0
 ```
 
 + `iptables -F`: Clear all iptables rules, including default rules and custom rules.
@@ -73,11 +73,11 @@ Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
 192.168.42.0    0.0.0.0         255.255.255.0   U     0      0        0 eth1
 
 Next, let's understand the differences between the two types of ping mentioned above:
-1、ping -I 192.168.42.5 8.8.8.8
+1, ping -I 192.168.42.5 8.8.8.8
 The command "ping -I 192.168.42.5 8.8.8.8" means sending a packet to the destination address 8.8.8.8 using the IP address 192.168.42.5 as the source address. This is contingent upon the local machine being configured with the IP address 192.168.42.5; otherwise, the operation will fail. However, this command does not specify the network interface to be used.
 Therefore, when this command is sent, it first matches the routing table rules. Upon seeing that it is a packet destined for 8.8.8.8, it directly matches the first entry in the routing table. Moreover, according to the routing table rules, the interface used is also wlan0. Consequently, the iptables rules set above are applied, resulting in the transmission of a packet from wlan0 with a source IP address of 192.168.0.102. In fact, the -I parameter is not very useful in this environment. There is not much difference from ping -I wlan0 8.8.8.8.
 
-2、ping -I eth1 8.8.8.8
+2, ping -I eth1 8.8.8.8
 ping -I eth1 8.8.8.8 means sending a packet to the destination address 8.8.8.8 using the eth1 interface.
 When this command is used to send data, it first matches the routing table rules, and the packet is sent to 8.8.8.8. At this point, the address to be sent cannot be found in the routing table, so the connection fails.
 ```

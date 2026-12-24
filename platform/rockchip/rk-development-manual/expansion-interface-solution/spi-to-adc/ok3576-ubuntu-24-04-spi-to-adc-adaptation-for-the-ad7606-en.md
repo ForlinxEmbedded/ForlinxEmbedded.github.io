@@ -78,13 +78,13 @@ The SPI node description is as follows:
 
 		ad7606@0 {
         compatible = "adi,ad7606-8";
-        reg = <0>;                          /* 对应 csn0 */
+        reg = <0>;                          /* Corresponds to csn0 */
         spi-max-frequency = <20000000>;     /* 20MHz */
-        spi-cpol;                           /* AD7606 需要 Mode 3 */
+        spi-cpol;                           /* AD7606 requires Mode 3 */
         spi-cpha;
 
-        interrupt-parent = <&gpio3>;        /* BUSY 所在 GPIO 组 */
-        interrupts = <RK_PD4 IRQ_TYPE_EDGE_FALLING>;  /* BUSY 下降沿 */
+        interrupt-parent = <&gpio3>;        /* GPIO bank to which BUSY belongs */
+        interrupts = <RK_PD4 IRQ_TYPE_EDGE_FALLING>;  /* BUSY falling edge */
 
         adi,conversion-start-gpios = <&gpio2 RK_PC0 GPIO_ACTIVE_HIGH>; /* CVA/CVB */
         reset-gpios = <&gpio3 RK_PD5 GPIO_ACTIVE_HIGH>;                /* RST */
@@ -93,7 +93,7 @@ The SPI node description is as follows:
                                 <&gpio2 RK_PC7 GPIO_ACTIVE_HIGH>, /* OS1 */
                                 <&gpio2 RK_PD0 GPIO_ACTIVE_HIGH>; /* OS2 */
 
-		adi,range-gpios = <&gpio2 RK_PD1 GPIO_ACTIVE_HIGH>; /* 模拟输入范围，电平对应±5V，低电平对应±10V */
+		adi,range-gpios = <&gpio2 RK_PD1 GPIO_ACTIVE_HIGH>; /* Analog input range: high level = ±5 V, low level = ±10 V */
 
         status = "okay";
     };
@@ -211,8 +211,8 @@ index 42810fc7f..cfe1677df 100644
  		enable-delay-ms = <10>;
  		prepare-delay-ms = <10>;
 @@ -1275,7 +1275,7 @@ ad7606@0 {
-         interrupt-parent = <&gpio3>;        /* BUSY 所在 GPIO 组 */
-         interrupts = <RK_PD4 IRQ_TYPE_EDGE_FALLING>;  /* BUSY 下降沿 */
+         interrupt-parent = <&gpio3>;        /* GPIO bank to which BUSY belongs */
+         interrupts = <RK_PD4 IRQ_TYPE_EDGE_FALLING>;  /* BUSY falling edge */
 
 -        adi,conversion-start-gpios = <&gpio2 RK_PC0 GPIO_ACTIVE_HIGH>; /* CVA/CVB */
 +        // adi,conversion-start-gpios = <&gpio2 RK_PC0 GPIO_ACTIVE_HIGH>; /* GPIO:CVA/CVB */
@@ -351,7 +351,7 @@ In IIO, a single-point read of a channel raw value directly triggers a single co
 Continuous buffered acquisition packs data into a stream based on the scan mechanism. Enabling channels in `scan_elements` specifies which channels are included in the scan queue; only then does the kernel send the corresponding channel samples to the buffer for continuous reading via `/dev/iio:deviceX`.
 
 ```bash
-#开启全部 8 个通道
+# Enable all 8 channels
 echo 1 > /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage0_en
 echo 1 > /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage1_en
 echo 1 > /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage2_en
@@ -361,10 +361,10 @@ echo 1 > /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage5_en
 echo 1 > /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage6_en
 echo 1 > /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage7_en
 
-#确认使能成功
+# Confirm that enabling succeeded
 cat /sys/bus/iio/devices/iio:device0/scan_elements/in_voltage1_en
 
-#开启 Buffer 抓取 1 秒数据
+# Enable the buffer to capture 1 second of data
 echo 128 > /sys/bus/iio/devices/iio:device0/buffer/length
 echo 1 > /sys/bus/iio/devices/iio:device0/buffer/enable
 timeout 1 cat /dev/iio:device0 > test_8ch.bin

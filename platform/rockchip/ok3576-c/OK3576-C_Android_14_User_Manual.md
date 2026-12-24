@@ -18,7 +18,7 @@ There are total five chapters:
 
 + Chapter 1. focuses on the overall overview of the product, and briefly introduces the development board in the interface resources, the relevant driver path in the kernel source code, and the description of the key parts;
 + Chapter 2. mainly focuses on the fast startup of the product, which can be achieved through two methods: serial port login and, as well as the relevant introduction of the U-Boot menu;
-+ Chapter 3. Android function test；
++ Chapter 3. Android function test;
 + Chapter 4. focuses on the product's image update, mainly describing the method of updating the image to the storage device, and users can choose the corresponding flashing method according to the actual situation.
 + Chapter 5. is mainly about the OTA upgrade test of the product system.
 
@@ -44,8 +44,8 @@ OK3576-android-source  OK3576-android-source.tar.bz2
 
 + forlinx@ubuntu: the username is forlinx and the hostname is ubuntu, indicating that the operation is performed in the development environment ubuntu.
 + // : Interpretation of command operations or printed information without input.
-+ <font style="color:blue;background-color:#e5e5e5;">ls</font>：Blue font on a gray background, indicating the relevant commands that need to be manually entered.
-+ **<font style="background-color:#e5e5e5;">OK3576-android-source</font>**：The black font with gray background is the output information after the input command, and the bold font is the key information, which indicates that the NXP AW9098 module driver has been loaded.
++ <font style="color:blue;background-color:#e5e5e5;">ls</font>:Blue font on a gray background, indicating the relevant commands that need to be manually entered.
++ **<font style="background-color:#e5e5e5;">OK3576-android-source</font>**:The black font with gray background is the output information after the input command, and the bold font is the key information, which indicates that the NXP AW9098 module driver has been loaded.
 
 ## Application Scope
 
@@ -150,7 +150,7 @@ OTG related driver "3-Tool \\ DriverAssitant \_ v5.13.zip"
 **Description:**
 
 + **Serial port terminal login user: serial port terminal automatically logs in root user without password;**
-+ **Serial port settings: baud rate 115200, data bit 8, stop bit 1, no parity bit, no flow；**
++ **Serial port settings: baud rate 115200, data bit 8, stop bit 1, no parity bit, no flow;**
 + **Hardware: Type-C cable for connecting PC to development board;**
 + **Software: Windows PC requires Super Terminal; choose a familiar serial terminal software.**
 
@@ -339,7 +339,7 @@ The default setting of OK3576 is to never turn off the screen. If you need to tu
 
 If there is no operation on the interface within the set timeout period, the screen will enter the sleep mode. Short press of the "PWRON" button on the carrier board will wake up the screen.
 
-### 3.9 Time Settings（RTC）
+### 3.9 Time Settings(RTC)
 
 Open the "Settings" app in the application drawer interface and click "System".
 
@@ -377,7 +377,7 @@ Click CONNECT to complete the configuration:
 
 After successful connection, open the "Lightning" app in the app drawer interface.
 
-Test the network by entering the [www.forlinx.net](http://www.forlinx.com进行网络测试) in the address bar.
+Test the network by entering [www.forlinx.net](http://www.forlinx.net) in the address bar.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793554973_6db0f40e_ace8_47c3_a7e8_b7b1099c215d.png)
 
@@ -395,7 +395,7 @@ Turn on the "WLAN" switch, select ssid, and enter the password.
 
 After successful connection, open the "Lightning" app in the app drawer interface.
 
-Test the network by entering the [www.forlinx.net ](http://www.forlinx.com进行网络测试)in the address bar
+Test the network by entering [www.forlinx.net](http://www.forlinx.net) in the address bar
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793555352_4d5c70d8_6492_41aa_a159_f6d31f3407e6.png)
 
@@ -435,7 +435,7 @@ Now you can see that you have successfully connected to China Unicom.
 
 After successful connection, open the "Lighting" app in the app drawer interface.
 
-Test the network by entering the [www.forlinx.net](http://www.forlinx.com进行网络测试) in the address bar.
+Test the network by entering [www.forlinx.net](http://www.forlinx.net) in the address bar.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793556086_75ea80b2_0bef_4754_be83_1ac9d07aeaba.png)
 
@@ -811,11 +811,11 @@ pin\_number = 485 + x\*8 + y
 
 e.g.:
 
-GPIO1\_D5（CPU direct connect）
+GPIO1\_D5(CPU direct connect)
 
 pin\_number = 1\*\_32 + (D-A) + 5 = 1\_32 + 3\*8 + 5 = 61
 
-P12（Extended）
+P12(Extended)
 
 pin\_number = 485 + 1 \* 8 + 2 = 495
 

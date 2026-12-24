@@ -32,7 +32,7 @@ RKNN3 is an independent toolchain from the previous RKNN-Toolkit / RKNN-Toolkit2
 
 Core components of the board-side runtime environment:
 
-**rknn3-api**（ Link during development: `librknn3_api.so`）：
+**rknn3-api**( Link during development: `librknn3_api.so`):
 
 ```plain
 rknn3-api
@@ -76,7 +76,7 @@ rkllm3-server
 
 | Parameter| RK1820| RK1828|
 |----------|----------|----------|
-| NPU computing power（ INT8）| 20 TOPS| 20 TOPS|
+| NPU computing power( INT8)| 20 TOPS| 20 TOPS|
 | On-chip DRAM (Memory)| 2.5GB| 5GB|
 | Maximum Supported Model Size| ≤ 3B Parameters| ≤ 7B Parameters|
 | Package| 3D RAM Stacking| 3D RAM Stacking|
@@ -127,7 +127,7 @@ Complete system setup using the `update.img` provided in the `OK3588_182X_m2_AI_
 ```bash
 mkdir Projects && cd Projects
 cd Projects
-# Extract RK1820_RK1828_AI_SDK_V1.0.0.tgz SDK package（include toolkit, toolkit-lite, runtime）
+# Extract RK1820_RK1828_AI_SDK_V1.0.0.tgz SDK package(include toolkit, toolkit-lite, runtime)
 mkdir -p RK1820_RK1828_AI_SDK_V1.0.0
 tar xzf RK1820_RK1828_AI_SDK_V1.0.0.tgz -C RK1820_RK1828_AI_SDK_V1.0.0
 ```
@@ -300,10 +300,10 @@ Operating modes: 0 = low power, 1 = balanced (default), 2 = performance (used wh
 |----------|----------|----------|
 | Platform: | RK3566/RK3568/RK3576/RK3588| RK1820/RK1828|
 | NPU generation| RKNPU2| RKNN3|
-| Python import| `from rknn.api import RKNN`| `from rknn.api import RKNN`   （same） |
+| Python import| `from rknn.api import RKNN`| `from rknn.api import RKNN`   (same) |
 | Board-side Libraries| `librknnrt.so`| `librknn3_api.so`|
 | C API Headers| `rknn_api.h`| `rknn3_api.h`|
-| Model Output| `.rknn`| `.rknn`   + `.weight`   （dual file） |
+| Model Output| `.rknn`| `.rknn`   + `.weight`   (dual file) |
 | LLM Support| Not supported (requires rkllm-toolkit)| Built-in  `load_llm`   interface |
 | GitHub| airockchip/rknn-toolkit2| airockchip/rknn3-toolkit|
 
@@ -350,7 +350,7 @@ rknn = RKNN(verbose=True)
 # Model configuration
 rknn.config(mean_values=[[0, 0, 0]],
             std_values=[[255, 255, 255]],
-            target_platform='RK1828',   # 或 'RK1820'
+            target_platform='RK1828',   # or 'RK1820'
 
             input_attrs={'images': {'dtype': 'uint8', 'layout': 'NHWC'}},
             subgraph_dtype_target = subgraph, core_num=8,
@@ -378,7 +378,7 @@ Key Config Parameters:
 | `quantized_algorithm`| `normal`   / `mmse`   / `kl_divergence`   / `grq`   / `gdq` |
 | `mean_values`| Input mean|
 | `std_values`| Input normalized values|
-| `input_attrs`| Input attributes (dtype, layout, etc.）|
+| `input_attrs`| Input attributes (dtype, layout, etc.)|
 | `profile_mode`| Set to enable performance evaluation|
 
 ### 4.3 LLM Model Conversion
@@ -404,7 +404,7 @@ python export_llm.py  # Only FP32 ONNX is exported without quantization
 
 python export_llm.py  --quant #AWQ+GRQ quantization (GPU)
 
-# Product: generated under model/.onnx、.config.pkl、.tokenizer.gguf、.embed.bin
+# Product: generated under model/.onnx, .config.pkl, .tokenizer.gguf, .embed.bin
 ```
 
 File / Module
@@ -498,7 +498,7 @@ from rknn.api import RKNN
 
 rknn = RKNN()
 
-# --- Visual model：use load_onnx ---
+# --- Visual model:use load_onnx ---
 rknn.config(target_platform='RK1828',	# or 'RK1820'
             quantized_dtype='w4a16', quantized_algorithm='normal',
             quantized_method='group32', core_num=8)
@@ -506,7 +506,7 @@ rknn.load_onnx(model='FastVLM-vision.onnx')
 rknn.build(do_quantization=True, dataset=dataset_path)
 rknn.export_rknn('FastVLM-vision.rknn')
 
-# --- LLM model：use load_llm ---
+# --- LLM model:use load_llm ---
 rknn.config(target_platform='RK1828',	# or 'RK1820'
             quantized_dtype='w4a16', quantized_algorithm='grq',
             quantized_method='group32')
@@ -725,10 +725,10 @@ pip install -r requirements.txt
 export PYTHONPATH=$(pwd)
 
 cd examples/Qwen2_5/python
-python export_llm.py --quant       # --quant Enable AWQ + GRQ quantization（require CUDA）
+python export_llm.py --quant       # --quant Enable AWQ + GRQ quantization(require CUDA)
 ```
 
-Output：`Qwen2.5-3B-Instruct.onnx` + `.config.pkl` + `.tokenizer.gguf` + `.embed.bin`。
+Output:`Qwen2.5-3B-Instruct.onnx` + `.config.pkl` + `.tokenizer.gguf` + `.embed.bin`.
 
 > AWQ+GRQ quantization offers higher accuracy and does not require a calibration dataset for RKNN conversion. 3B model conversion is recommended with 24GB+ physical RAM + GPU.
 
@@ -901,7 +901,7 @@ ret, [n_decode, n_prefill, t_start, t_end] = rknn_llm.session_run(prompt=prompt)
 rknn_llm.release()
 ```
 
-### 6.4 OpenAI Interface Deployment（rkllm3-server）
+### 6.4 OpenAI Interface Deployment(rkllm3-server)
 
 rkllm3-server starts an HTTP service on the board, providing an interface compatible with the OpenAI ChatGPT API format. Any language or tool that supports HTTP requests can remotely call the board-side model without writing C++ code. Existing OpenAI ecosystem tools (e.g., LangChain, ChatUI, Python openai library) can be directly connected by simply pointing the api\_base to the board’s IP address.
 
@@ -925,7 +925,7 @@ curl Call (Run in another terminal on the board)
 curl http://localhost:8080/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
-    "messages": [{"role":"user","content":"Hello，please introduce yourself"}],
+    "messages": [{"role":"user","content":"Hello,please introduce yourself"}],
     "max_tokens": 256
   }'
 ```
@@ -940,7 +940,7 @@ If testing remotely from a PC, replace localhost with the board IP.
 curl http://:8080/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
-    "messages": [{"role":"user","content":"你好，请介绍一下你自己"}],
+    "messages": [{"role":"user","content":"Hello, please introduce yourself"}],
     "max_tokens": 256
   }'
 ```
@@ -1200,7 +1200,7 @@ First, test with plain text to confirm the server is functioning correctly.
 ```bash
 curl http://localhost:8080/v1/chat/completions \
   -H "Content-Type: application/json" \
-  -d '{"messages":[{"role":"user","content":"你好"}],"max_tokens":64}'
+  -d '{"messages":[{"role":"user","content":"Hello"}],"max_tokens":64}'
 ```
 
 Results:
@@ -1222,7 +1222,7 @@ data = json.dumps({
         'role': 'user',
         'content': [
             {'type': 'image_url', 'image_url': {'url': f'data:image/jpeg;base64,{b64}'}},
-            {'type': 'text', 'text': '请描述这张图片'}
+            {'type': 'text', 'text': 'Please describe this image'}
         ]
     }],
     'max_tokens': 256
@@ -1260,7 +1260,7 @@ CNN Deployment Core API Quick Reference Detailed parameter descriptions can be f
 | `rknn3_model_init`| Model Initialization Configure settings (e.g., core\_mask).|
 | `rknn3_query`| Query Input/Output Attributes  Get IN\_OUT\_NUM, INPUT\_ATTR, OUTPUT\_ATTR.|
 | `rknn3_create_mem`| Allocate memory for input/output tensors.|
-| `rknn3_mem_sync`| Host ↔ Device Memory Sync （TO\_DEVICE / FROM\_DEVICE）|
+| `rknn3_mem_sync`| Host ↔ Device Memory Sync (TO\_DEVICE / FROM\_DEVICE)|
 | `rknn3_run`| Synchronous Inference|
 | `rknn3_destroy_mem`| Release allocated tensor memory.|
 | `rknn3_destroy`| Destroy Context|
@@ -1290,7 +1290,7 @@ Quick reference for LLM/VLM deployment Session API.
 | Callback| Phase| Function| Mandatory|
 |----------|----------|----------|----------|
 | `tokenizer_callback`| Prefill| Context→ Token| Optional|
-| `embed_callback`| Prefill + Decode| Token → Embedding（Host Execute）| **Yes**|
+| `embed_callback`| Prefill + Decode| Token → Embedding(Host Execute)| **Yes**|
 | `output_callback`| Prefill + Decode| Retrieve the model output| Optional|
 | `sampling_callback`| Prefill + Decode| Logits → Token| Optional|
 | `result_callback`| Prefill + Decode| Token streaming output| **Yes**|
@@ -1303,15 +1303,15 @@ See Section 6.2 for a complete code example.
 
 ### 10.1 Supported Model 
 
-**LLM**：Qwen2.5 (0.5B/1.5B/3B/7B), Qwen3 (0.6B/1.7B/4B/8B), HY-MT1.5-1.8B, Youtu-LLM-2B, GLM-Edge-1.5B-Chat
+**LLM**:Qwen2.5 (0.5B/1.5B/3B/7B), Qwen3 (0.6B/1.7B/4B/8B), HY-MT1.5-1.8B, Youtu-LLM-2B, GLM-Edge-1.5B-Chat
 
-**VLM**：FastVLM, Qwen2.5-VL (3B/7B), Qwen3-VL (2B/4B), InternVL3 (2B), InternVL3.5 (4B), MiMo-VL-7B-RL, SmolVLM-500M, UI-TARS-2B-SFT, gme-Qwen2-VL-2B
+**VLM**:FastVLM, Qwen2.5-VL (3B/7B), Qwen3-VL (2B/4B), InternVL3 (2B), InternVL3.5 (4B), MiMo-VL-7B-RL, SmolVLM-500M, UI-TARS-2B-SFT, gme-Qwen2-VL-2B
 
 Full-modality : Qwen2.5-Omni-3B (Thinker)
 
-**CNN**：MobileNetV1, MobileNetV2, ResNet50V2, YOLOv5s, YOLOv6s, YOLOv8s
+**CNN**:MobileNetV1, MobileNetV2, ResNet50V2, YOLOv5s, YOLOv6s, YOLOv8s
 
-**Others**：SenseVoiceSmall（voice）, Depth-Anything-V2-small（depth estimation）, Siglip2-so400m, Dinov3
+**Others**:SenseVoiceSmall(voice), Depth-Anything-V2-small(depth estimation), Siglip2-so400m, Dinov3
 
 Pre-conversion model download: RKNN3 \_ SDK network disk ([https://console.box.lenovo.com/l/H1fig1](https://console.box.lenovo.com/l/H1fig1), extraction code: rknn), 
 
@@ -1366,7 +1366,7 @@ LLM (W4A16 G32 quantization, gsm8k dataset):
 | Qwen2.5-3B| 79.91| 80.52|
 | Qwen3-4B| 90.6| 89.84|
 
-**CNN（W8A8  quantization, ImageNet）:**
+**CNN(W8A8  quantization, ImageNet):**
 
 | Model| FP32 TOP1| RKNN3 W8A8 TOP1|
 |----------|----------|----------|
@@ -1443,5 +1443,5 @@ This is expected behavior. CNN models are compute-bound, and the built-in NPU in
 |----------|----------|
 | rknn3-toolkit| [https://github.com/airockchip/rknn3-toolkit](https://github.com/airockchip/rknn3-toolkit)|
 | rknn3-model-zoo| [https://github.com/airockchip/rknn3-model-zoo](https://github.com/airockchip/rknn3-model-zoo)|
-| Pre-converted Model Downloads| [https://console.box.lenovo.com/l/H1fig1（Extraction Code](https://console.box.lenovo.com/l/H1fig1（提取码): rknn）|
+| Pre-converted Model Downloads| [https://console.box.lenovo.com/l/H1fig1](https://console.box.lenovo.com/l/H1fig1) (Extraction code: rknn) |
 

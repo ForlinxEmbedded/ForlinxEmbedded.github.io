@@ -45,7 +45,7 @@ Key Differences Table:
 | GPU| Mali-G610 MC4| Mali-G610 MP4| Suffixes differ (MC4 vs MP4), but both feature a quad-core configuration.|
 | Memory Support| LPDDR4/LPDDR4X/LPDDR5| LPDDR4/LPDDR4X/LPDDR5/LPDDR5X| RK3588S2 supports **LPDDR5X**|
 | USB Interface| • USB OTG0 3.1/2.0/Typec <br /> • USB OTG1 3.1/2.0/Typec <br /> • 2x USB Host 2.0| • USB OTG 3.1/2.0/Typec <br />• 2x USB Host 2.0| Only 1 x USB OTG interface is retained on RK3588S2.|
-| PCIe/SATA| • SATA3/PCIe2.1/USB3Host（1 group）<br /> • 2x SATA3/PCIe2.1 <br /> • **PCIe3.0（Independent）** | • SATA3/PCIe2.1/USB3Host（1 group）<br /> • SATA3/PCIe2.1（1 group） <br /> • **No-independent PCIe3.0**| 1 x SATA/PCIe combined interface and the independent PCIe 3.0 controller are removed from the RK3588S2.|
+| PCIe/SATA| • SATA3/PCIe2.1/USB3Host(1 group)<br /> • 2x SATA3/PCIe2.1 <br /> • **PCIe3.0(Independent)** | • SATA3/PCIe2.1/USB3Host(1 group)<br /> • SATA3/PCIe2.1(1 group) <br /> • **No-independent PCIe3.0**| 1 x SATA/PCIe combined interface and the independent PCIe 3.0 controller are removed from the RK3588S2.|
 | Ethernet| 2x Giga-Ethernet| 1x Giga-Ethernet| 1 x single Gigabit Ethernet MAC is reserved on the RK3588S2.|
 | Multimedia Interfaces| • 2x MIPI-CSI D/CPHY <br /> • 2x MIPI-DSI DPHY <br /> • 2x HDMI2.1 TX/eDP1.3<br />• 2x DP1.4 (Combo with USB3)  <br /><br />**• HDMI RX 2.0** | • 1x MIPI-CSI DPHY 4L/CPHY 3L<br /> • 4x MIPI-CSI DPHY 2L  <br /> • 2x MIPI-DSI DPHY 4 Lane  <br /> • HDMI2.1 TX/eDP1.3 4 Lane <br /> • DP1.4 4 Lane (Combo with USB3)  <br /> • **No HDMI RX** | The RK3588 features a unique HDMI RX input function, which is not supported on the RK3588S2.  |
 
@@ -84,9 +84,9 @@ FET3588J-C and FET3588J-C2 SoM frequency description:
 | | **Normal Mode**| **Overclock Mode**|
 |----------|----------|----------|
 | Maximum CPU A76 Frequency (GHz)| 1.6| 2.0|
-| Maximum CPU A55 Frequency (GHz）| 1.3| 1.7|
-| Maximum GPU Frequency（MHz）| 700| 850|
-| Maximum NPU Frequency（MHz）| 800| 950|
+| Maximum CPU A55 Frequency (GHz)| 1.3| 1.7|
+| Maximum GPU Frequency(MHz)| 700| 850|
+| Maximum NPU Frequency(MHz)| 800| 950|
 
 Normal Mode refers to the chip operating within safe voltage and frequency limits. For industrial environments, it is recommended to maintain Normal Mode to ensure the longevity of the chip.
 
@@ -386,7 +386,7 @@ Before flashing firmware via USB OTG, ensure you have the following hardware rea
 
 + 12V DC power supply
 + Type-C cable
-+ TF card（16G）
++ TF card(16G)
 
 Please download from the Resource Download ([https://www.forlinx.net/resources/download-center.html](https://www.forlinx.net/resources/download-center.html)). Navigate to either the “OK3588-C/C2” or “OK3588S2-C” section based on your SoM model, . There is “SDDiskTool\_v1.78.zip” under "TOOLS"->“Flashing Tool”. Download the zip package and extract it to the current directory.
 
@@ -469,7 +469,7 @@ OK-yocto-source$ tree -L 2
 
 | **Meta Layer Name**| **Function Description**|
 |:----------|:----------|
-| openembedded-core| OpenEmbedded Core Layer: Provides the most fundamental system component recipes (e.g., glibc, busybox, systemd, coreutils), class files（`.bbclass`<br/>）, and build infrastructure.|
+| openembedded-core| OpenEmbedded Core Layer: Provides the most fundamental system component recipes (e.g., glibc, busybox, systemd, coreutils), class files(`.bbclass`<br/>), and build infrastructure.|
 | meta-poky| Configuration layer for the Poky reference distribution.|
 | poky| The ‘superset’ directory for multiple components typically already contains submodules such as:<br />`bitbake`<br/>`openembedded-core`<br/>`meta-poky`<br/>`meta-yocto-bsp`, etc. |
 
@@ -497,8 +497,8 @@ To build `meta-forlinx-rk` ,the following Yocto Layers are required:
 
 | **Layer**| **Repository URL**| **Description**|
 |:----------|:----------|:----------|
-| `poky`| git://git.yoctoproject.org/poky| Yocto core layer（including `meta`,`meta-poky`,`meta-yocto-bsp`）.|
-| `meta-openembedded`| git://git.openembedded.org/meta-openembedded| OpenEmbedded Extension Layer（Use `meta-oe` sublayer）.|
+| `poky`| git://git.yoctoproject.org/poky| Yocto core layer(including `meta`,`meta-poky`,`meta-yocto-bsp`).|
+| `meta-openembedded`| git://git.openembedded.org/meta-openembedded| OpenEmbedded Extension Layer(Use `meta-oe` sublayer).|
 | `meta-rockchip`| [https://github.com/JeffyCN/meta-rockchip](https://github.com/JeffyCN/meta-rockchip)| Rockchip SoC Supporting Layer|
 
 ##### 1.3.2 Layer Directory Structure
@@ -539,8 +539,8 @@ The Forlinx distribution is customised based on Poky, with the following key fea
 
 | **Feature**| **Configuration:**|
 |:----------|:----------|
-| Init System| systemd（replaces sysvinit）|
-| Basic tool set| coreutils（replaces busybox）|
+| Init System| systemd(replaces sysvinit)|
+| Basic tool set| coreutils(replaces busybox)|
 | PAM Support| Enabled (satisfies systemd and Weston run dependencies)|
 
 The Forlinx distribution is currently built on Yocto version 5.0.16.
@@ -690,7 +690,7 @@ forlinx@ubuntu:~/rk3588$ repo sync
 
 As Yocto needs to fetch the source code for the required packages during compilation, the process takes quite a long time. To reduce compilation time, Forlinx provides pre-downloaded source code packages, which you can use as follows:
 
-Please go to Resource Download（[https://www.forlinx.net/resources/download-center.html](https://www.forlinx.net/resources/download-center.html). On that page, select " OK3588-C/C2" or "OK3588S2-C" page. Under "RESOURCES" -> "Yocto Packages", you will find "downloads.tar.xz". Extract the downloaded source package into the OK-yocto-source directory.
+Please go to Resource Download([https://www.forlinx.net/resources/download-center.html](https://www.forlinx.net/resources/download-center.html). On that page, select " OK3588-C/C2" or "OK3588S2-C" page. Under "RESOURCES" -> "Yocto Packages", you will find "downloads.tar.xz". Extract the downloaded source package into the OK-yocto-source directory.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588_C_Linux_Yocto5_0_Kernel-6_1_User_Manual/image_1780388922283.png)
 
@@ -1657,7 +1657,7 @@ uart4: serial@feb70000 {
 
 It is not enabled by default, and you need to open UART in the corresponding device tree:
 
-OK3588-C/3588-C2 : `arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`。
+OK3588-C/3588-C2 : `arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`.
 
 OK3588S2-C: `arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
@@ -2022,7 +2022,7 @@ wdt: watchdog@feaf0000 {
 
 By default, it is disabled; you need to enable the watchdog in the corresponding device tree:
 
-OK3588-C/3588-C2:`arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`。
+OK3588-C/3588-C2:`arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`.
 
 OK3588S2-C:`arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
@@ -2151,11 +2151,11 @@ The on-board eMMC storage chip on the OK3588 platform is connected to a dedicate
 
 | **Feature**| **Description**|
 |----------|----------|
-| Bus Type| SDHCI（Dedicated High-Speed Bus）|
+| Bus Type| SDHCI(Dedicated High-Speed Bus)|
 | Data Width| 8 bit|
 | Specification| eMMC 5.1|
 | Supported Speed Mode| HS400 (Up to 200MHz, theoretical bandwidth ~200MB/s)|
-| Command Queue Engine| Supported （CQE）|
+| Command Queue Engine| Supported (CQE)|
 | Device Nodes| /dev/mmcblk0|
 | Comparison with TF Card| Higher throughput, more stable read/write performance, serves as the primary system storage medium.|
 
@@ -2210,7 +2210,7 @@ sdhci: mmc@fe2e0000 {
 
 It is not enabled by default, and you need to open MMC in the corresponding device tree:
 
-OK3588-C/3588-C2: `arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`。
+OK3588-C/3588-C2: `arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`.
 
 OK3588S2-C: `arch/arm64/boot/dts/rockchip/OK3588S2-C-common.dtsi`
 
@@ -2363,8 +2363,8 @@ Key DTS property descriptions:
 | `max-frequency`| The maximum clock frequency is 150MHz, and the actual operating frequency does not exceed this value.|
 | `no-sdio` + `no-mmc`| Note: This card slot is dedicated to SD cards;|
 | `bus-width`| 4-bit mode, only set to 1 or 4 is supported (other values are considered illegal and forced to work as 1-bit);|
-| `cap-sd-highspeed`| SD High Speed mode（50MHz）;|
-| `sd-uhs-sdr104`| Supports UHS-I SDR104 mode（up to 208MHz limited by max-frequency）;|
+| `cap-sd-highspeed`| SD High Speed mode(50MHz);|
+| `sd-uhs-sdr104`| Supports UHS-I SDR104 mode(up to 208MHz limited by max-frequency);|
 | `disable-wp`| Disable write protect detection, TF card holder normally has no write protect pin;|
 | `vqmmc-supply`| IO power supply with 3.3 V ↔ 1.8 V automatic switching (required for UHS mode);|
 | `sdmmc_det`| SD card insertion/removal detection pin (CD pin), supports hot-swapping.|
@@ -2446,12 +2446,12 @@ According to Section 3.5 (USB Peripheral CONFIG) of the official *Rockchip Linux
 |----------|----------|----------|
 | Mass Storage| Mass Storage Devices| USB flash drive, portable hard drive, card reader|
 | HID (Keyboard/Mouse)| HMI| USB keyboard, USB mouse, game controller|
-| UVC（Camera）| USB video class devices| USB camera, video capture card|
-| UAC（Audio）| USB audio class devices| USB sound card, USB microphone, USB headset|
-| USB serial（3G/4G Modem）| USB-to-serial (Modem)| 3G/4G wireless module|
-| USB Serial（PL2303）| PL2303 USB-to-serial converter| PL2303 adapter cable|
-| USB Net（Bluetooth）| USB Bluetooth adapter| USB Bluetooth Dongle|
-| USB Net（Ethernet）| USB NIC| USB Gigabit/100 Mbps network card|
+| UVC(Camera)| USB video class devices| USB camera, video capture card|
+| UAC(Audio)| USB audio class devices| USB sound card, USB microphone, USB headset|
+| USB serial(3G/4G Modem)| USB-to-serial (Modem)| 3G/4G wireless module|
+| USB Serial(PL2303)| PL2303 USB-to-serial converter| PL2303 adapter cable|
+| USB Net(Bluetooth)| USB Bluetooth adapter| USB Bluetooth Dongle|
+| USB Net(Ethernet)| USB NIC| USB Gigabit/100 Mbps network card|
 | USB Hub| USB Hub| USB Hub|
 
 The default kernel configuration includes support for common drivers. To enable or remove specific drivers, refer to Section 3.2.2.2 in the OS Development guide for configuring and compiling the kernel.
@@ -2570,14 +2570,14 @@ The OK3588-C features two Type-C ports; the functions of these two ports are com
 
 | Items| Type-C0| Type-C1|
 |----------|----------|----------|
-| USB maximum rate| USB 3.1 Gen1（5Gbps）| USB 3.1 Gen1（5Gbps）|
+| USB maximum rate| USB 3.1 Gen1(5Gbps)| USB 3.1 Gen1(5Gbps)|
 | OTG Support|  Supports (Host/Device automatic switching)|  Only Host mode|
-| Device mode（ADB/flashing）|  Yes|  No|
+| Device mode(ADB/flashing)|  Yes|  No|
 | Host mode (USB flash disk/keyboard and mouse)| Yes| Yes|
-| DP Alt Mode video output| Support（up to 4K@60Hz）| Support（up to 4K@60Hz）|
-| Type-C PD protocol|  Support（require FUSB302）| Support（require FUSB302）|
+| DP Alt Mode video output| Support(up to 4K@60Hz)| Support(up to 4K@60Hz)|
+| Type-C PD protocol|  Support(require FUSB302)| Support(require FUSB302)|
 | Plug Orientation Detection|  Support (via CC detection)| Support (via CC detection)|
-| USB Flashing|  Support（default flashing port）| No|
+| USB Flashing|  Support(default flashing port)| No|
 
 **⚠️Note: Since the RK3588S2 chip does not have a Type-C controller, the OK3588S2-C only has one Type-C interface, TypeC0, and P23 is unavailable.**
 
@@ -3570,7 +3570,7 @@ rtt min/avg/max/mdev = 388.423/434.002/468.062/33.517 ms
 
 Connect the 5G module RM500U and the antenna, insert the SIM card, and start the development board. Please note the direction of the SIM. The logo is silk-screened on the carrier board.
 
-**⚠️NOTE：5G is very sensitive to signal strength. During testing, please connect all four antennas required by the module.**
+**⚠️NOTE:5G is very sensitive to signal strength. During testing, please connect all four antennas required by the module.**
 
 Connect the module. After the development board and the module are powered on, you can check the USB status through the`lsusb`command:
 
@@ -4340,7 +4340,7 @@ UVC Camera (046d:0825) (usb-fc800000.usb-1):
         /dev/media7
 ```
 
-Format Support Query：
+Format Support Query:
 
 ```plain
 forlinx@ok3588:~$ v4l2-ctl --list-formats-ext -d /dev/video74
@@ -5089,7 +5089,7 @@ The MIPI DSI0 and MIPI DSI1 interfaces are located on the back side of the board
 
 Compared to the RK3588, the RK3588S2 has trimmed/cut down the following display interfaces:
 
-| **Interface**| **RK3588（OK3588-C）**| **RK3588S2（OK3588S2-C）**|
+| **Interface**| **RK3588(OK3588-C)**| **RK3588S2(OK3588S2-C)**|
 |:----------|:----------|:----------|
 | HDMI0| ✅ Available| ✅ Available|
 | HDMI1| ✅ Available| ❌ Not Available|
@@ -6006,13 +6006,13 @@ After completing the compilation according to the above method, the required lib
 ```plain
 $ ls -l install/lib/
 total 824
-drwxrwxr-x 3 forlinx forlinx    4096  6月 12 17:44 gcc
--rw-r--r-- 1 forlinx forlinx 2713574  6月 12 17:44 libgomp.a
--rwxr-xr-x 1 forlinx forlinx    1013  6月 12 17:44 libgomp.la
-lrwxrwxrwx 1 forlinx forlinx      16  6月 12 17:44 libgomp.so -> libgomp.so.1.0.0
-lrwxrwxrwx 1 forlinx forlinx      16  6月 12 17:44 libgomp.so.1 -> libgomp.so.1.0.0
--rwxr-xr-x 1 forlinx forlinx 1350208  6月 12 17:44 libgomp.so.1.0.0
--rw-r--r-- 1 forlinx forlinx     169  6月 12 17:44 libgomp.spec
+drwxrwxr-x 3 forlinx forlinx    4096  Jun 12 17:44 gcc
+-rw-r--r-- 1 forlinx forlinx 2713574  Jun 12 17:44 libgomp.a
+-rwxr-xr-x 1 forlinx forlinx    1013  Jun 12 17:44 libgomp.la
+lrwxrwxrwx 1 forlinx forlinx      16  Jun 12 17:44 libgomp.so -> libgomp.so.1.0.0
+lrwxrwxrwx 1 forlinx forlinx      16  Jun 12 17:44 libgomp.so.1 -> libgomp.so.1.0.0
+-rwxr-xr-x 1 forlinx forlinx 1350208  Jun 12 17:44 libgomp.so.1.0.0
+-rw-r--r-- 1 forlinx forlinx     169  Jun 12 17:44 libgomp.spec
 ```
 
 You can see that the generated library files are all linked to`libgomp.so.1.0.0`. You only need to copy this library file to the appropriate`/usr/lib/libgomp.so.1`location on the board.

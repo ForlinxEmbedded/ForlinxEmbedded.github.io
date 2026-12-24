@@ -133,7 +133,7 @@ The account providing the development environment is “forlinx”, and the pass
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nuvoton/ok-ma35-s21/OK-MA35-S21_Linux5_10_140_User_Compilation_Manual/1733790824797_6d14e9fd_be89_46c9_b3a0_886cf1251025.jpg)
 
-**Note: If, after booting, the "Client OS CPU Disabled" is displayed. Shut down or reset the virtual machine. Restart the virtual machine. During the startup process, press and hold the shift key to pop up the grub menu. Select advanced options for ubuntu。 Then select linux 5.13.0-30-generic to boot.**
+**Note: If, after booting, the "Client OS CPU Disabled" is displayed. Shut down or reset the virtual machine. Restart the virtual machine. During the startup process, press and hold the shift key to pop up the grub menu. Select advanced options for ubuntu. Then select linux 5.13.0-30-generic to boot.**
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nuvoton/ok-ma35-s21/OK-MA35-S21_Linux5_10_140_User_Compilation_Manual/1733790824882_bd6b0846_1e19_4cf5_a4ad_698966c37cfa.jpg)
 
@@ -620,13 +620,13 @@ After successful compilation, the corresponding compilation project result file 
 Compile Uboot Separately:
 
 ```plain
-  forlinx@ubuntu: ~/MA35/OKMA35_Linux_SDK$./build.sh  uboot 1g/512m     //Generate u-boot.bin，path/OKMA35-linux-sdk/images/  
+  forlinx@ubuntu: ~/MA35/OKMA35_Linux_SDK$./build.sh  uboot 1g/512m     //Generate u-boot.bin,path/OKMA35-linux-sdk/images/  
 ```
 
 Compile the kernel separately:
 
 ```plain
-  forlinx@ubuntu: ~/MA35/OKMA35-linux-sdk$./build.sh kernel 1g/512m       //Generate Image和Image.dtb，path/OKMA35-linux-sdk/images/  
+  forlinx@ubuntu: ~/MA35/OKMA35-linux-sdk$./build.sh kernel 1g/512m       // Generate Image and Image.dtb in path/OKMA35-linux-sdk/images/  
 ```
 
 Compile the apps separately
@@ -657,7 +657,7 @@ Clear the kernel separately:
   forlinx@ubuntu: ~/MA35/OKMA35-linux-sdk$./build.sh  clean_kernel  
 ```
 
-Clear Uboot separately：
+Clear Uboot separately:
 
 ```plain
   forlinx@ubuntu: ~/MA35/OKMA35-linux-sdk$./build.sh  clean_uboot  
@@ -679,7 +679,7 @@ This subsection uses the watchdog test program, the default program in the OKMA3
 
 ```plain
 forlinx@ubuntu: ~/MA35/OKMA35-linux-sdk/app/forlinx/forlinx_cmd/fltest_watchdog$ source /opt/aarch64-nuvoton-linux-gnu_sdk-buildroot/environment-setup
-（If the following content pops up, the setting is successful）
+(If the following content pops up, the setting is successful)
 _           _ _     _                 _
 | |__  _   _(_) | __| |_ __ ___   ___ | |_
 | '_ \| | | | | |/ _` | '__/ _ \ / _ \| __|
@@ -727,7 +727,7 @@ Watchdog Ticking Away!
 
 #### 4.3.2 Qt Application Compilation and Application
 
-Enter/home/forlinx/Qt5.12.8/Tools/QtCreator/bin, start Qt creator：
+Enter/home/forlinx/Qt5.12.8/Tools/QtCreator/bin, start Qt creator:
 
 ```plain
 forlinx@ubuntu:~/Qt5.12.8/Tools/QtCreator/bin$ ./qtcreator

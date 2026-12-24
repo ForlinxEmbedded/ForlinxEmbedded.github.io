@@ -40,7 +40,7 @@ The OKA40i development board uses a structure of a carrier board + SoM. It is de
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/OKA40i-C_OKT3-C_Linux5_10_149_User_Manual/1718954456770_de1768f1_af69_4877_9d14_04f3fd54238b.jpeg)
 
-**Note：**
+**Note:**
 
 **Hardware parameters are not described in this software manual. Before referring to this manual for software development, please read the "Hardware Manual" under the path of "Hardware Data \\ User Manual" to understand the product naming rules and the hardware configuration information of the product you use, which is helpful for you to use this product.**
 
@@ -48,7 +48,7 @@ The OKA40i development board uses a structure of a carrier board + SoM. It is de
 
 | **Device**| **Location of driver source code in the kernel**| **Device Name**
 |----------|----------|----------
-| NIC Driver（emac）| bsp/drivers/emac| /sys/class/net/eth\*
+| NIC Driver(emac)| bsp/drivers/emac| /sys/class/net/eth\*
 | LCD Backlight Driver| bsp/video/sunxi/disp2/disp/| \-
 | LED Driver| kernel/linux-5.10/drivers/leds/leds-gpio.c| /sys/class/leds/
 | USB Port| kernel/linux-5.10/drivers/usb/storage/| /dev/sdx
@@ -216,7 +216,7 @@ Then restart the service or board afterward to make the changes take effect.
 | \# <font style="color:#0000FF;">/etc/init.d/S50sshd restart							</font>//Restart the sshd service |
 | ------------------------------------------------------------ |
 
-**ssh login：**
+**ssh login:**
 
 The IP address of the development board is 192.168.0.232. Open putty in Windows, and the IP address is 192.168.0.232. After entering the command window, enter the user name root and the password 123, as shown in the following figure. After logging in, you can view the development board information.
 
@@ -238,7 +238,7 @@ OKA40i-C image comparison table:
 |----------|----------
 | 7-inch LCD-1024x600| sun8iw11p1\_linux\_OKA40i\_C\_uart0-1024x600.img
 | 7-Inch mipi-1024x600| sun8iw11p1\_linux\_OKA40i\_C\_uart0-1024x600mipi.img
-| 10.1吋LVDS-1280x800| sun8iw11p1\_linux\_OKA40i\_C\_uart0-1280x800.img
+| 10.1-inch LVDS-1280x800 | sun8iw11p1\_linux\_OKA40i\_C\_uart0-1280x800.img
 
 ### 2.5 Screen Calibration
 
@@ -322,7 +322,7 @@ The power supply of the module is controlled by GPIO. The development board uses
 
 The calculation formula for the GPIO number is:
 
-port\*32+num（PA：0，PB：1， PC：2 ...）
+port\*32+num(PA:0,PB:1, PC:2 ...)
 
 PB10 = 1 \* 32 + 10
 
@@ -1167,14 +1167,14 @@ Supported events:
 		Event code 28 (K5)
 		Event code 102 (Home)
 		Event code 114 (K1)
-Key, K1(114, 01)			//K1	按下
-Key, K1(114, 00)			//K1	抬起
+Key, K1(114, 01)			// K1 pressed
+Key, K1(114, 00)			// K1 released
 
-Key, K5(28, 01)				//K2	按下
-Key, K5(28, 00)				//K2	抬起
+Key, K5(28, 01)				// K2 pressed
+Key, K5(28, 00)				// K2 released
 
-Key, Home(102, 01)		//K5按下
-Key, Home(102, 00)		//K5抬起
+Key, Home(102, 01)		// K5 pressed
+Key, Home(102, 00)		// K5 released
 ```
 
 ### 3.16 Display Test
@@ -1386,7 +1386,7 @@ Solder USB BL-M8723DU wifi 2.4G chip on OKA40i carrier board.
 
 1\. Click icon to enter test interface, select module from dropdown, enter SSID for Wi-Fi connection.
 
-Enter router name \& password in PAWD, click "connect" to WiFi；
+Enter router name \& password in PAWD, click "connect" to WiFi;
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/OKA40i-C_OKT3-C_Linux5_10_149_User_Manual/1718954484116_69f905b7_2855_4c18_98ca_dabf577ac25f.png)
 
@@ -1458,7 +1458,7 @@ Click on "File" in the top left corner and select "Exit” and return to the mai
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/OKA40i-C_OKT3-C_Linux5_10_149_User_Manual/1718954485767_d398e588_1ccb_422f_b5ae_c084197d6a4b.png)
 
-Drag the slider in the interface to set the LCD backlight brightness. Level 0 is no backlight and level 255（150） is the highest level.
+Drag the slider in the interface to set the LCD backlight brightness. Level 0 is no backlight and level 255(150) is the highest level.
 
 ### 4.10 SQLite3 Database Test
 

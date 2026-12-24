@@ -93,7 +93,7 @@ The extracted files are shown below:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-s/okmx6ull-s-linux4.1.15-user-compilation-manual-en/1715402951678_cb314b78_cac5_4dfb_8033_183f4eb4587b.png)
 
-Open the `Ubuntu18.04 64 位.vmx` file in the `MX6UL&MX6ULL-linux4.1.15-VM15.1.0-ubuntu18.04` directory to import the virtual machine.
+Open the `Ubuntu18.04 64-bit.vmx` file in the `MX6UL&MX6ULL-linux4.1.15-VM15.1.0-ubuntu18.04` directory to import the virtual machine.
 
 1. Open VMware Workstation.
 

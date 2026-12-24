@@ -45,10 +45,10 @@ moal                  602112  0
 mlan                  466944  1 moal
 ```
 
-+ root@rk3576-buildroot：The username is root and the hostname is forlinx, indicating that the root user is used for operations on the development board.
++ root@rk3576-buildroot:The username is root and the hostname is forlinx, indicating that the root user is used for operations on the development board.
 + // : Interpretation of command operations or printed information without input.
-+ <font style="color:blue;background-color:#e5e5e5;">lsmod</font>：Blue font on a gray background indicates relevant commands that need to be entered manually.
-+ **<font style="color:black;background-color:#e5e5e5;">moal                  602112  0</font>**：The black font with gray background is the output information after the input command, and the bold font is the key information, which indicates that the NXP AW9098 module driver has been loaded.
++ <font style="color:blue;background-color:#e5e5e5;">lsmod</font>:Blue font on a gray background indicates relevant commands that need to be entered manually.
++ **<font style="color:black;background-color:#e5e5e5;">moal                  602112  0</font>**:The black font with gray background is the output information after the input command, and the bold font is the key information, which indicates that the NXP AW9098 module driver has been loaded.
 
 ## Application Scope
 
@@ -278,7 +278,7 @@ Testing will use two RS485 ports, UART5 and UART6. Before testing, ensure proper
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Linux6_1_84_User_Manual/1726214230529_fa0dbbaf_c747_4962_8628_29af59f43202.png)
 
-Test method：
+Test method:
 
 Set ttyS6,baud rate 9600, 8 data bits and1 stop bit in the interface. At last click Open.
 
@@ -458,7 +458,7 @@ root@ok3576-buildroot:/# cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_availa
 408000 600000 816000 1008000 1200000 1416000 1608000 1800000 2016000
 ```
 
-Set to user mode and modify the frequency to 2016000：
+Set to user mode and modify the frequency to 2016000:
 
 View the modified current frequency:
 
@@ -764,7 +764,7 @@ root@ok3576-buildroot:/# dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 2.81396 s, 186 MB/s
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1084,7 +1084,7 @@ Authorize service
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): [DEL] Device D4:BB:E6:8E:BB:B0 mywifi
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): [DEL] Device 4C:50:77:0F:3B:2C huawei111
 [agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): [DEL] Device 24:DA:33:C9:10:86 CON
-[agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): yes  //输入yes
+[agent] Authorize service 00001108-0000-1000-8000-00805f9b34fb (yes/no): yes  // Enter yes
 ```
 
 When the development board is connected to the smartphone, it appears as a Bluetooth headset.
@@ -1191,7 +1191,7 @@ udhcpc: lease of 10.19.76.92 obtained from 10.19.76.93, lease time 7200
 3. Ping domain test.
 
 ```plain
-root@rk3576-buildroot:/# ping -I wwan0 www.forlinx.com -c 3    //指定wwan0网卡ping3次
+root@rk3576-buildroot:/# ping -I wwan0 www.forlinx.com -c 3    // Ping 3 times using the wwan0 interface
 PING s-526319.gotocdn.com (211.149.226.120) from 10.19.76.92 wwan0: 56(84) bytes of data.
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=1 ttl=48 time=79.2 ms
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=2 ttl=48 time=64.1 ms
@@ -1312,7 +1312,7 @@ When using CAN - FD for communication, when the CPU and memory loads are extreme
 
 The OK3576-C platform has two CAN bus interfaces and connection methods: Connection of the H terminal of CAN to other CAN devices; connection of the L terminal of CAN to other CAN devices.
 
-Short-circuit CAN0 and CAN1, as shown：
+Short-circuit CAN0 and CAN1, as shown:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Linux6_1_84_User_Manual/1726214235546_083fb982_828e_4f08_98bb_8f9e5a3b1438.png)
 
@@ -1496,7 +1496,7 @@ wifi test:            14 (wifi test)
 wifibt config test:   15 (wifibt config test)
 chromium test:        16 (chromium with video test)
 *****************************************************
-please input test moudle:4                   //输入4选择npu stress test
+please input test moudle:4                   // Enter 4 to select the NPU stress test
 *****************************************************
 ***                                               ***
 ***            NPU TEST                           ***
@@ -1572,7 +1572,7 @@ root@ok3576-buildroot:/# fltest_extgpio.sh GPIO_P17 1	//GPIO_P17 pull up
 root@ok3576-buildroot:/# fltest_extgpio.sh GPIO_P17 0	//GPIO_P17 pull down
 ```
 
-**Note**：**fltest\_extgpio.sh can only test IO extended chip pins， OK3576 soc GPIO pins should be tested using the fltest\_gpio.sh script.**
+**Note**:**fltest\_extgpio.sh can only test IO extended chip pins, OK3576 soc GPIO pins should be tested using the fltest\_gpio.sh script.**
 
 ### 4.26 Adding Boot Scripts
 
@@ -1631,7 +1631,7 @@ Some application layer software for audio and video on the OK3576 platform uses 
 
 The OK3576 platform has an internal video processing unit, the VPU, which supports hardware codecs for video in the following formats:
 
-Video Decoding: H.264, H.265, VP9,AV1,AVS2。
+Video Decoding: H.264, H.265, VP9,AV1,AVS2.
 
 Video Encoding: H264, H.265
 
@@ -2379,13 +2379,13 @@ busybox.fragment  dev   info  lib64  lost+found  mnt    opt  proc     root      
 
 **Camera Corresponding Nodes**
 
-CAM2 ：rkcif-mipi-lvds1
+CAM2 :rkcif-mipi-lvds1
 
-CAM3 ：rkcif-mipi-lvds2
+CAM3 :rkcif-mipi-lvds2
 
-CAM4 ：rkcif-mipi-lvds4
+CAM4 :rkcif-mipi-lvds4
 
-CAM5 ：rkcif-mipi-lvds3
+CAM5 :rkcif-mipi-lvds3
 
 Take testing CAM5 as an example.
 
@@ -2491,7 +2491,7 @@ Some application layer software for audio and video on the OK3576 platform uses 
 
 The OK3576 platform has an internal video processing unit, the VPU, which supports hardware codecs for video in the following formats:
 
-Video Decoding: H.264, H.265, VP9,AV1,AVS2。
+Video Decoding: H.264, H.265, VP9,AV1,AVS2.
 
 Video Encoding: H264, H.265
 
@@ -3167,7 +3167,7 @@ Redistribute latency...
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 v4l2src device=/dev/video5 num-buffers=1 ! video/x-raw,format=NV12,width=640,height=480 ! mppjpegenc ! filesink location=pic.jpg
 
-//Camera to take pictures（front）
+//Camera to take pictures(front)
 
 Setting pipeline to PAUSED ...
 
@@ -3236,13 +3236,13 @@ busybox.fragment  dev   info  lib64  lost+found  mnt    opt  proc     root      
 
 **Camera Corresponding Nodes**
 
-CAM2 ：rkcif-mipi-lvds1
+CAM2 :rkcif-mipi-lvds1
 
-CAM3 ：rkcif-mipi-lvds2
+CAM3 :rkcif-mipi-lvds2
 
-CAM4 ：rkcif-mipi-lvds4
+CAM4 :rkcif-mipi-lvds4
 
-CAM5 ：rkcif-mipi-lvds3
+CAM5 :rkcif-mipi-lvds3
 
 Take testing CAM5 as an example.
 

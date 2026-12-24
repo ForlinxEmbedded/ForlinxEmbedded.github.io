@@ -62,8 +62,8 @@ ip link set can0 type can bitrate 500000
 5. Run a CAN communication test with another development board; both `cansend` and `candump` work normally.
 
 ```bash
-candump can0&		//can0设备设置成服务端
-cansend can0 123#1122334aabbccd		//发送信息
+candump can0&		// Configure the can0 device as the server
+cansend can0 123#1122334aabbccd		// Send a message
 ```
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/expansion-interface-solution/spi-to-can/ok3568-4-19-206-adapting-the-mcp2518-canfd-module-en/d19_img003.png)

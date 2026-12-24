@@ -223,9 +223,9 @@ Video Port2: ACTIVE
 
 **clk[51200]:** The screen clock is 51.2 MHz;
 
-**H: 1024 1184 1185 1505：**
+**H: 1024 1184 1185 1505:**
 
-hdisplay = 1024；hsync_start = 1184；hsync_end = 1185；htotal = 1505
+hdisplay = 1024;hsync_start = 1184;hsync_end = 1185;htotal = 1505
 
 ```plain
 hfp (horizontal front porch) = hsync_start - hdisplay = 1184 - 1024 = 160
@@ -233,9 +233,9 @@ hsync (horizontal sync) = hsync_end - hsync_start = 1185 - 1184 = 1
 hbp (horizontal back porch) = htotal - hsync_end = 1505 - 1185 = 320
 ```
 
-**V: 600 612 613 648：**
+**V: 600 612 613 648:**
 
-vdisplay = 600；vsync_start = 640；vsync_end = 644；vtotal = 684
+vdisplay = 600;vsync_start = 640;vsync_end = 644;vtotal = 684
 
 ```plain
 vfp (vertical front porch) = vsync_start - vdisplay = 640 - 600 = 40
@@ -404,9 +404,9 @@ Video Port2: ACTIVE
 
 **clk[71000]:** The screen clock is 71MHz;
 
-**H: 1280 1420 1430 1440：**
+**H: 1280 1420 1430 1440:**
 
-hdisplay = 1280；hsync_start = 1420；hsync_end = 1430；htotal = 1440
+hdisplay = 1280;hsync_start = 1420;hsync_end = 1430;htotal = 1440
 
 ```plain
 hfp (horizontal front porch) = hsync_start - hdisplay = 1420 - 1280 = 140
@@ -416,7 +416,7 @@ hbp (horizontal back porch) = htotal - hsync_end = 1440 - 1430 = 10
 
 **V: 800 802 822 823**
 
-vdisplay = 800；vsync_start = 802；vsync_end = 822；vtotal = 823
+vdisplay = 800;vsync_start = 802;vsync_end = 822;vtotal = 823
 
 ```plain
 vfp (Vertical Front Porch) = vsync_start - vdisplay = 802 - 800 = 2
@@ -508,7 +508,7 @@ There are three types of commands:
 
 `05 78 01 11` means a delay of 0x78=120ms before sending command 11
 
-Use VSCode or Notepad++ to achieve the effect shown in the figure below. The shortcut key is `shift+alt+鼠标点击`.
+Use VSCode or Notepad++ to achieve the effect shown in the figure below. The shortcut key is `Shift+Alt+Click`.
 
 #### ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/display/ok3568-linux-5-10-display-interface-adaptation-en/1760670229643_92806468_937e_4e65_abd1_ec487828d373.gif)
 ### 2.1.3 MIPI Signal Single/Dual Channel Switching

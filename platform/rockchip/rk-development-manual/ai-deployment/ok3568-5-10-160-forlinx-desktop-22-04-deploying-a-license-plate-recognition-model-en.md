@@ -193,7 +193,7 @@ python plateLabel.py --image_path your/train/img/path/ --label_file datasets/tra
 python plateLabel.py --image_path your/val/img/path/ --label_file datasets/val.txt
 ```
 
-The license plate images use the naming format `plate_number_index`, for example `沪KR9888_0001.jpg`.
+The license plate images use the naming format `plate_number_index`, for example `ABC1234_0001.jpg`.
 
 ![License plate image naming format](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/AI_Deployment/ok3568-5-10-160-forlinx-desktop-22-04-deploying-a-license-plate-recognition-model-en/1784193870501_715dda0f_d770_40a2_ac0e_6bf745b22f34.png)
 

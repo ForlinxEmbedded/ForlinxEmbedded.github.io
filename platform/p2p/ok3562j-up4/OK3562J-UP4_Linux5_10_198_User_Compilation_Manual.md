@@ -27,7 +27,7 @@ Additionally, the manual includes explanations of some symbols and formats.
 | **Format**| **Meaning**|
 |:----------:|:-----------|
 | //| Explanation of input commands or output information:|
-| Username@Hostname| root@OK-x-UP4：Development board serial login credentials  <br/>forlinx@OK-x-UP4：Development board network login credentials  <br/>forlinx@ubuntu：Development environment Ubuntu login credentials  <br/>You can reference this information to identify the operational environment for each function. |
+| Username@Hostname| root@OK-x-UP4:Development board serial login credentials  <br/>forlinx@OK-x-UP4:Development board network login credentials  <br/>forlinx@ubuntu:Development environment Ubuntu login credentials  <br/>You can reference this information to identify the operational environment for each function. |
 
 
 Example: After packaging the file system, use the ls command to view the generated files.
@@ -359,7 +359,7 @@ Start Qt Creator:
 
 ```bash
 forlinx@ubuntu: ~/Qt5.12.9/Tools/QtCreator/bin $ sudo ./qtcreator
-[sudo] password for forlinx: forlinx                    //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx                    // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
@@ -404,7 +404,7 @@ Start Qt Creator:
 
 ```bash
 forlinx@ubuntu: ~/Qt5.12.9/Tools/QtCreator/bin $ sudo ./qtcreator
-[sudo] password for forlinx: forlinx        //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx        // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```

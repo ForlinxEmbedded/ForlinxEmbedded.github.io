@@ -1153,7 +1153,7 @@ Write test:
 root@OK3568-buildroot:/# dd if=/dev/zero of=/run/media/sda1/test bs=1M count=500 conv=fsync
 500+0 records in
 500+0 records out
-524288000 bytes (524 MB, 500 MiB) copied, 37.3332 s, 14.0 MB/s//The write speed is limited to the specific storage device.。
+524288000 bytes (524 MB, 500 MiB) copied, 37.3332 s, 14.0 MB/s//The write speed is limited to the specific storage device..
 ```
 
 Read test:
@@ -1414,7 +1414,7 @@ udhcpc: lease of 10.125.161.36 obtained from 10.125.161.37, lease time 7200
 [01-01_00:00:47:956] adding dns 111.11.1.3
 [01-01_00:00:47:956] adding dns 111.11.11.3
 root@OK3568-buildroot:/# ping www.forlinx.com		
-//进行ping测试
+// Run a ping test
 PING s-526319.gotocdn.com (211.149.226.120) 56(84) bytes of data.
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=1 ttl=51 time=1430 ms
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=2 ttl=51 time=434 ms
@@ -1448,7 +1448,7 @@ INFO:    	mode: RKPM_SLP_32K_PVTM
 INFO:    wakeup source config[0x10]:
 INFO:    	Enable GPIO0 interrupt as wakeup source
 ijsramwfi
-Short press the power button to wake up：
+Short press the power button to wake up:
 [   23.308000] bcmsdh_sdmmc_suspend Enter func->num=2
 [   23.308006] dhdsdio_suspend Enter
 [   23.308014] bcmsdh_sdmmc_suspend Exit

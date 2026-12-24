@@ -224,7 +224,7 @@ After restarting and logging in, the system interface is as shown below:
 
 After installing the Ubuntu 20.04 operating system, some configurations need to be done.
 
-+ **VMware Tools Installation：**
++ **VMware Tools Installation:**
 
 Next, install VMware Tools. Without this tool, you won't be able to copy and paste or drag files between the Windows host and the virtual machine. First, click on Virtual Machine in the VMware navigation bar, then select Install VMware Tools from the dropdown menu.
 
@@ -274,7 +274,7 @@ The installation process may take some time, and this part is skipped in the ins
 open-vm-tools packages are available from the OS vendor and VMware recommends 
 using open-vm-tools packages. See http://kb.vmware.com/kb/2073803 for more 
 information.
-Do you still want to proceed with this installation? [no] yes			//输入yes
+Do you still want to proceed with this installation? [no] yes			// Enter yes
 ... ...		
 ```
 
@@ -305,7 +305,7 @@ The network is set to dynamic IP.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3568j-up4/OK3568J-UP4_Linxu5_10_160_User_Compilation_Manual/1719278540815_009829ab_476a_45b8_b02e_d7f42bfbe34f.png)
 
-+ **Bridge Mode：**
++ **Bridge Mode:**
 
 If using servers like TFTP or SFTP, you need to set the virtual machine's network connection to Bridged Mode. When Vmware virtual network card is set to bridged mode, the host network card and the virtual machine network card communicate through a virtual bridge, and you need to ensure that the IP address of Ubuntu is in the same subnet as the host machine.
 

@@ -254,7 +254,7 @@ The following table is the eMMC memory partition information of Linux operating 
 | mmcblk0p1 | 2048                                                         | 83.2M                                                        | FAT32                                                        | Store A53 R5 uboot                                           |
 | mmcblk0p2 | <font style="color:rgb(0,0,0);">172416</font>                | 7.2G                                                         | Ext4                                                         | File System                                                  |
 
-Use the df command to view disk usage on a system. df -m displays file system disk space usage in MB. The following image depicts the default disk usage of a factory-installed system （using the qt file system). Please note that the information provided is for reference only, and actual parameters may vary.
+Use the df command to view disk usage on a system. df -m displays file system disk space usage in MB. The following image depicts the default disk usage of a factory-installed system (using the qt file system). Please note that the information provided is for reference only, and actual parameters may vary.
 
 ```plain
 root@ok62xx:~# df -m
@@ -915,7 +915,7 @@ root@OK62xx:~# ip link set can0 type can restart-ms 100
 root@OK62xx:~# ip -details -statistics link show can0
 2: can0: <NOARP,ECHO>mtu 72 qdiscpfifo_fast state DOWN mode DEFAULT group default qlen 10
 link/can  promiscuity 0 minmtu 0 maxmtu 0 
-can <FD> state STOPPED (berr-counter tx 0 rx 0) restart-ms 100//复位时间为100
+can <FD> state STOPPED (berr-counter tx 0 rx 0) restart-ms 100// Reset time is 100 ms
 bitrate 498750 sample-point 0.870 
 tq 20 prop-seg 43 phase-seg1 43 phase-seg2 13 sjw 1
 rcar_canfd: tseg1 2..128 tseg2 2..32 sjw 1..32 brp 1..1024 brp-inc 1
@@ -1019,7 +1019,7 @@ The meanings of relevant parameters in the command are as follow:
 
 | Parameter | **<font style="color:rgb(0,0,0);">Meaning</font>**           |
 | :-------: | ------------------------------------------------------------ |
-|    -i     | Wifi device name：mlan0                                      |
+|    -i     | Wifi device name:mlan0                                      |
 |    -s     | Actual wifi hotspot connected                                |
 |    -p     | The following parameter Password refers to the password of the actual WiFi hotspot to<br />be connected; If the current hotspot does not have a password, write NONE as the<br />parameter after - p. |
 
@@ -1081,7 +1081,7 @@ Being able to ping indicates that the network can be used normally at this time.
 
 1\. Configure Hotspot;
 
-WiFi hotspot name：OK6254\_WIFI\_2.4G\_AP
+WiFi hotspot name:OK6254\_WIFI\_2.4G\_AP
 
 Password: 12345678
 
@@ -1408,7 +1408,7 @@ root@ok62xx:~#dd if=/dev/zero of=/run/media/sda1/test bs=1M count=50 conv=fsync 
 52428800 bytes (52 MB, 50 MiB) copied, 5.09789 s, 10.3 MB/s
 ```
 
-Read test：
+Read test:
 
 ```plain
 root@ok62xx:~#dd if=/run/media/sda1/test of=/dev/null bs=1M iflag=direct
@@ -1552,7 +1552,7 @@ root@ok62xx:~# dd if=/dev/zero of=/run/media/mmcblk1p1/test bs=1M count=500 conv
 524288000 bytes (524 MB, 500 MiB) copied, 23.5043 s, 22.3 MB/s
 ```
 
-2. Read test：
+2. Read test:
 
 ```plain
 root@ok62xx:~# dd if=/run/media/mmcblk1p1/test of=/dev/null bs=1M iflag=direct
@@ -1582,7 +1582,7 @@ root@ok62xx:~#dd if=/dev/zero of=/test bs=1M count=500 conv=fsync
 524288000 bytes (524 MB, 500 MiB) copied, 5.25297 s, 99.8 MB/s
 ```
 
-Read test：
+Read test:
 
 ```plain
 root@ok62xx:~#dd if=/test of=/dev/null bs=1M count=500 conv=sync
@@ -1648,7 +1648,7 @@ OK62xx supports 4G module EM05-CE, 5G module RM500U-CN and RM500Q-GL. Take the 4
 
 - **The 5G module needs to be connected to the antenna, and there are four antenna interfaces on the module.**
 
-EM05-CE Module Test：
+EM05-CE Module Test:
 
 After connecting the EM05-CE module to the OK62xx platform powering up and starting up, the USB status can be viewed via the lsusb command.
 
@@ -1656,7 +1656,7 @@ After connecting the EM05-CE module to the OK62xx platform powering up and start
 root@OK62xx:~# lsusb
 Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
 Bus 001 Device 003: ID 2c7c:0125 Quectel Wireless Solutions Co., Ltd. EC25 LTE modem
-//EC25的VID和PID
+// VID and PID of the EC25
 Bus 001 Device 002: ID 1a40:0101 Terminus Technology Inc. Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 ```
@@ -1697,7 +1697,7 @@ udhcpc: lease of 10.120.65.31 obtained, lease time 7200
 
 ```
 
-Ping test：
+Ping test:
 
 ```plain
 root@OK62xx:~#ping www.baidu.com
@@ -1768,7 +1768,7 @@ The read bandwidth of DDR4 on the OK6231/6232 - C is approximately 1280 M/s, and
 QLite3 is a lightweight, ACID-compliant relational database management system with a low footprint. The OK62-C development board is ported with version 3.31.1 of sqlit3.
 
 ```plain
-​```
+```
 root@ok62xx~/$ sqlite3
 SQLite version 3.31.1 2020-01-27 19:55:54
 Enter ".help" for usage hints.
@@ -1786,7 +1786,7 @@ sqlite> delete from tbl1 where one = 'hello!';                       // Delete d
 sqlite> select * from tbl1;                                       // Query the contents of table tbl1
 goodbye|20
 sqlite> .quit			                                        // Exit the database (or use the .exit command)
-​``` 
+``` 
 ```
 
 ### **3.22 Closing the Desktop**
@@ -1871,7 +1871,7 @@ root@ok62xx:~# insmod /lib/modules/`uname -r`/kernel/crypto/tcrypt.ko mode=500 s
 
 OK62xx-C supports java1.8.
 
-Path: OK62xx-C（Linux）User Profile\Tool\jdk-8u321-linux-aarch64.tar.gz
+Path: OK62xx-C(Linux)User Profile\Tool\jdk-8u321-linux-aarch64.tar.gz
 
 Copy the disc jdk-8u321-linux-aarch64. tar. gz file to the OK62xx-C board and extract it to the/usr/local/directory
 
@@ -1948,7 +1948,7 @@ Because gpio1 \_ 16-19 has been occupied by the led driver, change the status of
 If GPIO1 \_ 16 belongs to GPIO1, then 116 + 16 = 132, and the GPIO number is 132.
 
 ```plain
-​```
+```
 root@ok62xx:~# 
 root@ok62xx:~# fltest_gpio.sh 132 0                      // Set the GPIO to output a low level to turn off the LED
 ===GPIO1_16===0
@@ -1959,7 +1959,7 @@ root@ok62xx:~# fltest_gpio.sh 133 0                      // Set the GPIO to outp
 ===GPIO1_17===0
 root@ok62xx:~# fltest_gpio.sh 133 1                      // Set the GPIO to output a high level to turn on the LED
 ===GPIO1_17===1
-​```
+```
 ```
 
 ## 4. Development Board Interface Function Test
@@ -2487,7 +2487,7 @@ root@OK62xx:~# media-ctl --set-v4l2 '"ov5645 2-003c":0 [fmt:UYVY8_2X8/1280x960 f
 
 **Note: The resolution size of the gst-launch preview must be exactly the same as the resolution size and format of the media controller, otherwise it will be displayed incorrectly or not displayed.** **That is, ov56452-003c, csi-bridge, ticsi2rx, and gst-launch have the same format.**
 
-2\. Camera to Take Pictures：
+2\. Camera to Take Pictures:
 
 ```plain
 root@OK62xx:~# gst-launch-1.0 -v v4l2src device=/dev/video0 io-mode=2 num-buffers=10 ! video/x-raw,format=YUY2,width=640,height=480,framerate=15/1 ! jpegenc ! multifilesink location=pic%d.jpg
@@ -2624,7 +2624,7 @@ ok62xx-c login: [   29.061153] am65-cpsw-nuss 8000000.ethernet eth0: Link is Up 
 [Done] 259s
 ```
 
-If you get the following error or other errors during the flashing, you need to reset the u-boot environment variable.：
+If you get the following error or other errors during the flashing, you need to reset the u-boot environment variable.:
 
 ```plain
 [    1.909952] Kernel Offset: disabled

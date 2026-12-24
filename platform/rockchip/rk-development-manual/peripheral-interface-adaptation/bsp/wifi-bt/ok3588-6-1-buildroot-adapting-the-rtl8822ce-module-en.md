@@ -26,7 +26,7 @@ Add support for the 8822ce WiFi/Bluetooth module in the OK3588 6.1 SDK.
 
 # Modifications
 ## Kernel Modifications
-`改动文件：kernel-6.1/arch/arm64/configs/OK3588-C-linux_defconfig`
+`Modified file: kernel-6.1/arch/arm64/configs/OK3588-C-linux_defconfig`
 
 The corresponding drivers are integrated in the kernel source by default; you only need to modify OK3588-C-linux_defconfig to enable compilation of the Realtek rtw88 WLAN driver (as a module):
 
@@ -47,7 +47,7 @@ Comment out the two generic Bluetooth drivers to prevent them from binding to th
 ```
 
 ## Bluetooth Module Build Script
-`改动文件：device/rockchip/common/scripts/post-wifibt.sh`
+`Modified file: device/rockchip/common/scripts/post-wifibt.sh`
 
 Add compilation of the Bluetooth driver using the SDK's default driver, and copy the built module into the file system image.
 

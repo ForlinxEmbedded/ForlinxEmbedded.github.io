@@ -790,7 +790,7 @@ The temperature value is 56°C.
 root@OK3568-buildroot:/# memory_bandwidth.sh
 ```
 
-Take OK3568-C as an example. As follows：
+Take OK3568-C as an example. As follows:
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3568-c/OK3568-C_Linux5_10_160_User_Manual/1719278349807_b0062ff0_42e9_4dc0_953c_c6e41b1ddf7f.png)
 
@@ -1180,7 +1180,7 @@ root@OK3568-buildroot:/# dd if=/dev/zero of=/run/media/sda1/test bs=1M count=500
 524288000 bytes (524 MB, 500 MiB) copied, 37.3332 s, 14.0 MB/s//The write speed is limited to the specific storage device.
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1256,7 +1256,7 @@ root@OK3568-buildroot:/# dd if=/dev/zero of=/run/media/mmcblk1p1/test bs=1M coun
 524288000 bytes (524 MB, 500 MiB) copied, 24.6959 s, 21.2 MB/s 
 ```
 
-Read test：
+Read test:
 
 **Note: To ensure the accuracy of the data, please restart the development board to test the reading speed.**
 
@@ -1427,7 +1427,7 @@ udhcpc: lease of 10.25.28.200 obtained, lease time 7200
 [01-01_08:00:29:683] requestRegistrationState2 MCC: 460, MNC: 0, PS: Attached, DataCap: LTE
 [   32.227679] vcc3v3_lcd2_n: disabling
 root@OK3568-buildroot:/# ping www.forlinx.com		
-//进行ping测试
+// Run a ping test
 PING s-526319.gotocdn.com (211.149.226.120) 56(84) bytes of data.
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=1 ttl=51 time=1430 ms
 64 bytes from 211.149.226.120 (211.149.226.120): icmp_seq=2 ttl=51 time=434 ms

@@ -53,7 +53,7 @@ Building control
 
 Contactless HMI
 
-Commercial level　　　
+Commercial level   
 
 ……
 
@@ -125,8 +125,8 @@ The patch nut M2 \* 1.5 is used to fix the SoM and the carrier board.
 | | | **Minimum**| **Typical**| **Maximum**| **Unit**| 
 | Operating Temperature| Operating Environment| -40| 25| +85| ℃| Industrial-grade
 | | Storage Environment| -40| 25| +125| ℃| 
-| Humidity| Operating Environment| 10| —| 90| ％RH| No condensation
-| | Storage Environment| 5| —| 95| ％RH| 
+| Humidity| Operating Environment| 10| —| 90| %RH| No condensation
+| | Storage Environment| 5| —| 95| %RH| 
 
 #### 2.3.4 SoM Interface Speed
 
@@ -154,7 +154,7 @@ The patch nut M2 \* 1.5 is used to fix the SoM and the carrier board.
 |             MIPI CSI (91 no)              |    ≤1    | The key features of the MIPI CSI - 2 controller are as follows:                                                                                                               • MIPI CSI - 2 Specification v1.3 and MIPI D - PHY Specification v1.2;                                                                                                                                                                                                                  • Supports up to 2 R x data channels (plus 1 Rx clock channel);                                                                                                                             • MIPI CSI - 2 support:                                                                                                                                                                                                – Pixel clock up to 200 MHz (at nominal voltage and overdrive voltage);                                                                                                      – Supports up to approximately 150 Mpixel/s;                                                                                                                                                       – Operates at data rate speeds from 80 Mbps to 1.5 Gbps per channel.                                                                                               • Supports low - power operation at a data rate of 10 Mbps. |
 |                 Ethernet                  |    ≤2    | Supports 2 x RGMII interfaces and complies with IEEE 802.02 specification; 1x supports TSN and 2 x support IEEE 1588 standard. |
 |                    LCD                    |    ≤1    | 24-bit parallel RGB up to 1366x768p60 or 1280x800p60.        |
-|                LVDS (91无)                |    ≤1    | Single channel (4-lane) supports 720p 60 up to 1366x768p60 or 1280x800p60. |
+|                LVDS (91: None)            |    ≤1    | Single channel (4-lane) supports 720p 60 up to 1366x768p60 or 1280x800p60. |
 |             MIPI DSI (91 no)              |    ≤1    | The main functions of the MIPI DSI controller are as follows:                                                                                                                        • Supports a 4 - channel MIPI DSI display, with pixels sourced from LCDIF; • Compatible with MIPI DSI Specification v1.2 and MIPI D - PHY Specification v1.2;                                                                                                                                                                                                • Supports resolutions such as 1080p60 or 1920x1200p60;                                                                                                                              • The maximum data rate per lane is 1.5 Gbps. |
 |                    SAI                    |    ≤3    | The SAI module provides a synchronous audio interface (SAI).   SAI1 supports 2 channels; SAI2 supports 4 channels; SAI3 supports 1 channel. It supports a full - duplex serial interface with frame synchronization, such as I2S, AC97, TDM, and codec/DSP interfaces. |
 | JTAG<font style="color:#ff0000;"> </font> |    ≤1    | The development board provides a JTAG interface through a 2 x 5 socket with a 2.0mm pitch |
@@ -248,7 +248,7 @@ A-B-C+DEF:G-H
 | D| Type| M| Carrier board (Note: Carrier board identification M is not filled in by default)
 | E| Operating Temperature| I| -40 to 85℃   industrial  level
 | F| PCB Version| 21| V2.1
-| :| Internal Identification of the Manufacturer| ：| This is the internal identification of the manufacturer and has no impact on the use.
+| :| Internal Identification of the Manufacturer| :| This is the internal identification of the manufacturer and has no impact on the use.
 | G| Connector origin| 1| Imported connector
 
 ### 3.4 Carrier Board Resources
@@ -267,7 +267,7 @@ A-B-C+DEF:G-H
 | RS485| 2| With static electricity, surge, pulse four levels of protection, electrical quarantine, automatic transceiver control.
 | USB2.0| 2| USB1 is led out by TYPE-C and can be used for flashing.   The other USB2 is connected to 4G module, WIFI/BT, USB to four serial ports and USB-A female socket through HUB expansion.
 | DEBUG| 1| The serial port is converted to USB through debugging, and is led out through TYPE-C.
-| WIFI/Bluetooth| 1| On-board BL-M8723DU，2.4GWiFi，Bluetooth 2.1/4.2。
+| WIFI/Bluetooth| 1| On-board BL-M8723DU,2.4GWiFi,Bluetooth 2.1/4.2.
 | RTC| 1| On-board CR2032 battery, keep going when power is off
 | Audio| 1| A four-section headphone stand with dual-channel HP and MIC, and two speaker interfaces.
 | 4G| 1| Mini- PCIe interface, adapted to EC20 module with external antenna.
@@ -525,7 +525,7 @@ The carrier board reserves a user - defined indicator light D6 and a user - defi
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/OK-MX9352-C_User_Hardware_Manual/1751439213326_e53501d9_b5e4_450c_8ffa_04f49d62ae2e.png)
 
-**Note：**
+**Note:**
 
 **1\. The signals of the mounting holes at the four corners of the development board are different. The signal of the mounting hole near the P27 green terminal is PE, and the other three are GND. Do not connect these two signals to each other during use;**
 
@@ -537,7 +537,7 @@ FET-MX93xx-C SoM V1.1+OK-MX93xx-C Carrier board V1.1+linux5.15.52 System
 
 |  o.  | Test Item                                                    | **Power Voltage** (V) |       Working Current       |                        |
 | :--: | ------------------------------------------------------------ | :-------------------: | :-------------------------: | ---------------------- |
-|      |                                                              |                       | **Instantaneous Peak (mA)** | **Stable Value (mA）** |
+|      |                                                              |                       | **Instantaneous Peak (mA)** | **Stable Value (mA)** |
 |  1   | Not connected to the display screen + no operation           |        12V±5%         |             240             | 190                    |
 |  2   | On-load 7-inch screen + no operation                         |        12V±5%         |             445             | 365                    |
 |  3   | On-load 10.1-inch screen + no operation                      |        12V±5%         |             525             | 425                    |

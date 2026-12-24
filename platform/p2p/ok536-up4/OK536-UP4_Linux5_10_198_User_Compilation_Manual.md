@@ -417,7 +417,7 @@ Start Qt Creator:
 
 ```bash
 forlinx@ubuntu:/opt/Qt/Tools/QtCreator/bin $ sudo./qtcreator
-[sudo] password for forlinx: forlinx                         //输入forlinx用户的密码，无回显
+[sudo] password for forlinx: forlinx                         // Enter the password for the forlinx user; no characters are echoed
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
 ```
