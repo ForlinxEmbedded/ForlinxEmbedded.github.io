@@ -51,7 +51,7 @@ A: The VM does not have enough available memory. Our minimum VM configuration is
 
 ### Q: Buildroot fails when compiling linux-tools. Why?
 
-![linux-tools build error](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756625138-a08fcf67-a4d8-4c5f-8008-bf24e746bad4.png)
+![linux-tools build error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756625138_a08fcf67_a4d8_4c5f_8008_bf24e746bad4.png)
 
 A: This happens when `/usr/bin/python` in the build environment links to `python3`, while normal source compilation requires `python2`. Check with `ls -l /usr/bin/python`; if it does not point to `python2`, remove the `python` symlink and recreate it with `ln -s /usr/bin/python2 /usr/bin/python`.
 
@@ -98,7 +98,7 @@ A: `menuconfig` only modifies `.config`. If you then run `build.sh` to generate 
 1. Edit the defconfig file directly: `kernel/arch/arm64/configs/OK3568-C-linux_defconfig`.
 2. Comment out the `make defconfig` command used when building the kernel at line 509 of `build.sh`.
 
-![Commenting out make defconfig in build.sh](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756694333-b5ef1bd2-552c-4e0c-8006-333dfe6173d2.png)
+![Commenting out make defconfig in build.sh](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756694333_b5ef1bd2_552c_4e0c_8006_333dfe6173d2.png)
 
 ### Q: Extracting Linux/Ubuntu/Android source fails with an EOF archive error
 
@@ -114,7 +114,7 @@ tar -xvf OK3568-linux-source.tar.bz2
 ```text
 ### Q: Android source compilation fails
 
-![Android build error](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756740002-c7824a70-6f15-4104-b832-086115487ac6.png)
+![Android build error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756740002_c7824a70_6f15_4104_b832_086115487ac6.png)
 
 A: Some users encounter the above error when building the OK3568 Android source; running the build again succeeds, and the earlier error does not affect the result.
 
@@ -132,9 +132,9 @@ A: After a full build has been performed once, Android also supports standalone 
 
 ### Q: Kernel build fails due to an incorrect voltage domain selected in the GUI configuration
 
-![Voltage domain configuration error](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756845444-9f446197-555e-47d9-803f-afbbf071afa3.png)
+![Voltage domain configuration error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756845444_9f446197_555e_47d9_803f_afbbf071afa3.png)
 
-![Voltage domain error detail](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756834124-088a02cb-e0e4-4c15-b886-7abb86263612.png)
+![Voltage domain error detail](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756834124_088a02cb_e0e4_4c15_b886_7abb86263612.png)
 
 A: Incorrect voltage domain on Linux / Forlinx Desktop:
 
@@ -143,7 +143,7 @@ Delete the `.OK3568-C-linux.dtb.dts.tmp.domain` file:
 ```text
 forlinx@ubuntu:~/OK3568-linux-source/kernel/arch/arm64/boot/dts/rockchip$ ls -a
 ```text
-![Listing hidden files](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756822125-8d7e56c5-f0cb-4da5-8f71-fc4cf0859b9e.png)
+![Listing hidden files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756822125_8d7e56c5_f0cb_4da5_8f71_fc4cf0859b9e.png)
 
 ```text
 forlinx@ubuntu:~/OK3568-linux-source/kernel/arch/arm64/boot/dts/rockchip$ rm .OK3568-C-linux.dtb.dts.tmp.domain
@@ -160,7 +160,7 @@ Delete the `.OK3568-C-android.dtb.dts.tmp.domain` file:
 ```text
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source/kernel/arch/arm64/boot/dts/rockchip$ ls -a
 ```text
-![Listing hidden files in Android source](https://cdn.nlark.com/yuque/0/2024/png/45387297/1729756871885-c29045fd-80a3-4439-b918-e91b2bf6c779.png)
+![Listing hidden files in Android source](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756871885_c29045fd_80a3_4439_b918_e91b2bf6c779.png)
 
 ```text
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source/kernel/arch/arm64/boot/dts/rockchip$ rm .OK3568-C-android.dtb.dts.tmp.domain

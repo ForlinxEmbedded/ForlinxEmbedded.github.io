@@ -70,27 +70,27 @@ add_definitions(-Dlinux)
 
 After the modification above, run `make-Makefiles.bash` in `mpp/build/linux/aarch64`:
 
-![Running make-Makefiles.bash](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753350389-b00083da-f1c8-4407-aa29-05e8b847d4a7.png)
+![Running make-Makefiles.bash](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753350389_b00083da_f1c8_4407_aa29_05e8b847d4a7.png)
 
 This generates a `Makefile`.
 
 Before compilation:
 
-![Directory before compilation](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753365028-e1352744-d38a-432e-9848-0bb0d2163beb.png)
+![Directory before compilation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753365028_e1352744_d38a_432e_9848_0bb0d2163beb.png)
 
 After compilation:
 
-![Directory after compilation](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753371445-68876755-3e0d-46f3-8687-2f0f144e6813.png)
+![Directory after compilation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753371445_68876755_3e0d_46f3_8687_2f0f144e6813.png)
 
 ### 2.3 Build with make
 
 Once the `Makefile` exists, run `make -j4` to complete the build:
 
-![Running make -j4](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753385729-6f646548-52a4-43ce-94d5-e2a2f82d0f09.png)
+![Running make -j4](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753385729_6f646548_52a4_43ce_94d5_e2a2f82d0f09.png)
 
 When progress reaches 100%, the build is complete. A `test` directory is created in the current directory containing the compiled tools:
 
-![Compiled tools in the test directory](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753410115-8da3ed8d-8e54-4042-b2cc-1ce4fc7c1e1c.png)
+![Compiled tools in the test directory](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753410115_8da3ed8d_8e54_4042_b2cc_1ce4fc7c1e1c.png)
 
 For tool usage, refer to `Rockchip_Developer_Guide_MPP_CN.pdf`.
 
@@ -98,11 +98,11 @@ For tool usage, refer to `Rockchip_Developer_Guide_MPP_CN.pdf`.
 
 Inspect `rockchip_mpp.pc.cmake` under `external/mpp/pkgconfig`:
 
-![rockchip_mpp.pc.cmake](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753533528-4845c56c-3300-424f-b9f7-7fe1e9facdcd.png)
+![rockchip_mpp.pc.cmake](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753533528_4845c56c_3300_424f_b9f7_7fe1e9facdcd.png)
 
 There is also a VPU file in the same directory: `rockchip_vpu.pc.cmake`:
 
-![rockchip_vpu.pc.cmake](https://cdn.nlark.com/yuque/0/2026/png/45444988/1781753576988-5d84d0e0-e129-49fd-a484-433a15bd69e7.png)
+![rockchip_vpu.pc.cmake](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1781753576988_5d84d0e0_e129_49fd_a484_433a15bd69e7.png)
 
 ## OK1126B MPP Source Compilation Issue
 
@@ -110,11 +110,11 @@ When building the MPP package from the OK1126B source tree, the following issue 
 
 1. Follow the steps above to modify the cross-compiler in `arm.linux.cross.cmake`, then run `make-Makefiles.bash`; an error occurs:
 
-![make-Makefiles.bash error on OK1126B](https://cdn.nlark.com/yuque/0/2026/png/45444988/1784256482995-23240f23-1e7e-4ee2-abd8-ec17154c10dc.png)
+![make-Makefiles.bash error on OK1126B](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1784256482995_23240f23_1e7e_4ee2_abd8_ec17154c10dc.png)
 
 2. Modify the command as prompted:
 
-![Suggested command line](https://cdn.nlark.com/yuque/0/2026/png/45444988/1784256497394-1c0a6bd6-2ed9-4827-b50a-849db107194a.png)
+![Suggested command line](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1784256497394_1c0a6bd6_2ed9_4827_b50a_849db107194a.png)
 
 Add the `--toolchain` argument:
 
@@ -123,6 +123,6 @@ forlinx@ubuntu:~/35xx-nas/1126b/OK1126B-linux-source/external/mpp/build/linux/aa
 ```text
 The build then completes normally:
 
-![Successful Makefile generation](https://cdn.nlark.com/yuque/0/2026/png/45444988/1784256531572-74b2a9cc-c08e-4a28-8c8f-4d2fac92db8f.png)
+![Successful Makefile generation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1784256531572_74b2a9cc_c08e_4a28_8c8f_4d2fac92db8f.png)
 
 Once the `Makefile` has been generated, continue with the steps above.

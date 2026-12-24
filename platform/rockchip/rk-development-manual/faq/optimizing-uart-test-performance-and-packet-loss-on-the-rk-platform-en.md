@@ -76,7 +76,7 @@ UART interfaces on the RK platform use interrupt mode by default, but can also b
 ```text
 dma-names = "tx", "rx";
 ```text
-![Adding DMA properties to a UART device tree node](https://cdn.nlark.com/yuque/0/2025/png/45387297/1749174258972-e5dd282e-08b9-418f-815a-73b71fe4f895.png)
+![Adding DMA properties to a UART device tree node](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1749174258972_e5dd282e_08b9_418f_815a_73b71fe4f895.png)
 
 DMA channels are limited, so UART ports are configured for interrupt mode by default.
 
@@ -88,7 +88,7 @@ According to the Rockchip UART FAQ document:
 
 if data is occasionally lost in DMA mode, try increasing the buffer size:
 
-![UART DMA buffer configuration 1](https://cdn.nlark.com/yuque/0/2025/png/45387297/1749177147937-5e410496-43ed-43b9-8ace-841835f0f2cb.png)![UART DMA buffer configuration 2](https://cdn.nlark.com/yuque/0/2025/png/45387297/1749177190471-4af11869-8907-4d93-8d3e-01593c60f04e.png)
+![UART DMA buffer configuration 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1749177147937_5e410496_43ed_43b9_8ace_841835f0f2cb.png)![UART DMA buffer configuration 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1749177190471_4af11869_8907_4d93_8d3e_01593c60f04e.png)
 
 Increase the corresponding value slightly and retest for intermittent data loss. Note that if data loss occurs consistently, changing this value will not help.
 
@@ -99,7 +99,7 @@ cat /proc/interrupts | grep ttyS4 # Find the interrupt number; ttyS4 is 73 here
 cat /proc/irq/73/smp_affinity     # Check IRQ 73 affinity; default is f (cpu0~cpu3)
 echo 8 > /proc/irq/73/smp_affinity # Bind the receive interrupt to cpu3
 ```text
-![UART interrupt affinity configuration](https://cdn.nlark.com/yuque/0/2025/png/45387297/1749177371061-935bb4eb-8752-46db-a0e4-743123d1384c.png)
+![UART interrupt affinity configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1749177371061_935bb4eb_8752_46db_a0e4_743123d1384c.png)
 
 1. By default, interrupts only trigger on CPU0.
 2. Check affinity: `0xf` = `1111`, meaning affinity to cpu0~cpu3.
@@ -113,7 +113,7 @@ The results above show that optimizing the application, binding interrupts to sp
 
 If you are already using a LinuxRT kernel, you can isolate a core exclusively as a real-time core:
 
-![Isolating a real-time core in LinuxRT](https://cdn.nlark.com/yuque/0/2025/png/45444988/1752224079869-e2813109-b55a-4418-a623-e7815814184f.png)
+![Isolating a real-time core in LinuxRT](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1752224079869_e2813109_b55a_4418_a623_e7815814184f.png)
 
 Use `taskset` to bind the UART-related application task to the real-time core; this significantly improves real-time performance.
 
@@ -133,9 +133,9 @@ Refer to the Rockchip document:
 
 [Rockchip_Developer_Guide_UART_CN.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2025/pdf/45387297/1764295851830-4edc7633-5aff-4f4f-b064-d04475bc4b15.pdf)
 
-![Rockchip UART guide extraction 1](https://cdn.nlark.com/yuque/0/2025/png/45387297/1764295937868-492847ed-4f60-43fb-90a8-71d22fdfd47b.png)
+![Rockchip UART guide extraction 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764295937868_492847ed_4f60_43fb_90a8_71d22fdfd47b.png)
 
-![Rockchip UART guide extraction 2](https://cdn.nlark.com/yuque/0/2025/png/45387297/1764295947211-3ea4fdb5-489f-4a7a-b07c-d01cc1c52810.png)
+![Rockchip UART guide extraction 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764295947211_3ea4fdb5_489f_4a7a_b07c_d01cc1c52810.png)
 
 The Rockchip test application works without issues. Cross-testing with the same receiver application showed that the problem was in the sender application. Using `strace -e trace=read,write -T ./uart_send` to inspect system I/O overhead revealed the difference:
 
@@ -143,7 +143,7 @@ The Rockchip test application works without issues. Cross-testing with the same 
 # Test Rockchip sender application
 strace -e trace=read,write -T ./ts_uart s send_0x55 4000000 0 0 0 /dev/ttyS3
 ```text
-![strace output of the Rockchip sender application](https://cdn.nlark.com/yuque/0/2025/png/45387297/1764296107309-b73da075-839e-4e4c-b7d3-daab1e1088e9.png)
+![strace output of the Rockchip sender application](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764296107309_b73da075_839e_4e4c_b7d3_daab1e1088e9.png)
 
 The Rockchip application reads 4096 bytes and sends them immediately, then reads the next 4096 bytes and sends them, repeating in a loop.
 
@@ -151,11 +151,11 @@ The Rockchip application reads 4096 bytes and sends them immediately, then reads
 # Test the customer's application
 strace -e trace=read,write -T ./uart_send > /dev/null
 ```text
-![strace output of the customer's application](https://cdn.nlark.com/yuque/0/2025/png/45387297/1764296141886-9b177e1f-c95a-4e27-8d2f-0e1365e8c2cf.png)
+![strace output of the customer's application](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764296141886_9b177e1f_c95a_4e27_8d2f_0e1365e8c2cf.png)
 
 The customer's application reads the entire file and sends all bytes at once, whereas the Rockchip application sends data aligned to 4096-byte boundaries. Align the sender application's write size to 4096 bytes:
 
-![Aligned send modification](https://cdn.nlark.com/yuque/0/2025/png/45387297/1764297412026-4d409551-c933-4767-842f-78d838c5187c.png)
+![Aligned send modification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764297412026_4d409551_c933_4767_842f_78d838c5187c.png)
 
 Modified files:
 
@@ -163,6 +163,6 @@ Modified files:
 
 System I/O overhead after the modification:
 
-![System I/O overhead after alignment](https://cdn.nlark.com/yuque/0/2025/png/45387297/1764296988559-432c2d4d-6ad8-4414-b2e3-6e91ef0e3ddb.png)
+![System I/O overhead after alignment](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764296988559_432c2d4d_6ad8_4414_b2e3_6e91ef0e3ddb.png)
 
 Aligned sending takes the same time as sending the whole packet: 20000 bytes at 4 Mbaud takes about 0.05 s. With byte alignment, 4096 bytes take about 11 ms, so 40960 bytes take 110 ms and 409600 bytes take 1.1 s. Each byte plus start and stop bits is 10 bits; 4 Mb = 0.4 MB = 400000 ≈ 409600, which takes 1.1 s — consistent with the theoretical baud-rate calculation. The issue is resolved; this note is recorded for reference in case a similar problem occurs.

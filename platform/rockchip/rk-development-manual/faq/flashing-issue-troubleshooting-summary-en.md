@@ -25,37 +25,37 @@ This document summarizes common flashing issues. OK3568 is used as the example, 
 
 For example:
 
-![Device Manager with unrecognized device](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194559749-abf57f98-8e64-483c-b5ec-097d8b0834b1.png)
+![Device Manager with unrecognized device](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194559749_abf57f98_8e64_483c_b5ec_097d8b0834b1.png)
 
-![Device Manager driver warning](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194571320-7e1c02f0-6de0-48bf-ba14-29db564cb68e.png)
+![Device Manager driver warning](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194571320_7e1c02f0_6de0_48bf_ba14_29db564cb68e.png)
 
 Solution: 1. Check whether the driver is installed; 2. Reverse the USB connection; 3. Try a different USB cable.
 
 1. Check the driver:
 
-![Checking the installed driver](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194586137-3fbe5126-00ae-437a-b2fb-c0e8bdea7dcc.png)
+![Checking the installed driver](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194586137_3fbe5126_00ae_437a_b2fb_c0e8bdea7dcc.png)
 
 2. Switch from the normal USB connection to the reversed connection:
 
-![Reversing the USB connection](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194601429-aa548c33-f307-49d9-b04e-a6194eb7dc38.png)
+![Reversing the USB connection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194601429_aa548c33_f307_49d9_b04e_a6194eb7dc38.png)
 
-![Reversed USB connection detail](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194610643-d9b8b8d8-2d88-4384-9cec-2463be76f107.png)
+![Reversed USB connection detail](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194610643_d9b8b8d8_2d88_4384_9cec_2463be76f107.png)
 
 ## 2. Wrong Flashing Device Selected in the Tool
 
 Solution: Select eMMC under Advanced Features.
 
-![Selecting eMMC in Advanced Features](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194627269-147a6930-ee0e-43bb-8268-bf3293c75d99.png)
+![Selecting eMMC in Advanced Features](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194627269_147a6930_ee0e_43bb_8268_bf3293c75d99.png)
 
 ## 3. Is the Switch Set to OFF?
 
 For a custom carrier board, also check whether the ID pin is pulled high or connected to ground.
 
-![Switch position](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194641297-8a052e52-eee6-4fc2-96c8-fba8f1b55bdc.png)
+![Switch position](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194641297_8a052e52_eee6_4fc2_96c8_fba8f1b55bdc.png)
 
 ## 4. Did You Click "Erase All"?
 
-![Erase All button](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194653970-742cc31e-cefa-499a-9c21-ae516f42befa.png)
+![Erase All button](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194653970_742cc31e_cefa_499a_9c21_ae516f42befa.png)
 
 ## 5. Serial Terminal Displays "Please Contact Forlinx"
 
@@ -69,7 +69,7 @@ If flashing consistently fails, contact technical support to obtain the latest f
 
 Hold the MaskRom button on the development board and then press the Reset button to enter MaskRom mode. The flashing procedure is the same as in Loader mode.
 
-![MaskRom button location](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194670768-e14e4ffb-4a04-4cbf-8980-2b410bf038f7.png)
+![MaskRom button location](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194670768_e14e4ffb_4a04_4cbf_8980_2b410bf038f7.png)
 
 ## 8. Check the PC Operating System
 
@@ -89,7 +89,7 @@ If a custom image is used, the issue may be a partition table configuration prob
 
 ## 12. "Failed to Prepare IDB" Error When Flashing Firmware
 
-![Failed to Prepare IDB error](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194713186-e8f63857-0d30-4202-8b31-47170d949205.png)
+![Failed to Prepare IDB error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194713186_e8f63857_0d30_4202_8b31_47170d949205.png)
 
 On the RK3568 platform, MaskRom mode occasionally reports "Failed to Prepare IDB". We recommend flashing in Loader mode. If the error occurs frequently, contact technical support.
 
@@ -97,7 +97,7 @@ On the RK3568 platform, MaskRom mode occasionally reports "Failed to Prepare IDB
 
 Solution: Click Switch Storage under Advanced Features and select eMMC.
 
-![Switching storage to eMMC](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194735066-bc75974c-bb35-4e2f-bb30-fd0daff1d5c7.png)
+![Switching storage to eMMC](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194735066_bc75974c_bb35_4e2f_bb30_fd0daff1d5c7.png)
 
 ## 14. Entered MaskRom Mode but Cannot Enter Loader Mode
 
@@ -107,7 +107,7 @@ Solution: 1. Unplug the USB cable, power off the board, and power it on again; 2
 
 Troubleshooting approach: 1. Check whether the address matches the address specified in the device partition table.
 
-![Checking the flashing address](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194752203-58273877-7582-4187-afb8-f41568aafe71.png)
+![Checking the flashing address](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194752203_58273877_7582_4187_afb8_f41568aafe71.png)
 
 2. Check whether the path points to the image file.
 
@@ -121,7 +121,7 @@ This can prevent the image from being flashed. Solution: Compress the image befo
 
 ## 18. Reasons for Failure During Firmware Download
 
-![Firmware download failure](https://cdn.nlark.com/yuque/0/2026/png/58711201/1770194764111-d032e1f7-dfd0-449f-9a7b-c6320521f377.png)
+![Firmware download failure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1770194764111_d032e1f7_dfd0_449f_9a7b_c6320521f377.png)
 
 Cause analysis:
 
@@ -637,18 +637,18 @@ phy_connect() failedFAILED: -19---------------------------------------------
 ```text
 ## 21. Large Image: SD Card Creation Fails with Tool V1.76 When Image Exceeds 4 GB
 
-![SD card creation tool](https://cdn.nlark.com/yuque/0/2026/png/34340616/1780908193702-ff8b59f1-837f-4a36-9a17-1d02394aaa2b.png)
+![SD card creation tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1780908193702_ff8b59f1_837f_4a36_9a17_1d02394aaa2b.png)
 
 Cause: Version 1.76 of the SD card creation tool defaults to FAT32, which does not support files larger than 4 GB. Modify `config.ini`.
 
-| ![config.ini setting](https://cdn.nlark.com/yuque/0/2026/png/34340616/1780908279396-2e9ea350-0551-4057-93d9-4209e2a78ed2.png) |
+| ![config.ini setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1780908279396_2e9ea350_0551_4057_93d9_4209e2a78ed2.png) |
 | --- |
 
 ## 22. OK3576 with Factory Linux 6.1.118 Crashes When Flashing Linux 6.1.84 or Earlier via TF Card
 
 OK3576 ships with Linux 6.1.118 by default. When flashing a Linux 6.1.84 or earlier image via TF card, the system crashes during the SPL boot stage; see the screenshot below.
 
-![SPL crash log](https://cdn.nlark.com/yuque/0/2026/png/43555823/1789468963077-9a629d87-e0f8-4c1a-b193-c3ea97fdd726.png)
+![SPL crash log](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1789468963077_9a629d87_e0f8_4c1a_b193_c3ea97fdd726.png)
 
 This issue reproduces on all hardware versions and is unrelated to hardware revision.
 
@@ -667,7 +667,7 @@ Create the TF flashing card with a Linux 6.1.118 image, then replace `sdupdate.i
 1. Run SD_Firmware_Tool to create a Linux 6.1.118 flashing card.
 2. After the card is created, open the TF card storage partition and replace the original `sdupdate.img` with the target system image (for example, Linux 6.1.84), renaming the new file to `sdupdate.img`. Then flash as usual.
 
-![Replacing sdupdate.img](https://cdn.nlark.com/yuque/0/2026/png/43555823/1789469246389-d235145c-aea0-4ed8-8de6-76ead29b3502.png)
+![Replacing sdupdate.img](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1789469246389_d235145c_aea0_4ed8_8de6_76ead29b3502.png)
 
 ## 23. Which Displays Are Supported During TF Card Flashing
 

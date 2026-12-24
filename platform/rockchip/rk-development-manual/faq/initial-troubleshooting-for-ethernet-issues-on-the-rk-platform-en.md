@@ -83,7 +83,7 @@ Adjust the device tree according to [Rockchip_Developer_Guide_Linux_GMAC_Mode_Co
 
 Verify the clock frequency and whether the clock is enabled:
 
-![Clock tree and CRU register inspection](https://cdn.nlark.com/yuque/0/2025/png/45447432/1756540899018-ca1ab128-7cc4-4a00-b8b3-5cdb4cef07a5.png)
+![Clock tree and CRU register inspection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1756540899018_ca1ab128_7cc4_4a00_b8b3_5cdb4cef07a5.png)
 
 For example, for RGMII, first verify the 25 MHz clock, then check whether both TXCLK and RXCLK are 125 MHz. If only TXCLK is present, check whether the PHY is operating normally.
 
@@ -95,7 +95,7 @@ cat clk_summary
 
 If the hardware configures the PHY clock as `input`, the GMAC clock in the SoC device tree must be configured as `output` (recommended), and vice versa.
 
-![PHY clock direction configuration](https://cdn.nlark.com/yuque/0/2024/png/45447432/1730356504138-e6b67513-887e-47ca-922b-5cf6314a00a8.png)
+![PHY clock direction configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1730356504138_e6b67513_887e_47ca_922b_5cf6314a00a8.png)
 
 ### 2.5 Networking Works After a Cold Power-On but Fails After `reboot`
 
@@ -162,7 +162,7 @@ tx_delay rx_delay
 ```text
 If RXDLY is hard-wired high, `rx_delay` is determined by hardware. Change `phy-mode` in the device tree to `"rgmii-rxid"` and comment out `rx_delay`:
 
-![RXDLY hardware pull-up and rgmii-rxid mode](https://cdn.nlark.com/yuque/0/2024/png/45447432/1730356504219-480ceb46-7625-4052-b033-c09c7db72b8f.png)
+![RXDLY hardware pull-up and rgmii-rxid mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1730356504219_480ceb46_7625_4052_b033_c09c7db72b8f.png)
 
 ```text
 &gmac0 {
@@ -522,7 +522,7 @@ RX_CLK   ---------  TX_CLK
 
    The RGMII interface requires a Delayline. The usual approach is to have the PHY scan the window, but in MAC-to-MAC mode there is no PHY, so measure the TX Delayline with an oscilloscope. Disable the RX Delayline on both MACs and adjust the TX Delayline until the delay is between 1.5 ns and 2 ns.
 
-   ![RGMII Delayline measurement](https://cdn.nlark.com/yuque/0/2025/png/45447432/1756540785911-600c74c0-c630-4cd9-964a-04a0458e4f91.png)
+   ![RGMII Delayline measurement](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1756540785911_600c74c0_c630_4cd9_964a_04a0458e4f91.png)
 
    Since the switch cannot automatically scan the loopback, try the following delay value pairs; they are usually not difficult to tune:
 
@@ -683,9 +683,9 @@ RX_CLK   ---------  TX_CLK
 ```text
 Note that the EXT_PORT diagrams differ between RTL8367RB and RTL8367S:
 
-![RTL8367RB EXT_PORT diagram](https://cdn.nlark.com/yuque/0/2025/png/45447432/1761901729210-96f63257-5869-467e-a85b-95a0e7e271ee.png)
+![RTL8367RB EXT_PORT diagram](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1761901729210_96f63257_5869_467e_a85b_95a0e7e271ee.png)
 
-![RTL8367S EXT_PORT diagram](https://cdn.nlark.com/yuque/0/2025/png/45447432/1761901737162-39b194e2-df82-4961-b0ad-d2cff82025bc.png)
+![RTL8367S EXT_PORT diagram](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1761901737162_39b194e2_df82_4961_b0ad_d2cff82025bc.png)
 
 As shown, port 0 of the 8367 is SGMII and port 1 is RGMII. Therefore, if the CPU exchanges network data over RGMII, the software must be corrected accordingly; otherwise `DMA Initialization Failed` is reported. The reason is simple: RXCLK has no waveform, so RGMII communication fails because the switch is not in a normal operating state.
 
@@ -721,7 +721,7 @@ CONFIG_NET_DSA_REALTEK_SMI=y
 ```text
 #### 8.3.3 Hardware Schematic
 
-![8367 hardware schematic](https://cdn.nlark.com/yuque/0/2026/png/45447432/1785286041925-2c952d81-0d65-43dc-b907-13a18f37f323.png)
+![8367 hardware schematic](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1785286041925_2c952d81_0d65_43dc_b907_13a18f37f323.png)
 
 #### 8.3.4 Example Output
 
