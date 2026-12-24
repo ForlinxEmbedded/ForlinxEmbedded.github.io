@@ -96,7 +96,8 @@ profile_supported_avrcp_controller: Enables support for this Bluetooth profile. 
 profile_supported_avrcp_controller: Supports use asAVRCP the controller。
 
 SAP (Sim Access Profile): used to access information on a remote SIM card。
-profile_supported_sap: Enables support for this Bluetooth profile.```
+profile_supported_sap: Enables support for this Bluetooth profile.
+```
 
 ## 4. Dynamically Switching Between Master and Slave
 

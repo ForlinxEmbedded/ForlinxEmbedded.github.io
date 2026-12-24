@@ -31,7 +31,9 @@ Modify the .dtsi file as shown below:
 
 Perform a full compilation to generate the target image:
 
-```plain forlinx@ubuntu20:~/3588/OK3588_Linux_fs$ sudo ./build.sh```
+```text
+forlinx@ubuntu20:~/3588/OK3588_Linux_fs$ sudo ./build.sh
+```
 
 After the compilation, the system image will be generated in the `rockdev` folder, as shown in the figure below:
 

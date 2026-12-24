@@ -594,7 +594,9 @@ Development Board QT Version: qt5.15.8
 
 The OKT536-linux-sdk.tar.bz2 includes the toolchain, user SDK, Linux kernel, filesystem, test program source code, and various tools.
 
-```forlinx@ubuntu:~$ mkdir /home/forlinx/work                // Create working directory```
+```text
+forlinx@ubuntu:~$ mkdir /home/forlinx/work                // Create working directory
+```
 
 Copy the source code package to the virtual machine’s /home/forlinx/work directory.
 
