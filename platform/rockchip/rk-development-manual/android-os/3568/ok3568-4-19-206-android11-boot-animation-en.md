@@ -24,7 +24,7 @@ The `part0` folder stores images with the same resolution as the screen, named w
 ![part0 folder](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/Android_OS/3568/ok3568-4-19-193-android11-boot-animation-detailed-en/1731744315628_22335df6_4aed_407e_9f19_e26546529ecc.png)
 
 The `desc.txt` file configures how the images are played.
-![desc.txt file](d48_18_img002.png)
+![desc.txt file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/android-os/3568/ok3568-4-19-206-android11-boot-animation-en/d48_18_img002.png)
 
 - `720` is the screen resolution width
 - `1280` is the screen resolution height

@@ -126,7 +126,7 @@ public class NewAlarmHelper {
 }
 ```
 
-![Test effect](d48_28_img003.gif)
+![Test effect](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/android-os/3568/ok3568-4-19-206-android11-importing-framework-jar-into-as-en/d48_28_img003.gif)
 
 The APK is generated at `project/app/release/app-release.apk`.
 

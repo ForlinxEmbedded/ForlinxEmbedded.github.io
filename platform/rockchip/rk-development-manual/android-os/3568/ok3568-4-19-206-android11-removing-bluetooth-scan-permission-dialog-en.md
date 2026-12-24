@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 ## 1. Symptom
 
 When a user requests a Bluetooth scan in an app, the following dialog appears. We want to remove it.
-![Bluetooth permission dialog](d48_03_img001.png)
+![Bluetooth permission dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/android-os/3568/ok3568-4-19-206-android11-removing-bluetooth-scan-permission-dialog-en/d48_03_img001.png)
 
 ## 2. Solution
 

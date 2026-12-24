@@ -16,7 +16,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 18/12/2026 | V1.0 | Initial release |
 
-![Boot animation showing only part of the logo after rotation](d48_44_img004.jpg)
+![Boot animation showing only part of the logo after rotation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/android-os/3588/ok3588-5-10-66-android12-0-rotation-boot-animation-partial-logo-en/d48_44_img004.jpg)
 
 In Android 12, the default system orientation is portrait, while a tablet must display in landscape. During startup, because of rotation, the boot animation sometimes shows only part of the image.
 
