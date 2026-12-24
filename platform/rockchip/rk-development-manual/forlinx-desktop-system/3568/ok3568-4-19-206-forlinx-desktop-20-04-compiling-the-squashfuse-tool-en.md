@@ -34,25 +34,25 @@ Source: [https://github.com/vasi/squashfuse?tab=readme-ov-file#readme](https://g
 3. Enter the extracted `squashfuse` directory and run `./autogen.sh`.
 4. Run `./configure`.
 
-![Running configure](https://cdn.nlark.com/yuque/0/2025/png/45781369/1739497383138-9f49491c-ff82-45da-bb24-a3b372f5065d.png)
+![Running configure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-compiling-the-squashfuse-tool-en/1739497383138_9f49491c_ff82_45da_bb24_a3b372f5065d.png)
 
 This step requires the board to have internet access; otherwise the following error occurs:
 
-![Configure error without network](https://cdn.nlark.com/yuque/0/2025/png/45781369/1739497433593-a2b93049-ac6b-4288-8775-0ee03d529a76.png)
+![Configure error without network](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-compiling-the-squashfuse-tool-en/1739497433593_a2b93049_ac6b_4288_8775_0ee03d529a76.png)
 
 5. After configuring the network, run `apt update` and then `./configure` again:
 
-![Configure succeeds](https://cdn.nlark.com/yuque/0/2025/png/45781369/1739497465118-6974bcc5-aad1-4f72-9d64-883afa642fa0.png)
+![Configure succeeds](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-compiling-the-squashfuse-tool-en/1739497465118_6974bcc5_aad1_4f72_9d64_883afa642fa0.png)
 
 6. Run `make` to build:
 
-![Building with make](https://cdn.nlark.com/yuque/0/2025/png/45781369/1739497482625-2b52a92e-723c-4610-befd-093f9f8876c3.png)
+![Building with make](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-compiling-the-squashfuse-tool-en/1739497482625_2b52a92e_723c_4610_befd_093f9f8876c3.png)
 
 ## 3. Verification
 
 The build is complete when the following output appears:
 
-![Build complete output](https://cdn.nlark.com/yuque/0/2025/png/45781369/1739497540172-9d78b8f0-bd74-4fd0-a425-48a59b189ec0.png)
+![Build complete output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-compiling-the-squashfuse-tool-en/1739497540172_9d78b8f0_bd74_4fd0_a425_48a59b189ec0.png)
 
 ## 4. Attachment
 

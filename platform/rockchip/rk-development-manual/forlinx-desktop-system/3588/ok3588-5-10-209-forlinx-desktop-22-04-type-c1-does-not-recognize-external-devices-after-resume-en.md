@@ -27,15 +27,15 @@ On systems with the 5.10.66/5.10.209 kernel, when a USB device is connected to t
 
 **Before suspend/resume:**
 
-![Before suspend/resume](https://cdn.nlark.com/yuque/0/2025/png/34340616/1751269316353-4d085671-e0a9-4b30-829c-ad1ed9b9b080.png)
+![Before suspend/resume](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-type-c1-does-not-recognize-external-devices-after-resume-en/1751269316353_4d085671_e0a9_4b30_829c_ad1ed9b9b080.png)
 
 **After suspend/resume:**
 
-![After suspend/resume](https://cdn.nlark.com/yuque/0/2025/png/34340616/1751269331197-ec1bdb57-9aaf-4b7b-b5d9-0815a77edef0.png)
+![After suspend/resume](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-type-c1-does-not-recognize-external-devices-after-resume-en/1751269331197_ec1bdb57_9aaf_4b7b_b5d9_0815a77edef0.png)
 
 **Error messages after resume:**
 
-![Error messages after resume](https://cdn.nlark.com/yuque/0/2025/png/34340616/1751269335770-adbfdd47-f11c-4f8e-9ca9-3ffcb510d594.png)
+![Error messages after resume](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-type-c1-does-not-recognize-external-devices-after-resume-en/1751269335770_adbfdd47_f11c_4f8e_9ca9_3ffcb510d594.png)
 
 ## 2. Modification
 
@@ -66,4 +66,4 @@ Edit the device tree `kernel/arch/arm64/boot/dts/rockchip/rk3588.dtsi`:
 
 Type-C1 after suspend/resume with the fix applied:
 
-![Type-C1 recognized after resume](https://cdn.nlark.com/yuque/0/2025/png/34340616/1751269347347-d765d476-d646-4ecc-899b-31ed7b887a6c.png)
+![Type-C1 recognized after resume](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-type-c1-does-not-recognize-external-devices-after-resume-en/1751269347347_d765d476_d646_4ecc_899b_31ed7b887a6c.png)

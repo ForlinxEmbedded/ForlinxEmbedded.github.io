@@ -50,7 +50,7 @@ usermod -aG render forlinx
 
 7. Open the built-in Chromium Browser. If prompted for an account and password, enter `forlinx` / `forlinx`.
 
-![Chromium browser prompt](https://cdn.nlark.com/yuque/0/2026/png/60079601/1781484017539-5b5c3eca-36f7-40cf-825e-5eeee63b83a5.png)
+![Chromium browser prompt](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-ubuntu-24-04-chromium-gpu-graphics-rendering-en/1781484017539_5b5c3eca_36f7_40cf_825e_5eeee63b83a5.png)
 
 Test URLs:
 
@@ -67,8 +67,8 @@ watch -n 1 "cat /sys/devices/platform/27800000.gpu/devfreq/27800000.gpu/load"
 ```text
 ## Results
 
-![GPU rendering test result 1](https://cdn.nlark.com/yuque/0/2026/png/60079601/1781484177397-fcd0430c-6421-4abc-81d8-1d1b5abd1f73.png)
+![GPU rendering test result 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-ubuntu-24-04-chromium-gpu-graphics-rendering-en/1781484177397_fcd0430c_6421_4abc_81d8_1d1b5abd1f73.png)
 
-![GPU rendering test result 2](https://cdn.nlark.com/yuque/0/2026/png/60079601/1781484180128-9f86427c-b020-46de-a5ce-4119267166c6.png)
+![GPU rendering test result 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-ubuntu-24-04-chromium-gpu-graphics-rendering-en/1781484180128_9f86427c_b020_46de_a5ce_4119267166c6.png)
 
 The display is smooth and the GPU is used normally.

@@ -25,7 +25,7 @@ When compiling a driver on the development board, the `linux-headers` package ma
 
 When running `make` on the development board, you may encounter the following error because the kernel header package is missing:
 
-![Missing kernel headers error](https://cdn.nlark.com/yuque/0/2025/jpeg/46863139/1739860878517-cdf962b7-d6f1-4b9d-ba3b-ca01b47f3e84.jpeg)
+![Missing kernel headers error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-adding-linux-kernel-headers-en/1739860878517_cdf962b7_d6f1_4b9d_ba3b_ca01b47f3e84.jpeg)
 
 ## 2. Source
 
@@ -67,4 +67,4 @@ forlinx@ok3568:~/igb-5.16.9/src$ sudo make install
 
 Compile again; the error no longer occurs and the build proceeds normally.
 
-![Driver compilation succeeds](https://cdn.nlark.com/yuque/0/2025/png/46863139/1739861261217-9202df64-9acf-409d-aae5-f91763c986c4.png)
+![Driver compilation succeeds](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-adding-linux-kernel-headers-en/1739861261217_9202df64_9acf_409d_aae5_f91763c986c4.png)

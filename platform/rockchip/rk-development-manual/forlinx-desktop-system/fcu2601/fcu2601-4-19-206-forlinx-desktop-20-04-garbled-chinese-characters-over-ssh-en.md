@@ -44,6 +44,6 @@ dpkg-reconfigure locales
 ```text
 After installing `locales`, run this command, scroll to the bottom of the list, select `zh_CN.UTF-8 UTF-8` with the Space key, and press Enter to install it automatically.
 
-![Selecting zh_CN.UTF-8 in dpkg-reconfigure](https://cdn.nlark.com/yuque/0/2024/png/45471259/1725603395805-33eab277-006e-43ac-afa1-9eb16affc480.png)
+![Selecting zh_CN.UTF-8 in dpkg-reconfigure](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-garbled-chinese-characters-over-ssh-en/1725603395805_33eab277_006e_43ac_afa1_9eb16affc480.png)
 
 After installation, reboot. The locale is applied automatically, and Chinese file names display correctly over SSH.

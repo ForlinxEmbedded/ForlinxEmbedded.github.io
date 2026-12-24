@@ -27,9 +27,9 @@ OK3576 provides three connectable interfaces by default, corresponding to three 
 
 From top to bottom, the three interfaces use `wfd0`, `uap0`, and `wlan0`:
 
-![Desktop Wi-Fi connection interfaces](https://cdn.nlark.com/yuque/0/2025/png/27963280/1758681261703-3cb668a3-d4bf-4f91-9b61-3efd5181a73b.png)
+![Desktop Wi-Fi connection interfaces](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-desktop-wi-fi-connection-interface-en/1758681261703_3cb668a3_d4bf_4f91_9b61_3efd5181a73b.png)
 
-![Wi-Fi interface list](https://cdn.nlark.com/yuque/0/2025/png/27963280/1758681437238-d8eb7499-3aa4-481a-a19d-334fec28f273.png)
+![Wi-Fi interface list](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-desktop-wi-fi-connection-interface-en/1758681437238_d8eb7499_3aa4_481a_a19d_334fec28f273.png)
 
 1. The first interface uses the `wfd0` node for Wi-Fi signals. It is generally used for P2P direct connection or wireless screen casting, not for internet access; connecting to a phone hotspot may fail negotiation.
 2. `uap0` is the node used when the Wi-Fi module is configured in AP mode.
@@ -49,4 +49,4 @@ unmanaged-devices=interface-name:wfd0;interface-name:uap0
 ```text
 Result:
 
-![Desktop Wi-Fi interface after hiding wfd0](https://cdn.nlark.com/yuque/0/2025/jpeg/27963280/1758685257781-dd13344c-5a49-4b1c-91ef-5181c8f9d339.jpeg)
+![Desktop Wi-Fi interface after hiding wfd0](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-desktop-wi-fi-connection-interface-en/1758685257781_dd13344c_5a49_4b1c_91ef_5181c8f9d339.jpeg)

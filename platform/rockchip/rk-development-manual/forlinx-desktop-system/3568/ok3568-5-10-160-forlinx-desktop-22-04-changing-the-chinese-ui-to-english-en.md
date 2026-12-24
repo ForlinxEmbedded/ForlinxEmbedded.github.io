@@ -72,4 +72,4 @@ EOF
 ```text
 Save and reboot; the interface will then be entirely in English.
 
-![English desktop interface](https://cdn.nlark.com/yuque/0/2026/jpeg/58711201/1784700663168-dd399256-48e6-4e7b-8201-d791c305c10c.jpeg)
+![English desktop interface](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-changing-the-chinese-ui-to-english-en/1784700663168_dd399256_48e6_4e7b_8201_d791c305c10c.jpeg)

@@ -32,7 +32,7 @@ Edit the following configuration file:
 ```text
 sudo vim /etc/netplan/01-netcfg.yaml
 ```text
-![Netplan configuration file](https://cdn.nlark.com/yuque/0/2026/png/58711201/1774344636448-b2a08518-444f-47db-a354-08c0bc856510.png)
+![Netplan configuration file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-setting-a-static-ip-on-eth0-en/1774344636448_b2a08518_444f_47db_a354_08c0bc856510.png)
 
 Change the IP address to your own address.
 
@@ -43,4 +43,4 @@ sudo netplan apply
 ```text
 Ping the network, then unplug and reconnect the Ethernet cable and check the interface with `ifconfig`. The IP address will remain unchanged.
 
-![Static IP verification](https://cdn.nlark.com/yuque/0/2026/png/58711201/1774344652490-ab69c0c8-7c15-4723-bf8f-73f7cb0b1176.png)
+![Static IP verification](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-setting-a-static-ip-on-eth0-en/1774344652490_ab69c0c8_7c15_4723_bf8f_73f7cb0b1176.png)

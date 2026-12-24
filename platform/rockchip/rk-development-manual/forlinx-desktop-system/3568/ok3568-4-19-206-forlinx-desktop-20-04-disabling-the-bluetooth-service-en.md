@@ -32,14 +32,14 @@ Disable the Bluetooth service in Forlinx Desktop with the Ubuntu 20.04 file syst
 ```text
 root@ok3568:~# systemctl list-units | grep Bluetooth
 ```text
-![Bluetooth unit list](https://cdn.nlark.com/yuque/0/2025/png/45534390/1737686934592-1deeecb0-042a-4672-84b1-563ae18d30a6.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_36%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Bluetooth unit list](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-bluetooth-service-en/1737686934592_1deeecb0_042a_4672_84b1_563ae18d30a6.webp)
 
 Check the Bluetooth service status:
 
 ```text
 root@ok3568:~# systemctl status bluetooth.service
 ```text
-![Bluetooth service running](https://cdn.nlark.com/yuque/0/2025/png/45534390/1737687079869-9acf30f1-0b11-4060-a562-8b174b3638c9.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_23%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Bluetooth service running](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-bluetooth-service-en/1737687079869_9acf30f1_0b11_4060_a562_8b174b3638c9.webp)
 
 The Bluetooth service is currently enabled and running.
 
@@ -61,7 +61,7 @@ Check the status again:
 ```text
 root@ok3568:~# systemctl status bluetooth.service
 ```text
-![Bluetooth service stopped](https://cdn.nlark.com/yuque/0/2025/png/45534390/1737687439264-29f995a7-73b3-4a22-92aa-b68a2e676a20.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_38%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Bluetooth service stopped](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-bluetooth-service-en/1737687439264_29f995a7_73b3_4a22_92aa_b68a2e676a20.webp)
 
 The Bluetooth service is no longer running.
 

@@ -81,6 +81,6 @@ root@ok3568:/# reboot
 ```text
 ## 3. Verification
 
-![4G dial-up verification 1](https://cdn.nlark.com/yuque/0/2024/png/45576790/1734945826870-6a7522e0-0b6c-424b-b694-656bb8786f43.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_19%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_19%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fresize%2Cw_679%2Climit_0)
+![4G dial-up verification 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-start-service-en/1734945826870_6a7522e0_0b6c_424b_b694_656bb8786f43.webp)
 
-![4G dial-up verification 2](https://cdn.nlark.com/yuque/0/2024/png/45576790/1734945874981-360bf543-0d88-4863-892f-6fd449b79c54.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_21%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_21%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fresize%2Cw_746%2Climit_0)
+![4G dial-up verification 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-start-service-en/1734945874981_360bf543_0d88_4863_892f_6fd449b79c54.webp)

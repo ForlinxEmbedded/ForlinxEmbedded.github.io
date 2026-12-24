@@ -31,19 +31,19 @@ The desktop blanks automatically. External events such as mouse, keyboard, or bo
 
 Two settings need to be changed: **Power Manager** and **Xfce Screensaver**.
 
-![Desktop settings menu](https://cdn.nlark.com/yuque/0/2025/png/45535139/1762226777862-493f44ba-cd4b-4966-8551-d481268d3579.png)
+![Desktop settings menu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-disabling-automatic-screen-blank-en/1762226777862_493f44ba_cd4b_4966_8551_d481268d3579.png)
 
 Click the icon in the upper-left corner of the GUI: **Settings → Power Manager → Display**.
 
-![Power Manager Display settings](https://cdn.nlark.com/yuque/0/2025/png/45535139/1762226788826-40b873b6-9d8f-4645-8d9f-26c9a2744f02.png)
+![Power Manager Display settings](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-disabling-automatic-screen-blank-en/1762226788826_40b873b6_9d8f_4645_8d9f_26c9a2744f02.png)
 
 Click the icon in the upper-left corner: **Settings → Xfce Screensaver → Screensaver**, and uncheck **Enable Screensaver**.
 
-![Uncheck Enable Screensaver](https://cdn.nlark.com/yuque/0/2025/png/45535139/1762226805232-09b6de81-bae1-45e8-9771-8bb615a7820d.png)
+![Uncheck Enable Screensaver](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-disabling-automatic-screen-blank-en/1762226805232_09b6de81_bae1_45e8_9771_8bb615a7820d.png)
 
 Click **Settings → Xfce Screensaver → Lock Screen** and uncheck **Enable Lock Screen**.
 
-![Uncheck Enable Lock Screen](https://cdn.nlark.com/yuque/0/2025/png/45535139/1762226839935-a6ad3c9e-fb7f-407f-8b34-583ffbbcd16e.png)
+![Uncheck Enable Lock Screen](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-disabling-automatic-screen-blank-en/1762226839935_a6ad3c9e_fb7f_407f_8b34_583ffbbcd16e.png)
 
 ## 3. Command-Line Method
 

@@ -25,8 +25,8 @@ This document applies primarily to the Forlinx OK3568-C platform running Linux 4
 
 Click the Start button in the lower-left corner → **Preferences** → **Screensaver** → **Mode** → **Disable Screen Saver**.
 
-![Screen saver preferences](https://cdn.nlark.com/yuque/0/2024/jpeg/45781369/1719554550607-ad53a1ae-5525-43b3-84fa-8df68b59c3b2.jpeg?x-oss-process=image%2Fformat%2Cwebp%2Finterlace%2C1)
+![Screen saver preferences](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-screen-saver-en/1719554550607_ad53a1ae_5525_43b3_84fa_8df68b59c3b2.webp)
 
-![Screensaver mode selection](https://cdn.nlark.com/yuque/0/2024/jpeg/45781369/1719554550955-e866468e-6b8c-40f8-8641-a0a8762690ee.jpeg?x-oss-process=image%2Fformat%2Cwebp%2Finterlace%2C1)
+![Screensaver mode selection](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-screen-saver-en/1719554550955_e866468e_6b8c_40f8_8641_a0a8762690ee.webp)
 
-![Disable Screen Saver option](https://cdn.nlark.com/yuque/0/2024/jpeg/45781369/1719554551536-e1eb15d0-c011-4d89-9e37-04990e1e3aaa.jpeg?x-oss-process=image%2Fformat%2Cwebp%2Finterlace%2C1)
+![Disable Screen Saver option](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-screen-saver-en/1719554551536_e1eb15d0_c011_4d89_9e37_04990e1e3aaa.webp)

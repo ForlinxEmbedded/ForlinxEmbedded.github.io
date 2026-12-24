@@ -27,14 +27,14 @@ Prerequisite: the PC and the board can ping each other.
 
 ### 2.1 Enable root Login in the SSH Configuration
 
-![SSH configuration file](https://cdn.nlark.com/yuque/0/2024/png/45781369/1730087397200-559f932e-23ce-4ffb-b9d8-aff0c31d21f1.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_692%2Climit_0%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fresize%2Cw_692%2Climit_0)
+![SSH configuration file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-ssh-login-as-root-en/1730087397200_559f932e_23ce_4ffb_b9d8_aff0c31d21f1.webp)
 
 ### 2.2 Add the Following Line to the Configuration File
 
 ```text
 permitRootLogin yes
 ```text
-![PermitRootLogin setting](https://cdn.nlark.com/yuque/0/2024/png/45781369/1730087479813-154f0f19-59dc-44fd-9ff1-1ff5e1e20aba.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_692%2Climit_0%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fresize%2Cw_692%2Climit_0)
+![PermitRootLogin setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-ssh-login-as-root-en/1730087479813_154f0f19_59dc_44fd_9ff1_1ff5e1e20aba.webp)
 
 ### 2.3 Restart the SSH Service
 

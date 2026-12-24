@@ -42,19 +42,19 @@ Wait for the installation to finish, then configure Xfce as the default desktop 
 
 1. Log out:
 
-![Log out](https://cdn.nlark.com/yuque/0/2024/png/46863139/1724466015371-43619ba3-368f-4b1b-8102-45ccecd42967.png)
+![Log out](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-changing-the-desktop-environment-en/1724466015371_43619ba3_368f_4b1b_8102_45ccecd42967.png)
 
-![Logout menu](https://cdn.nlark.com/yuque/0/2024/png/46863139/1724466038376-7ea96f95-391c-4880-9f32-736527763e1f.png)
+![Logout menu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-changing-the-desktop-environment-en/1724466038376_7ea96f95_391c_4880_9f32_736527763e1f.png)
 
 2. Select the default desktop environment and log back in:
 
-![Selecting Xfce session](https://cdn.nlark.com/yuque/0/2024/png/46863139/1724466091261-99ceaeaf-2091-48b9-b75e-1f82b4cd02cf.png)
+![Selecting Xfce session](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-changing-the-desktop-environment-en/1724466091261_99ceaeaf_2091_48b9_b75e_1f82b4cd02cf.png)
 
 3. After entering the new desktop environment, select the default configuration to get the status bar (optional).
 
 > **Note:** If you encounter lag or display glitches during the process, reboot the development board.
 
-![Xfce desktop](https://cdn.nlark.com/yuque/0/2024/png/46863139/1724466170085-d6b9977e-aa62-4dd4-8927-cb201fa5cc48.png)
+![Xfce desktop](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-changing-the-desktop-environment-en/1724466170085_d6b9977e_aa62_4dd4_8927_cb201fa5cc48.png)
 
 After the settings are complete, reboot to verify:
 

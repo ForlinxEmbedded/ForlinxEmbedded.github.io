@@ -50,9 +50,9 @@ resize2fs jammy-rootfs.img
 ```text
 sudo mount jammy-rootfs.img ubuntufs/
 ```text
-![Before expansion](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779331578159-6cda2153-94a4-4fae-b3b6-63ce076b54b5.png)
+![Before expansion](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-66-forlinx-desktop-22-04-expanding-the-ubuntu-image-en/1779331578159_6cda2153_94a4_4fae_b3b6_63ce076b54b5.png)
 
-![After expansion](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779331596979-a3567370-3fcc-459f-a5fa-4be57c9723ce.png)
+![After expansion](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-66-forlinx-desktop-22-04-expanding-the-ubuntu-image-en/1779331596979_a3567370_3fcc_459f_a5fa_4be57c9723ce.png)
 
 Comparing before and after shows that the expansion succeeded. Why is `Avail` 4.7 GB rather than 5.032 GB?
 

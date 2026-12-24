@@ -38,7 +38,7 @@ Exec=/bin/chromium   # Required; full absolute path to the application
 StartupNotify=false  # Optional; boolean startup notification
 Type=Application     # Required; entry type
 ```text
-![Autostart desktop file](https://cdn.nlark.com/yuque/0/2024/png/46863139/1725354621585-31b5706c-bd34-46a1-9fa4-7bb5156f7b59.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_12%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![Autostart desktop file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-auto-starting-applications-at-boot-en/1725354621585_31b5706c_bd34_46a1_9fa4_7bb5156f7b59.webp)
 
 Save and exit, then reboot the development board to verify that the application starts automatically.
 

@@ -25,10 +25,10 @@ Some customers want to open folders with a single touch. By default, neither a s
 
 1. Open the file manager, click **Edit**, then click **Preferences** to open Settings.
 
-![File manager Edit menu](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779333594850-99c07a96-6f6b-45b7-b12a-a2134e912565.png)
+![File manager Edit menu](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-opening-folders-with-a-single-touch-en/1779333594850_99c07a96_6f6b_45b7_b12a_a2134e912565.png)
 
 2. Find the **Behavior** section and enable **Single click to activate item**.
 
-![Single click to activate item setting](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779333687189-ef29919d-09a0-4c89-8df4-f32a58b58056.png)
+![Single click to activate item setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-opening-folders-with-a-single-touch-en/1779333687189_ef29919d_09a0_4c89_8df4_f32a58b58056.png)
 
 After closing the settings window, you can open folders with a single touch in the file manager.

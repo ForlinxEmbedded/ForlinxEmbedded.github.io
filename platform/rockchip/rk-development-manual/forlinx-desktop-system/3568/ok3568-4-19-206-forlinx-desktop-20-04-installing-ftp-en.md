@@ -40,9 +40,9 @@ forlinx@ubuntu:~$ sudo service ssh start
 ```text
 Connect with an SFTP client:
 
-![SFTP connection 1](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554316732-d1b29592-d340-4389-8b53-af10bb672365.png?x-oss-process=image%2Fformat%2Cwebp)
+![SFTP connection 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554316732_d1b29592_d340_4389_8b53_af10bb672365.webp)
 
-![SFTP connection 2](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554316950-177e3d78-bc99-4021-b3a9-ae2f69d42503.png?x-oss-process=image%2Fformat%2Cwebp)
+![SFTP connection 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554316950_177e3d78_bc99_4021_b3a9_ae2f69d42503.webp)
 
 ## 2. Final Solution: vsftpd
 
@@ -69,7 +69,7 @@ Restart the FTP service:
 ```text
 sudo /etc/init.d/vsftpd restart
 ```text
-![FTP service running](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554317196-a0d50cf8-5eb2-4600-9fc2-418230bf2b24.png?x-oss-process=image%2Fformat%2Cwebp)
+![FTP service running](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554317196_a0d50cf8_5eb2_4600_9fc2_418230bf2b24.webp)
 
 ## 3. Concepts
 
@@ -81,8 +81,8 @@ sudo /etc/init.d/vsftpd restart
 
 **Garbled Chinese file names:**
 
-![Garbled Chinese characters over FTP](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554321804-93f5c866-ce12-437c-9b65-55a7b257acf7.png?x-oss-process=image%2Fformat%2Cwebp)
+![Garbled Chinese characters over FTP](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554321804_93f5c866_ce12_437c_9b65_55a7b257acf7.webp)
 
 Solution:
 
-![FTP client encoding setting](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554322066-7eeb82df-40de-423b-82e7-91c035aeb8b5.png?x-oss-process=image%2Fformat%2Cwebp)
+![FTP client encoding setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554322066_7eeb82df_40de_423b_82e7_91c035aeb8b5.webp)

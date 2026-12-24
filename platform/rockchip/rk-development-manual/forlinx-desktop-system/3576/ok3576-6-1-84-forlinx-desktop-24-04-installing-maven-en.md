@@ -27,7 +27,7 @@ Install the Maven build tool.
 
 Maven is a project management tool used to build Java projects and manage dependencies. On Ubuntu 24.04, `sudo apt install maven` fails with the error shown below, so install it manually.
 
-![apt install maven error](https://cdn.nlark.com/yuque/0/2025/png/43555823/1753843217848-020b6ee9-5116-441b-a65c-c9c924f01932.png)
+![apt install maven error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-installing-maven-en/1753843217848_020b6ee9_5116_441b_a65c_c9c924f01932.png)
 
 ## 2. Procedure
 
@@ -68,7 +68,7 @@ Edit the Maven configuration file `/usr/local/apache-maven-3.9.10/conf/settings.
 ```text
 Verification:
 
-![Maven version output](https://cdn.nlark.com/yuque/0/2025/png/43555823/1753841242284-3ab840da-ea6d-4c7b-882d-a5a509a3bd03.png)
+![Maven version output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-installing-maven-en/1753841242284_3ab840da_ea6d_4c7b_882d_a5a509a3bd03.png)
 
 ## 3. Attachment
 

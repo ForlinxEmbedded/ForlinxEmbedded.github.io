@@ -51,7 +51,7 @@ adb --version
 ```text
 Connect to another ADB-capable device:
 
-![Connecting to a remote ADB device](https://cdn.nlark.com/yuque/0/2026/png/43555823/1785728305833-dee73692-3581-468a-ac76-06cdcf6c950d.png)
+![Connecting to a remote ADB device](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adding-an-adb-debugging-host-en/1785728305833_dee73692_3581_468a_ac76_06cdcf6c950d.png)
 
 ## 4. Note
 
@@ -61,7 +61,7 @@ Because the OK3576 has a full-featured Type-C port, connecting a device to the T
 cat /sys/class/typec/port0/data_role
 echo host > /sys/class/typec/port0/data_role  /* Switch to host */
 ```text
-![Type-C data role setting](https://cdn.nlark.com/yuque/0/2026/png/43555823/1785805476838-9860d4b4-82ce-41eb-a4d4-7013bb37aa6f.png)
+![Type-C data role setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adding-an-adb-debugging-host-en/1785805476838_9860d4b4_82ce_41eb_a4d4_7013bb37aa6f.png)
 
 ## 5. Attachment
 

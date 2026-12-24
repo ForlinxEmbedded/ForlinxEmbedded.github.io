@@ -60,4 +60,4 @@ EOF
 ```text
 Reboot; Chinese input will then be available.
 
-![Chinese input method running](https://cdn.nlark.com/yuque/0/2026/jpeg/58711201/1784789881387-dc0c50eb-7954-4b45-bf99-6b4ac42339aa.jpeg)
+![Chinese input method running](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-enabling-chinese-input-en/1784789881387_dc0c50eb_7954_4b45_bf99_6b4ac42339aa.jpeg)

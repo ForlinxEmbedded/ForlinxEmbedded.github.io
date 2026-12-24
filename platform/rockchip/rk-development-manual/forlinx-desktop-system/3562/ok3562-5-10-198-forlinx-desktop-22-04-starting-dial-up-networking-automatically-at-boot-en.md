@@ -78,6 +78,6 @@ root@ok3562:/# reboot
 ```text
 ## 3. Verification
 
-![4G dial-up verification 1](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779416153682-c8eaf5f8-1832-496e-9806-45ee70c4200b.png)
+![4G dial-up verification 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-starting-dial-up-networking-automatically-at-boot-en/1779416153682_c8eaf5f8_1832_496e_9806_45ee70c4200b.png)
 
-![4G dial-up verification 2](https://cdn.nlark.com/yuque/0/2026/png/58711201/1779416189155-82fd62c1-f9c3-4ea0-bd4e-9e0378321261.png)
+![4G dial-up verification 2](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-starting-dial-up-networking-automatically-at-boot-en/1779416189155_82fd62c1_f9c3_4ea0_bd4e_9e0378321261.png)

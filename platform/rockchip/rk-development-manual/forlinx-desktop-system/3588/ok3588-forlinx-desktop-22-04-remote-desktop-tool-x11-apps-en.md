@@ -44,10 +44,10 @@ For detailed instructions, see: [https://forlinx-book.yuque.com/rh74yu/ok3588/hp
 
 After logging in, run a GUI application directly:
 
-![GUI application displayed over SSH X11 forwarding](https://cdn.nlark.com/yuque/0/2026/png/27963280/1774679774066-4afed1b1-e838-4860-90d5-3fdf9a89d0a5.png)
+![GUI application displayed over SSH X11 forwarding](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-forlinx-desktop-22-04-remote-desktop-tool-x11-apps-en/1774679774066_4afed1b1_e838_4860_90d5_3fdf9a89d0a5.png)
 
 > **Note 1:** If you see `unable to connect to forwarded X server` as shown below, the X server is not running; enable it in the upper-right corner of MobaXterm.
 
-![Unable to connect to forwarded X server](https://cdn.nlark.com/yuque/0/2026/png/27963280/1774680498115-76123c86-8c01-4afe-a78d-b735f70baea6.png)
+![Unable to connect to forwarded X server](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-forlinx-desktop-22-04-remote-desktop-tool-x11-apps-en/1774680498115_76123c86_8c01_4afe_a78d_b735f70baea6.png)
 
 > **Note 2:** If display fails on Ubuntu 20, disable display output during the U-Boot stage as described at [https://forlinx-book.yuque.com/rh74yu/ok3588/cosv6ktm99sx6zum#fQ2uw](https://forlinx-book.yuque.com/rh74yu/ok3588/cosv6ktm99sx6zum#fQ2uw).

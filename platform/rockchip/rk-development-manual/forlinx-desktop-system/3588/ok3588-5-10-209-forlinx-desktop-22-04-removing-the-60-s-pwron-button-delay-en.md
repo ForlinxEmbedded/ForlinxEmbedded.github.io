@@ -25,7 +25,7 @@ Remove the 60-second delay when pressing the PWRON button on OK3588 Forlinx Desk
 
 With the factory image, pressing the PWRON button or clicking the power off button in the upper-right corner of the desktop produces a 60-second wait, as shown below. The cause is a confirmation dialog displayed by the GNOME desktop when logging out, rebooting, or shutting down. This document describes how to disable that confirmation dialog both on the board and in the source code.
 
-![GNOME shutdown confirmation dialog](https://cdn.nlark.com/yuque/0/2026/jpeg/27963280/1768185036025-8a05d94b-60c6-414d-a162-f78dd093689e.jpeg)
+![GNOME shutdown confirmation dialog](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-removing-the-60-s-pwron-button-delay-en/1768185036025_8a05d94b_60c6_414d_a162_f78dd093689e.jpeg)
 
 ## 2. Modifying on the Board
 

@@ -25,7 +25,7 @@ Disable GUI auto-login on OK3588 Forlinx Desktop 22.04.
 
 OK3588 Forlinx Desktop 22.04 R4 and later use the GNOME desktop environment with GDM3 as the display manager (process `gdm3`). The auto-login configuration file is `/etc/gdm3/custom.conf`.
 
-![GDM3 configuration file](https://cdn.nlark.com/yuque/0/2026/png/27963280/1783491533735-956b48f9-36d2-4592-b502-74db26cd0595.png)
+![GDM3 configuration file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-disabling-gui-auto-login-en/1783491533735_956b48f9_36d2_4592_b502_74db26cd0595.png)
 
 ## 2. Configuration Options
 
