@@ -1,6 +1,5 @@
 Display
-==========
-
+=======
 
 .. toctree::
    :maxdepth: 2
@@ -22,5 +21,6 @@ Display
    ok3588-5-10-209-legacy-dp-configuration-method-en
    ok3588-5-10-66-buildroot-boot-animation-en
    ok3588-5-10-66-buildroot-multiplexing-edp1-as-hdmi1-en
+   ok3588-5-10-66-buildroot-setting-a-fixed-hdmi-display-resolution-en
    ok3588-5-10-buildroot-setting-a-fixed-hdmi-resolution-en
    ok3588-buildroot-5-10-209-creating-a-logo-partition-and-replacing-the-logo-on-the-board-en

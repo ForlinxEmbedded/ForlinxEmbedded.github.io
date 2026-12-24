@@ -1,11 +1,11 @@
 Usb
-==========
-
+===
 
 .. toctree::
    :maxdepth: 2
 
    low-rkusb-read-write-test-speed-issue-en
+   low-usb-read-write-test-throughput-on-the-rk-platform-en
    ok3506-6-1-99-buildroot-enabling-the-acm-virtual-serial-port-on-the-otg-interface-en
    ok3506-6-1-99-buildroot-mounting-the-som-tf-card-to-a-pc-in-device-mode-en
    ok3562-5-10-198-buildroot-configuring-a-usb-virtual-network-adapter-rndis-en
