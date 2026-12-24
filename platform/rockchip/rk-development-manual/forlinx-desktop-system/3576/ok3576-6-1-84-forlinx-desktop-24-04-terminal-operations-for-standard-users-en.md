@@ -37,5 +37,5 @@ The following uses the `forlinx` account as an example. If you want to use anoth
 ```text
 #forlinx:x:1000:1000::/home/forlinx:/bin/sh            # Before
 forlinx:x:1000:1000::/home/forlinx:/bin/bash       # After
-```text
+```
 3. Run `sync` to save, then exit `root` and log in with the standard account to verify.

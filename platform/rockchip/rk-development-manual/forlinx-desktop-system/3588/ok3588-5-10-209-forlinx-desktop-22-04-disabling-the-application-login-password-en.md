@@ -35,9 +35,9 @@ To avoid the password prompt on OK3588, disable the keyring:
 
 ```text
 sudo apt remove gnome-keyring
-```text
+```
 Alternatively:
 
 ```text
 mv /usr/bin/gnome-keyring-daemon /usr/bin/gnome-keyring-daemon.bak
-```text
+```

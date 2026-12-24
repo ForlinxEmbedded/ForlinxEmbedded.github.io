@@ -37,7 +37,7 @@ ACTION=="add", RUN+="/etc/udev/scripts/mount.sh %k %E{label_uuid_name}"
 ACTION=="remove",RUN+="/etc/udev/scripts/mount.sh %k %E{label_uuid_name}"
 
 LABEL="udisk_hotplug_end"
-```text
+```
 ## Analysis
 
 In Ubuntu 20.04, automatic USB drive mounting uses udev rules to monitor plug/unplug events and mount the drive. `/lib/udev/rules.d/60-persistent-storage.rules` is the udev rule configuration file that handles automatic mounting and unmounting of removable devices such as USB drives and SD cards, while keeping device names consistent across mounts.
@@ -68,4 +68,4 @@ automount() {
         grep "^[[:space:]]*$DEVNAME" /etc/fstab && return
         for n in LABEL PARTLABEL UUID PARTUUID; do
                 tmp="$(lsblk -o $n $DEVNAME
-```text
+```

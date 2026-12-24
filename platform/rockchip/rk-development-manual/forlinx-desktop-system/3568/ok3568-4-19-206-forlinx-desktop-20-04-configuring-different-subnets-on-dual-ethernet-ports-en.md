@@ -48,4 +48,4 @@ ethernets:
                 via: 172.16.2.1
                 metric: 100
 version: 2
-```text
+```

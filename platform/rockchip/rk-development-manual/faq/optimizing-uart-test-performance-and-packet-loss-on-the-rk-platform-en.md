@@ -36,7 +36,7 @@ This document describes common UART debugging methods and performance optimizati
 [root@ rk3568:/]# echo 1122334aabbccd > /dev/ttyS0
 1122334aabbccd
 // Verify that ttyS7 receives the data sent by ttyS0.
-```text
+```
 ## 2. Sending AT Commands from the Command Line
 
 ```text
@@ -56,7 +56,7 @@ OK
 // to prevent escape-character mangling that would corrupt the AT command.
 [root@ rk3568:/]# echo '\x1A' > /dev/ttyS6
 // Use \x to send hexadecimal data with echo; the command above sends 0x1A.
-```text
+```
 ## 3. UART Performance Optimization
 
 Consider the following test scenario: the development board sends 1002 KB of data through `ttyS3` and `ttyS4` receives it, with packet loss occurring.
@@ -75,7 +75,7 @@ UART interfaces on the RK platform use interrupt mode by default, but can also b
 
 ```text
 dma-names = "tx", "rx";
-```text
+```
 ![Adding DMA properties to a UART device tree node](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1749174258972_e5dd282e_08b9_418f_815a_73b71fe4f895.png)
 
 DMA channels are limited, so UART ports are configured for interrupt mode by default.
@@ -98,7 +98,7 @@ Increase the corresponding value slightly and retest for intermittent data loss.
 cat /proc/interrupts | grep ttyS4 # Find the interrupt number; ttyS4 is 73 here
 cat /proc/irq/73/smp_affinity     # Check IRQ 73 affinity; default is f (cpu0~cpu3)
 echo 8 > /proc/irq/73/smp_affinity # Bind the receive interrupt to cpu3
-```text
+```
 ![UART interrupt affinity configuration](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1749177371061_935bb4eb_8752_46db_a0e4_743123d1384c.png)
 
 1. By default, interrupts only trigger on CPU0.
@@ -142,7 +142,7 @@ The Rockchip test application works without issues. Cross-testing with the same 
 ```text
 # Test Rockchip sender application
 strace -e trace=read,write -T ./ts_uart s send_0x55 4000000 0 0 0 /dev/ttyS3
-```text
+```
 ![strace output of the Rockchip sender application](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764296107309_b73da075_839e_4e4c_b7d3_daab1e1088e9.png)
 
 The Rockchip application reads 4096 bytes and sends them immediately, then reads the next 4096 bytes and sends them, repeating in a loop.
@@ -150,7 +150,7 @@ The Rockchip application reads 4096 bytes and sends them immediately, then reads
 ```text
 # Test the customer's application
 strace -e trace=read,write -T ./uart_send > /dev/null
-```text
+```
 ![strace output of the customer's application](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/optimizing-uart-test-performance-and-packet-loss-on-the-rk-platform-en/1764296141886_9b177e1f_c95a_4e27_8d2f_0e1365e8c2cf.png)
 
 The customer's application reads the entire file and sends all bytes at once, whereas the Rockchip application sends data aligned to 4096-byte boundaries. Align the sender application's write size to 4096 bytes:

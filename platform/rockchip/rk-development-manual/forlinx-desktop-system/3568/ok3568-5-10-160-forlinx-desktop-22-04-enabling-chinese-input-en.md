@@ -35,7 +35,7 @@ DEBIAN_FRONTEND=noninteractive apt install -y \
     ibus-libpinyin \
     im-config \
     fonts-noto-cjk
-```text
+```
 Chinese input does not require the system UI to be in Chinese:
 
 ```text
@@ -43,21 +43,21 @@ cat >/etc/default/locale <<'EOF'
 LANG=en_US.UTF-8
 LANGUAGE=en_US:en
 EOF
-```text
+```
 Set the default language to English:
 
 ```text
 update-locale \
     LANG=en_US.UTF-8 \
     LANGUAGE=en_US:en
-```text
+```
 Set the system default input method framework to IBus:
 
 ```text
 cat >/etc/X11/xinit/xinputrc <<'EOF'
 run_im ibus
 EOF
-```text
+```
 Reboot; Chinese input will then be available.
 
 ![Chinese input method running](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-enabling-chinese-input-en/1784789881387_dc0c50eb_7954_4b45_bf99_6b4ac42339aa.jpeg)

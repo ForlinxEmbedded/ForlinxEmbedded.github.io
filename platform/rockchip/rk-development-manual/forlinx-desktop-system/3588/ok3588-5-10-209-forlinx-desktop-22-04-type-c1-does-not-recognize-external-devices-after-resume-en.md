@@ -61,7 +61,7 @@ Edit the device tree `kernel/arch/arm64/boot/dts/rockchip/rk3588.dtsi`:
             status = "disabled";
         };
     };
-```text
+```
 ## 3. Verification
 
 Type-C1 after suspend/resume with the fix applied:

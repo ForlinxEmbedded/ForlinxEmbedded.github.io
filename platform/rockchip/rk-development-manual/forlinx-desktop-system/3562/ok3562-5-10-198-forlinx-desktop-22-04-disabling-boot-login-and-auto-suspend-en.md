@@ -32,7 +32,7 @@ Create `/etc/lightdm/lightdm.conf.d/50-myconfig.conf` with the following content
 ```text
 [SeatDefaults]
 autologin-user=forlinx
-```text
+```
 ### 1.2 Disable Automatic Suspend
 
 Run the following commands on the system:
@@ -41,12 +41,12 @@ Run the following commands on the system:
 export DISPLAY=:0.0
 xset s off
 xset -dpms
-```text
+```
 Then check with:
 
 ```text
 xset q | grep "DPMS is"
-```text
+```
 If the result is `Disabled`, the configuration succeeded.
 
 ## 2. Modifying the Source
@@ -73,7 +73,7 @@ boot  etc  lib   media       opt  rknpu2-v1.5.0.tar  run   snap  sys  usr
 forlinx@ubuntu:~/3562/OK3562-linux-source/ubuntu/mounts$ cat etc/lightdm/lightdm.conf.d/50-myconfig.conf
 [SeatDefaults]
 autologin-user=forlinx
-```text
+```
 ### 2.2 Disable Automatic Suspend
 
 1. Create a script in `usr/local/bin`:
@@ -116,12 +116,12 @@ while true; do
     fi
     sleep 5
 done
-```text
+```
 2. Make the script executable:
 
 ```text
 forlinx@ubuntu:~/3562/OK3562-linux-source/ubuntu/mounts$ sudo chmod +x usr/local/bin/dpms_monitor.sh
-```text
+```
 3. Add the script to the boot startup script (`etc/rc.local`):
 
 ```text
@@ -148,5 +148,5 @@ sleep 5
 
 exit 0
 forlinx@ubuntu:~/3562/OK3562-linux-source/ubuntu/mounts$
-```text
+```
 After completing the changes, unmount the image and flash the modified file system image directly.

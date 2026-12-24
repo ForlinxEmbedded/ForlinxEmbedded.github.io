@@ -28,7 +28,7 @@ All steps below are performed on the development board:
 ```text
 forlinx@forlinx:~$ sudo vi /etc/apt/sources.list
 [sudo] password for forlinx:   # Enter the password; no characters are echoed
-```text
+```
 For repository URLs, search for a Linux arm64 mirror.
 
 2. Install Xfce:
@@ -37,7 +37,7 @@ For repository URLs, search for a Linux arm64 mirror.
 forlinx@forlinx:~$ sudo apt-get update
 forlinx@forlinx:~$ sudo apt-get upgrade
 forlinx@forlinx:~$ sudo apt-get install xfce4
-```text
+```
 Wait for the installation to finish, then configure Xfce as the default desktop environment.
 
 1. Log out:
@@ -61,7 +61,7 @@ After the settings are complete, reboot to verify:
 ```text
 forlinx@forlinx:~$ sync
 forlinx@forlinx:~$ sudo reboot
-```text
+```
 To package the result into an image, refer to:
 
 - Image packaging: [http://bbs.witech.com.cn/article-751-1.html](http://bbs.witech.com.cn/article-751-1.html)

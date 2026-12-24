@@ -35,7 +35,7 @@ Locate the 3562 Ubuntu file system folder. In `OK3562-linux-source/ubuntu`, moun
 
 ```text
 mkdir 1
-```text
+```
 If you mount the image directly without expanding it, adding files will fail due to insufficient space. Expand the image file before mounting:
 
 ```text
@@ -53,7 +53,7 @@ sudo losetup -d /dev/loopX
 sudo mount jammy-rootfs.img ./1
 # Verify that the expansion took effect
 df -h ./1
-```text
+```
 ### 1.2 Install QEMU
 
 QEMU is a compact emulator that can emulate many hardware architectures (ARM, x86, AMD64/Intel64, etc.) and is widely used, for example in Xen and the Android emulator. Install it in the virtual machine:
@@ -61,28 +61,28 @@ QEMU is a compact emulator that can emulate many hardware architectures (ARM, x8
 ```text
 sudo apt-get update
 sudo apt-get install qemu-user-static
-```text
+```
 ### 1.3 Modify the Configuration
 
 1. Copy QEMU's `qemu-arm-static` into the file system directory:
 
 ```text
 sudo cp /usr/bin/qemu-arm-static usr/bin/
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1755485843394_1ddee727_65b2_48ee_a54f_11315c728041.png)
 
 2. Copy the host DNS configuration because installing programs requires network access:
 
 ```text
 sudo cp -b /etc/resolv.conf  etc/resolv.conf
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1755485872426_062083d2_7564_4268_b283_ee3232d14bfd.png)
 
 3. Modify the package sources:
 
 ```text
 sudo vim etc/apt/sources.list
-```text
+```
 Add:
 
 ```text
@@ -90,7 +90,7 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy main restricted universe mul
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-updates main restricted universe multiverse
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-security main restricted universe multiverse
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-backports main restricted universe multiverse
-```text
+```
 ### 1.4 Mount the File System
 
 A script is used to mount and unmount the file system.
@@ -100,12 +100,12 @@ A script is used to mount and unmount the file system.
 
 ```text
 sudo chmod 777 ch-mount.sh
-```text
+```
 3. Mount the file system by running the script with `-m`:
 
 ```text
 sudo ./ch-mount.sh -m ./
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761900497294_407e2736_069c_4b88_a0ff_cc742b2d082d.png)
 
 ### 1.5 Install Software
@@ -116,12 +116,12 @@ With the file system mounted under QEMU, you can install the software you need.
 
 ```text
 apt update
-```text
+```
 **Note:** Updating may fail due to insufficient permissions on `/tmp`; grant permissions with `chmod`. It is best to disable the firewall as well.
 
 ```text
 chmod 777 /tmp
-```text
+```
 2. Install the required software with `apt-get`. Here `minicom` is installed as an example:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761900548090_34312fa5_4950_48a2_945f_27526ec241be.webp)
@@ -144,10 +144,10 @@ To modify scripts or configuration files in the file system, edit the correspond
 ```text
 mkdir -p /var/cache/apt/archives/partial
 chmod -R 755 /var/cache/apt/archives
-```text
+```
 ### 1.6 Unmount the File System
 
 ```text
 sudo umount ./1
-```text
+```
 Then repackage the image and flash it for testing.

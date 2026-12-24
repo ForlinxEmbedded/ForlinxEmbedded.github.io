@@ -46,7 +46,7 @@ unmanaged-devices=interface-name:wfd0
 
 # Exclude multiple interfaces
 unmanaged-devices=interface-name:wfd0;interface-name:uap0
-```text
+```
 Result:
 
 ![Desktop Wi-Fi interface after hiding wfd0](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-desktop-wi-fi-connection-interface-en/1758685257781_dd13344c_5a49_4b1c_91ef_5181c8f9d339.jpeg)

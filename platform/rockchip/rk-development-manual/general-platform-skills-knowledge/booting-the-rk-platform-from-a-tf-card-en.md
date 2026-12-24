@@ -35,12 +35,12 @@ The reason is that the `misc` partition in `update.img` enters recovery mode aft
 
 ```text
 export RK_MISC=wipe_all-misc.img
-```text
+```
 to:
 
 ```text
 RK_MISC=blank-misc.img
-```text
+```
 2. Perform a full build to generate `update.img`, and update the `misc` partition in `update.img`.
 
 3. Use the SD card creation tool and select the boot card option. The tool is in the documentation package under `Tools -> SDDiskTool_v1.69.zip` (or `Linux -> Tools -> SDDiskTool_v1.69.zip`).
@@ -71,7 +71,7 @@ index 8ea12034..fd10152c 100644
         };
 
         cspmu: cspmu@fd10c000 {
-```text
+```
 2. Perform a full build to generate `update.img`.
 3. Use the SD card tool to create a boot card with the image built from the modified device tree.
 4. The OK3588 SoM contains an image. Without the boot card inserted, the system boots the image on the SoM; with the boot card inserted, it boots the image on the boot card. **No carrier board button needs to be pressed when using the boot card image.**

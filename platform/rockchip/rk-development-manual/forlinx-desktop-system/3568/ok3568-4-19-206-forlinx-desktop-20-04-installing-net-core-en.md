@@ -27,36 +27,36 @@ Update the APT package repository cache:
 
 ```text
 forlinx@ubuntu:~$ sudo apt
-```text
+```
 Install `apt-transport-https`:
 
 ```text
 forlinx@ubuntu:~$ sudo apt install -y apt-transport-https
-```text
+```
 Enable the Universe repository from the command line (skip if already enabled):
 
 ```text
 forlinx@ubuntu:~$ sudo add-apt-repository universe
-```text
+```
 Add the Microsoft package repository:
 
 ```text
 forlinx@ubuntu:~$ wget https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
-```text
+```
 Install the `.deb` package:
 
 ```text
 forlinx@ubuntu:~$ sudo dpkg -i packages-microsoft-prod.deb
 forlinx@ubuntu:~$ rm packages-microsoft-prod.deb
-```text
+```
 Install the .NET Core SDK:
 
 ```text
 sudo apt-get update
 sudo apt-get install -y dotnet-sdk-7.0
-```text
+```
 Check that the .NET Core SDK works:
 
 ```text
 forlinx@ubuntu:~$ dotnet --version
-```text
+```

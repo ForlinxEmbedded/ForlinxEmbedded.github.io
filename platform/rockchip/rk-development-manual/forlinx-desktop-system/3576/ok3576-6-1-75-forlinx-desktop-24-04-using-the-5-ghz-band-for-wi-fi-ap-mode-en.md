@@ -58,4 +58,4 @@ nmcli connection modify OK3576-test-AP wifi-sec.pmf disable
 
 # Bring up the connection
 nmcli con up OK3576-test-AP
-```text
+```

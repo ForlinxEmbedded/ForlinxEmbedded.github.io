@@ -31,12 +31,12 @@ nmcli con mod 'Wired connection 1' ipv4.method manual ipv4.addresses 172.20.2.11
 nmcli con up 'Wired connection 1'
 
 ifconfig eth0
-```text
+```
 ### 1.2 Run the One-Line Multi-ROS Environment Installer
 
 ```text
 wget http://fishros.com/install -O fishros && bash fishros
-```text
+```
 Before running this command, make sure the system time is accurate, because it must match the time of the remote repository.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109043578_f721419b_e7e3_49d4_9f57_5dc3571e3cb7.png)
@@ -55,7 +55,7 @@ After changing the repository, run the command again and select `1`:
 
 ```text
 wget http://fishros.com/install -O fishros && bash fishros
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109186240_592f0391_39e3_475a_b655_44c441e8b018.png)
 
 Then select `3`: this is the version officially recommended by ROS 2 for Ubuntu 22.04, offering the best compatibility and long-term support (LTS).
@@ -76,7 +76,7 @@ Name the `humble` container and select the recommended local installation packag
 
 ```text
 source /opt/ros/humble/setup.bash
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109404340_fa589c78_69aa_45d7_b9ea_09942f684bad.png)
 
 ### 2.2 Install turtlesim
@@ -84,12 +84,12 @@ source /opt/ros/humble/setup.bash
 ```text
 sudo apt update
 sudo apt install ros-humble-turtlesim
-```text
+```
 Check whether the package is installed:
 
 ```text
 ros2 pkg executables turtlesim
-```text
+```
 If successful, the following is printed:
 
 ```text
@@ -97,7 +97,7 @@ turtlesim draw_square
 turtlesim mimic
 turtlesim turtle_teleop_key
 turtlesim turtlesim_node
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109454307_4bb28f65_73db_437b_a7d5_b29fe8c97408.png)
 
 ### 2.3 Run turtlesim
@@ -106,12 +106,12 @@ In the terminal where the environment is configured, run:
 
 ```text
 ros2 run turtlesim turtlesim_node
-```text
+```
 Open another terminal, configure the environment, and run:
 
 ```text
 ros2 run turtlesim turtle_teleop_key
-```text
+```
 You should now see three windows: two terminals and a graphical window. Use the arrow keys on the numeric keypad to move the turtle.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109503765_28863ced_28c4_480c_b9a0_83a0c7841cd3.png)

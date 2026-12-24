@@ -39,7 +39,7 @@ lrwxrwxrwx 1 yangcf yangcf  57 Oct 21 14:39 rootfs.img -> ../../buildroot/output
 lrwxrwxrwx 1 yangcf yangcf  22 Oct 26 09:01 uboot.img -> ../../u-boot/uboot.img
 lrwxrwxrwx 1 yangcf yangcf  26 Oct 21 14:40 update.img -> ../update/Image/update.img
 lrwxrwxrwx 1 yangcf yangcf  27 Oct 21 14:39 userdata.img -> ../extra-parts/userdata.img
-```text
+```
 ## 2. Collecting the Images to Package
 
 Copy all images referenced by the symlinks above (except `update.img`) into `OK3576_linux_source/tools/linux/Linux_Pack_Firmware/rockdev`:
@@ -54,7 +54,7 @@ rootfs.img
 uboot.img
 update.img
 userdata.img
-```text
+```
 In addition, copy `package-file` and the `bin` file into `rockdev`, then run `rk3576-mkupdate.sh` from the `rockdev` directory.
 
 If you get a `Create new image file failed` error, run the script with `sudo`:
@@ -101,7 +101,7 @@ Generating MD5 data...
 MD5 data generated successfully!
 New image generated successfully!
 Making ./Image/update.img OK.
-```text
+```
 ## 3. Output Location
 
 The complete update image is generated at `OK3576_linux_source/tools/linux/Linux_Pack_Firmware/rockdev/update.img`.

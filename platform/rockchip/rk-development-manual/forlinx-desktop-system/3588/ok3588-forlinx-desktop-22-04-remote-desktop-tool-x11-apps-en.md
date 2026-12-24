@@ -28,12 +28,12 @@ Install the required tools:
 ```text
 sudo apt update
 sudo apt install xauth x11-apps
-```text
+```
 Check `/etc/ssh/sshd_config` and ensure it contains:
 
 ```text
 X11Forwarding yes
-```text
+```
 Restart the SSH service to apply the change: `sudo systemctl restart ssh`.
 
 ## 2. Local PC Configuration and Verification

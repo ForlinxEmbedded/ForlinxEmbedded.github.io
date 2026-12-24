@@ -40,17 +40,17 @@ To generate a brand-new `machine-id`, delete both `/etc/machine-id` and `/var/li
 ```text
 sudo rm /etc/machine-id
 sudo rm /var/lib/dbus/machine-id
-```text
+```
 2. Regenerate `machine-id`:
 
 ```text
 sudo systemd-machine-id-setup
-```text
+```
 3. Verify the new `machine-id`:
 
 ```text
 cat /etc/machine-id
-```text
+```
 `systemd-machine-id-setup` will no longer read the old `machine-id` from D-Bus and will generate a fresh random ID.
 
 ### Additional Notes

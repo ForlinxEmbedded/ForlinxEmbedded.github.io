@@ -27,7 +27,7 @@ Create an autostart file named `autostart-chromium.desktop`. Any file name is al
 
 ```text
 root@ok3568:~# vi /etc/xdg/autostart/autostart-chromium.desktop
-```text
+```
 Add the following content:
 
 ```text
@@ -37,7 +37,7 @@ Name=chromium        # Required; application name
 Exec=/bin/chromium   # Required; full absolute path to the application
 StartupNotify=false  # Optional; boolean startup notification
 Type=Application     # Required; entry type
-```text
+```
 ![Autostart desktop file](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-auto-starting-applications-at-boot-en/1725354621585_31b5706c_bd34_46a1_9fa4_7bb5156f7b59.webp)
 
 Save and exit, then reboot the development board to verify that the application starts automatically.

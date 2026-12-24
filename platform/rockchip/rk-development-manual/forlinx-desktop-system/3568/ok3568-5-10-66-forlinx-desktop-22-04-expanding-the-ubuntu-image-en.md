@@ -31,25 +31,25 @@ As development progresses, the rootfs image may run out of space. This document 
 
 ```text
 cp jammy-rootfs.img jammy-rootfs.img.bak
-```text
+```
 2. If the image is currently mounted, unmount it.
 
 3. Expand the image (this example adds 5 GB):
 
 ```text
 truncate -s +5G jammy-rootfs.img
-```text
+```
 4. Check and expand the internal file system:
 
 ```text
 e2fsck -f jammy-rootfs.img
 resize2fs jammy-rootfs.img
-```text
+```
 5. Remount the image:
 
 ```text
 sudo mount jammy-rootfs.img ubuntufs/
-```text
+```
 ![Before expansion](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-66-forlinx-desktop-22-04-expanding-the-ubuntu-image-en/1779331578159_6cda2153_94a4_4fae_b3b6_63ce076b54b5.png)
 
 ![After expansion](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-66-forlinx-desktop-22-04-expanding-the-ubuntu-image-en/1779331596979_a3567370_3fcc_459f_a5fa_4be57c9723ce.png)

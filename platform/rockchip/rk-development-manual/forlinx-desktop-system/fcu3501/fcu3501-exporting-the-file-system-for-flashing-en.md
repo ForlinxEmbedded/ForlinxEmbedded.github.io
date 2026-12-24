@@ -73,7 +73,7 @@ Insert the USB drive into the board and boot into Recovery mode. After the syste
 root@ok3588-recovery:/# cp /media/udisk0/update.sh ./
 root@ok3588-recovery:/# chmod 777 update.sh
 root@ok3588-recovery:/# ./update.sh
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1787725736647_10a8726a_44ab_4ecc_bb68_44a7ccd6c4d3.png)
 
 After copying completes, the SoM's blue LED changes from steady on to a heartbeat pattern.
@@ -99,7 +99,7 @@ Check the root file system mount source:
 root@FCU3501:~# findmnt /     # Check the root file system mount source
 TARGET SOURCE         FSTYPE OPTIONS
 /      /dev/mmcblk1p6 ext4   rw,relatime
-```text
+```
 #### 2.2.2 Remounting the USB Drive (Optional)
 
 To standardize the path, unmount the USB drive from its default path and remount it at `/media/udisk0`:
@@ -113,7 +113,7 @@ mkdir -p /media/udisk0
 
 # Your USB drive may be NTFS; ntfs-3g is the most reliable option
 ntfs-3g /dev/sda1 /media/udisk0
-```text
+```
 #### 2.2.3 Mounting the Original rootfs and userdata Partitions
 
 ```text
@@ -124,7 +124,7 @@ mount /dev/mmcblk0p6 /mnt/rootfs
 # Mount the userdata partition (mmcblk0p8)
 mkdir -p /mnt/userdata
 mount /dev/mmcblk0p8 /mnt/userdata
-```text
+```
 ---
 
 #### 2.2.4 Exporting the rootfs and userdata Images
@@ -144,7 +144,7 @@ mount /media/udisk0/rootfs.img /media/udisk0/rootfs
 
 # 4. Copy the file system
 cd /mnt/rootfs && tar -cpf - . | (cd /media/udisk0/rootfs && tar -xpf -)
-```text
+```
 ```text
 # 1. Create a 2 GB image file
 dd if=/dev/zero of=/media/udisk0/userdata.img bs=1M count=2048
@@ -158,7 +158,7 @@ mount /media/udisk0/userdata.img /media/udisk0/userdata
 
 # 4. Copy the file system
 cd /mnt/userdata && tar -cpf - . | (cd /media/udisk0/userdata && tar -xpf -)
-```text
+```
 #### 2.2.5 Syncing Data and Safely Unmounting
 
 Unmount in order to avoid data corruption:
@@ -178,7 +178,7 @@ umount /mnt/userdata
 
 # 4. Unmount the USB drive
 umount /media/udisk0
-```text
+```
 The generated `rootfs.img` and `userdata.img` must be moved into the `Image_pack_tools` directory before packaging in the virtual machine.
 
 ---
@@ -198,21 +198,21 @@ vmhgfs-fuse     1.3T  1.1T  206G  84% /mnt/hgfs
 /dev/sda2       512M  6.1M  506M   2% /boot/efi
 tmpfs           3.2G  112K  3.2G   1% /run/user/1000
 /dev/sdb1        60G   60G  400K 100% /media/forlinx/0E04BBC004BBA8DB
-```text
+```
 Copy the files from the USB drive to a local directory in the virtual machine first, then package there and copy the result back to the PC. This is faster than working directly on the USB drive and avoids errors caused by insufficient space during packaging:
 
 ```text
 forlinx@ubuntu:/media/forlinx/0E04BBC004BBA8DB$ ls
  Mirror_Export  'System Volume Information'
 forlinx@ubuntu:/media/forlinx/0E04BBC004BBA8DB$ cp -r Mirror_Export ~/1   # Custom directory
-```text
+```
 ```text
 forlinx@ubuntu:~/1/Mirror_Export/Image_pack_tools$ ls
 afptool   MiniLoaderAll.bin  package-file   rk3588-mkupdate.sh  uboot.img
 boot.img  misc.img           parameter.txt  rkImageMaker        unpack.sh
 Image     oem.img            recovery.img   rootfs.img          userdata.img
 forlinx@ubuntu:~/1/Mirror_Export/Image_pack_tools$ ./rk3588-mkupdate.sh  # Package firmware
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986289191_f53f8ea5_dcce_4a8f_8ee3_8c93fd3e916f.png)
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986368620_c6d3ebbe_c81b_4522_86be_d9aaffbbb687.png)
@@ -241,7 +241,7 @@ resize2fs 1.46.5 (30-Dec-2021)
 Filesystem at /dev/mmcblk0p8 is mounted on /userdata; on-line resizing required
 old_desc_blocks = 1, new_desc_blocks = 2
 The filesystem on /dev/mmcblk0p8 is now 3813371 (4k) blocks long.
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986310106_93bf5df0_095c_446a_9854_2872dee037c2.png)
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986329188_e737bdbe_aef2_46f9_90cf_350bbcc52fee.png)

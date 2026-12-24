@@ -36,7 +36,7 @@ Copy the tool package to any directory in the Ubuntu 18.04 virtual machine provi
 
 ```text
 forlinx@ubuntu:~/test$ tar -xvf Image_pack_tools.tar.bz2
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-firmware-en/1734768366361_d9093e14_6e32_4d0e_b4e3_c63ed8a786d4.png)
 
 ### 2.2 Copy the Image
@@ -50,7 +50,7 @@ Enter `Image_pack_tools` in a terminal and run:
 ```text
 forlinx@ubuntu:~/test$ cd Image_pack_tools/
 forlinx@ubuntu:~/test/Image_pack_tools$ ./unpack.sh
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-firmware-en/1734768733539_c8ae18cd_2911_415b_b9a9_77094ac75a98.png)
 
 ### 2.4 Modify the File System
@@ -64,7 +64,7 @@ forlinx@ubuntu:~/test/Image_pack_tools/Image$ cd Image
 forlinx@ubuntu:~/test/Image_pack_tools/Image$ mkdir target
 forlinx@ubuntu:~/test/Image_pack_tools/Image$ sudo mount rootfs.img ./target/
 forlinx@ubuntu:~/test/Image_pack_tools/Image$ cd target/
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-firmware-en/1734769039845_ac01231e_c500_4952_8d37_6b6e54a22e81.png)
 
 Any changes made directly in `target` are applied to the final file system.
@@ -75,17 +75,17 @@ To preinstall programs via `apt-get` from the command line, run commands with th
 
 ```text
 forlinx@ubuntu:~/test/Image_pack_tools/Image$ sudo chroot target/
-```text
+```
 Search for installed packages:
 
 ```text
 apt list --installed | grep <package-name>
-```text
+```
 Remove an existing package:
 
 ```text
 apt remove <exact-package-name>
-```text
+```
 ### 2.5 Unmount and Repackage
 
 Unmount the directory and repackage the image. A new image named `update_new.img` is generated in `Image_pack_tools` and can be flashed normally.
@@ -95,7 +95,7 @@ forlinx@ubuntu:~/test/Image_pack_tools/Image/target$ cd ..
 forlinx@ubuntu:~/test/Image_pack_tools/Image$ sudo umount ./target
 forlinx@ubuntu:~/test/Image_pack_tools/Image$ cd ..
 forlinx@ubuntu:~/test/Image_pack_tools$ ./mkupdate.sh
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-firmware-en/1734769125905_d5a446ee_b147_453c_8e47_79414cea5581.png)
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-firmware-en/1734769164074_38c1dbaf_8e57_41bc_8674_fc96f8aec9c5.png)

@@ -33,7 +33,7 @@ Because the desktop is logged in as the `forlinx` account, run the following com
 
 ```text
 forlinx@ok3588:~$ gsettings set org.gnome.SessionManager logout-prompt false
-```text
+```
 ## 3. Modifying in the Source Code
 
 In the SDK's `ubuntu` directory:
@@ -43,13 +43,13 @@ forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu$ mkdir rootfs/
 forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu$ sudo mount jammy-rootfs.img rootfs/
 forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu$ cd rootfs/
 forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu$ sudo vi usr/share/glib-2.0/schemas/90-disable-logout.gschema.override
-```text
+```
 Add the configuration:
 
 ```text
 [org.gnome.SessionManager]
 logout-prompt=false
-```text
+```
 Compile the schema configuration:
 
 ```text
@@ -57,4 +57,4 @@ forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu$ cd usr/share/glib
 forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu/rootfs/usr/share/glib-2.0$ sudo glib-compile-schemas schemas/
 # Return to the parent directory, unmount, and perform a full build
 forlinx@ubuntu20:~/work/ubuntu-git/OK3588-linux-source/ubuntu$ sudo umount rootfs
-```text
+```

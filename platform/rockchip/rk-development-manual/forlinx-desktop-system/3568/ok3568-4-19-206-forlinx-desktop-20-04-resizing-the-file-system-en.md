@@ -29,7 +29,7 @@ The `resize2fs` command resizes an ext file system. It can grow or shrink an unm
 
 ```text
 root@ok3568:# resize2fs /dev/mmcblk0p8
-```text
+```
 **Method 2:**
 
 First, unpack the source code. OK3568 is flashed as a single `update.img`, so changing partitions requires rebuilding the image.
@@ -38,7 +38,7 @@ Open `OK3568-linux-source/ubuntu-20.04/parameter.txt` in the source tree:
 
 ```text
 CMDLINE: mtdparts=rk29xxnand:0x00002000@0x00004000(uboot),0x00002000@0x00006000(misc),0x00010000@0x00008000(boot),0x00010000@0x00018000(recovery),0x00010000@0x00028000(backup),0x01800000@0x00038000(rootfs),0x00040000@0x01838000(oem),-@0x01878000(userdata:grow)
-```text
+```
 Notes:
 
 1. The format is `partition size + @ + start address`.
@@ -51,7 +51,7 @@ Example using `uboot`: the value before `@` is the partition size, and the value
 0x00002000 * 512 byte = 8192 * 512 byte = 4,194,304 byte
 4,194,304 / 1024 = 4096 KB
 4096 / 1024 = 4 MB
-```text
+```
 So the `uboot` partition size is 4 MB.
 
 > **Note:** After changing a partition size, update the start addresses of all subsequent partitions accordingly.

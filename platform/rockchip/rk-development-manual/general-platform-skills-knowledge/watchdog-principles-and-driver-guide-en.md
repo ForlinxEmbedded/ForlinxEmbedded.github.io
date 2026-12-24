@@ -134,7 +134,7 @@ wdt: watchdog@fe600000 {
     interrupts = <GIC_SPI 149 IRQ_TYPE_LEVEL_HIGH>;
     status = "okay";
 };
-```text
+```
 ### 3.2 Kernel Configuration
 
 ```text
@@ -146,7 +146,7 @@ CONFIG_WATCHDOG_HANDLE_BOOT_ENABLED=y   # take over feeding if bootloader enable
 CONFIG_WATCHDOG_OPEN_TIMEOUT=0          # wait indefinitely for userspace open
 # CONFIG_WATCHDOG_SYSFS is not set      # sysfs interface disabled (important for debugging)
 # CONFIG_WATCHDOG_PRETIMEOUT_GOV is not set   # pretimeout interrupt not enabled
-```text
+```
 ## 4. Driver Layer Source: `dw_wdt.c`
 
 File: `kernel/drivers/watchdog/dw_wdt.c`
@@ -165,7 +165,7 @@ File: `kernel/drivers/watchdog/dw_wdt.c`
 #define DW_WDT_NUM_TOPS     16                  // 16 timeout steps
 #define DW_WDT_FIX_TOP(_idx) (1U << (16 + _idx)) // reload value of step idx = 2^(16+idx)
 #define DW_WDT_DEFAULT_SECONDS  30              // default timeout 30s
-```text
+```
 Feeding the watchdog means writing `0x76` to CRR:
 
 ```text
@@ -177,7 +177,7 @@ static int dw_wdt_ping(struct watchdog_device *wdd)
            WDOG_COUNTER_RESTART_REG_OFFSET);       // write 0x76 to CRR, reload counter
     return 0;
 }
-```text
+```
 `struct watchdog_device` (defined in `include/linux/watchdog.h`) is the interface structure between the core layer and the driver layer. Its fields are:
 
 | Field | Meaning |
@@ -220,13 +220,13 @@ static int dw_wdt_drv_probe(struct platform_device *pdev)
 	dw_wdt->pclk = devm_clk_get_optional(dev, "pclk");          // APB clock, powers register interface
 	...
 }
-```text
+```
 Here `rate` is determined to be 24 MHz, sourced from the 24 MHz crystal (`xin24m`) on the SoM. The clock-tree binding is in `clk-rk3568.c`:
 
 ```text
 GATE(TCLK_WDT_NS, "tclk_wdt_ns", "xin24m", 0,
         RK3568_CLKGATE_CON(26), 14, GFLAGS),
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796880276229_edc75365_1766_45ee_a1d6_49e89d636a69.png)
 
 Resource configuration code:
@@ -251,7 +251,7 @@ dw_wdt->rst = devm_reset_control_get_optional_shared(&pdev->dev, NULL);
 	reset_control_deassert(dw_wdt->rst);                        // no-op when rst=NULL
 
 	ret = dw_wdt_init_timeouts(dw_wdt, dev);                    // build the 16-step timeout table
-```text
+```
 `struct watchdog_device`:
 
 ```text
@@ -272,7 +272,7 @@ wdd = &dw_wdt->wdd;
 		wdd->timeout = DW_WDT_DEFAULT_SECONDS;              // default 30s
 		watchdog_init_timeout(wdd, 0, dev);
 	}
-```text
+```
 `max_hw_heartbeat_ms` is the maximum number of milliseconds supported by the hardware (about 89500 on this platform).
 
 Final registration:
@@ -288,7 +288,7 @@ platform_set_drvdata(pdev, dw_wdt);
 	dw_wdt_dbgfs_init(dw_wdt);                                  // register debugfs register set
 
 	return 0;
-```text
+```
 The populated `wdd` is passed to the core layer for registration, creating `/dev/watchdog0` and `/dev/watchdog`.
 
 ### 4.3 Timeout Step Table Construction
@@ -299,7 +299,7 @@ if (data & WDOG_COMP_PARAMS_1_USE_FIX_TOP) {
     tops = dw_wdt_fix_tops;          
 }
 dw_wdt_handle_tops(dw_wdt, tops);    // convert to seconds/milliseconds and sort ascending into timeouts[]
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801065068_0721bdea_f189_408c_85f7_082f5fe88645.png)
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796880535089_bdc2ad2e_caf9_4815_9a9c_3c82db1437f1.png)
 
@@ -342,7 +342,7 @@ int main(void)
     while(1) {
     }
 }
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801075539_626b83fe_1647_4d3b_98f0_fc1d55042fcc.png)
 
 This corresponds to step 12. The derivation is as follows.
@@ -372,7 +372,7 @@ static unsigned int dw_wdt_find_best_top(struct dw_wdt *dw_wdt,
 
 	return dw_wdt->timeouts[idx].sec;
 }
-```text
+```
 The `timeouts[]` table used in the loop is computed during `probe` by `dw_wdt_handle_tops()`: the reload value for step `idx` comes from the `dw_wdt_fix_tops` table (macro `DW_WDT_FIX_TOP` is `1U << (16 + idx)`, i.e. counter value `2^(16+idx)`), and the duration is the reload value divided by the counting clock:
 
 ```text
@@ -403,7 +403,7 @@ static void dw_wdt_handle_tops(struct dw_wdt *dw_wdt, const u32 *tops)
 		dw_wdt->timeouts[val] = tout;
 	}
 }
-```text
+```
 The durations of the 16 steps come from dividing reload value `2^(16+idx)` by the 24 MHz counting clock. The steps adjacent to 10 seconds are:
 
 | idx | Reload Value | Duration |
@@ -443,7 +443,7 @@ static int dw_wdt_set_timeout(struct watchdog_device *wdd, unsigned int top_s)
                                                  // core-layer worker assists feeding (see 5.5)
     return 0;
 }
-```text
+```
 `start` / `stop`:
 
 ```text
@@ -469,7 +469,7 @@ static int dw_wdt_stop(struct watchdog_device *wdd)
     reset_control_deassert(dw_wdt->rst);
     return 0;
 }
-```text
+```
 Once the watchdog is enabled, it cannot be stopped through its registers; therefore `stop` soft-resets the entire IP block.
 
 ## 5. Core Layer Source: `watchdog_dev.c`
@@ -504,7 +504,7 @@ static int watchdog_cdev_register(struct watchdog_device *wdd)
 	cdev_init(&wd_data->cdev, &watchdog_fops);
 	err = cdev_device_add(&wd_data->cdev, &wd_data->dev);   // -> /dev/watchdog0 (243:0)
 }
-```text
+```
 The `ls` output on the board matches this dual-node structure:
 
 `/dev/watchdog` is 10:130 (misc major 10)
@@ -532,7 +532,7 @@ if (test_and_set_bit(_WDOG_DEV_OPEN, &wd_data->status))
 hw_running = watchdog_hw_running(wdd);               // was HW already running? determines start path
 ...
 err = watchdog_start(wdd);                           // open starts the watchdog
-```text
+```
 ### 5.3 `write` Implementation
 
 ```text
@@ -545,7 +545,7 @@ for (i = 0; i != len; i++) {
 }
 ...
 err = watchdog_ping(wdd);                                // feed regardless of what was written
-```text
+```
 `'V'` is the magic character of the POSIX watchdog interface: writing `'V'` both feeds the watchdog and sets the allow-release flag, so that a subsequent `close` executes the stop flow.
 
 ### 5.4 `ioctl` Commands
@@ -574,7 +574,7 @@ static inline bool watchdog_need_worker(struct watchdog_device *wdd)
         (t && !watchdog_active(wdd) && watchdog_hw_running(wdd));
         // condition 2: no owner, but hardware is counting -> kernel feeds
 }
-```text
+```
 - Condition 1: the requested timeout exceeds hardware capability — for example the application requests 200 seconds while hardware supports at most 89.5 seconds; the kernel feeds at the hardware step to achieve the requested duration.
 - Condition 2: no application holds the device (no `open`, or the application wrote `'V'` to release it) while the hardware is still counting; the kernel feeds until an application opens it.
 
@@ -609,7 +609,7 @@ if (err < 0) {
 }
 
 watchdog_update_worker(wdd);                             // decide whether kernel takes over
-```text
+```
 Watchdog state after the application exits:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801200626_24845862_1ae7_4c1e_b092_bb0bfeedbf85.png)
@@ -655,7 +655,7 @@ int main(void)
     close(fd);                           /* closing without 'V': reset after ~11s (see 5.5, scenario 2) */
     return 0;
 }
-```text
+```
 ### 6.2 Command-Line Methods to Stop the Watchdog
 
 #### 6.2.1 Writing `'V'` with `echo`
@@ -664,7 +664,7 @@ Prerequisite: `/dev/watchdog` is not held by an application. The shell `echo` co
 
 ```text
 echo V > /dev/watchdog
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801206680_1b82d650_6aa7_4850_b7d6_ae06435f379a.png)
 
 This triggers the stop flow; the kernel worker takes over feeding, and the watchdog no longer resets the system.
@@ -681,7 +681,7 @@ The `echo` method only makes the kernel feed the watchdog; the hardware enable b
 
 ```text
 devmem 0xfe600000 32 0x00000008     # write CR, attempt to clear the enable bit
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801214515_aeb352d0_1ef5_499b_9b91_1d3605f6826a.png)
 
 Reason: once the enable bit of the DesignWare WDT is set to 1, it is locked by hardware and cannot be cleared by a register write.

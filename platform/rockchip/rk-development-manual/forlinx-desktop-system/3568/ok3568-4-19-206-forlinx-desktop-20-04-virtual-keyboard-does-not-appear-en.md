@@ -59,7 +59,7 @@ Name=Onboard Screen Keyboard
 Exec=onboard
 Comment=Automatic startup of Onboard
 X-LXDE-Autostart-enabled=true
-```text
+```
 An `onboard` icon in the lower-right corner after boot indicates that the configuration is correct.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-virtual-keyboard-does-not-appear-en/1762416027632_c585687e_dc33_4e97_8ebb_1b2097f9b925.png)
@@ -87,7 +87,7 @@ keyboard=onboard		# Added line
 #reader=
 #position=
 #screensaver-timeout=
-```text
+```
 ### Test
 
 Reboot the system for the configuration to take effect. Click the button in the upper-right corner to show the on-screen keyboard.

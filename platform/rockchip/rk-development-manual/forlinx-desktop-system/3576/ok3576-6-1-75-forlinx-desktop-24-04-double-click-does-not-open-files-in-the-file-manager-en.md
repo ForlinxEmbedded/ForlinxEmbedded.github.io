@@ -37,5 +37,5 @@ File path: `/etc/xdg/xfce4/xfconf/xfce-perchannel-xml/thunar.xml`
   <property name="last-icon-view-zoom-level" type="string" value="THUNAR_ZOOM_LEVEL_100_PERCENT"/>
   <property name="misc-single-click" type="bool" value="true"/>
 </channel>
-```text
+```
 The file under `/etc` provides the default configuration. If no default configuration exists, a temporary configuration file is generated under `/root/.config/`. Reboot the system for the change to take effect.

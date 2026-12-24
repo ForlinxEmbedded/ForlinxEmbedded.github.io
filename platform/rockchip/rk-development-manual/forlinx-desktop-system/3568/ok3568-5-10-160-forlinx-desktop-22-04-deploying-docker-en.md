@@ -61,19 +61,19 @@ Setting up libcurl4:arm64 (7.81.0-1ubuntu1.16) ...
 Setting up curl (7.81.0-1ubuntu1.16) ...
 Processing triggers for man-db (2.10.2-1) ...
 Processing triggers for libc-bin (2.35-0ubuntu3.4) ...
-```text
+```
 ```text
 root@ok3568:~# install -m 0755 -d /etc/apt/keyrings
-```text
+```
 ```text
 root@ok3568:~# curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrigs/docker.asc
-```text
+```
 ```text
 root@ok3568:~# chmod a+r /etc/apt/keyrings/docker.asc
-```text
+```
 ```text
 root@ok3568:~# echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
-```text
+```
 ```text
 root@ok3568:~# apt-get update
 Hit:1 http://ports.ubuntu.com/ubuntu-ports jammy InRelease                       
@@ -87,7 +87,7 @@ Hit:8 https://ppa.launchpadcontent.net/liujianfeng1994/rockchip-multimedia/ubunt
 Hit:9 http://ports.ubuntu.com/ubuntu-ports jammy-security InRelease
 Fetched 79.4 kB in 3s (23.7 kB/s)
 Reading package lists... Done
-```text
+```
 ### 1.3 Install the Docker Packages
 
 ```text
@@ -153,7 +153,7 @@ Created symlink /etc/systemd/system/sockets.target.wants/docker.socket → /lib/
 Could not execute systemctl:  at /usr/bin/deb-systemd-invoke line 142.
 Processing triggers for man-db (2.10.2-1) ...
 Processing triggers for libc-bin (2.35-0ubuntu3.4) ...
-```text
+```
 Check the Docker service with `systemctl status docker`: the service has failed to start.
 
 Issue: Docker normally uses `iptables-legacy` to manage firewall rules because it is more compatible with Docker networking. The current system uses `iptables-nft`, whose `iptables` rules are incompatible with or differ from those expected by Docker.
@@ -177,13 +177,13 @@ Apr 29 15:12:43 ok3568 systemd[1]: Stopped Docker Application Container Engine.
 Apr 29 15:12:43 ok3568 systemd[1]: docker.service: Start request repeated too quickly.
 Apr 29 15:12:43 ok3568 systemd[1]: docker.service: Failed with result 'exit-code'.
 Apr 29 15:12:43 ok3568 systemd[1]: Failed to start Docker Application Container Engine.
-```text
+```
 ### 1.4 Switch to `iptables-legacy` for Firewall Rule Management
 
 ```text
 root@ok3568:~# update-alternatives --set iptables /usr/sbin/iptables-legacy
 update-alternatives: using /usr/sbin/iptables-legacy to provide /usr/sbin/iptables (iptables) in manual mode
-```text
+```
 ### 1.5 Restart the Docker Service
 
 ```text
@@ -209,4 +209,4 @@ Apr 29 16:01:52 ok3568 dockerd[2789]: time="2024-04-29T08:01:52.797751088Z" leve
 Apr 29 16:01:52 ok3568 dockerd[2789]: time="2024-04-29T08:01:52.798072790Z" level=info msg="Daemon has completed initialization"
 Apr 29 16:01:52 ok3568 dockerd[2789]: time="2024-04-29T08:01:52.856171004Z" level=info msg="API listen on /run/docker.sock"
 Apr 29 16:01:52 ok3568 systemd[1]: Started Docker Application Container Engine.
-```text
+```

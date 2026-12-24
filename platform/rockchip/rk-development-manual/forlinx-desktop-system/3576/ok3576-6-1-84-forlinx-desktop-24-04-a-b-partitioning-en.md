@@ -37,7 +37,7 @@ index 009a507a8..eaf6eb9df 100644
 -RK_UBUNTU=y
 +#RK_UBUNTU=y
 +RK_AB_UPDATE=y
-```text
+```
 A/B partitioning requires corresponding U-Boot support. If you need A/B partitioning, contact Forlinx sales to request the appropriate U-Boot.
 
 ## 2. Building
@@ -46,7 +46,7 @@ Clean all previously generated build files first; otherwise a direct build will 
 
 ```text
 forlinx@ubuntu:~/3576/OK3576_linux_source$ ./build.sh cleanall
-```text
+```
 Then run `./build.sh` to generate the update image.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-a-b-partitioning-en/1786093205530_d3111b95_873d_4684_b089_61ad92fdc5e3.png)
@@ -71,24 +71,24 @@ ln -s  ../../mmcblk0p6 system_a
 ln -s  ../../mmcblk0p7 system_b
 ln -s  ../../mmcblk0p1 uboot
 ln -s  ../../mmcblk0p9 userdata
-```text
+```
 Use `misc` to mark the current partition as bootable; this must be done after the system has booted successfully, to mark the boot as successful.
 
 The `updateEngine` tool is located in `device/rockchip/common/tools/armhf/` in the SDK. Copy it to `/usr/bin/`:
 
 ```text
 chmod +x /usr/bin/updateEngine
-```text
+```
 Mark the current system as successfully booted:
 
 ```text
 updateEngine --misc=now
-```text
+```
 Boot the other partition:
 
 ```text
 updateEngine --misc=other --reboot
-```text
+```
 Workflow:
 
 1. Write a command to offset 4K of `misc` to instruct the bootloader to boot the other partition.

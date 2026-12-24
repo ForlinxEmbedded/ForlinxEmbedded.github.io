@@ -65,7 +65,7 @@ The screen saver configuration is stored as a text file in the local file system
 
 ```text
 /backup/home/forlinx/.xscreensaver
-```text
+```
 To apply the same configuration to all FCU2601 units flashed with a given image, save this configuration file from a configured FCU2601 Forlinx Desktop 20.04 system and include it in a new image by modifying the firmware.
 
 For details on modifying the firmware, see:

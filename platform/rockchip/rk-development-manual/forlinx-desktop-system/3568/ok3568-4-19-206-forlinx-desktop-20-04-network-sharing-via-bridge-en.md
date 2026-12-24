@@ -34,7 +34,7 @@ Tool used: `bridge-utils`.
 ```text
 forlinx@ubuntu18:~/3568-ubuntu/OK3568-linux-source$ cd kernel/
 forlinx@ubuntu18:~/3568-ubuntu/OK3568-linux-source/kernel$ make ARCH=arm64 menuconfig
-```text
+```
 Search for `bridge`, enable the options shown below, then save and exit.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-network-sharing-via-bridge-en/1738899041750_fafb5a80_be26_44d0_b020_b52b84b9fef9.png)
@@ -44,7 +44,7 @@ Search for `bridge`, enable the options shown below, then save and exit.
 ```text
 forlinx@ubuntu18:~/3568-ubuntu/OK3568-linux-source/kernel$ cp .config  arch/arm64/configs/OK3568-C-linux_defconfig		# Apply the graphical configuration
 forlinx@ubuntu18:~/3568-ubuntu/OK3568-linux-source$ ./build.sh kernel  		# Build the kernel
-```text
+```
 Flash the generated `boot.img` to the board separately.
 
 ### 2.3 Configure the Bridge on the Development Board
@@ -60,13 +60,13 @@ PING s-526319.gotocdn.com (211.149.226.120) 56(84) bytes of data.
 64 bytes from 211.149.226.120: icmp_seq=4 ttl=54 time=97.7 ms
 64 bytes from 211.149.226.120: icmp_seq=5 ttl=54 time=76.4 ms
 64 bytes from 211.149.226.120: icmp_seq=6 ttl=54 time=89.9 ms
-```text
+```
 Install `bridge-utils` with `apt-get`:
 
 ```text
 root@ok3568:/# apt-get update
 root@ok3568:~# apt-get install bridge-utils
-```text
+```
 Configure the bridge with `brctl`:
 
 ```text
@@ -78,7 +78,7 @@ root@ok3568:~# ifconfig eth0 0.0.0.0 up												# Interface has no IP address
 root@ok3568:~# ifconfig eth1 0.0.0.0 up
 root@ok3568:~# ifconfig br0 172.20.2.104 up										# Bring up the bridge with IP 172.20.2.104
 root@ok3568:/etc# route add default gw 172.20.2.254						# Add the default gateway
-```text
+```
 ## 3. Verification
 
 Connect a PC to the development board's `eth1` interface and verify that it can access the internet.

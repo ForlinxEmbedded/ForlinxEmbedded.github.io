@@ -31,31 +31,31 @@ First make sure the board can access the internet normally, then run `sudo apt u
 
 ```text
 forlinx@ok3568:~$ sudo apt update
-```text
+```
 ```text
 forlinx@ok3568:~$ sudo apt-get install isc-dhcp-server hostapd rfkill
-```text
+```
 Copy `wifi.zip` from the attachment to any directory on the OK3568 development board and extract it:
 
 ```text
 forlinx@ok3568:~$ sudo unzip wifi.zip
-```text
+```
 Copy `dhcpd.conf` to `/etc/dhcp/`, `hostapd.conf` to `/etc/`, and `wifi.sh` to `/usr/bin/`:
 
 ```text
 forlinx@ok3568:~$ sudo cp dhcpd.conf /etc/dhcp/
-```text
+```
 ```text
 forlinx@ok3568:~$ sudo cp hostapd.conf /etc/
-```text
+```
 ```text
 forlinx@ok3568:~$ sudo cp wifi.sh /usr/bin/
-```text
+```
 Grant execute permission:
 
 ```text
 forlinx@ok3568:~$ sudo chmod 777 /usr/bin/wifi.sh
-```text
+```
 Then turn off Wi-Fi in the GUI, run `sync`, and reboot the development board:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-enabling-wi-fi-ap-mode-from-the-command-line-en/1735608678473_3d42c626_999f_40cd_a4a1_2e93d83bec73.png)
@@ -87,7 +87,7 @@ DHCPDISCOVER from ec:56:23:1a:f8:fd via mlan0
 DHCPOFFER on 192.168.0.29 to ec:56:23:1a:f8:fd (nova_5i-2b3a69fcbb) via mlan0
 DHCPREQUEST for 192.168.0.29 (192.168.0.1) from ec:56:23:1a:f8:fd (nova_5i-2b3a69fcbb) via mlan0
 DHCPACK on 192.168.0.29 to ec:56:23:1a:f8:fd (nova_5i-2b3a69fcbb) via mlan0
-```text
+```
 The phone can now find the Wi-Fi network named `forlinx`; the default password is `12345678`.
 
 `hostapd.conf` configures the wireless network information (SSID and password), and `dhcpd.conf` configures dynamic IP assignment for the Wi-Fi AP.
@@ -121,7 +121,7 @@ mlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         RX errors 0  dropped 0  overruns 0  frame 0
         TX packets 37357  bytes 33180410 (33.1 MB)
         TX errors 7  dropped 0 overruns 0  carrier 0  collisions 0
-```text
+```
 ## 2. Test Result
 
 Internet access works normally.

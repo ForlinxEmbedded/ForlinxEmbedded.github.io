@@ -48,7 +48,7 @@ SET(CMAKE_SYSTEM_PROCESSOR "armv8-a")
 add_definitions(-fPIC)
 add_definitions(-DARMLINUX)
 add_definitions(-Dlinux)
-```text
+```
 Modify `CMAKE_C_COMPILER` and `CMAKE_CXX_COMPILER` to use `aarch64-linux-gcc` and `aarch64-linux-g++` under `buildroot/output/OK35XX/host/bin`.
 
 Using OK3568 as an example, the modified file is:
@@ -65,7 +65,7 @@ SET(CMAKE_SYSTEM_PROCESSOR "armv8-a")
 add_definitions(-fPIC)
 add_definitions(-DARMLINUX)
 add_definitions(-Dlinux)
-```text
+```
 ### 2.2 Generate the Makefile with cmake
 
 After the modification above, run `make-Makefiles.bash` in `mpp/build/linux/aarch64`:
@@ -120,7 +120,7 @@ Add the `--toolchain` argument:
 
 ```text
 forlinx@ubuntu:~/35xx-nas/1126b/OK1126B-linux-source/external/mpp/build/linux/aarch64$ ./make-Makefiles.bash --toolchain /home/forlinx/35xx-nas/1126b/OK1126B-linux-source/buildroot/output/rockchip_ok1126b-s/host/bin/aarch64-linux-
-```text
+```
 The build then completes normally:
 
 ![Successful Makefile generation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/compiling-the-mpp-source-code-en/1784256531572_74b2a9cc_c08e_4a28_8c8f_4d2fac92db8f.png)

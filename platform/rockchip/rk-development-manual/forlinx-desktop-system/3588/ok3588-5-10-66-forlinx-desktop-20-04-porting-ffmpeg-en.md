@@ -31,7 +31,7 @@ First, download the source code from three GitHub projects:
 git clone -b jellyfin-mpp --depth=1 https://github.com/nyanmisaka/mpp.git rkmpp
 git clone -b jellyfin-rga --depth=1 https://github.com/nyanmisaka/rk-mirrors.git rkrga
 git clone --depth=1 https://github.com/nyanmisaka/ffmpeg-rockchip.git ffmpeg
-```text
+```
 Then copy them to the development board:
 
 ```text
@@ -40,7 +40,7 @@ root@ok3588:~# tree -d -L 1
 ├── ffmpeg
 ├── rkrga
 └── rkmpp
-```text
+```
 Extract the accompanying source code into the `root` directory of the development board. All operations in this manual are performed in `/root/`.
 
 ### Reference Links
@@ -93,4 +93,4 @@ make -j $(nproc)
 # Install FFmpeg to the prefix path
 make install
 cd $TOPDIR
-```text
+```

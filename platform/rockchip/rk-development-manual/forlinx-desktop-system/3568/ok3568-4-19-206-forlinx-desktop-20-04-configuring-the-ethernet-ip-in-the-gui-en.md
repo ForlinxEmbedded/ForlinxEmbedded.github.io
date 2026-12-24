@@ -45,14 +45,14 @@ network:
                 eth1:
                         dhcp4: true
         version: 2
-```text
+```
 The default `01-netcfg.yaml` does not declare `renderer: NetworkManager`. In this case, Netplan passes the configuration to `systemd-networkd` as the backend, and the YAML fixes the static IP and DHCP settings.
 
 With this configuration, even when NetworkManager detects `eth0` and `eth1`, both interfaces are already managed by `systemd-networkd`, so NetworkManager marks them as **Unmanaged**:
 
 ```text
 root@ok3568:~# nmcli device status
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966749915_62fb40c0_17f5_4023_b90c_49e84e9ebeb6.png)
 
 Check `systemd-networkd`:
@@ -62,7 +62,7 @@ root@ok3568:~# networkctl list
 # Use the following for more detailed information
 root@ok3568:~# networkctl status eth0
 root@ok3568:~# networkctl status eth1
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966767317_3b2318ec_6df8_44fb_9eab_5190455fe602.png)
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966776907_119ce3c6_3c4d_49ec_947e_35d616b853b4.png)
@@ -82,14 +82,14 @@ root@ok3568:/etc/netplan# cat 01-netcfg.yaml
 network:
         version: 2
         renderer: NetworkManager
-```text
+```
 Replace the original file content with the three lines above, then run:
 
 ```text
 root@ok3568:~# netplan generate
 root@ok3568:~# netplan apply
 root@ok3568:~# systemctl restart NetworkManager
-```text
+```
 It is recommended to reboot afterwards. Then open the tray icon and choose **Edit Connections** at the bottom (if most options are greyed out, the Ethernet cable is not plugged in; connect the cable first).
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966834799_8e5daecf_f1e4_4d58_96b0_b9b12d0dcc95.png)
@@ -150,4 +150,4 @@ PING www.a.shifen.com (183.2.172.177) from 172.20.2.151 eth0: 56(84) bytes of da
 10 packets transmitted, 10 received, 0% packet loss, time 9015ms
 rtt min/avg/max/mdev = 39.853/43.122/62.709/6.613 ms
 root@ok3568:~#
-```text
+```

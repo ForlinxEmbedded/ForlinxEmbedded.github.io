@@ -34,18 +34,18 @@ Some customer driver source code checks the build environment at compile time, f
 
 ```text
 apt update
-```text
+```
 - Install the build dependencies as described in the compilation manual:
 
 ```text
 apt-get install -y openssh-server vim git fakeroot git ssh make gcc libssl-dev liblz4-tool expect g++ patchelf chrpath gawk texinfo chrpath diffstat binfmt-support qemu-user-static live-build bison flex fakeroot cmake unzip device-tree-compiler python3-pip libncurses5-dev expect time build-essential kmod python3.9 libncurses* net-tools bc
-```text
+```
 - Extract the SDK from the user materials, package the `kernel` source directory, and copy it to `/userdata` on the development board.
 - Before extracting the packaged kernel source, synchronize the system time with the current time, for example:
 
 ```text
 date -s "2024-07-13 17:53:00"
-```text
+```
 - Create symlinks for the extracted kernel source and the Python tool.
 
 Ubuntu 20.04 (5.10.66):
@@ -54,21 +54,21 @@ Ubuntu 20.04 (5.10.66):
 ln -sf /userdata/kernel/ /lib/modules/5.10.66/build
 ln -sf /userdata/kernel/ /lib/modules/5.10.66/source
 ln /usr/bin/python3 /usr/bin/python
-```text
+```
 Ubuntu 22.04 (5.10.209):
 
 ```text
 root@ok3588:/lib/modules/5.10.209# ln -sf /userdata/kernel/ build
 root@ok3588:/lib/modules/5.10.209# ln -sf /userdata/kernel/ source
 root@ok3588:/lib/modules/5.10.209# ln /usr/bin/python3 /usr/bin/python
-```text
+```
 ## 2. Build Procedure
 
 If the kernel source was cross-compiled in the virtual machine before packaging, run `make clean` first to remove the previous build artifacts and avoid interference after source modifications:
 
 ```text
 make clean
-```text
+```
 If the kernel source was not cross-compiled in the virtual machine beforehand, first run `make <defconfig>` to generate `.config`, then run `make` to start compiling.
 
 ### 2.1 Ubuntu 20.04 Image (Kernel 5.10.66)
@@ -78,7 +78,7 @@ Generate `.config` with `make OK3588-Linux_defconfig`, then run `make`:
 ```text
 make OK3588-Linux_defconfig
 make
-```text
+```
 ### 2.2 Ubuntu 22.04 Image (Kernel 5.10.209)
 
 Generate `.config` with `make OK3588-C-linux_defconfig`, then run `make`:
@@ -102,4 +102,4 @@ root@ok3588:/userdata/kernel# make OK3588-C-linux_defconfig
 # configuration written to .config
 #
 root@ok3588:/userdata/kernel# make
-```text
+```

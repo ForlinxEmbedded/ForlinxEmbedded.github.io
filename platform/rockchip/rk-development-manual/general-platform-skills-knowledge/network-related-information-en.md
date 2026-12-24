@@ -41,6 +41,6 @@ When modifying a PHY register, rebuilding, flashing, and retesting is slow, so y
 echo 31 0xd04 > /sys/bus/platform/devices/fe2a0000.ethernet/mdio_bus/stmmac-0/stmmac-0\:00/phy_registers
 echo 0x10 0x6d68 > /sys/bus/platform/devices/fe2a0000.ethernet/mdio_bus/stmmac-0/stmmac-0\:00/phy_registers
 echo 31 0xa42 > /sys/bus/platform/devices/fe2a0000.ethernet/mdio_bus/stmmac-0/stmmac-0\:00/phy_registers
-```text
+```
 > **Note:** `fe2a0000.ethernet` is the RK3568 GMAC0 address and `fe010000.ethernet` is the GMAC1 address. On other Rockchip platforms, confirm the corresponding MAC address before accessing the `phy_registers` node. On non-Rockchip platforms, or platforms whose drivers do not expose `phy_registers`, use the `phytool` utility on GitHub for live register modification:
 > [phytool-master-20240411134852-6i14wxp.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2025/zip/40395721/1738891734925-96b594ee-1734-4f08-abb1-a5045d6c61de.zip)

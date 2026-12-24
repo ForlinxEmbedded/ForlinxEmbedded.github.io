@@ -35,7 +35,7 @@ apt-get install gstreamer-rtsp
 
 # Download the standalone program from the release page
 https://github.com/bluenviron/mediamtx/releases/download/v1.10.0/mediamtx_v1.10.0_linux_arm64v8.tar.gz
-```text
+```
 ## 2. Setting Up the MediaMTX Service
 
 ### 2.1 Run MediaMTX in the Background
@@ -52,7 +52,7 @@ root@ok3588:~# 2024/12/05 14:58:47 INF MediaMTX v1.10.0
 2024/12/05 14:58:47 INF [HLS] listener opened on :8888
 2024/12/05 14:58:47 INF [WebRTC] listener opened on :8889 (HTTP), :8189 (ICE/UDP)
 2024/12/05 14:58:47 INF [SRT] listener opened on :8890 (UDP)
-```text
+```
 MediaMTX is now listening on port 8554. When pushing over TCP, make sure port 8554 on the server is not already in use.
 
 ### 2.2 Set Environment Variables
@@ -61,7 +61,7 @@ MediaMTX is now listening on port 8554. When pushing over TCP, make sure port 85
 chmod 755 /etc/profile.d/*
 sync
 reboot
-```text
+```
 After reboot, the new environment variables are available.
 
 ## 3. Test Procedure
@@ -87,12 +87,12 @@ Progress: (record) Sending server stream info
 2024/12/17 14:50:09 INF [RTSP] [session 64302a78] created by 127.0.0.1:37554
 Progress: (request) SETUP stream 0
 Progress: (request) Sending RECORD request
-```text
+```
 ### 3.2 Pull Streaming Test
 
 ```text
 gst-launch-1.0 rtspsrc location=rtsp://172.20.2.116:8554/mystream drop-on-latency=true use-pipeline-clock=true do-retransmission=false latency=0 ! rtph264depay ! h264parse ! mppvideodec ! autovideosink sync=true
-```text
+```
 ### 3.3 Push/Pull Streaming Test with a Camera
 
 ```text
@@ -101,4 +101,4 @@ gst-launch-1.0 v4l2src device=/dev/video16 io-mode=2 ! videoconvert ! video/x-ra
 
 # Pull stream
 gst-launch-1.0 rtspsrc location=rtsp://172.20.2.116:8554/mystream drop-on-latency=true use-pipeline-clock=true do-retransmission=false latency=0 ! rtph264depay ! h264parse ! mppvideodec ! autovideosink sync=true
-```text
+```

@@ -33,12 +33,12 @@ Prerequisite: the PC and the board can ping each other.
 
 ```text
 permitRootLogin yes
-```text
+```
 ![PermitRootLogin setting](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-ssh-login-as-root-en/1730087479813_154f0f19_59dc_44fd_9ff1_1ff5e1e20aba.webp)
 
 ### 2.3 Restart the SSH Service
 
 ```text
 systemctl restart ssh.service
-```text
+```
 You can now log in to the SSH terminal as `root`.

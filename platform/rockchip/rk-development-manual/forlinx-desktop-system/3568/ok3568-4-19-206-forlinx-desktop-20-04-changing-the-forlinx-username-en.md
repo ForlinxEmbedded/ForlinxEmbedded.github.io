@@ -48,12 +48,12 @@ Enter the new value, or press ENTER for the default
         Home Phone []: bbb
         Other []: bbb
 Is the information correct? [Y/n] y
-```text
+```
 ### 2. Grant root Privileges to `bbb`
 
 ```text
 vi /etc/sudoers
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-changing-the-forlinx-username-en/1719554272432_b9fae21b_e901_49da_bc9b_15bb1c516820.png)
 
 Edit with `vi` and save using `:wq!` (or force-quit with `:q!` if needed).
@@ -70,49 +70,49 @@ user-session=lxqt
 autologin-user=bbb
 autologin-user-timeout=0
 greeter-session=lightdm-gtk-greeter
-```text
+```
 Edit the serial console auto-login user:
 
 ```text
 vi /lib/systemd/system/serial-getty\@.service
-```text
+```
 Change the username in the `[Service]` section:
 
 ```text
 [Service]
 ExecStart=-/sbin/agetty -o '-p -- \u' --autologin bbb --keep-baud 115200,38400,9600 %I $TERM
-```text
+```
 ### 4. Rename the `forlinx` User
 
 Reboot to auto-login as `bbb`, then rename `forlinx`:
 
 ```text
 bbb@forlinx:/home/forlinx# usermod -l newname forlinx
-```text
+```
 ### 5. Rename the Home Directory
 
 1. Edit `/etc/passwd`:
 
 ```text
 vi /etc/passwd
-```text
+```
 Change the home directory in the entry for the renamed user, for example:
 
 ```text
 newname:x:1000:1000::/home/newname:/bin/bash
-```text
+```
 2. Rename the directory:
 
 ```text
 mv -i forlinx/ newname
-```text
+```
 3. Check `/etc/passwd`, `/etc/group`, and `/etc/shadow` for any remaining `forlinx` references and replace them with `newname`.
 4. Repeat step 3 so that Ubuntu desktop and the serial console auto-login as `newname`.
 5. Reboot to auto-login as `newname`, then delete the temporary user `bbb`:
 
 ```text
 userdel -r bbb
-```text
+```
 Remove the `bbb` privilege entry from `/etc/sudoers`.
 
 ### 6. Resolve the Startup Error
@@ -125,7 +125,7 @@ To fix it, create `/home/forlinx/Downloads`, reboot, and run in the serial conso
 
 ```text
 sudo blueman-services
-```text
+```
 A window opens on the display:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-changing-the-forlinx-username-en/1719554273100_83cb63c8_2d28_4bb4_8964_7de18a7c49cd.png)

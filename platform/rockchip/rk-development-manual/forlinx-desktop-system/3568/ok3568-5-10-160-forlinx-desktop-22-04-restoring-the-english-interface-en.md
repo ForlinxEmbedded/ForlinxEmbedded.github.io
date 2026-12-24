@@ -39,7 +39,7 @@ LC_ALL=en_US
 LANGUAGE=en_US
 root@ok3568:~# sync
 root@ok3568:~# reboot
-```text
+```
 ## 3. Result
 
 ![English desktop interface](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-restoring-the-english-interface-en/1751523487698_96f46890_1212_4650_88de_c02b30a1b650.png)

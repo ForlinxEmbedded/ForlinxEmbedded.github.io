@@ -62,7 +62,7 @@ mmcblk0
 └─mmcblk0p8                                                      96.2G     0% /userdata
 mmcblk0boot0
 mmcblk0boot1
-```text
+```
 ### 1.2 Formatting the USB Drive as NTFS
 
 There are several ways to format; two examples:
@@ -72,10 +72,10 @@ There are several ways to format; two examples:
 
 ```text
 umount /run/media/sda1
-```text
+```
 ```text
 mkfs.ntfs -F -Q /dev/sda1
-```text
+```
 ### 1.3 Copying ntfs-3g to the USB Drive
 
 Download and extract the attached archive; the `ntfs-3g` file is the statically compiled tool. Copy it to the NTFS USB drive and plug the drive into the development board.
@@ -88,13 +88,13 @@ Download and extract the attached archive; the `ntfs-3g` file is the statically 
 
 ```text
 root@RK3588:/#
-```text
+```
 - Ways to enter Recovery mode:
   1. After the system starts, or from the U-Boot command line, run the following over the debug serial port and wait for reboot into Recovery mode:
 
 ```text
 reboot recovery
-```text
+```
   2. Keep the board's `typec0` port disconnected from the Windows PC, hold the board's Recovery button while powering on, and wait for Recovery mode to start.
 
 ### 2.2 Remounting the USB Drive with ntfs-3g
@@ -117,19 +117,19 @@ none on /sys/kernel/config type configfs (rw,relatime)
 adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
 /dev/block/by-name/userdata on /userdata type ext2 (rw,nodev,noatime,nodiratime)
 /dev/sda1 on /media/udisk0 type ntfs (ro,nodev,noexec,noatime,nodiratime,uid=0,gid=0,fmask=0177,dmask=077,nls=utf8,errors=continue,mft_zone_multiplier=1)
-```text
+```
 Because it is read-only, copy `ntfs-3g` from the USB drive to `/bin` and grant execute permission:
 
 ```text
 cp /media/udisk0/ntfs-3g /bin/
 chmod +x /bin/ntfs-3g
-```text
+```
 Unmount the USB drive and remount it read-write with `ntfs-3g`:
 
 ```text
 umount /media/udisk0
 /bin/ntfs-3g /dev/sda1 /media/udisk0
-```text
+```
 Check with `mount` again; the partition is now mounted read-write:
 
 ```text
@@ -148,7 +148,7 @@ none on /sys/kernel/config type configfs (rw,relatime)
 adb on /dev/usb-ffs/adb type functionfs (rw,relatime)
 /dev/block/by-name/userdata on /userdata type ext2 (rw,nodev,noatime,nodiratime)
 /dev/sda1 on /media/udisk0 type fuseblk (rw,relatime,user_id=0,group_id=0,allow_other,blksize=4096)
-```text
+```
 ### 2.3 Mounting the File System Partition
 
 Create a mount folder and mount the board's file system partition for export:
@@ -156,7 +156,7 @@ Create a mount folder and mount the board's file system partition for export:
 ```text
 mkdir /mnt/rootfs
 mount /dev/mmcblk0p6 /mnt/rootfs
-```text
+```
 Then run `df -m` to confirm `/dev/mmcblk0p6` is mounted:
 
 ```text
@@ -169,25 +169,25 @@ tmpfs                            7946     1      7945   1% /run
 /dev/block/by-name/userdata    102013   290     98583   1% /userdata
 /dev/sda1                       59999   160     59840   1% /media/udisk0
 /dev/mmcblk0p6                  14055  3006     10432  23% /mnt/rootfs
-```text
+```
 ### 2.4 Creating an Image Partition on the USB Drive
 
 Create a blank image file on the USB drive to hold the board's file system. Size it based on the `Used` column of `df -m`: here the original system uses 3006 MB; divide by 0.8 and round up: 3006 / 0.8 ≈ 3758, so `count` should be at least 3758:
 
 ```text
 dd if=/dev/zero of=/media/udisk0/rootfs.img bs=1M count=3758
-```text
+```
 Format the image as ext4:
 
 ```text
 mkfs.ext4 -F -L linuxroot /media/udisk0/rootfs.img
-```text
+```
 Create a mount folder and mount the image:
 
 ```text
 mkdir /media/udisk0/rootfs
 mount /media/udisk0/rootfs.img /media/udisk0/rootfs
-```text
+```
 The reported image size may differ slightly from the configured size because of reserved blocks; this is normal:
 
 ```text
@@ -201,21 +201,21 @@ tmpfs                            7946     1      7945   1% /run
 /dev/sda1                       59999  3918     56082   7% /media/udisk0
 /dev/mmcblk0p6                  14055  3006     10432  23% /mnt/rootfs
 /dev/loop0                       3621     1      3417   1% /media/udisk0/rootfs
-```text
+```
 ### 2.5 Exporting the File System
 
 If all previous commands were executed as shown, run the following to archive `/mnt/rootfs` into `/media/udisk0/rootfs`, exporting the file system to the USB drive:
 
 ```text
 cd /mnt/rootfs && tar -cpf - . | (cd /media/udisk0/rootfs && tar -xpf -)
-```text
+```
 When the export finishes, run `sync` to flush data to disk, then unmount the `rootfs.img` image and the USB drive in order:
 
 ```text
 sync
 umount /media/udisk0/rootfs
 umount /media/udisk0
-```text
+```
 ## 3. Reflashing the Exported Image
 
 1. You can take the exported image file to Windows and use the RK flashing tool to flash the corresponding partition directly.
@@ -223,7 +223,7 @@ umount /media/udisk0
 
 ```text
 dd if=/media/udisk0/rootfs.img of=/dev/mmcblk0p6 bs=4M status=progress conv=fsync
-```text
+```
 After reflashing, `df -h` shows an unexpected partition size; run `resize2fs` to reset it:
 
 ```text
@@ -240,10 +240,10 @@ tmpfs           7.8G   64K  7.8G   1% /tmp
 /dev/mmcblk0p8  100G  290M   97G   1% /userdata
 tmpfs           1.6G   36K  1.6G   1% /run/user/1000
 tmpfs           1.6G     0  1.6G   0% /run/user/0
-```text
+```
 ```text
 resize2fs /dev/mmcblk0p6
-```text
+```
 For details, see the Forlinx forum knowledge base article: [http://bbs.witech.com.cn/portal.php?mod=view&aid=1408](http://bbs.witech.com.cn/portal.php?mod=view&aid=1408)
 
 ## Notes
@@ -253,4 +253,4 @@ For details, see the Forlinx forum knowledge base article: [http://bbs.witech.co
 
 ```text
 dd if=/dev/mmcblk0p6 of=/media/udisk0/rootfs.img bs=4M status=progress conv=fsync
-```text
+```

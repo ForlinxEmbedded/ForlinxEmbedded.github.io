@@ -78,13 +78,13 @@ A: Configure `PATH`:
 
 ```text
 export PATH=$PATH:/home/forlinx/linux-3568/OK3568-linux-source/buildroot/output/OK3568/host/bin
-```text
+```
 Commands to cross-compile and run a program:
 
 ```text
 export PATH=/home/forlinx/3568/OK3568-linux-source/buildroot/output/OK3568/host/bin/:$PATH
 aarch64-linux-gcc test.c -o test
-```text
+```
 ### Q: Difference between `./build.sh buildroot` and a full build
 
 A: `./build.sh buildroot` generates only the file system image under `/OK3568-linux-source/buildroot/output/OK3568/images`.
@@ -106,12 +106,12 @@ A: First verify the MD5 of the archive against the MD5 we provide. A mismatch me
 
 ```text
 cat OK3568-linux-source.tar.bz2.a* > OK3568-linux-source.tar.bz2
-```text
+```
 Then extract the combined archive:
 
 ```text
 tar -xvf OK3568-linux-source.tar.bz2
-```text
+```
 ### Q: Android source compilation fails
 
 ![Android build error](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756740002_c7824a70_6f15_4104_b832_086115487ac6.png)
@@ -123,7 +123,7 @@ Note: Run the following two commands before compiling Android source:
 ```text
 source build/envsetup.sh
 lunch ok3568_r-userdebug
-```text
+```
 These configure temporary build environment variables tied to the current terminal window; if you open a new terminal, run them again.
 
 ### Q: The Android manual has no section on standalone flashing. Is standalone flashing unsupported?
@@ -142,33 +142,33 @@ Delete the `.OK3568-C-linux.dtb.dts.tmp.domain` file:
 
 ```text
 forlinx@ubuntu:~/OK3568-linux-source/kernel/arch/arm64/boot/dts/rockchip$ ls -a
-```text
+```
 ![Listing hidden files](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756822125_8d7e56c5_f0cb_4da5_8f71_fc4cf0859b9e.png)
 
 ```text
 forlinx@ubuntu:~/OK3568-linux-source/kernel/arch/arm64/boot/dts/rockchip$ rm .OK3568-C-linux.dtb.dts.tmp.domain
-```text
+```
 Rebuild the image:
 
 ```text
 forlinx@ubuntu:~/OK3568-linux-source$ ./build.sh
-```text
+```
 Incorrect voltage domain on Android:
 
 Delete the `.OK3568-C-android.dtb.dts.tmp.domain` file:
 
 ```text
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source/kernel/arch/arm64/boot/dts/rockchip$ ls -a
-```text
+```
 ![Listing hidden files in Android source](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/troubleshooting-source-compilation-errors-en/1729756871885_c29045fd_80a3_4439_b918_e91b2bf6c779.png)
 
 ```text
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source/kernel/arch/arm64/boot/dts/rockchip$ rm .OK3568-C-android.dtb.dts.tmp.domain
-```text
+```
 Rebuild the image:
 
 ```text
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source$ source build/envsetup.sh
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source$ lunch ok3568_r-userdebug
 forlinx@ubuntu:~/android-ok3568/OK3568-android11-source$ ./build.sh -UKAup
-```text
+```

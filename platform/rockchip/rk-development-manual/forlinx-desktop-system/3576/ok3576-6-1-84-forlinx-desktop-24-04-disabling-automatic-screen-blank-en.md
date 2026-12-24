@@ -51,16 +51,16 @@ Click **Settings → Xfce Screensaver → Lock Screen** and uncheck **Enable Loc
 
 ```text
 mv /etc/xdg/autostart/xfce4-screensaver.desktop /etc/xdg/autostart/xfce4-screensaver.desktop.bak
-```text
+```
 2. Disable automatic suspend:
 
 ```text
 xset s off
 xset -dpms
-```text
+```
 Check the result:
 
 ```text
 xset q | grep "DPMS is"
-```text
+```
 If the output shows `Disabled`, the configuration succeeded.

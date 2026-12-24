@@ -27,7 +27,7 @@ Dump the resolution and status of all current displays:
 
 ```text
 cat /sys/kernel/debug/dri/0/summary
-```text
+```
 Adjust hue, saturation, contrast, and brightness:
 
 ```text
@@ -35,7 +35,7 @@ modetest -M rockchip -a -w 150:hue:50
 modetest -M rockchip -a -w 150:saturation:50
 modetest -M rockchip -a -w 150:contrast:50
 modetest -M rockchip -a -w 150:brightness:50
-```text
+```
 Hue can also be changed directly in the driver: `kernel/drivers/gpu/drm/rockchip/rockchip_drm_drv.c`.
 
 ## 2. HDMI
@@ -70,4 +70,4 @@ modetest -w 411:color_depth:10
 
 # Get the current format of the corresponding HDMI_RX
 v4l2-ctl -d /dev/video59 --get-fmt-video
-```text
+```

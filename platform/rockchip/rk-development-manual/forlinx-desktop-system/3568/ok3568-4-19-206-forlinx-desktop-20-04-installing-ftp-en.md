@@ -27,17 +27,17 @@ Install the SSH server:
 
 ```text
 forlinx@ubuntu:~$ sudo apt-get install openssh-server
-```text
+```
 Check the SSH version:
 
 ```text
 forlinx@ubuntu:~$ ssh -V
-```text
+```
 Start the SSH service:
 
 ```text
 forlinx@ubuntu:~$ sudo service ssh start
-```text
+```
 Connect with an SFTP client:
 
 ![SFTP connection 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554316732_d1b29592_d340_4389_8b53_af10bb672365.webp)
@@ -52,23 +52,23 @@ Enable the FTP service on Ubuntu:
 
 ```text
 sudo apt-get install vsftpd
-```text
+```
 Edit the configuration file:
 
 ```text
 sudo vi /etc/vsftpd.conf
-```text
+```
 Enable:
 
 ```text
 local_enable=YES
 write_enable=YES
-```text
+```
 Restart the FTP service:
 
 ```text
 sudo /etc/init.d/vsftpd restart
-```text
+```
 ![FTP service running](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ftp-en/1719554317196_a0d50cf8_5eb2_4600_9fc2_418230bf2b24.webp)
 
 ## 3. Concepts

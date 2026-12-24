@@ -46,7 +46,7 @@ root@ok3588:~/rktoolkit# ls
 LICENSE   io    libvendor_storage.o  sample_vendor_lib    update.c     update_recv.o     vendor_storage.h
 Makefile  io.c  minimad.c            sample_vendor_lib.o  update.o     vendor_storage    vendor_storage.o
 debian    io.o  sample               update               update_recv  vendor_storage.c
-```text
+```
 ## 1.2 Creating Symlinks
 
 In Recovery mode, the upgrade identifies and writes firmware data through the device's partition nodes.
@@ -64,7 +64,7 @@ root@ok3588:/dev/block# mkdir by-name
 root@ok3588:/dev/block# ls
 179:0  179:2  179:32  179:5  179:64  179:8  254:0  7:1  7:3  7:5  7:7
 179:1  179:4  179:6  179:7  1:0    7:0    7:2  7:4  7:6  by-name
-```text
+```
 ```text
 root@ok3588:/dev/block# cd by-name/
 root@ok3588:/dev/block/by-name# ls
@@ -78,7 +78,7 @@ root@ok3588:/dev/block/by-name# ln -s ../../mmcblk0p1 uboot
 root@ok3588:/dev/block/by-name# ln -s ../../mmcblk0p8 userdata
 root@ok3588:/dev/block/by-name# ls
 backup  boot  misc  oem  recovery  rootfs  uboot  userdata
-```text
+```
 ## 1.3 Local Firmware Upgrade
 
 ```text
@@ -104,7 +104,7 @@ root@RK3588:/#
 
 root@ok3588:/# uname -a
 Linux ok3588 5.10.66-rt53-g802f9f797966-dirty #42 SMP Thu Apr 3 10:55:34 CST 2025 aarch64 GNU/Linux
-```text
+```
 The above uses the tool built from source. On a Linux system, you can directly run `update ota /userdata/update.img`.
 
 ### Image Path Requirements
@@ -114,4 +114,4 @@ The image to be upgraded must be placed in the `/userdata` directory and named `
 ```text
 /userdata/update.img                    # Default
 /userdata/<any-subdirectory>/xxx.img    # Prefix match; can be placed anywhere on the same partition
-```text
+```

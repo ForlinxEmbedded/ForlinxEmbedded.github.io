@@ -36,13 +36,13 @@ Extract the Maven archive under `/opt` and move it to `/usr/local`:
 ```text
 root@localhost:/opt# tar xvf apache-maven-3.9.10-bin.tar.gz
 root@localhost:/opt# mv apache-maven-3.9.10 /usr/local/
-```text
+```
 Install Java:
 
 ```text
 root@localhost:/usr# apt update
 root@localhost:/usr# apt install openjdk-11-jdk
-```text
+```
 Edit `/etc/profile` and add the following lines at the end:
 
 ```text
@@ -50,12 +50,12 @@ export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-arm64
 export PATH=$JAVA_HOME/bin:$PATH
 export MAVEN_HOME=/usr/local/apache-maven-3.9.10
 export PATH=$MAVEN_HOME/bin:$PATH
-```text
+```
 Save and exit, then apply the environment:
 
 ```text
 source /etc/profile
-```text
+```
 Edit the Maven configuration file `/usr/local/apache-maven-3.9.10/conf/settings.xml` to use the Aliyun mirror:
 
 ```text
@@ -65,7 +65,7 @@ Edit the Maven configuration file `/usr/local/apache-maven-3.9.10/conf/settings.
     <name>aliyun maven</name>
     <url>http://maven.aliyun.com/nexus/content/groups/public/</url>
 </mirror>
-```text
+```
 Verification:
 
 ![Maven version output](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-installing-maven-en/1753841242284_3ab840da_ea6d_4c7b_882d_a5a509a3bd03.png)

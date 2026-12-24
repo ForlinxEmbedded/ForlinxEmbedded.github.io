@@ -27,7 +27,7 @@ Create `/etc/systemd/system/fltest-watchdogrestart.service`:
 
 ```text
 vi /etc/systemd/system/fltest-watchdogrestart.service
-```text
+```
 Write the following content (adjust parameters as needed):
 
 ```text
@@ -45,7 +45,7 @@ Restart=no
 
 [Install]
 WantedBy=multi-user.target
-```text
+```
 **Parameter descriptions:**
 
 - `After=network.target`: ensures basic services such as networking have started (remove this or change to `basic.target` if the program does not depend on the network).
@@ -63,7 +63,7 @@ sudo systemctl enable fltest-watchdogrestart.service
 
 # Optional: start the service immediately for testing
 sudo systemctl start fltest-watchdogrestart.service
-```text
+```
 ## 3. Check the Service Status
 
 ```text
@@ -72,4 +72,4 @@ sudo systemctl is-enabled fltest-watchdogrestart.service
 
 # Check the current status (running, logs, etc.)
 sudo systemctl status fltest-watchdogrestart.service
-```text
+```

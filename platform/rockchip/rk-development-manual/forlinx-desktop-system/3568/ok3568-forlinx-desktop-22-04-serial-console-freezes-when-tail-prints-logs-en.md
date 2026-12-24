@@ -46,7 +46,7 @@ Redirect the log output to a text file and view it with `cat`, or use `journalct
 ```text
 forlinx@OK3568-C-buildroot:~# sudo tail /var/log/kern.log > /tmp/tail.log
 forlinx@OK3568-C-buildroot:~# cat /tmp/tail.log
-```text
+```
 ### 3.3 Manually enlarge the buffer
 
 Ubuntu 22.04 does not support `pipesz` for directly modifying the pipe buffer size. Instead, install the intermediate buffering tool `buffer` to allocate a larger buffer for the command.
@@ -55,9 +55,9 @@ Install `buffer`:
 
 ```text
 forlinx@OK3568-C-buildroot:~# sudo apt install buffer
-```text
+```
 The command now prints normally. The two parameters of `buffer` specify the input and output buffer sizes:
 
 ```text
 forlinx@OK3568-C-buildroot:~# sudo tail /var/log/kern.log | buffer -s 256k -S 256k
-```text
+```

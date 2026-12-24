@@ -63,7 +63,7 @@ Example — 16 GB eMMC:
 ```text
 No optimization:  16G * 90% * 3000 / 6  =  7200G   → 1G/day = 7200 days ≈ 19.7 years
 Optimized:        16G * 90% * 3000 / 2  = 21600G   → 1G/day = 21600 days ≈ 59.1 years
-```text
+```
 #### Calculating the Write Amplification Factor
 
 Obtain `Flash total write` and `Host total write` from the eMMC health information. Most eMMCs expose health information through a CMD command, though commands and output formats differ by brand.

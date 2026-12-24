@@ -47,12 +47,12 @@ The board must have internet access: set the IP address, connect the Ethernet ca
 
 ```text
 apt update
-```text
+```
 2. Ensure UTF-8 support:
 
 ```text
 locale
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164986154_f30fbb62_9519_4f6d_8185_586273cf7f9d.webp)
 
 ```text
@@ -61,38 +61,38 @@ locale-gen en_US en_US.UTF-8
 update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 export LANG=en_US.UTF-8
 locale
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164986359_206cd6c9_eac3_46e9_ac68_27f6044797cd.webp)
 
 3. Install the following tools (enter `y` when prompted):
 
 ```text
 apt install curl gnupg2 lsb-release aptitude
-```text
+```
 4. Add the public key:
 
 ```text
 curl http://repo.ros2.org/repos.key | sudo apt-key add -
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164986537_36db8869_6e4b_441c_a6ef_2a99f23b5e03.webp)
 
 5. Add the ROS 2 repository:
 
 ```text
 sudo sh -c 'echo "deb http://packages.ros.org/ros2/ubuntu `lsb_release -cs` main" > /etc/apt/sources.list.d/ros2-latest.list'
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164986752_146d69ea_2b4d_42c7_8f9a_384226153672.webp)
 
 Update the package index:
 
 ```text
 apt update
-```text
+```
 6. Install the ROS 2 desktop version:
 
 ```text
 apt install ros-foxy-desktop
-```text
+```
 Dependency installation errors may occur:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164986945_3d94f2e1_0c44_42e5_a237_e9affef0dafe.webp)
@@ -101,7 +101,7 @@ Use `aptitude` to resolve dependencies:
 
 ```text
 aptitude install ros-foxy-depthimage-to-laserscan
-```text
+```
 The command displays options:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164987113_2b093fbb_f339_4349_9549_756dca987b47.webp)
@@ -114,7 +114,7 @@ Accept this solution, select `y` for subsequent prompts, and wait for installati
 
 ```text
 apt install ros-foxy-desktop
-```text
+```
 Check whether any dependencies still cannot be installed; if so, resolve them as above. For example:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164987459_c1bc928b_6971_431b_be28_e9e88f553d97.webp)
@@ -133,7 +133,7 @@ Then re-run:
 
 ```text
 apt install ros-foxy-desktop
-```text
+```
 If there are no errors, select `y` for any prompts until installation completes.
 
 If the following error occurs:
@@ -144,19 +144,19 @@ Install with `aptitude` instead:
 
 ```text
 aptitude install ros-foxy-desktop
-```text
+```
 Follow the same selection procedure **until `ros-foxy-desktop [Not Installed]` no longer appears under Keep**, then select `y` until installation finishes.
 
 7. Set the environment variable after installation:
 
 ```text
 source /opt/ros/foxy/setup.bash
-```text
+```
 Run a sample program to check the installation:
 
 ```text
 ros2 run demo_nodes_cpp talker
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164988624_45f7fbe2_6034_4311_94f1_dbbc951125a3.webp)
 
 ## 3. Verification
@@ -165,7 +165,7 @@ Open another terminal and remotely log in to the development board. After sourci
 
 ```text
 ros2 run demo_nodes_cpp listener
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-ros-2-en/1723164988789_796bb828_8fa5_40d1_89b4_f0d463334676.webp)
 
 It receives the messages sent by `talker`.

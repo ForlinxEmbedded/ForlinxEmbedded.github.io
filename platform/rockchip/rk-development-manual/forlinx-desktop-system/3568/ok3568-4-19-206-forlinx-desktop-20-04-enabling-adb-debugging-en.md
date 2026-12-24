@@ -64,7 +64,7 @@ tar: ./usr/bin: time stamp 2024-07-19 14:38:56 is 42478009.406301116 s in the fu
 tar: ./usr: time stamp 2024-07-19 14:40:09 is 42478082.403024533 s in the future
 forlinx@ok3568:~$ sync
 forlinx@ok3568:~$ sudo reboot
-```text
+```
 ## 2. Verification
 
 1. Install the ADB debugging tool on the PC.
@@ -90,7 +90,7 @@ adbd.tar.bz2  build.sh        home             oem   run     userdata
 apps          debian-base.sh  lib              opt   sbin    usr
 bin           dev             lost+found       proc  srv     var
 boot          etc             media            root  sys
-```text
+```
 Development board side:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-enabling-adb-debugging-en/1743414398077_75effbe3_5fcd_4c23_bed1_401b4a5adbed.png)

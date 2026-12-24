@@ -37,7 +37,7 @@ Obtain the `.deb` package, then run the following commands in a terminal:
 
 ```text
 sudo apt install fcitx fcitx-table-wbpy
-```text
+```
 Reboot the development board after installing fcitx.
 
 Open **Language Support** in Settings (on first launch the system may prompt that the installation is incomplete; confirm the installation).
@@ -56,12 +56,12 @@ In a terminal, run `sudo dpkg -i sogoupinyin` and press Tab to auto-complete the
 
 ```text
 sudo apt-get install qtvirtualkeyboard5-examples qml-module-qtquick-window2 qml-module-qt-labs-folderlistmodel qml-module-qtquick-layouts
-```text
+```
 After the command completes, run the virtual keyboard test demo:
 
 ```text
 /usr/lib/aarch64-linux-gnu/qt5/examples/virtualkeyboard/basic/basic
-```text
+```
 The result is shown below:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-a-chinese-input-method-en/1718802387036_b1b97490_2bce_4c42_bec3_a65391ebd1b2.webp)

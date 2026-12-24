@@ -34,7 +34,7 @@ forlinx@ubuntu20:~/3576/ubuntu24/OK3576-linux6.1.84-source/ubuntu$ mkdir rootfs
 forlinx@ubuntu20:~/3576/ubuntu24/OK3576-linux6.1.84-source/ubuntu$ sudo mount noble-rootfs.img rootfs/
 [sudo] password for forlinx:
 forlinx@ubuntu20:~/3576/ubuntu24/OK3576-linux6.1.84-source/ubuntu$ cd rootfs/
-```text
+```
 ### 1.2 Create the New User
 
 Use `chroot` to mount the file system image into the local VM environment:
@@ -89,7 +89,7 @@ Enter the new value, or press ENTER for the default
 Is the information correct? [Y/n] y
 info: Adding new user `csh' to supplemental / extra groups `users' ...
 info: Adding user `csh' to group `users' ...
-```text
+```
 ### 1.3 Verify in the Source
 
 ```text
@@ -100,7 +100,7 @@ csh@ubuntu20:/$ ls
 # Press Ctrl+D to exit chroot, then unmount rootfs and perform a full build
 forlinx@ubuntu20:~/nas/3576/ubuntu24/OK3576-linux6.1.84-source/ubuntu/rootfs$ cd ..
 forlinx@ubuntu20:~/nas/3576/ubuntu24/OK3576-linux6.1.84-source/ubuntu$ sudo umount rootfs
-```text
+```
 ## 2. Verification on the Development Board
 
 Flash the system and enter the login screen. After entering the account and password, the command-line user name changes to `csh`, indicating the change succeeded.

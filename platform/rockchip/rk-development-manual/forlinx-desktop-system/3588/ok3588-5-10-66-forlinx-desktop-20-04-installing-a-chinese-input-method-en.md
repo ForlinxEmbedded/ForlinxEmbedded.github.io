@@ -31,7 +31,7 @@ Connect the board to the network; this example uses Ethernet:
 root@ok3588:~# vi /etc/network/interfaces.d/eth0
 root@ok3588:~# ip addr flush dev eth0
 root@ok3588:~# systemctl restart networking.service
-```text
+```
 ### 2. Display Operations
 
 ![Screen step 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-66-forlinx-desktop-20-04-installing-a-chinese-input-method-en/1777538669494_5aa04a71_4283_4483_a6c3_c840087c190e.png)

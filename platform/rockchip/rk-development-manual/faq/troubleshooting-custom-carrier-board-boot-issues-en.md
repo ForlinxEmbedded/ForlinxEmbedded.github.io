@@ -42,29 +42,29 @@ The blue LED is a heartbeat indicator. If the kernel boots and the system runs n
 7. Check whether the SoM connector is seated properly.
 8. Check the debug port and debug cable. If your design does not include PCIe 3.0, try a test image with that function disabled and observe the SoM heartbeat LED. If the heartbeat LED blinks normally, the issue lies with the debug serial port.
 
-## RK3568
+### RK3568
 
-### Q: FET3568 SoMs from earlier batches boot normally, but new batches fail to boot or crash during operation
+#### Q: FET3568 SoMs from earlier batches boot normally, but new batches fail to boot or crash during operation
 
 First check whether you are using the latest software package. If not, download the latest software from the "Downloads" section of the Forlinx forum (`RK3568 Downloads`, `XXX Development Board Product Release Record`) and upgrade all software. If a full upgrade is not possible, try upgrading `rkbin` alone. See "Recommendation to Upgrade rkbin to the Latest Version".
 
-### Q: FET3568-C SoM fails to boot on fast power cycles
+#### Q: FET3568-C SoM fails to boot on fast power cycles
 
 When the PMIC sees the 5 V supply drop to 4.5 V and then rise rapidly, it may stop generating downstream power rails. Add a slow-start circuit on the carrier board in the hardware design.
 
-### Q: FET3568-C SoM occasionally fails to boot or prints "Please Contact Forlinx" after a WDT or reset-button reboot
+#### Q: FET3568-C SoM occasionally fails to boot or prints "Please Contact Forlinx" after a WDT or reset-button reboot
 
 You can work around this issue by fixing the CPU frequency to `performance` mode.
 
-### Q: FET3568-C SoM stalls at PCIe in the debug console and then reboots
+#### Q: FET3568-C SoM stalls at PCIe in the debug console and then reboots
 
 If PCIe 3.0 is not implemented on the carrier board, the RK3568 PCIe controller cannot detect the PCIe reference clock when enabled, which delays U-Boot watchdog feeding and eventually causes repeated reboots. Disable PCIe 3.0 in the kernel device tree if the carrier board does not implement it.
 
 If PCIe 3.0 is implemented and the issue still occurs, check the PCIe reference clock circuit.
 
-## RK3588
+### RK3588
 
-### Q: FET3588 SoM stalls in the kernel stage after power-on
+#### Q: FET3588 SoM stalls in the kernel stage after power-on
 
 Because PCIe 3.0 is not implemented and the watchdog is not enabled by default in U-Boot, boot stalls at the kernel PCIe stage. Disable PCIe 3.0 in the kernel device tree if the carrier board does not implement it.
 

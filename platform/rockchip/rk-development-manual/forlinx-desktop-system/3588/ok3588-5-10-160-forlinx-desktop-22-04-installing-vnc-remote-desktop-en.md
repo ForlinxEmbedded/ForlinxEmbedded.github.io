@@ -34,12 +34,12 @@ This manual describes how to install and configure a VNC server on Ubuntu 22.04.
 ```text
 sudo apt-get update
 sudo apt-get install -y x11vnc
-```text
+```
 Create a password (using `root` as an example):
 
 ```text
 sudo x11vnc -storepasswd
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761613322999_8ea728be_1dea_4d36_bcf2_9e3b0db827bf.png)
 
 ## 2. Installing LightDM
@@ -51,14 +51,14 @@ Install and switch to LightDM, select `lightdm` in the configuration screen, and
 ```text
 sudo apt install -y lightdm
 sudo dpkg-reconfigure lightdm
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761613455260_1345c7eb_1e25_4d67_bb02_5fe349df737a.png)
 
 ## 3. Enabling x11vnc at Boot
 
 ```text
 sudo vi /etc/systemd/system/x11vnc.service
-```text
+```
 Add the following to `x11vnc.service`:
 
 ```text
@@ -76,13 +76,13 @@ Restart=on-failure
 
 [Install]
 WantedBy=graphical.target
-```text
+```
 `/root/.vnc/passwd` is the password file created by the command above. After editing, run:
 
 ```text
 sync
 sudo reboot
-```text
+```
 After rebooting, the login screen changes:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761613967690_5d06bc58_a72e_4d95_8e10_e2e65493cca7.jpeg)
@@ -92,7 +92,7 @@ After rebooting, the login screen changes:
 ```text
 sudo systemctl start x11vnc
 sudo systemctl status x11vnc
-```text
+```
 ### 4.1 Checking with ps
 
 Run `ps -aux | grep x11vnc` to check whether the VNC service is running.
@@ -126,7 +126,7 @@ Run `x11vnc` directly without the service and without complex parameters to insp
 ```text
 killall x11vnc
 x11vnc -display :0 -nopw -forever -rfbport 5901
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772085205470_bb239c8a_25e6_4a1b_8a25_9063b03e358a.png)
 
 The key error is `XOpenDisplay(":0") failed.`, meaning the correct display was not found. Moreover, X11 uses **MIT-MAGIC-COOKIE** authentication, and `root` cannot read the desktop user `forlinx`'s `.Xauthority` by default.
@@ -139,29 +139,29 @@ With this display number, remote desktop works as the desktop user (`forlinx`); 
 
 ```text
 x11vnc -display :1 -nopw -forever -rfbport 5901
-```text
+```
 If you must start remote desktop from the serial console, first find the `Xauthority` path:
 
 ```text
 ps aux | grep Xorg
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772086986555_f745073b_2216_483a_96c3_90ee2ff421be.png)
 
 You see something like:
 
 ```text
 -auth /run/user/1000/gdm/Xauthority
-```text
+```
 Then start remote desktop with:
 
 ```text
 x11vnc -display :1 -auth /run/user/1000/gdm/Xauthority -rfbport 5901 -forever
-```text
+```
 ### Correcting the x11vnc Service
 
 ```text
 root@ok3576:~# sudo vi /etc/systemd/system/x11vnc.service
-```text
+```
 ```text
 [Unit]
 Description=x11vnc (Remote access)
@@ -177,7 +177,7 @@ Restart=on-failure
 
 [Install]
 WantedBy=graphical.target
-```text
+```
 Restart the service:
 
 ```text
@@ -187,7 +187,7 @@ root@ok3576:~# ps -aux | grep x11vnc
 root      150445  0.5  0.1  23292  6248 ?        Ss   14:27   0:00 /usr/bin/x11vnc -auth /run/user/1000/gdm/Xauthority -display :1 -rfbauth /root/.vnc/passwd -rfbport 5901 -forever -loop -noxdamage -repeat -shared -capslock -nomodtweak
 root      150446  3.0  1.0  97960 41708 ?        S    14:27   0:00 /usr/bin/x11vnc -auth /run/user/1000/gdm/Xauthority -display :1 -rfbauth /root/.vnc/passwd -rfbport 5901 -forever -loop -noxdamage -repeat -shared -capslock -nomodtweak
 root      150449  0.0  0.0   4728   608 ttyFIQ0  S+   14:27   0:00 grep --color=auto x11vnc
-```text
+```
 ### Supplement: Headless Mode
 
 `x11vnc` can also be used with no physical display connected.
@@ -207,7 +207,7 @@ root@ok3576:~# systemctl restart gdm3
 root@ok3576:~# who
 root     ttyFIQ0      2024-06-18 04:31
 forlinx  :0           2024-06-18 04:34 (:0
-```text
+```
 After determining the display number, edit `/etc/systemd/system/x11vnc.service`:
 
 ```text
@@ -225,7 +225,7 @@ Restart=on-failure
 
 [Install]
 WantedBy=graphical.target
-```text
+```
 At this point, starting `x11vnc` gives a black screen in the remote desktop:
 
 ```text
@@ -239,14 +239,14 @@ forlinx@ok3576:/root$ xrandr
 Screen 0: minimum 320 x 200, current 1024 x 768, maximum 16384 x 16384
 HDMI-1 disconnected primary (normal left inverted right x axis y axis)
 DP-1 disconnected (normal left inverted right x axis y axis)
-```text
+```
 On Ubuntu 20.04 + GNOME + GDM3, when all outputs are `disconnected`, GNOME does not actually enable framebuffer rendering, so the compositor outputs nothing and VNC sees a black screen.
 
 #### Solution: Install the Dummy Driver
 
 ```text
 apt install xserver-xorg-video-dummy
-```text
+```
 Create `/etc/X11/xorg.conf` with:
 
 ```text
@@ -277,12 +277,12 @@ Section "ServerLayout"
     Identifier  "DummyLayout"
     Screen      "DummyScreen"
 EndSection
-```text
+```
 Restart GDM3:
 
 ```text
 systemctl restart gdm3
-```text
+```
 [View the Yuque card](https://www.yuque.com/docs/183194533#O5tsT)
 
 Then run `systemctl restart x11vnc` again.

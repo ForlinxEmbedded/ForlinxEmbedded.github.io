@@ -81,7 +81,7 @@ Connection successful
 [CHG] Device 74:38:22:91:0D:AF UUIDs: 00001105-0000-1000-8000-00805f9b34fb
 ... (additional UUID entries omitted) ...
 [Customer Service Phone]# exit
-```text
+```
 Then open **Settings → Personal Hotspot → Bluetooth Tethering** on the phone and turn it on.
 
 ### 2.2 Checking the Connection Configuration
@@ -119,7 +119,7 @@ p2p-dev-mlan0      wifi-p2p  unmanaged     --
 root@ok3588:~# cat /etc/NetworkManager/conf.d/allow-ethernet.conf
 [keyfile]
 unmanaged-devices=*,except:interface-name:mlan0;except:type:gsm,except:type:cdma,except:type:ethernet
-```text
+```
 These three commands show that:
 
 1. The `bluetoothd` service created the connection entry automatically.
@@ -168,4 +168,4 @@ PING www.a.shifen.com (220.181.111.232) from 192.168.44.186 bnep0: 56(84) bytes 
 64 bytes from 220.181.111.232 (220.181.111.232): icmp_seq=3 ttl=51 time=68.9 ms
 64 bytes from 220.181.111.232 (220.181.111.232): icmp_seq=4 ttl=51 time=79.1 ms
 64 bytes from 220.181.111.232 (220.181.111.232): icmp_seq=5 ttl=51 time=72.3 ms
-```text
+```

@@ -45,7 +45,7 @@ From the source code, the `userdata` image size is 199 MB. Allocating too little
 
 ```text
 CMDLINE: mtdparts=:0x00002000@0x00004000(uboot),0x00002000@0x00006000(misc),0x00020000@0x00008000(boot),0x00080000@0x00028000(recovery),0x00010000@0x000A8000(logo),0x00160000@0x000B8000(userdata),0x00040000@0x00258000(oem),-@0x00298000(rootfs:grow)
-```text
+```
 The memory allocation after a full build and flash is shown below:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761636995098_1782ebb7_a00e_4467_b9c0_dff622aa0812.png)
@@ -58,7 +58,7 @@ Edit the partition table to remove the `oem` and `userdata` partitions and make 
 
 ```text
 CMDLINE: mtdparts=:0x00002000@0x00004000(uboot),0x00002000@0x00006000(misc),0x00020000@0x00008000(boot),0x00080000@0x00028000(recovery),0x00010000@0x000A8000(logo),-@0x000B8000(rootfs:grow)
-```text
+```
 Mount the file system, comment out the last two lines in `fstab` that check the `oem` and `userdata` partitions, and then unmount it:
 
 ```text
@@ -66,12 +66,12 @@ forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ mkdir rootfs
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ sudo mount noble-rootfs.img rootfs
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ cd rootfs/
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu/rootfs$ sudo vi etc/fstab
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761638842697_689e2ff2_0630_441c_bbe5_7299473c3f6b.png)
 
 ```text
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ sudo umount rootfs
-```text
+```
 Result after modification:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761640043339_beb3a565_25f0_46bb_beb9_1087ca4d8194.png)

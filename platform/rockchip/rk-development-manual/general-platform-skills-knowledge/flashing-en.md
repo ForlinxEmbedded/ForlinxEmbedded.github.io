@@ -70,7 +70,7 @@ Write the corresponding partition image to its partition. Query partitions with:
 
 ```text
 fdisk -l
-```text
+```
 ![Partition list from fdisk -l](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1718722592880_e51a346d_8e43_419f_ab09_f9da93b99d61.png)
 
 Example mapping: `uboot -> mmcblk0p1`, `boot -> mmcblk0p3`. To flash `boot.img`:
@@ -79,7 +79,7 @@ Example mapping: `uboot -> mmcblk0p1`, `boot -> mmcblk0p3`. To flash `boot.img`:
 dd if=boot.img of=/dev/mmcblk0p3 conv=fsync
 sync
 reboot
-```text
+```
 Run `sync` to flush the data and `reboot` for the change to take effect.
 
 > **Notes:**
@@ -106,7 +106,7 @@ mtd_debug erase /dev/mtd2 0 0x00a00000 # Erase the partition
 ls -l boot.img # Check the size of boot.img
 -rw------- 1 root root 9975808 Jan  1 00:09 boot.img
 mtd_debug write /dev/mtd2 0 9975808 ./boot.img # Overwrite the partition
-```text
+```
 > **Note:** Do not use this method to flash `rootfs`.
 >
 > Use case: no OTG interface available, and you want to overwrite only the U-Boot or boot partition to update U-Boot, the device tree, or a driver.
@@ -126,7 +126,7 @@ fastboot devices           # Confirm the device is connected
 fastboot flash boot boot.img
 # Include the full path to boot.img, or run from the directory containing boot.img
 fastboot reboot            # Boot normally after flashing completes
-```text
+```
 ![Fastboot flashing](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/flashing-en/1719738722792_321d73d1_2272_4067_a55e_75736aba039e.png)
 
 > **RK3399: Unlocking Fastboot**

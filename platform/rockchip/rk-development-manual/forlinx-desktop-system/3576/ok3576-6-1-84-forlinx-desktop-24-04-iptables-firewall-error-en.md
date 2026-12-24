@@ -36,7 +36,7 @@ Oct 28 01:25:06 ok3576-ubuntu24.04 dockerd[3187]: time="2025-10-28T01:25:06.6146
       Oct 28 01:25:06 ok3576-ubuntu24.04 systemd[1]: Failed to start docker.service - Docker Application Container Engine.
       Oct 28 01:25:08 ok3576-ubuntu24.04 systemd[1]: docker.service: Failed with result 'exit-code'.
       Oct 28 01:25:08 ok3576-ubuntu24.04 systemd[1]: Failed to start docker.service - Docker Application Container Engine.
-```text
+```
 ## 2. Solution
 
 There are two causes for the iptables error: (1) required kernel modules are not loaded, and (2) Ubuntu 24.04 uses `nftables` rather than `iptables` as the default firewall backend.
@@ -53,10 +53,10 @@ CONFIG_NF_TABLES_IPV6=y
 # Then switch iptables to the legacy firewall backend
 sudo update-alternatives --set iptables /usr/sbin/iptables-legacy
 sudo update-alternatives --set ip6tables /usr/sbin/ip6tables-legacy
-```text
+```
 ## 3. Related Commands
 
 ```text
 # List all current rules
 iptables -t nat -L -n -v
-```text
+```

@@ -38,7 +38,7 @@ usr/
 usr/bin/
 usr/bin/usbdevice
 usr/bin/adbd
-```text
+```
 3. Run `sync` to save and reboot.
 
 ## 3. Verification
@@ -49,7 +49,7 @@ usr/bin/adbd
 root@localhost:/# ps -ef | grep adbd
 root         971     969  0 03:52 ?        00:00:00 /usr/bin/adbd
 root        2395    2367  0 03:56 ttyFIQ0  00:00:00 grep --color=auto adbd
-```text
+```
 2. Perform ADB debugging from the PC:
    - Install ADB debugging tools on the PC.
    - Connect the PC and the board's Type-C port with a USB 3.0 data cable and open a command prompt.

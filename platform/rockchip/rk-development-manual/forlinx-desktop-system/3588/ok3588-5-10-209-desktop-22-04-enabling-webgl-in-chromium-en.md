@@ -27,7 +27,7 @@ The procedure for enabling WebGL in Chromium is the same on OK3588 Forlinx Deskt
 
 ```text
 chrome://flags
-```text
+```
 Press Enter to open the experimental features page.
 
 2. Search for **WebGL** or **Override**, and set the following three options:
@@ -46,7 +46,7 @@ Other options can be adjusted as needed.
 
 ```text
 chrome://gpu
-```text
+```
 Check that the following items show **Hardware accelerated**:
 
    - WebGL
@@ -72,10 +72,10 @@ While the test is running, observe GPU utilization:
 
 ```text
 watch -n 1 "cat /sys/devices/platform/fb000000.gpu/devfreq/fb000000.gpu/load"
-```text
+```
 Output similar to the following is expected:
 
 ```text
 100@300000000Hz
-```text
+```
 This indicates **100%** GPU utilization at a clock locked to 300 MHz (or higher), confirming that rendering has been offloaded to the GPU.

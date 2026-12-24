@@ -70,27 +70,27 @@ TimedLoginDelay = 10
 # More verbose logs
 # Additionally lets the X server dump core if it crashes
 #Enable=true
-```text
+```
 ```text
 tar -cvf forlinx.tar /home/forlinx/
-```text
+```
 The file system in the source is at `SDK/ubuntu/rootfs.img`. Mount it, extract `forlinx.tar` into the corresponding path, unmount it, and rebuild `update.img` as described in the user compilation manual.
 
 In the source, enter `SDK/ubuntu/` and copy `forlinx.tar` there:
 
 ```text
 mkdir target
-```text
+```
 ```text
 sudo mount rootfs.img target/
-```text
+```
 ```text
 sudo rm -rf target/home/forlinx/
 sudo tar xvf forlinx.tar -C target/home/
-```text
+```
 ```text
 sudo umount target
-```text
+```
 ## 2. Rotating with xrandr
 
 **Note:** This method applies only to the X11 display framework.
@@ -107,23 +107,23 @@ You can also set `WaylandEnable=false` in the GDM configuration so that a single
 [daemon]
 # Uncomment the line below to force the login screen to use Xorg
 WaylandEnable=false
-```text
+```
 ```text
 systemctl restart gdm3
-```text
+```
 Before using `xrandr`, confirm that the display framework is X11.
 
 Because the `/tmp/.X11-unix/X0` socket is accessible only to the currently logged-in user by default, run commands from a desktop terminal; if using the debug serial port, log in as `forlinx` first:
 
 ```text
 export DISPLAY=:0
-```text
+```
 ```text
 forlinx@ok3588:~$ xrandr
 Screen 0: minimum 320 x 200, current 1024 x 600, maximum 16384 x 16384
 DSI-1 connected primary 1024x600+0+0 (normal left inverted right x axis y axis) 0mm x 0mm
    1024x600      56.06*+
-```text
+```
 ### 2.2 Temporarily Allowing root to Access X11
 
 If logged in as `root`, connecting to the display is denied:
@@ -133,12 +133,12 @@ root@ok3588:~# export DISPLAY=:0
 root@ok3588:~# xrandr
 Authorization required, but no authorization protocol specified
 Can't open display :0
-```text
+```
 To temporarily grant `root` access to X11, run the following before `xrandr` (this temporary authorization is cleared on the next reboot):
 
 ```text
 sudo -u forlinx xhost +si:localuser:root
-```text
+```
 ```text
 root@ok3588:~# export DISPLAY=:0
 root@ok3588:~# sudo -u forlinx xhost +si:localuser:root
@@ -148,7 +148,7 @@ Screen 0: minimum 320 x 200, current 1024 x 600, maximum 16384 x 16384
 HDMI-1 disconnected (normal left inverted right x axis y axis)
 DSI-1 connected primary 1024x600+0+0 (normal left inverted right x axis y axis) 0mm x 0mm
    1024x600      56.06*+
-```text
+```
 To perform this automatically at boot, add a `.desktop` configuration:
 
 ```text
@@ -157,7 +157,7 @@ Type=Application
 Name=Allow root X access
 Exec=/usr/bin/xhost +si:localuser:root
 X-GNOME-Autostart-enabled=true
-```text
+```
 ### 2.3 Rotation Commands
 
 After configuring the environment, `xrandr` shows the display interfaces available on virtual desktop 0, depending on the VPs configured during U-Boot display selection:
@@ -192,7 +192,7 @@ Select  display
   a: primary display  => MIPI0
   b: primary display resolution => 1920x1080p60
   c: display type => <NULL>
-```text
+```
 ```text
 forlinx@ok3588:~$ export DISPLAY=:0
 forlinx@ok3588:~$ xrandr
@@ -203,7 +203,7 @@ DSI-1 connected primary 1024x600+0+0 (normal left inverted right x axis y axis) 
 DSI-2 connected 1024x600+1024+0 (normal left inverted right x axis y axis) 0mm x 0mm
    1024x600      56.06*+
 DP-1 disconnected (normal left inverted right x axis y axis)
-```text
+```
 Note that MIPI interfaces always report `connected`, whether or not a panel is attached, because MIPI timing parameters are initialized in the device tree and MIPI signals are output by default. HDMI and DP report `connected` only when a real display is attached, the hot-plug detect pin detects it, and EDID is read correctly.
 
 ```text
@@ -221,20 +221,20 @@ DSI-1 connected 1024x600+1920+0 (normal left inverted right x axis y axis) 0mm x
 DSI-2 connected 1024x600+2944+0 (normal left inverted right x axis y axis) 0mm x 0mm
    1024x600      56.06*+
 DP-1 disconnected (normal left inverted right x axis y axis)
-```text
+```
 Based on the `xrandr` output, rotate the target display:
 
 ```text
 xrandr --output DSI-1 --rotate left
-```text
+```
 ```text
 xrandr --output HDMI-1 --rotate right
-```text
+```
 The entire operation can also be performed with a single command:
 
 ```text
 sudo -u forlinx DISPLAY=:0 xrandr --output DSI-1 --rotate left
-```text
+```
 To rotate automatically at boot, add a `.desktop` configuration:
 
 ```text
@@ -242,5 +242,5 @@ To rotate automatically at boot, add a `.desktop` configuration:
 Name=Rotation
 Type=Application
 Exec=sudo -u forlinx DISPLAY=:0 xrandr --output DSI-1 --rotate left
-```text
+```
 To include this in `update.img`, mount the file system from the source and add the configuration there.

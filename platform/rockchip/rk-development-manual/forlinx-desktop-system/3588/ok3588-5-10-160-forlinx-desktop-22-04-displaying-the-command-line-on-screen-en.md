@@ -45,7 +45,7 @@ index 6623dea74f..2ceb783a19 100644
         };
  
         cspmu: cspmu@fd10c000 {
-```text
+```
 ### 1.2 Modifying the Kernel Configuration
 
 Edit `kernel/arch/arm64/configs/OK3588-Linux_defconfig` and add `CONFIG_FRAMEBUFFER_CONSOLE=y`:
@@ -61,7 +61,7 @@ index 70cacb0289..e19c20c97b 100644
  CONFIG_POSIX_MQUEUE=y
 +CONFIG_FRAMEBUFFER_CONSOLE=y
 \ No newline at end of file
-```text
+```
 Save and exit.
 
 ### 1.3 Rebuild the Kernel and Flash the Image
@@ -73,7 +73,7 @@ After the development board boots, run `systemctl set-default multi-user.target`
 ```text
 root@ok3588:~# systemctl set-default multi-user.target
 Created symlink /etc/systemd/system/default.target → /lib/systemd/system/multi-user.target.
-```text
+```
 This command disables the GDM desktop service.
 
 Reboot the development board to see the command line on the screen.

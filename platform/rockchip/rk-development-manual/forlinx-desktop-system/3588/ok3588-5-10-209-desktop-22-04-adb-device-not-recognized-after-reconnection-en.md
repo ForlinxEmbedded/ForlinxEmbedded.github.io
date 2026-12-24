@@ -31,19 +31,19 @@ Create `/etc/udev/rules.d/99-udc.rules`:
 
 ```text
 ACTION=="add", SUBSYSTEM=="typec", ENV{DEVTYPE}=="typec_partner", RUN+="/usr/local/bin/adb.sh"
-```text
+```
 Create `/usr/local/bin/adb.sh`:
 
 ```text
 #!/bin/bash
 sleep 0.3
 echo fc000000.usb > /sys/kernel/config/usb_gadget/rockchip/UDC
-```text
+```
 Set execute permission:
 
 ```text
 chmod 777 /usr/local/bin/adb.sh
-```text
+```
 Reboot, or reload the rules with `udevadm control --reload-rules`.
 
 ## 3. Quick Workaround
@@ -52,4 +52,4 @@ Without creating the udev rule, you can run the following command directly to re
 
 ```text
 echo fc000000.usb > /sys/kernel/config/usb_gadget/rockchip/UDC
-```text
+```

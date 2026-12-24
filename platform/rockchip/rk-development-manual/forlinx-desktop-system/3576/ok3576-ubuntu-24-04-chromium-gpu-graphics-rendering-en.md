@@ -30,22 +30,22 @@ Attachment: [libjpeg.so.62.3.rar](https://forlinx-book.yuque.com/attachments/yuq
 
 ```text
 cp /data/libjpeg.so.62.3.0 /usr/lib/aarch64-linux-gnu/
-```text
+```
 3.
 
 ```text
 ln -s /usr/lib/aarch64-linux-gnu/libjpeg.so.62.3.0 /usr/lib/aarch64-linux-gnu/libjpeg.so.62
-```text
+```
 4.
 
 ```text
 usermod -aG video forlinx
-```text
+```
 5.
 
 ```text
 usermod -aG render forlinx
-```text
+```
 6. **Reboot the development board!**
 
 7. Open the built-in Chromium Browser. If prompted for an account and password, enter `forlinx` / `forlinx`.
@@ -56,15 +56,15 @@ Test URLs:
 
 ```text
 https://webglsamples.org/aquarium/aquarium.html
-```text
+```
 ```text
 https://toolwa.com/vsbm/
-```text
+```
 Check GPU utilization:
 
 ```text
 watch -n 1 "cat /sys/devices/platform/27800000.gpu/devfreq/27800000.gpu/load"
-```text
+```
 ## Results
 
 ![GPU rendering test result 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-ubuntu-24-04-chromium-gpu-graphics-rendering-en/1781484177397_fcd0430c_6421_4abc_81d8_1d1b5abd1f73.png)

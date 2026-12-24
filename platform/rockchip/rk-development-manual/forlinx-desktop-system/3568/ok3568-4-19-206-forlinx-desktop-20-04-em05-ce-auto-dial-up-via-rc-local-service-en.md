@@ -41,7 +41,7 @@ System information:
 root@ok3568:~# cat /etc/issue
 Ubuntu 20.04.4 LTS \n \l
 root@ok3568:~#
-```text
+```
 ## 2.1 Testing the 4G Module
 
 Check whether the 4G module is detected:
@@ -55,7 +55,7 @@ Bus 004 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
 Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 Bus 003 Device 001: ID 1d6b:0001 Linux Foundation 1.1 root hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
-```text
+```
 Run a dial-up test:
 
 ```text
@@ -98,7 +98,7 @@ DHCPOFFER of 10.30.141.44 from 10.30.141.45
 DHCPREQUEST for 10.30.141.44 on usb0 to 255.255.255.255 port 67 (xid=0x2638fe4f)
 DHCPACK of 10.30.141.44 from 10.30.141.45 (xid=0x4ffe3826)
 bound to 10.30.141.44 -- renewal in 3534 seconds.
-```text
+```
 Network test:
 
 ```text
@@ -115,14 +115,14 @@ PING www.a.shifen.com (39.156.66.18) 56(84) bytes of data.
 7 packets transmitted, 7 received, 0% packet loss, time 6011ms
 rtt min/avg/max/mdev = 54.630/106.229/212.937/46.126 ms
 root@ok3568:~#
-```text
+```
 ## 2.2 Enabling Auto Dial-Up at Boot
 
 Check `/etc/rc.local`; the corresponding service is not present by default. Add `rc-local.service`:
 
 ```text
 sudo vim /etc/systemd/system/rc-local.service
-```text
+```
 Add the following content:
 
 ```text
@@ -141,12 +141,12 @@ SysVStartPriority=99
 
 [Install]
 WantedBy=multi-user.target
-```text
+```
 Enable the service:
 
 ```text
 sudo systemctl enable rc-local.service
-```text
+```
 Create `/etc/rc.local`:
 
 ```text
@@ -164,7 +164,7 @@ Create `/etc/rc.local`:
 # By default this script does nothing.
 
 exit 0
-```text
+```
 Create the 4G auto dial-up script `/etc/init.d/S994g_loader.sh`:
 
 ```text
@@ -181,7 +181,7 @@ Create the 4G auto dial-up script `/etc/init.d/S994g_loader.sh`:
 
 echo "EM05-CE Start"
 quectel-CM &
-```text
+```
 Execute the script from `/etc/rc.local`:
 
 ```text
@@ -201,7 +201,7 @@ Execute the script from `/etc/rc.local`:
 #echo "4g_start"
 /etc/init.d/S994g_loader.sh start
 exit 0
-```text
+```
 Run `sync` and reboot to test:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-rc-local-service-en/1729761816740_5c22591f_0245_4e54_80c6_a370ea631c8a.webp)

@@ -46,7 +46,7 @@ root@ok3588:~/rktoolkit# ls
 LICENSE   io    libvendor_storage.o  sample_vendor_lib    update.c     update_recv.o     vendor_storage.h
 Makefile  io.c  minimad.c            sample_vendor_lib.o  update.o     vendor_storage    vendor_storage.o
 debian    io.o  sample               update               update_recv  vendor_storage.c
-```text
+```
 ## 2. Create Symlinks
 
 Create a `by-name` directory under `/dev/block/` and add symbolic links.
@@ -62,7 +62,7 @@ root@ok3588:/dev/block# mkdir by-name
 root@ok3588:/dev/block# ls
 179:0  179:2  179:32  179:5  179:64  179:8  254:0  7:1  7:3  7:5  7:7
 179:1  179:3  179:4   179:6  179:7   1:0    7:0    7:2  7:4  7:6  by-name
-```text
+```
 Create the symlinks:
 
 ```text
@@ -78,7 +78,7 @@ root@ok3588:/dev/block/by-name# ln -s ../../mmcblk0p1 uboot
 root@ok3588:/dev/block/by-name# ln -s ../../mmcblk0p8 userdata
 root@ok3588:/dev/block/by-name# ls
 backup  boot  misc  oem  recovery  rootfs  uboot  userdata
-```text
+```
 ## 3. Perform the Local Firmware Upgrade
 
 ```text
@@ -104,5 +104,5 @@ root@RK3588:/#
 
 root@ok3588:/# uname -a
 Linux ok3588 5.10.66-rt53-g802f9f797966-dirty #42 SMP Thu Apr 3 10:55:34 CST 2025 aarch64 GNU/Linux
-```text
+```
 The example above uses the tool built from source. On a Linux system, you can run `update ota /userdata/update.img` directly. Note that the image to be upgraded must be placed in `/userdata` and must be named `update.img` (use the absolute path `/userdata/update.img` when running `./update ota /userdata/update.img`).

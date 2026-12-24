@@ -62,7 +62,7 @@ TimedLoginDelay = 10
 # More verbose logs
 # Additionally lets the X server dump core if it crashes
 #Enable=true
-```text
+```
 Behavior by setting:
 
 | AutomaticLoginEnable | TimedLoginEnable | Behavior |

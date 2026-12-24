@@ -46,7 +46,7 @@ If the log contains a message similar to:
 
 ```text
 MDIO device at address 1 is missing.
-```text
+```
 this indicates a mismatch between the PHY hardware address and the software configuration. Change the address to the general broadcast address `0`. Another cause is that the PHY RESET pin requires 3.3 V; configuring it as 1.8 V also triggers this error. Typical device tree configuration:
 
 ```text
@@ -57,14 +57,14 @@ this indicates a mismatch between the PHY hardware address and the software conf
     reg = <0x0>;
   };
 };
-```text
+```
 ## 2. DMA Initialization Failed (Clock Error)
 
 ```text
 rk_gmac-dwmac fe1c0000.ethernet: Failed to reset the dma
 rk_gmac-dwmac fe1c0000.ethernet eth0: stmmac_hw_setup: DMA engine initialization failed
 rk_gmac-dwmac fe1c0000.ethernet eth0: stmmac_open: Hw setup failed
-```text
+```
 On the hardware side, first measure whether the clock pin has a clock signal and whether its frequency and amplitude are normal. Check the following in particular:
 
 ### 2.1 Incorrect IOMUX
@@ -74,7 +74,7 @@ Check whether the clock pin IO multiplexing is correct:
 ```text
 find / -name pinmux-pins
 cat pinmux-pins
-```text
+```
 ### 2.2 Clock Direction or Configuration Does Not Match the Hardware
 
 Adjust the device tree according to [Rockchip_Developer_Guide_Linux_GMAC_Mode_Configuration_CN.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2024/pdf/45447432/1730362029590-84daed75-be6a-4b7b-8b58-be4367137fa3.pdf).
@@ -90,7 +90,7 @@ For example, for RGMII, first verify the 25 MHz clock, then check whether both T
 ```text
 busybox find / -name clk_summary
 cat clk_summary
-```text
+```
 ### 2.4 Clock Direction for a 100 Mbps PHY
 
 If the hardware configures the PHY clock as `input`, the GMAC clock in the SoC device tree must be configured as `output` (recommended), and vice versa.
@@ -117,12 +117,12 @@ First confirm that 100 Mbps works. If 100 Mbps fails as well, check IO multiplex
 
 ```text
 ethtool -s eth0 autoneg off speed 100 duplex full
-```text
+```
 Or add the following to the GMAC node in the device tree:
 
 ```text
 max-speed = <100>;
-```text
+```
 Use the `iperf3` test described in Section 5. If that still fails, continue debugging the delay settings.
 
 #### 3.1.2 100 Mbps Works but Gigabit Does Not
@@ -133,7 +133,7 @@ Use the `iperf3` test described in Section 5. If that still fails, continue debu
 # Configure an IP before running the loopback scan, otherwise the kernel may crash
 ifconfig eth0 172.20.2.105; route add default gw 172.20.2.254 dev eth0
 echo 1000 > /sys/devices/platform/fe2a0000.ethernet/phy_lb_scan
-```text
+```
 If the loopback scan finds nothing, switch to the 5.10 kernel and scan again. If the 5.10 kernel also finds nothing, you must validate by modifying the hardware and reflashing. On the 4.19 kernel, even with the same PHY and SoM, changing the carrier board can cause the scan to find nothing. **If the PHY is an RTL8211, unplug the Ethernet cable before running the loopback scan.**
 
 **Worst case: some special PHYs or switches cannot automatically scan the loopback, so the delay must be tuned manually.**
@@ -159,7 +159,7 @@ tx_delay rx_delay
 # io -4 0x<register_address> 0xffff<Value>
 # The upper line corresponds to TX delay and the lower line to RX delay, independently
 # When tuning delay values manually, shorten the uplink/downlink iperf test duration (e.g. 5 s) for faster iteration
-```text
+```
 If RXDLY is hard-wired high, `rx_delay` is determined by hardware. Change `phy-mode` in the device tree to `"rgmii-rxid"` and comment out `rx_delay`:
 
 ![RXDLY hardware pull-up and rgmii-rxid mode](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1730356504219_480ceb46_7625_4052_b033_c09c7db72b8f.png)
@@ -192,7 +192,7 @@ If RXDLY is hard-wired high, `rx_delay` is determined by hardware. Change `phy-m
     phy-handle = <&rgmii_phy0>;
     status = "okay";
 };
-```text
+```
 #### 3.1.3 Android Version
 
 If the system has dual Ethernet interfaces and runs Android, the issue may be related to dual-Ethernet coexistence. Send the corresponding log and your requirements to your Forlinx FAE.
@@ -210,12 +210,12 @@ If the system has dual Ethernet interfaces and runs Android, the issue may be re
 ```text
 find / -name pinmux-pins
 cat pinmux-pins
-```text
+```
 2. Read the `phy_registers` repeatedly to see whether the values are valid. If the read returns all `0xffff` or all `0`, there may be a hardware signal problem. Use an oscilloscope to inspect the waveform.
 
 ```text
 find / -name phy registers
-```text
+```
 Once you have the path, enter a loop-read command on the serial console to test the MDIO/MDC waveforms:
 
 ```text
@@ -223,18 +223,18 @@ while true
 do
 cat /sys/devices/platform/fe300000.ethernet/mdio bus/stmmac-0/stmmac-0:01/phy registers
 done
-```text
+```
 If all registers read as `0`, increase the delay in `snps,reset-delays-us`. The PHY internal state machine may not be ready when MDIO access begins, causing register reads and writes to fail:
 
 ```text
 snps,reset-delays-us = <0 20000 300000>;
-```text
+```
 3. Check whether the PHY registers can still be read when the fault occurs (with and without the cable connected). If they can be read, plug and unplug the cable and check whether the auto-negotiation flag (register 1, bit 5) and the link status bit (bit 2) change:
 
 ```text
 busybox find / -name phy_registers
 cat phy_registers
-```text
+```
 4. If the PHY ID in the registers is correct, MDIO communication is working. The remaining problem is that auto-negotiation has not completed. Auto-negotiation is performed between the PHY and the peer device; the SoC only reads the negotiation status. Check whether the PHY itself is working properly: power, reset, crystal, and whether the MDI pair to the RJ45 is reversed (+/- swapped). Measure the MDI signal with an oscilloscope both with and without the cable connected and compare against a working board; a healthy PHY emits link pulses.
 
 5. If link speed is being reduced by the PHY, check MDI-related signal issues such as capacitors on the PHY MDI lines, ESD junction capacitance, or an overly long cable.
@@ -245,7 +245,7 @@ cat phy_registers
 root@ok3588:~# cat /proc/interrupts | grep rtl
 149:     100001          0          0          0          0          0          0          0  rockchip_gpio_irq  10 Level     rtl8365mb
 161:          1          0          0          0          0          0          0          0  rockchip_gpio_irq  13 Level     rtl8365mb
-```text
+```
 This indicates that the interrupt polarity is reversed, causing abnormal PHY initialization:
 
 ```text
@@ -264,7 +264,7 @@ This indicates that the interrupt polarity is reversed, causing abnormal PHY ini
                                 interrupt-parent = <&gpio1>;
 -                               interrupts = <RK_PB5 IRQ_TYPE_LEVEL_HIGH>;
 +                               interrupts = <RK_PB5 IRQ_TYPE_LEVEL_LOW>;
-```text
+```
 ## 5. Packet Loss or Insufficient Throughput
 
 Reference throughput: 100 Mbps → 90 Mbps or higher; 1000 Mbps → 900 Mbps or higher.
@@ -280,7 +280,7 @@ iperf3 -s
 iperf3 -c 192.20.2.5
 # On the ARM board, downlink test
 iperf3 -c 192.20.2.5 -R
-```text
+```
 ### 5.2 PC and Development Board Connected to the Same LAN
 
 ```text
@@ -292,7 +292,7 @@ echo "nameserver 114.114.114.114" > /etc/resolv.conf
 iperf3 -c 192.20.2.5
 # On the ARM board, downlink test
 iperf3 -c 192.20.2.5 -R
-```text
+```
 **Do not use a USB-to-Ethernet adapter during testing, as it may limit bandwidth. The typical issue is that throughput plateaus at a fixed rate and never reaches 1 Gbps.**
 
 If uplink or downlink throughput is below the reference, try the following:
@@ -318,7 +318,7 @@ Update the code to the latest version or validate with the native Rockchip SDK, 
 ```text
 echo performance > /sys/devices/platform/dmc/devfreq/dmc/governor
 echo performance > /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
-```text
+```
 #### 5.3.2 Bind the Ethernet Interrupt to Another CPU Core
 
 Find the interrupt for `ethx` and move it from the default CPU0 to another core. On big.LITTLE SoCs such as RK3588, moving it to a big core gives better results. For example, to move the `eth0` interrupt 234 to CPU3 (hex mask: CPU0 = 01, CPU1 = 02, CPU2 = 04, CPU3 = 08, CPU4 = 10, CPU5 = 20, CPU6 = 40, CPU7 = 80):
@@ -327,13 +327,13 @@ Find the interrupt for `ethx` and move it from the default CPU0 to another core.
 echo 8 > /proc/irq/234/smp_affinity
 # Check the interrupt number; after changing affinity, cat /proc/interrupts to confirm the count moves
 cat /proc/interrupts
-```text
+```
 #### 5.3.3 Distribute RX/TX Queues Across Multiple CPU Cores
 
 ```text
 echo f > /sys/class/net/eth0/queues/rx-0/rps_cpus
 echo f > /sys/class/net/eth0/queues/tx-0/xps_cpus
-```text
+```
 #### 5.3.4 Increase Protocol Buffers for Low UDP Throughput
 
 ```text
@@ -348,7 +348,7 @@ sysctl -w net.core.rmem_max=2048000
 sysctl -w net.core.wmem_max=2048000
 sysctl -w net.core.rmem_default=2048000
 sysctl -w net.core.wmem_default=2048000
-```text
+```
 #### 5.3.5 Disable Hardware Checksum When TCP TX Fails but UDP Works
 
 ```text
@@ -356,7 +356,7 @@ sysctl -w net.core.wmem_default=2048000
 ethtool --offload eth0 rx off tx off
 # Check hardware offload status
 ethtool --show-offload eth0
-```text
+```
 ## 6. Serial Console Continuously Prints Link Up / Link Down
 
 Repeated `Link up`/`Link down` messages usually mean the PHY is receiving invalid data. One way to isolate software interference is to disconnect MDC/MDIO from the SoC and connect it directly to a PC, then check whether the PC sees the same issue. If not, focus on the hardware. First check whether TXN/P and RXN/P carry a valid link waveform.
@@ -372,7 +372,7 @@ find / -name phy registers
 cat phy_registers
 # If readable, plug and unplug the cable and check whether the auto-negotiation flag
 # (register 1, bit 5) and the link status bit (bit 2) change
-```text
+```
 Once you have the path, run a loop-read command to test the MDIO/MDC waveforms:
 
 ```text
@@ -380,7 +380,7 @@ while true
 do
 cat /sys/devices/platform/fe300000.ethernet/mdio bus/stmmac-0/stmmac-0:01/phy registers
 done
-```text
+```
 ## 7. No Data Transfer
 
 ### 7.1 TX
@@ -392,7 +392,7 @@ Run `ifconfig -a` and check whether `TX packets` for `eth0` keeps increasing. If
 ```text
 console:/ # cat /sys/devices/platform/ff550000.ethernet/net/eth0/carrier
 1
-```text
+```
 ```text
 eth0      Link encap:Ethernet  HWaddr 16:21:8d:d9:67:0b  Driver rk_gmac-dwmac
           inet6 addr: fe80::c43d:3e5d:533:b7ea/64 Scope: Link
@@ -402,7 +402,7 @@ eth0      Link encap:Ethernet  HWaddr 16:21:8d:d9:67:0b  Driver rk_gmac-dwmac
           collisions:0 txqueuelen:1000
           RX bytes:0 TX bytes:2848
           Interrupt:45
-```text
+```
 If `TX packets` keeps increasing, the GMAC is transmitting data.
 
 Connect the board and a PC to the same LAN, ping the PC from the board, and capture packets on the PC with a tool such as Wireshark. If packets from the board are captured, the TX path is working. If not, determine where along the TX chain the failure occurs by measuring the GMAC TX Clock and TX Data waveforms to isolate whether the MAC or the PHY is at fault. For the MAC, check:
@@ -440,7 +440,7 @@ eth0      Link encap:Ethernet  HWaddr 16:21:8d:d9:67:0b  Driver rk_gmac-dwmac
           collisions:0 txqueuelen:1000
           RX bytes:48928 TX bytes:3741
           Interrupt:355
-```text
+```
 Similarly, check the PHY RXN/P signals and the GMAC RX Clock / RX Data waveforms to isolate whether the MAC or the PHY is at fault. For the MAC, check:
 
 **1. RX Clock / RX Data IOMUX**
@@ -474,7 +474,7 @@ RXD[1:0] --------   TXD[1:0]
 RX_DV    --------   TX_EN
 RX_ERR   --------   GND
 GND      --------   RX_ERR
-```text
+```
 RGMII direct connection:
 
 ```text
@@ -485,7 +485,7 @@ TX_CLK   ---------  RX_CLK
 RXD[3:0] ---------  TXD[3:0]
 RX_DV    ---------  TX_EN
 RX_CLK   ---------  TX_CLK
-```text
+```
 ### 8.1 Hardware Precautions
 
 1) Taking the 8367RB-CG as an example, **the only bus mode supported on the RK platform is RGMII; MII has no interface support.** The SoC MAC connects to the switch MAC over RGMII, so the signals must be cross-connected: switch `RGMII_TXD[3:0]` → SoC `MAC_RXD[3:0]`, switch `RGMII_RXD[3:0]` → SoC `MAC_TXD[3:0]`; TXC → RXC and TX_CTL → RX_CTL.
@@ -497,7 +497,7 @@ RX_CLK   ---------  TX_CLK
 ```text
 /* define the PHY ID currently used */
 #define MDC_MDIO_PHY_ID    29  /* PHY ID 0 or 29 */
-```text
+```
 ### 8.2 Troubleshooting Steps
 
 1. Connect the two Ethernet ports of the switch to two PCs, set static IPs in the same subnet on both PCs, and ping between them. If the ping fails, the switch itself is not working properly:
@@ -517,7 +517,7 @@ RX_CLK   ---------  TX_CLK
 ```text
 - phydev->speed = SPEED_1000;
 + phydev->speed = SPEED_100;
-```text
+```
 4. If 100 Mbps works but Gigabit does not, manually tune the delay values.
 
    The RGMII interface requires a Delayline. The usual approach is to have the PHY scan the window, but in MAC-to-MAC mode there is no PHY, so measure the TX Delayline with an oscilloscope. Disable the RX Delayline on both MACs and adjust the TX Delayline until the delay is between 1.5 ns and 2 ns.
@@ -680,7 +680,7 @@ RX_CLK   ---------  TX_CLK
         };
     };
 };
-```text
+```
 Note that the EXT_PORT diagrams differ between RTL8367RB and RTL8367S:
 
 ![RTL8367RB EXT_PORT diagram](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1761901729210_96f63257_5869_467e_a85b_95a0e7e271ee.png)
@@ -704,7 +704,7 @@ Correction:
                 ethernet = <&gmac0>;
                 dsa-tag-protocol = "rtl8_4t";
 ...
-```text
+```
 #### 8.3.2 defconfig
 
 Kernel 6.1 includes the required driver:
@@ -718,7 +718,7 @@ CONFIG_NET_DEVLINK=y
 NET_DSA_TAG_RTL8_4=y
 NET_DSA_TAG_RTL4_A=y
 CONFIG_NET_DSA_REALTEK_SMI=y
-```text
+```
 #### 8.3.3 Hardware Schematic
 
 ![8367 hardware schematic](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/initial-troubleshooting-for-ethernet-issues-on-the-rk-platform-en/1785286041925_2c952d81_0d65_43dc_b907_13a18f37f323.png)
@@ -778,7 +778,7 @@ lan4: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
         RX errors 0  dropped 0  overruns 0  frame 0
         TX packets 0  bytes 0 (0.0 B)
         TX errors 0  dropped 0  overruns 0  carrier 0  collisions 0
-```text
+```
 #### 8.3.5 Common Customer Issues
 
 **1) Tag protocol support**
@@ -788,17 +788,17 @@ The DSA framework requires a specific tag protocol to handle packet forwarding. 
 ```text
 # Confirm kernel support for the RTL tag protocol
 grep -E "CONFIG_NET_DSA_TAG_RTL4_A|CONFIG_NET_DSA_TAG_RTL8_4" .config
-```text
+```
 If support is missing, apply a patch or upgrade the kernel. The resulting error is:
 
 ```text
 [    4.567890] rtl8367: unable to find matching tag protocol
-```text
+```
 **2) `phy_registers` reads all zeros after 50 cold boots**
 
 ```text
 cat /sys/devices/platform/fe1b0000.ethernet/mdio_bus/stmmac-0/stmmac-0:1d/mdio_bus/dsa-1.0/dsa-1.0:00/phy_registers
-```text
+```
 The MDIO/MDC waveforms were measured and are normal. The issue is that the 100 ms reset delay currently set in the device tree is not long enough for cold-start scenarios (slow power rise, slow crystal startup). MDIO access begins before the 8367 internal state machine is ready, causing register reads and writes to fail. Change 100 ms to 300 ms:
 
 ```text
@@ -813,7 +813,7 @@ The MDIO/MDC waveforms were measured and are normal. The issue is that the 100 m
 -        snps,reset-delays-us = <0 20000 100000>;
 +        /* Reset time is 20ms, 300ms for rtl8367 */
 +        snps,reset-delays-us = <0 20000 300000>;
-```text
+```
 **3) Registers initialize correctly after increasing the reset delay, but link is intermittently not established**
 
 Normal register dump:
@@ -852,7 +852,7 @@ root@ok3588:/csws_test# cat /sys/devices/platform/fe1c0000.ethernet/mdio_bus/stm
 29: 0x200
 30: 0x0
 31: 0x0
-```text
+```
 When the issue occurs:
 
 ```text
@@ -920,7 +920,7 @@ Settings for lan1:
 root@ok3588:~# cat /proc/interrupts | grep rtl
 149:     100001          0          0          0          0          0          0          0  rockchip_gpio_irq  10 Level     rtl8365mb
 161:          1          0          0          0          0          0          0          0  rockchip_gpio_irq  13 Level     rtl8365mb
-```text
+```
 Comparing the registers:
 
 | Register | Abnormal (lan1) | Normal (lan6) | Meaning |
@@ -942,7 +942,7 @@ DTS configured as LEVEL_HIGH → high level = trigger
 Interrupt handler reads MDIO → registers all 0 (uninitialized) → cannot clear interrupt source
     ↓
 Level-triggered interrupt: pin stays high → keeps triggering → infinite loop
-```text
+```
 ```text
 @@ -707,7 +707,7 @@ switch0: switch0@29 {
                         switch_intc0: interrupt-controller {
@@ -959,7 +959,7 @@ Level-triggered interrupt: pin stays high → keeps triggering → infinite loop
                                 interrupt-parent = <&gpio1>;
 -                               interrupts = <RK_PB5 IRQ_TYPE_LEVEL_HIGH>;
 +                               interrupts = <RK_PB5 IRQ_TYPE_LEVEL_LOW>;
-```text
+```
 #### 8.3.6 Additional References
 
 [https://blog.csdn.net/weixin_42683394/article/details/160578688](https://blog.csdn.net/weixin_42683394/article/details/160578688)

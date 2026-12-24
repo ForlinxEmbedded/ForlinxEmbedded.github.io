@@ -43,33 +43,33 @@ QEMU is a compact emulator that can emulate many hardware architectures: ARM, x8
 
 ```text
 sudo apt-get update
-```text
+```
 2. Install QEMU:
 
 ```text
 sudo apt-get install qemu-user-static
-```text
+```
 ### 1.3 Modify the Configuration
 
 1. Copy QEMU's `qemu-arm-static` into the file system directory `OK3568-linux-ubuntu`:
 
 ```text
 sudo cp /usr/bin/qemu-arm-static usr/bin/
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755485843394_1ddee727_65b2_48ee_a54f_11315c728041.png)
 
 2. Copy the host DNS configuration because installing programs requires network access:
 
 ```text
 sudo cp -b /etc/resolv.conf  etc/resolv.conf
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755485872426_062083d2_7564_4268_b283_ee3232d14bfd.png)
 
 3. Modify the package sources:
 
 ```text
 sudo vim etc/apt/sources.list
-```text
+```
 Add:
 
 ```text
@@ -77,7 +77,7 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy main restricted universe mul
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-updates main restricted universe multiverse
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-security main restricted universe multiverse
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-backports main restricted universe multiverse
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486065035_fff21336_3102_4210_b190_1d82f37b632b.png)
 
 ### 1.4 Mount the File System
@@ -89,12 +89,12 @@ A script is used to mount and unmount the file system.
 
 ```text
 sudo chmod 777 ch-mount.sh
-```text
+```
 3. Mount the file system by running the script with `-m`:
 
 ```text
 sudo ./ch-mount.sh -m ./
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486379356_04ee2aeb_366a_4f30_ab72_36e870afe6b2.png)
 
 ### 1.5 Install Software
@@ -105,12 +105,12 @@ With the file system mounted under QEMU, you can now install the software you ne
 
 ```text
 apt update
-```text
+```
 **Note:** Updating the package index may fail due to insufficient permissions on `/tmp`; grant permissions with `chmod`. It is also best to disable the firewall.
 
 ```text
 chmod 777 /tmp
-```text
+```
 2. Install the required software with `apt-get`. Here `minicom`, a serial testing tool, is installed as an example:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486447355_1fcfe9fe_f9a0_44b0_bf0d_61fcc0a9b6cb.png)
@@ -128,12 +128,12 @@ chmod 777 /tmp
 
 ```text
 sudo tar -cvzf OK3568-linux-ubuntu.tar.gz ./*
-```text
+```
 2. Grant write permission to the archive:
 
 ```text
 sudo chmod a+w OK3568-linux-ubuntu.tar.gz
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486546565_2f9f5cba_9489_4a12_9b25_83f96486233a.png)
 
 3. Replace the old file system archive in the parent directory with the newly created one:

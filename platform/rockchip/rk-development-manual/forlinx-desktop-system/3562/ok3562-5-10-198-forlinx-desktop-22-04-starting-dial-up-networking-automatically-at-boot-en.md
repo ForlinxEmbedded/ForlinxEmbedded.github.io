@@ -36,19 +36,19 @@ for i in {1..10}; do
     sleep 1
 done
 /usr/bin/quectel-CM &
-```text
+```
 The loop waits up to 10 seconds for the `/dev/qcqmi0` QMI interface to appear before continuing.
 
 2. Make the script executable:
 
 ```text
 root@ok3562:/#chmod +777 /home/forlinx/quectel-start.sh
-```text
+```
 3. Create and edit the service file `/etc/systemd/system/start.service`:
 
 ```text
 root@ok3562:/# vi /etc/systemd/system/start.service
-```text
+```
 Contents of `start.service`:
 
 ```text
@@ -62,20 +62,20 @@ ExecStart=/home/forlinx/quectel-start.sh
 
 [Install]
 WantedBy=multi-user.target
-```text
+```
 4. Reload systemd and enable the service to start at boot:
 
 ```text
 root@ok3562:/# systemctl daemon-reload
 root@ok3562:/# systemctl enable start.service
 root@ok3562:/# systemctl start start.service
-```text
+```
 5. Save and reboot:
 
 ```text
 root@ok3562:/# sync
 root@ok3562:/# reboot
-```text
+```
 ## 3. Verification
 
 ![4G dial-up verification 1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-starting-dial-up-networking-automatically-at-boot-en/1779416153682_c8eaf5f8_1832_496e_9806_45ee70c4200b.png)

@@ -43,10 +43,10 @@ Remove execute permission:
 
 ```text
 chmod -x /etc/update-motd.d/00-header
-```text
+```
 Or rename the script:
 
 ```text
 mv /etc/update-motd.d/00-header \
    /etc/update-motd.d/00-header.disable
-```text
+```

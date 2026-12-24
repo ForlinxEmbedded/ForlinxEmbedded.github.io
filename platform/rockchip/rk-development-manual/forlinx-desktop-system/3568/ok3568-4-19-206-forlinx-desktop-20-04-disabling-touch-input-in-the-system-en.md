@@ -41,5 +41,5 @@ forlinx@ok3568:~$ xinput list    # Find the ID of the touch controller; here ft5
     ↳ A4tech A4tech KB Consumer Control       	id=12	[slave  keyboard (3)]
     ↳ A4tech A4tech KB                        	id=13	[slave  keyboard (3)]
 forlinx@ok3568:~$ xinput disable 8  # Temporarily disable
-```text
+```
 To disable touch permanently, add this command to a boot autostart script.

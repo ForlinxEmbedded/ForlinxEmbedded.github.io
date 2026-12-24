@@ -27,7 +27,7 @@ Update the package index:
 
 ```text
 apt update
-```text
+```
 Install the English language packages:
 
 ```text
@@ -35,24 +35,24 @@ DEBIAN_FRONTEND=noninteractive apt install -y \
     locales \
     language-pack-en \
     language-pack-gnome-en
-```text
+```
 Generate the English locale:
 
 ```text
 locale-gen en_US.UTF-8
-```text
+```
 Set the default language to English:
 
 ```text
 update-locale \
     LANG=en_US.UTF-8 \
     LANGUAGE=en_US:en
-```text
+```
 Remove the forced Chinese configuration:
 
 ```text
 rm -f /etc/profile.d/zh_CN.sh
-```text
+```
 Clean `/etc/environment`:
 
 ```text
@@ -61,7 +61,7 @@ sed -i \
     -e '/^[[:space:]]*LANGUAGE=/d' \
     -e '/^[[:space:]]*LC_ALL=/d' \
     /etc/environment
-```text
+```
 Set `/etc/default/locale`:
 
 ```text
@@ -69,7 +69,7 @@ cat >/etc/default/locale <<'EOF'
 LANG=en_US.UTF-8
 LANGUAGE=en_US:en
 EOF
-```text
+```
 Save and reboot; the interface will then be entirely in English.
 
 ![English desktop interface](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-changing-the-chinese-ui-to-english-en/1784700663168_dd399256_48e6_4e7b_8201_d791c305c10c.jpeg)

@@ -36,7 +36,7 @@ echo 1 > /sys/class/leds/ec800k_4g_rst/brightness
 #/web/shell/up.sh # Comment out this line to disable autostart
 
 exit 0
-```text
+```
 ## 2. Ethernet Configuration Issue in the FCU1501 Buildroot R1 Web Server
 
 **Issue:** In the FCU1501 web server, setting `eth1` to DHCP causes the information of all other network interfaces to disappear.
@@ -47,7 +47,7 @@ exit 0
 
 ```text
 root@FCU1501:/# mv system /web/cgi-bin/system
-```text
+```
 Replace `/web/cgi-bin/system` on the system with the `system` file from the attachment.
 
 2. Replace `dist`:
@@ -55,5 +55,5 @@ Replace `/web/cgi-bin/system` on the system with the `system` file from the atta
 ```text
 root@FCU1501:/# rm -rf /web/html/*
 root@FCU1501:/# unzip dist.zip -d /web/html/
-```text
+```
 [web-ui-network-configuration-fix.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/46863139/1781769851546-021160dc-1f93-46d6-a646-fc4c3e672eec.zip)

@@ -634,7 +634,7 @@ phy_connect() failedFAILED: -19---------------------------------------------
 4:Enable PCIE3 function( state on)
 ---------------------------------------------
 
-```text
+```
 ## 21. Large Image: SD Card Creation Fails with Tool V1.76 When Image Exceeds 4 GB
 
 ![SD card creation tool](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/flashing-issue-troubleshooting-summary-en/1780908193702_ff8b59f1_837f_4a36_9a17_1d02394aaa2b.png)

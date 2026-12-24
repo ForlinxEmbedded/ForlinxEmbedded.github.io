@@ -60,7 +60,7 @@ Authorize service
 [agent] Authorize service 0000110d-0000-1000-8000-00805f9b34fb (yes/no): yes
 ... (additional UUID lines omitted) ...
 [opycfpo]#
-```text
+```
 To implement a plug-and-play Bluetooth speaker, these two issues must be resolved.
 
 ## 1. Changing the Bluetooth Baud Rate (Fixes Choppy Playback)
@@ -81,7 +81,7 @@ hciattach /dev/ttyS8 any -s 3000000 3000000 flow
 # Change the default 115200 to 3000000
 hciconfig hci0 up
 hciconfig
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765764883254_ac6736c7_52a9_41ba_bc87_df83d45870b7.png)
 
 `0xc0 0xc6 0x2d 0x00` encodes the baud rate in little-endian byte order:
@@ -96,7 +96,7 @@ After changing the baud rate, reconnect Bluetooth and play music; audio now play
 apt-get install bluez-tools # Install the tool
 bt-agent --capability=NoInputNoOutput & # Run the agent service
 bluetoothctl discoverable on # Make Bluetooth discoverable
-```text
+```
 Forlinx Desktop uses `bt-agent` from `bluez-tools` to listen for and handle these events automatically:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765767152216_84af0420_e46d_474c_a122_7906a1af04a7.gif)

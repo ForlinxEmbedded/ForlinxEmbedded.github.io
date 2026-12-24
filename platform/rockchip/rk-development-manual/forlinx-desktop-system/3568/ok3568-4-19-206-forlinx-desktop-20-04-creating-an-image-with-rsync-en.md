@@ -30,7 +30,7 @@ If your changes are extensive, the mounted image may be too small to accommodate
 ```text
 sudo fsck.ext3 -f ubuntu.img
 sudo resize2fs ubuntu.img SIZE
-```text
+```
 The first command checks the current size and directory structure of the image; only after it completes can the image be resized. `SIZE` is the number of 4 KB blocks (for example, `SIZE=783770` gives about 3.2 GB and `SIZE=1250000` gives about 5 GB).
 
 This manual describes synchronizing file system contents between two systems with `rsync` for real-time updates. `rsync` synchronizes files between a local host and a remote host (local-to-remote push and remote-to-local pull).
@@ -50,7 +50,7 @@ Make sure both hosts can ping each other and can both reach the internet.
 
 ```text
 sudo vi /etc/ssh/sshd_config
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546934790_265dd1ff_8a0b_4ae9_82bf_6461fefd3e05.png)
 
 3. Restart the sshd service: `service sshd restart`.
@@ -58,34 +58,34 @@ sudo vi /etc/ssh/sshd_config
 
 ```text
 sudo mount ubuntu.img ./target
-```text
+```
 ### Development Board
 
 1. Update the package index:
 
 ```text
 sudo apt-get update
-```text
+```
 2. Install rsync:
 
 ```text
 sudo apt-get install rsync
-```text
+```
 3. If the file system has already been modified, skip this step. Here no changes have been made yet, so install `cutecom` as a test:
 
 ```text
 sudo apt-get install cutecom
-```text
+```
 4. Synchronize the development board's file system to the development environment. The target path is:
 
 ```text
 /home/forlinx/ubuntu-3568/OK3568-linux-source/ubuntu-20.04-release/target
-```text
+```
 Run on the development board:
 
 ```text
 forlinx@ok3568:~$ sudo rsync -avx --delete --exclude="rootfs" / root@172.16.0.174:/home/forlinx/ubuntu-3568/OK3568-linux-source/ubuntu-20.04-release/target
-```text
+```
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546935024_0ee890ef_193e_4154_905a_0559e61bd938.png)
 
 On the first run, enter `yes` to confirm the host key. The `forlinx` password is `forlinx`, and the `root` password is `root`.
@@ -100,7 +100,7 @@ On the first run, enter `yes` to confirm the host key. The `forlinx` password is
 forlinx@ubuntu: ~/3568/OK3568-linux-source$ ln -rsf ubuntu-20.04-release/parameter.txt rockdev/parameter.txt
 forlinx@ubuntu: ~/3568/OK3568-linux-source$ ln -rsf ubuntu-20.04-release/ubuntu.img rockdev/rootfs.img
 forlinx@ubuntu: ~/3568/OK3568-linux-source$ ./build.sh updateimg
-```text
+```
 Flash the resulting image to the board and verify that `cutecom` is present and runs normally.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546935570_5f40a371_9483_471d_9147_682a0f3347c2.png)

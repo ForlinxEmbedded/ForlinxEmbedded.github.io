@@ -40,7 +40,7 @@ make: Warning: File 'ubootmenu.pro' has modification time 2821752 s in the futur
 Project MESSAGE: This project is using private headers and will therefore be tied to this specific Qt module build version.
 Project MESSAGE: Running this project against other versions of the Qt modules may crash at any arbitrary point.
 Project MESSAGE: This is not a bug, but a result of using Qt internals. You have been warned!
-```text
+```
 This warning is caused by an incorrect system time. Correct the time with the `date` command and run `make` again.
 
 ### 2. Copy fw_setenv and fw_printenv
@@ -50,13 +50,13 @@ Because the command-line and graphical environments have different settings, run
 ```text
 forlinx@ok3588:/ubootmenu$ ./fltest_qt_ubootmenu
 sh: 1 : /usr/sbin/fw_setenv: Permission denied
-```text
+```
 Copy `/usr/sbin/fw_setenv` and `fw_printenv` from the Linux system into `/usr/sbin/` on Ubuntu, then grant permissions:
 
 ```text
 chmod 777 /usr/sbin/fw_setenv
 chmod 777 /usr/sbin/fw_printenv
-```text
+```
 ```text
 forlinx@ok3588:/ubootmenu$ ./fltest_qt_ubootmenu
 vp0_index: 6 vp1_index: 6 vp2_index: 8 vp3_index: 3
@@ -64,7 +64,7 @@ Cannot parse config file '/etc/fw_env.config': No such file or directory
 Error: environment not initialized
 Cannot parse config file '/etc/fw_env.config': No such file or directory
 Error: environment not initialized
-```text
+```
 Copy `fw_env.config` from the Linux system into `/etc/` on Ubuntu 22.04.
 
 Check the `fw_env.config` file from the Linux system:
@@ -82,7 +82,7 @@ root@ok3588:/etc# cat fw_env.config
 # NOR example
 # MTD device name       Device offset   Env. size       Flash sector size       Number of sectors
 /dev/mmcblk0            0x3f8000                0x8000
-```text
+```
 Run the program again:
 
 ```text
@@ -92,7 +92,7 @@ Cannot open /dev/mmcblk0:Permission denied
 Error:environment not initialized
 Cannot open /dev/mmcblk0:Permission denied
 Error:environment not initialized
-```text
+```
 A permission error appears at this point; switch to the `root` user to configure successfully.
 
 After that, run the program, select the display, and exit. Reboot the development board and the new display configuration takes effect.

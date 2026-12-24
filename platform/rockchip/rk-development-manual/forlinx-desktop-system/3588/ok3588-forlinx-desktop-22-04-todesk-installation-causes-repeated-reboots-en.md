@@ -36,12 +36,12 @@ systemctl daemon-reload
 systemctl disable gdm3
 systemctl reset-failed lightdm
 systemctl restart display-manager
-```text
+```
 ### 1.2 Verification After Reboot
 
 ```text
 systemctl status display-manager --no-pager | head -6
-```text
+```
 Expected output:
 
 ```text
@@ -51,7 +51,7 @@ Expected output:
        Docs: man:lightdm(1)
     Process: 837 ExecStartPre=/bin/sh -c [ "$(basename $(cat /etc/X11/default-display-manager 2>/dev/null))" = "lightdm" ] (code=exited, status=0/SUCCESS)
    Main PID: 856 (lightdm)
-```text
+```
 ## 2. Disabling PageFlip
 
 ### 2.1 Reason
@@ -84,4 +84,4 @@ Option      "PageFlip"       "false"   # Added line
     Option      "NoEDID"         "true"
     Option      "UseGammaLUT"    "true"
 EndSection
-```text
+```

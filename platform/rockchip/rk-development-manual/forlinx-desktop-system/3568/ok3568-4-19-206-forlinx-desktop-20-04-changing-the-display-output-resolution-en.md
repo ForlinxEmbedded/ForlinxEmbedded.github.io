@@ -52,5 +52,5 @@ Screen 0: minimum 320 x 200, current 1024 x 600, maximum 8192 x 8192
 DSI-1 connected primary 904x500+0+0 (normal left inverted right x axis y axis) 0mm x 0mm
    1024x600      56.06 +
    900x500       59.56*                     # Current resolution
-```text
+```
 ![Display resolution changed](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-changing-the-display-output-resolution-en/1738914685720_a6bee82b_10b8_48ae_accd_6a59bc541aa5.jpeg)

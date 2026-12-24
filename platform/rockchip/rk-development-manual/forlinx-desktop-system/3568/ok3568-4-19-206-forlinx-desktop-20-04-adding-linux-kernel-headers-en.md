@@ -34,7 +34,7 @@ Package and copy the `kernel` directory from the `OK3568-linux-source` source tr
 ```text
 forlinx@ok3568:~$ ls
 kernel
-```text
+```
 ## 3. Build Procedure
 
 All commands below are run on the OK3568 development board.
@@ -44,7 +44,7 @@ Install the required libraries:
 ```text
 forlinx@ok3568:~/kernel$ sudo apt update
 forlinx@ok3568:~/kernel$ sudo apt install python flex bison libssl-dev bc git
-```text
+```
 Build the kernel:
 
 ```text
@@ -52,17 +52,17 @@ forlinx@ok3568:~/kernel$ zcat /proc/config.gz > .config
 forlinx@ok3568:~/kernel$ make menuconfig
 forlinx@ok3568:~/kernel$ make -j6
 forlinx@ok3568:~/kernel$ sudo make modules_install
-```text
+```
 Link the built kernel into `/lib/modules`:
 
 ```text
 forlinx@ok3568:~/kernel$ sudo ln -sf /home/forlinx/kernel/ /lib/modules/
-```text
+```
 Install the driver:
 
 ```text
 forlinx@ok3568:~/igb-5.16.9/src$ sudo make install
-```text
+```
 ## 4. Verification
 
 Compile again; the error no longer occurs and the build proceeds normally.

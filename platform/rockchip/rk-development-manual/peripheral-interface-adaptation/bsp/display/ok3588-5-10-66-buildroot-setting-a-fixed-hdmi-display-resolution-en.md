@@ -88,7 +88,7 @@ static int dw_hdmi_connector_get_modes(struct drm_connector *connector)
 
     return ret;
 }
-```text
+```
 ## 3. Fix the Resolution
 
 In `OK3588-linux-source/kernel/drivers/gpu/drm/bridge/synopsys/dw-hdmi-qp.c`, comment out all existing entries in `static const struct drm_display_mode dw_hdmi_default_modes[] = {};`. Other available resolution definitions can be found in `OK3588-linux-source/kernel/drivers/gpu/drm/drm_edid.c`.
@@ -139,7 +139,7 @@ DRM_MODE_FLAG_NHSYNC | DRM_MODE_FLAG_NVSYNC),
   .vrefresh = 60, .picture_aspect_ratio = HDMI_PICTURE_ASPECT_4_3, },
 */   // Comment out all modes except the one you need
 };
-```text
+```
 ## 4. Build the Kernel Separately
 
 Run `./build.sh kernel` to build `/kernel/boot.img` separately, then flash `boot.img` on its own.

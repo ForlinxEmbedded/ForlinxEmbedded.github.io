@@ -29,14 +29,14 @@ Create a network bridge on Forlinx Desktop 22.04.
 
 ```text
 sudo ip link add name br0 type bridge
-```text
+```
 2. Add physical or virtual network interfaces (for example, `lan1`, `lan2`) to the bridge:
 
 ```text
 sudo ip link set lan1 master br0
 sudo ip link set lan2 master br0
 ....
-```text
+```
 3. Bring up the bridge and interfaces:
 
 ```text
@@ -44,23 +44,23 @@ sudo ip link set br0 up
 sudo ip link set lan1 up
 sudo ip link set lan2 up
 ....
-```text
+```
 4. (Optional) Assign an IP address to the bridge:
 
 ```text
 sudo ip addr add 192.168.1.100/24 dev br0
-```text
+```
 5. (Optional) Configure a default route if the bridge needs external network access:
 
 ```text
 sudo ip route add default via 192.168.1.1
-```text
+```
 6. Check the bridge status:
 
 ```text
 ip link show type bridge
 bridge link
-```text
+```
 ### 1.2 Configuration File (Automatic Creation)
 
 Create `/etc/netplan/01-NM-netcfg.yaml` with the following content:
@@ -81,7 +81,7 @@ network:
             - lan2
     addresses:
         - 192.168.1.100/24
-```text
+```
 The example above creates a bridge named `br0` with `lan1` and `lan2` and address `192.168.1.100`. Add a gateway if external network access is required.
 
 > **Note:** YAML syntax is strict; see [https://www.runoob.com/w3cnote/yaml-intro.html](https://www.runoob.com/w3cnote/yaml-intro.html).

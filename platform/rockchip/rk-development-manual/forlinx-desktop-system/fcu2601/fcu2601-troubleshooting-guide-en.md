@@ -51,7 +51,7 @@ cat /sys/class/drm/card0-HDMI-A-1/modes
 
 # Force HDMI signal output on
 echo on > /sys/class/drm/card0-HDMI-A-1/status
-```text
+```
 ## Flashing Issues
 
 Currently the FCU2601 unit supports SD card flashing only. Known cards that cannot complete flashing include:
@@ -105,7 +105,7 @@ On Ubuntu:
 ```text
 root@FCU2601:~# nmcli dev wifi connect "forlinx-wlan" password "fl03123102650"
 Device 'mlan0' successfully activated with '8b568cbb-157e-44e8-a5c5-4ac2faa8e430".
-```text
+```
 2. Connect through the GUI:
 
 The same Wi-Fi SSID appears three times due to the driver. Connect to the second or third entry from the top for normal operation.
@@ -139,7 +139,7 @@ AT+CPIN?  # Check SIM card status
 +CPIN: READY
 AT+CSQ		# Check signal quality
 +CSQ: 20,99
-```text
+```
 These are the most common AT commands. Press Ctrl+X to exit the 4G module's debug serial port and return to the system command line.
 
 Possible `+CPIN` results:
@@ -181,7 +181,7 @@ PING 223.5.5.5 (223.5.5.5) from 192.80.37.52 usb0: 56(84) bytes of data.
 64 bytes from 223.5.5.5: icmp_seq=2 ttl=51 time=19.5 ms
 64 bytes from 223.5.5.5: icmp_seq=3 ttl=51 time=24.9 ms
 64 bytes from 223.5.5.5: icmp_seq=4 ttl=51 time=18.6 ms
-```text
+```
 To fix this, edit the netplan configuration file, remove the `gateway` property, and add a specific route for `eth0`:
 
 ```text
@@ -199,7 +199,7 @@ network:
                 eth1:
                         dhcp4: true
         version: 2
-```text
+```
 ## Development Environment
 
 The environment is the same as for OK3568.

@@ -46,7 +46,7 @@ GuessMainPID=no
 [Install]
 WantedBy=multi-user.target
 Alias=rc-local.service
-```text
+```
 Since `ExecStart=/etc/rc.local start` runs `/etc/rc.local` at startup, edit that file as follows:
 
 ```text
@@ -66,7 +66,7 @@ Since `ExecStart=/etc/rc.local start` runs `/etc/rc.local` at startup, edit that
 sudo -u forlinx /home/forlinx/test.sh &
 
 exit 0
-```text
+```
 The `test.sh` script launched at the end contains:
 
 ```text
@@ -76,7 +76,7 @@ sleep 16
 
 export DISPLAY=:0.0
 fltest_qt_4g &
-```text
+```
 `sleep 16` is required because `rc.local` runs early in the boot sequence; without the delay, launching a GUI application fails because the desktop components are not yet ready. On OK3588, entering the desktop normally takes about 14 seconds, so the application is launched after a 16-second delay.
 
 Run `sync`, then reboot to verify auto-start:
@@ -92,7 +92,7 @@ The `gnome-session-properties` command opens the startup application configurati
 ```text
 forlinx@ok3588:~$ export DISPLAY=:0.0
 forlinx@ok3588:~$ gnome-session-properties
-```text
+```
 The following window appears on the board:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730198077541_3fe23078_d716_482f_9a76_0ff5e31a7661.png)
@@ -110,7 +110,7 @@ Save and exit as prompted. The `test.sh` script added here contains:
 
 export DISPLAY=:0.0
 fltest_qt_4g &
-```text
+```
 Grant executable permission to the script: `chmod +x /home/forlinx/test.sh`.
 
 Run `sync`, then reboot to verify auto-start:

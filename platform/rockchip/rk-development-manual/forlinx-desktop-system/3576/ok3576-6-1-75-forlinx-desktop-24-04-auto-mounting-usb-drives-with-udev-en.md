@@ -47,7 +47,7 @@ root@ok3576-unknown:/etc/udev/rules.d# cat /etc/udev/udev.conf
 udev_root="/dev/"
 udev_rules="/etc/udev/rules.d/"
 udev_log="err"
-```text
+```
 ### 2.2 Adding Plug/Unplug Detection Rules
 
 The logic is simple: run `mount.service` when a USB drive is inserted, and `umount.service` when it is removed.
@@ -66,7 +66,7 @@ ACTION=="add",KERNEL=="sd[a-z][0-9]",SUBSYSTEM=="block",ENV{ID_BUS}=="usb",TAG+=
 
 ACTION=="remove", KERNEL=="sd[a-z][0-9]", SYMLINK+="usb%m", NAME="%k"
 ACTION=="remove", KERNEL=="sd[a-z][0-9]", SUBSYSTEM=="block", ENV{ID_BUS}=="usb", PROGRAM="/usr/bin/systemctl start umount.service", TAG+="systemd"
-```text
+```
 ### 2.3 Configuring the System Services
 
 Source path: `/etc/systemd/system/mount.service`
@@ -88,7 +88,7 @@ ExecStart=/etc/systemd/system/mount.sh start --log-target=journal
 
 [Install]
 WantedBy=multi-user.target
-```text
+```
 Source path: `/etc/systemd/system/umount.service`
 
 ```text
@@ -105,12 +105,12 @@ ExecStart=/etc/systemd/system/umount.sh start --log-target=journal
 
 [Install]
 WantedBy=multi-user.target
-```text
+```
 ```text
 # Grant permissions to the services
 chmod 777 /etc/systemd/system/mount.service
 chmod 777 /etc/systemd/system/umount.service
-```text
+```
 ### 2.4 Configuring the Mount Scripts
 
 Source path: `/etc/systemd/system/mount.sh`
@@ -127,7 +127,7 @@ do
   echo ${var2:5:4}
   /bin/mount $V /mnt/${var2:5:4}
 done
-```text
+```
 Source path: `/etc/systemd/system/umount.sh`
 
 ```text
@@ -166,13 +166,13 @@ if [ ! -e "$usb_device_4" ];then
         umount $usb_device_4 > /dev/null 2>&1
         rm -rf $mount_dir_4 > /dev/null 2>&1
 fi
-```text
+```
 Grant permissions:
 
 ```text
 chmod 777 /etc/systemd/system/mount.sh
 chmod 777 /etc/systemd/system/umount.sh
-```text
+```
 Reboot and verify by inserting and removing a USB drive.
 
 ## 3. Debugging Commands
@@ -182,4 +182,4 @@ Reboot and verify by inserting and removing a USB drive.
 ```text
 systemctl is-enabled mount.service
 systemctl is-enabled umount.service
-```text
+```

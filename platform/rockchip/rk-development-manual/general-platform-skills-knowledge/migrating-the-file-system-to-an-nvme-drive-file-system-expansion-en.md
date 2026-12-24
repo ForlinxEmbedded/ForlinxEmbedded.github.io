@@ -35,12 +35,12 @@ Run `blkid` to check the partition device node and confirm the filesystem type i
 root@ok3588:/# blkid
 /dev/nvme0n1p1: LABEL="nvme0n1p1" UUID="1faf1dfc-8437-4d7d-a221-a7a031e067f1" TYPE="ext4"
 /dev/nvme0n1: UUID="0ebe2edd-d460-4fa5-bde4-caef3b7ab381" TYPE="ext4"
-```text
+```
 If the drive partition is not ext4, format it directly on the board:
 
 ```text
 mkfs.ext4 /dev/nvme0n1p1
-```text
+```
 Locate the file system image in the source tree. Linux and Ubuntu file system images are stored at:
 
 - `OK3588-linux-fs/linuxfs/`
@@ -52,7 +52,7 @@ The following example uses the Ubuntu 20 file system image from the source tree.
 
 ```text
 dd if=focal-rootfs.img of=/dev/nvme0n1p1 bs=4M status=progress conv=fsync
-```text
+```
 ## 3. Change the Root File System Mount Path
 
 Modify `bootargs` to use the NVMe device node as the root file system:
@@ -61,12 +61,12 @@ File: `OK3588_Linux_fs/kernel/arch/arm64/boot/dts/rockchip/OK3588-C-Linux.dts`
 
 ```text
 bootargs = "earlycon=uart8250,mmio32,0xfeb50000 console=ttyFIQ0 irqchip.gicv3_pseudo_nmi=0 root=/dev/nvme0n1p1 rw rootwait";
-```text
+```
 Build the kernel image separately as described in the user compilation manual and flash `boot.img` alone with Rockchip Development Tool. After a normal boot, resize the file system partition:
 
 ```text
 resize2fs /dev/nvme0n1p1
-```text
+```
 ```text
 root@ok3588:~# df -Th
 Filesystem     Type      Size  Used Avail Use% Mounted on
@@ -82,4 +82,4 @@ tmpfs          tmpfs     3.9G     64K  3.9G   1% /tmp
 /dev/mmcblk1p1 vfat       15G  9.1G  5.8G  62% /run/media/mmcblk1p1
 tmpfs          tmpfs     787M   36K  786M   1% /run/user/1000
 tmpfs          tmpfs     787M     0  787M   0% /run/user/0
-```text
+```

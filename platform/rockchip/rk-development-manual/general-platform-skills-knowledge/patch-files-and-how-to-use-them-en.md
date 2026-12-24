@@ -27,7 +27,7 @@ This document describes how to generate, inspect, and apply patch files.
 git diff HEAD^ HEAD > patchfile.patch
 
 git format-patch HEAD^
-```text
+```
 - `git diff`: displays differences between files.
 - `HEAD^`: the commit before the current commit.
 - `HEAD`: the current commit.
@@ -39,7 +39,7 @@ git format-patch HEAD^
 
 ```text
 cat patchfile.patch
-```text
+```
 ![Patch file contents](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725432060356_73b5a340_3e93_4513_8678_32f380141323.png)
 
 Header fields:
@@ -64,21 +64,21 @@ If the source tree is not managed by Git, change to the directory where the patc
 
 ```text
 patch -p1 < patchfile.patch
-```text
+```
 ![Applying a patch with patch -p1](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/patch-files-and-how-to-use-them-en/1725436957617_318551e2_daef_4130_8d1f_874b71541feb.png)
 
 To reverse (unapply) the patch:
 
 ```text
 patch -p1 -R < ***.patch
-```text
+```
 If the source tree is managed by Git, run:
 
 ```text
 git am patchfile.patch
-```text
+```
 To abort a `git am` operation:
 
 ```text
 git am --abort
-```text
+```

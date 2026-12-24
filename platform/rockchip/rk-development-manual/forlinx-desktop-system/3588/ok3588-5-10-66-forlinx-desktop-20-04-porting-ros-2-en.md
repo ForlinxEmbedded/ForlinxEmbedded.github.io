@@ -66,4 +66,4 @@ $ sudo apt install ros-humble-desktop
 # Set the environment variables
 $ source /opt/ros/humble/setup.bash
 $ echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
-```text
+```
