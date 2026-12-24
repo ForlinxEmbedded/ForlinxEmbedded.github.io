@@ -55,6 +55,7 @@
    ok3568-4-19-193-android11-hiding-desktop-workspace-icons-en
    ok3568-4-19-193-android11-hiding-navigation-status-bar-by-default-en
    ok3568-4-19-193-android11-importing-self-compiled-framework-jar-into-as-en
+   ok3568-4-19-193-android11-installing-android-studio-en
    ok3568-4-19-193-android11-installing-android-studio-guide-en
    ok3568-4-19-193-android11-locking-bootloader-detailed-en
    ok3568-4-19-193-android11-mounting-ext4-hard-disk-en
@@ -71,8 +72,10 @@
    ok3568-4-19-193-android11-presetting-c-language-tools-en
    ok3568-4-19-193-android11-presetting-customer-apk-as-home-en
    ok3568-4-19-193-android11-quickly-building-boot-img-en
+   ok3568-4-19-193-android11-removing-battery-icon-en
    ok3568-4-19-193-android11-removing-battery-icon-with-overview-en
    ok3568-4-19-193-android11-removing-bluetooth-permission-and-pairing-dialogs-detailed-en
+   ok3568-4-19-193-android11-removing-bluetooth-scan-permission-dialog-en
    ok3568-4-19-193-android11-removing-bottom-navigation-bar-en
    ok3568-4-19-193-android11-removing-bottom-status-bar-en
    ok3568-4-19-193-android11-removing-bottom-swipe-up-gesture-en
@@ -85,10 +88,12 @@
    ok3568-4-19-193-android11-rtc-time-not-saved-en
    ok3568-4-19-193-android11-selinux-application-permission-issues-en
    ok3568-4-19-193-android11-selinux-permission-grant-failure-en
+   ok3568-4-19-193-android11-setting-app-as-launcher-en
    ok3568-4-19-193-android11-setting-default-display-touch-rotation-angle-en
    ok3568-4-19-193-android11-setting-default-screen-rotation-angle-en
    ok3568-4-19-193-android11-setting-display-touch-rotation-dual-screen-en
    ok3568-4-19-193-android11-settings-add-navigation-status-bar-toggle-en
+   ok3568-4-19-193-android11-settings-add-screen-rotation-angle-ui-en
    ok3568-4-19-193-android11-settings-add-screen-rotation-angle-ui-single-display-en
    ok3568-4-19-193-android11-sleep-wake-config-not-saved-detailed-en
    ok3568-4-19-193-android11-supporting-exfat-storage-devices-en
@@ -102,5 +107,42 @@
    ok3568-4-19-193-android11-unlock-fails-after-setting-lock-screen-password-detailed-en
    ok3568-4-19-193-android11-using-dual-ethernet-ports-en
    ok3568-4-19-193-android11-video-stuttering-during-heavy-can-communication-en
+   ok3568-4-19-206-android11-5g-module-disconnect-after-boot-dialup-en
+   ok3568-4-19-206-android11-adapting-gnss-module-l76-l-en
+   ok3568-4-19-206-android11-adapting-rtl8821cu-usb-wifi-en
+   ok3568-4-19-206-android11-adapting-usb-printer-en
+   ok3568-4-19-206-android11-adding-a-system-service-in-framework-en
+   ok3568-4-19-206-android11-adding-a-tts-speech-engine-en
+   ok3568-4-19-206-android11-adding-google-chinese-input-method-en
+   ok3568-4-19-206-android11-adding-i2ctool-en
+   ok3568-4-19-206-android11-adding-navigation-status-toggle-ui-in-settings-en
+   ok3568-4-19-206-android11-android-policy-routing-en
+   ok3568-4-19-206-android11-auto-start-service-en
+   ok3568-4-19-206-android11-bluetooth-disconnects-when-connected-to-phone-en
+   ok3568-4-19-206-android11-boot-animation-en
+   ok3568-4-19-206-android11-building-mpp-library-on-android-en
+   ok3568-4-19-206-android11-changing-initial-dpi-en
+   ok3568-4-19-206-android11-compilation-error-collection-en
+   ok3568-4-19-206-android11-date-resets-after-power-cycle-en
+   ok3568-4-19-206-android11-disabling-status-bar-pull-down-en
+   ok3568-4-19-206-android11-enabling-wpa3-hotspot-cm358-en
+   ok3568-4-19-206-android11-ethernet-static-ip-direct-connection-en
+   ok3568-4-19-206-android11-extending-boot-animation-until-main-app-en
+   ok3568-4-19-206-android11-granting-app-permissions-by-default-en
+   ok3568-4-19-206-android11-importing-framework-jar-into-as-en
+   ok3568-4-19-206-android11-installing-android-studio-en
+   ok3568-4-19-206-android11-locking-bootloader-en
+   ok3568-4-19-206-android11-removing-active-wifi-connection-prompt-en
+   ok3568-4-19-206-android11-removing-bluetooth-scan-permission-dialog-en
+   ok3568-4-19-206-android11-removing-default-google-search-bar-launcher3-en
+   ok3568-4-19-206-android11-removing-navigation-bar-volume-icons-en
+   ok3568-4-19-206-android11-removing-tablet-normal-boot-prompt-en
+   ok3568-4-19-206-android11-selinux-permission-grant-failure-en
+   ok3568-4-19-206-android11-setting-app-as-launcher-en
+   ok3568-4-19-206-android11-settings-add-screen-rotation-angle-ui-en
+   ok3568-4-19-206-android11-sleep-wake-config-not-saved-en
+   ok3568-4-19-206-android11-system-test-apis-en
    ok3568-4-19-206-android11-trimming-unnecessary-apks-419206-en
+   ok3568-4-19-206-android11-unlock-fails-after-setting-lock-screen-password-en
    ok3568-android11-changing-default-keyboard-input-language-en
+   ok3568-android11-removing-maximum-headphone-audio-limit-en

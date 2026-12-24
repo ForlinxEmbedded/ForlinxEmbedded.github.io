@@ -5,13 +5,16 @@
    :maxdepth: 2
 
    3588-android12-modifying-icons-in-settings-en
+   ok3588-4-19-206-android11-camera-fails-after-usb-hotplug-en
    ok3588-5-10-66-android12-0-rotation-boot-animation-partial-logo-disclaimer-en
+   ok3588-5-10-66-android12-0-rotation-boot-animation-partial-logo-en
    ok3588-5-10-66-android12-adding-xm458-txpwrlimit-firmware-en
    ok3588-5-10-66-android12-camera-fails-after-usb-hotplug-51066-en
    ok3588-5-10-66-android12-changing-adb-bound-controller-en
    ok3588-5-10-66-android12-creating-logo-partition-ok3588-detailed-en
    ok3588-5-10-66-android12-default-never-turn-off-screen-en
    ok3588-5-10-66-android12-disabling-app-drawer-en
+   ok3588-5-10-66-android12-forcing-speaker-output-en
    ok3588-5-10-66-android12-livetv-black-screen-after-boot-en
    ok3588-5-10-66-android12-modifying-icons-in-settings-51066-en
    ok3588-5-10-66-android12-outputting-music-through-specified-device-detailed-en
@@ -28,7 +31,9 @@
    ok3588-6-1-99-android14-set-customer-app-as-home-launcher-en
    ok3588-6-1-99-android14-update-ota-display-rotation-en
    ok3588-6-1-99-android14-usb-drive-flash-upgrade-en
+   ok3588-android12-forcing-speaker-output-en
    ok3588-android12-multi-display-configuration-guide-en
+   ok3588-android12-wifi-country-code-not-effective-en
    ok3588s2-6-1-118-android14-incomplete-app-display-61118-en
    ok3588s2-6-1-99-android14-incomplete-app-display-6199-en
    ok3588s2-6-1-android-14-screen-off-and-sleep-notes-en
