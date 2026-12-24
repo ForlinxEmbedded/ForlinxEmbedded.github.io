@@ -66,14 +66,14 @@ To configure touch rotation with `libinput`, create the following path on the bo
 Copy the `40-libinput.conf` file there
 
 Open the file, locate the "libinput touchscreen catchall" section, and add the following content:
-![Image](d06_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-touch-and-display-rotation-en/d06_img001.png)
 
 The `evtest` command:
-![Image](d06_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-touch-and-display-rotation-en/d06_img002.png)
 
 Use the corresponding event number from the `evtest` output
 
 The nine numbers in the command form a 3×3 transformation matrix
-![Image](d06_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3399/ok3399-4-4-189-forlinx-desktop-18-04-touch-and-display-rotation-en/d06_img003.png)
 
 For the desired rotation angle, write the corresponding matrix in row-vector form into the configuration file

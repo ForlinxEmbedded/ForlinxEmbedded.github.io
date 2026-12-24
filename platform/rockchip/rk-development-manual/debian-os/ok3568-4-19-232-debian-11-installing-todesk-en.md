@@ -25,27 +25,27 @@ For scenarios where a debug serial port is unavailable on the board and remote d
 
 ## Procedure
 ### Start the development board and run `vi /etc/vsftpd.conf`
-![Image](d02_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img001.png)
 
 ### Remove the `#` before `write_enable=YES` to allow data transfer over FTP
-![Image](d02_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img002.png)
 
 ### Upload the `todesk_4.1.0_aarch64.zip` archive from the attachment to the development board
-![Image](d02_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img003.png)
 
 ### Extract it with `unzip todesk_4.1.0_aarch64.zip`
-![Image](d02_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img004.png)
 
 ### Install ToDesk with `dpkg -i todesk_4.1.0_aarch64.deb`
-![Image](d02_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img005.png)
 
 ### Launch with `todesk`; the login screen appears on the board, and after a successful login the following screen is displayed
-![Image](d02_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img006.png)
 
 ### Connect from a PC
-![Image](d02_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img007.png)
 
-![Image](d02_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-todesk-en/d02_img008.png)
 
 
 ## Annex

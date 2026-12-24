@@ -92,7 +92,7 @@ Run the following command to create the required symlink and enable auto-start:
 root@FCU2601:~# systemctl enable start
 ```
 
-![Image](d29_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-creating-an-auto-start-script-en/d29_img001.png)
 
 Save and reboot; the `start.local` script will then run at system startup.
 
@@ -111,7 +111,7 @@ root@FCU2601:~# systemctl disable start
 ## 3. Verification
 The example auto-start script above saves test text to `/usr/local/text.log`; use `cat` to check whether the text exists.
 
-![Image](d29_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-creating-an-auto-start-script-en/d29_img002.png)
 
 As shown, if the text is present, the auto-start script is working.
 

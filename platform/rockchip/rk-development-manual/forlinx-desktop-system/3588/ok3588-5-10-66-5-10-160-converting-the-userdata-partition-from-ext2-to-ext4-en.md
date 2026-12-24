@@ -25,7 +25,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 1. As Rockchip user data versions continue to evolve, the partition table and the file system formats of partitions have changed.
 2. In older versions (before 6.1.118), the `oem` and `userdata` partitions used the ext2 file system. Many customers store logs under `/userdata/`. If power is lost during a write, file system metadata is very likely to be corrupted. Because ext2 has no journal, the next reboot may enter emergency mode or produce the error shown below.
 
-![Image](d25_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-66-5-10-160-converting-the-userdata-partition-from-ext2-to-ext4-en/d25_img001.png)
 
 In this case, you can modify the source code to change these two partitions to the ext4 file system.
 

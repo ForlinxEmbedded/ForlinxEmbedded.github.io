@@ -45,7 +45,7 @@ root@ok3588-buildroot:/# reboot
 
 Moving the mouse produces the following error
 
-![Image](d18_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-buildroot-auto-starting-a-qt-application-en/d18_img001.png)
 
 ## 2. Solution
 This is an EGLFS message, so add the relevant configuration file
@@ -87,6 +87,6 @@ Stop Weston
 root@ok3588-buildroot:/#vi /etc/init.d/S49weston
 ```
 
-![Image](d18_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-buildroot-auto-starting-a-qt-application-en/d18_img002.png)
 
 Run `sync` and reboot; moving the mouse now works correctly.

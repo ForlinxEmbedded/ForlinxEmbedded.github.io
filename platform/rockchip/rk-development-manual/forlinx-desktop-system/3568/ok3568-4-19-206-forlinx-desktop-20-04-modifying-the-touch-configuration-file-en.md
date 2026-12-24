@@ -29,7 +29,7 @@ File path: `/OK3568-linux-source/kernel/arch/arm64/boot/dts/rockchip/OK3568-C-co
 
 Modify the device tree and touch driver files:
 
-![Image](d09_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-modifying-the-touch-configuration-file-en/d09_img001.png)
 
 
-![Image](d09_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-modifying-the-touch-configuration-file-en/d09_img002.png)

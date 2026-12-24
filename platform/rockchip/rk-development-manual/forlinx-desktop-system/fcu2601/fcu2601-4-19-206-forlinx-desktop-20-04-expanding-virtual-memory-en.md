@@ -67,12 +67,12 @@ root@FCU2601:~# free -h
 
 Virtual memory not expanded:
 
-![Image](d31_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-expanding-virtual-memory-en/d31_img001.png)
 
 
 Virtual memory expanded:
 
-![Image](d31_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-expanding-virtual-memory-en/d31_img002.png)
 
 
 ## 4. FAQ

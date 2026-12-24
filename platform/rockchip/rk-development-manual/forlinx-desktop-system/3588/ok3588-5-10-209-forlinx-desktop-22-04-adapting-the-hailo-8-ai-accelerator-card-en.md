@@ -284,10 +284,10 @@ Network yolov8n/yolov8n: 100% | 3125 | FPS: 624.29 | ETA: 00:00:00
 ### Checking Hailo Accelerator Card Utilization
 Refer to the official Hailo documentation for this.
 [https://hailo.ai/developer-zone/documentation/](https://hailo.ai/developer-zone/documentation/)
-![Image](d23_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-adapting-the-hailo-8-ai-accelerator-card-en/d23_img001.png)
 
 The meanings of the columns in the output are as follows
-![Image](d23_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-adapting-the-hailo-8-ai-accelerator-card-en/d23_img002.png)
 
 
 ## Annex

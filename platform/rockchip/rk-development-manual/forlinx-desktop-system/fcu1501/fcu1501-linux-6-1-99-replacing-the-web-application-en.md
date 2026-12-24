@@ -29,11 +29,11 @@ The FCU1501 device includes an internal web application that helps customers mon
 ## 2. Known Issues
 1. Wi-Fi UI issue and `stop` script issue: the custom configuration in the Wi-Fi configuration interface **does not work properly**.
 2. `/web/shell/stop.sh` has a problem and **cannot stop the web application properly**. The `stop` script is used to stop the web application.
-![Image](d27_img001.png)
-![Image](d27_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-linux-6-1-99-replacing-the-web-application-en/d27_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-linux-6-1-99-replacing-the-web-application-en/d27_img002.png)
 3. 4G UI issue: when testing 4G dial-up in the Web application, dial-up may fail — the 4G information page shows no data, and the 4G and Wi-Fi services start automatically when the application launches. This is caused by incorrect internal file configuration. In the abnormal state, no 4G-related information appears in the red box. Sometimes "Auto Connect" for 4G / Wi-Fi is enabled by default.
-![Image](d27_img003.png)
-![Image](d27_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-linux-6-1-99-replacing-the-web-application-en/d27_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-linux-6-1-99-replacing-the-web-application-en/d27_img004.png)
 
 ‍
 
@@ -44,7 +44,7 @@ New version of the web application:
 
 1. Place the new web application in the `userdata` directory of the device file system
 2. Extract it in the `userdata` directory to replace the original `web` folder
-![Image](d27_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-linux-6-1-99-replacing-the-web-application-en/d27_img005.png)
 3. Edit `/etc/wiet/daemon_4g.conf` and change `log_path` to `/run/daemon_4g/`
 4. Reboot the FCU1501 device after completing the steps above
 

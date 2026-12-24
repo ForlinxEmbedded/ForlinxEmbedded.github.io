@@ -34,7 +34,7 @@ root@ok3568：/home/linaro/.config# mkdir autostart&&cd autostart
 root@ok3568：/home/linaro/.config/autostart#  vi my.desktop
 ```
 
-![Image](d05_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-auto-starting-a-browser-with-a-specific-url-at-boot-en/d05_img001.png)
 
 ## 3. Set Permissions on the `autostart` Folder
 ```shell

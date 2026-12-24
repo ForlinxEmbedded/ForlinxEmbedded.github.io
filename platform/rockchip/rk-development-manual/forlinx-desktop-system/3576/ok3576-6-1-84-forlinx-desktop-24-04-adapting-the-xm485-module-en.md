@@ -21,7 +21,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 This document describes how to adapt the XM485 Wi-Fi module on a custom OK3576 baseboard, based on the Forlinx Desktop 24.04 R2 user data.
 
 ## 1. Modifying the Source Code Interface Configuration
-![Image](d16_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm485-module-en/d16_img001.png)
 
 Modify the device tree according to the schematic above
 
@@ -559,14 +559,14 @@ new mode 100755
 ## 2. Modifying the Build Script
 Add `cp kernel/drivers/net/wireless/nxp/*.ko kernel/drivers/net/wireless/rockchip_wlan/mvl88w8987/` to `device/rockchip/common/scripts/mk-kernel.sh`
 
-![Image](d16_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm485-module-en/d16_img002.png)
 
 ## 3. Modifying the File System
 ### Mounting the File System
-![Image](d16_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm485-module-en/d16_img003.png)
 
 ### Copying the Wi-Fi Firmware to the Corresponding File System Path
-![Image](d16_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm485-module-en/d16_img004.png)
 
 ### Configuring the Auto-Start Service
 ```bash
@@ -641,6 +641,6 @@ Then unmount the file system and perform a full build and flash
 nmcli device wifi connect "forlinx-wlan" password "fl03123102650" ifname wlp1s0f1
 ```
 
-![Image](d16_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-adapting-the-xm485-module-en/d16_img005.png)
 
 For AP mode verification, refer to the online manual: [04_OK3576 Command-Line Tool Application and Testing](https://forlinx-book.yuque.com/rh74yu/ok3576/3d40db0eadb173c14c3ec0f55e11828b#fv5Hl)

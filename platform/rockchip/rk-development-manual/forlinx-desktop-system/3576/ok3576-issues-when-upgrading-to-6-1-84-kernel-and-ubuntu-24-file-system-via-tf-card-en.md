@@ -23,11 +23,11 @@ This document describes issues encountered on the OK3576 platform when using a T
 ## 1. Symptoms
 Known issues
 
-![Image](d17_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img001.png)
 
 When the target image to be used by the customer is Ubuntu 24.04, an error occurs during the image-copy step
 
-![Image](d17_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img002.png)
 
 The reason is that the default file system format is FAT32, whose maximum file size is 4 GB
 
@@ -42,18 +42,18 @@ Format the TF card before creating the bootable card
 
 :::
 
-![Image](d17_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img003.png)
 
 Edit `config.ini` to force the NTFS format
 
-![Image](d17_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img004.png)
 
 Save and exit, then restart the card-creation tool to create the firmware upgrade card.
 
 After creation succeeds, the device is in NTFS format.
 
 
-![Image](d17_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img005.png)
 
 Copying the image now completes without errors.
 
@@ -61,13 +61,13 @@ Copying the image now completes without errors.
 During the upgrade the following error is reported; this does not mean the upgrade is complete — the board has entered recovery mode.
 
 
-![Image](d17_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img006.png)
 
 Because the Ubuntu 24 file system image is very large (about 7–8 GB), flashing takes a long time; please wait patiently.
 
 Remove the TF card only after the message "Please remove SD CARD!!! , wait for reboot" appears
 
-![Image](d17_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img007.png)
 
 The system boots normally
-![Image](d17_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en/d17_img008.png)

@@ -24,7 +24,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 1. First copy `rknn-multi-threaded-nosigmoid.zip` (see the annex `3588-ubuntu22.04 YOLOv5 demo.zip`) to any directory on the development board and extract it.
 
-![Image](d19_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/d19_img001.png)
 
 2. Install `vsftpd`.
 
@@ -48,7 +48,7 @@ sudo vi /etc/vsftpd.conf
 
 and search for `write_enable=YES`, then remove the `#` in front of it; now you can connect to the board via FTP.
 
-![Image](d19_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/d19_img002.png)
 
 3. Install OpenCV-related libraries.
 
@@ -64,7 +64,7 @@ sudo apt-get install python3-pip
 
 5. Copy `rknn_toolkit_lite2-1.5.0-cp310-cp310-linux_aarch64.whl` to any directory on the board (see the annex at the end of this document)
 
-![Image](d19_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/d19_img003.png)
 
 Switch to the `forlinx` user and run
 
@@ -92,7 +92,7 @@ strings /usr/lib/librknnrt.so | grep -i "librknnrt version"
 sudo vi main.py
 ```
 
-![Image](d19_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/d19_img004.png)
 
 `cap = cv2.VideoCapture("XXXXXXXXXX")`; `XXXXXXXXXX` can be the path to a video for inference or a camera node.
 
@@ -104,7 +104,7 @@ python3 main.py
 
 Inference now starts; increasing the number of threads improves the frame rate.
 
-![Image](d19_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-en/d19_img005.png)
 
 `TPEs=X`: change the value of `X` to change the thread count and improve the frame rate.
 

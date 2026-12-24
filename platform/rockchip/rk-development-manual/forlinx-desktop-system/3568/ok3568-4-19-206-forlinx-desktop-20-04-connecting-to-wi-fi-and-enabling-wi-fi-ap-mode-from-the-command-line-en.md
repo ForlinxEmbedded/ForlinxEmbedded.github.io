@@ -40,7 +40,7 @@ First make sure the board can access the Internet, and configure DNS so that ext
 vi /etc/netplan/01-netcfg.yaml
 ```
 
-![Image](d11_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-connecting-to-wi-fi-and-enabling-wi-fi-ap-mode-from-the-command-line-en/d11_img001.webp)
 
 ### 2.3 Extract `wifi.zip` from the Annex in the Root Directory
 ```plain
@@ -102,9 +102,9 @@ iptables -t nat -A POSTROUTING -s 192.168.0.0/24 -o usb0 -j MASQUERADE
 iptables -A FORWARD -i eth1 -j ACCEPT
 ```
 
-![Image](d11_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-connecting-to-wi-fi-and-enabling-wi-fi-ap-mode-from-the-command-line-en/d11_img002.webp)
 
-![Image](d11_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-connecting-to-wi-fi-and-enabling-wi-fi-ap-mode-from-the-command-line-en/d11_img003.webp)
 
 ## 4. Annex
 [wifi.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2025/zip/45781369/1739933619849-18547701-bb28-4f3e-9dc1-6a839c64ed1e.zip)

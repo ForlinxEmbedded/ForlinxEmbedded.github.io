@@ -23,10 +23,10 @@ Some customers have requested to hide the panel (status bar) at the top of the G
 ## Procedure
 First click the panel in Settings, as shown below:
 
-![Image](d14_img001.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-hiding-the-status-bar-en/d14_img001.jpg)
 
 Then select the configuration under "Automatically hide the panel"; choosing "always" keeps it permanently hidden
 
 Expected result:
 
-![Image](d14_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-hiding-the-status-bar-en/d14_img002.png)

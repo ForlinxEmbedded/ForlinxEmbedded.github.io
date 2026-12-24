@@ -30,4 +30,4 @@ chmod -x /etc/init.d/rkwifibt.sh
 
 Run `sync` to flush the changes, then run `reboot` to restart the development board.
 
-![Image](d04_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-configuring-uart8-as-a-standard-serial-port-en/d04_img001.png)

@@ -36,4 +36,4 @@ Restart=always
 
 Expected result:
 
-![Image](d07_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-serial-console-auto-login-en/d07_img001.png)

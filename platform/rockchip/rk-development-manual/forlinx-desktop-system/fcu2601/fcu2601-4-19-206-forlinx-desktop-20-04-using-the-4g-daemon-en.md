@@ -36,7 +36,7 @@ It also provides logging, making it easier to determine the cause when a 4G conn
 ### 2.1 Running the 4G Daemon
 First create the log directory; the program exits with an error if the directory does not exist.
 
-![Image](d28_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img001.png)
 
 Use the following command to create the directory:
 
@@ -52,14 +52,14 @@ root@FCU2601:~# fl_4g &
 
 If dial-up succeeds, the printed output is as shown below:
 
-![Image](d28_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img002.png)
 
 ### 2.2 4G Connectivity Detection
 By default, after the 4G daemon starts, it pings `8.8.8.8` every 50 seconds. If five consecutive rounds fail, the 4G network is considered down, and the module is reset and re-dialed.
 
 The figure below shows normal ping output after 4G dial-up completes:
 
-![Image](d28_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img003.png)
 
 This feature can be modified in the following configuration file:
 
@@ -69,7 +69,7 @@ root@FCU2601:~# vi /etc/wiet/daemon_4g.conf
 
 Modify the following fields:
 
-![Image](d28_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img004.png)
 
 To disable this feature, set `ping_func = 0`.
 
@@ -88,7 +88,7 @@ root@FCU2601:~# vi /etc/wiet/daemon_4g.conf
 
 Modify the log directory field below to change it to another path:
 
-![Image](d28_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img005.png)
 
 Using this directory as an example, run the following command to view `fl_4g` logs:
 
@@ -98,7 +98,7 @@ root@FCU2601:~# cat /home/root/daemon_4g/wireless_log.txt
 
 Common problems such as failure to detect a SIM card are recorded in this log:
 
-![Image](d28_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img006.png)
 
 ## 3. FAQ
 1)
@@ -160,7 +160,7 @@ AT+QCFG="nwscanmode",0  // set it to 0 to allow switching between 4G, 3G, and 2G
 
 Both `fl_4g` and `quectel-CM` dial-up support only QMI mode. If the following error appears, switch the module operating mode:
 
-![Image](d28_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-using-the-4g-daemon-en/d28_img007.png)
 
 AT command for switching modes:
 

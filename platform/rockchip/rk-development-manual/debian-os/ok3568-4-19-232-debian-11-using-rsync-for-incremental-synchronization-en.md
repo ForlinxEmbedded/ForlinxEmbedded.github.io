@@ -36,7 +36,7 @@ forlinx@ubuntu22:~$ sudo vi /etc/ssh/sshd_config
 
 Around line 33:
 
-![Image](d01_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-using-rsync-for-incremental-synchronization-en/d01_img001.png)
 
 ### 1.3 Restarting the SSH Service
 ```plain
@@ -227,7 +227,7 @@ forlinx@ok3568:~$ sudo rsync -avx / root@172.20.2.103://home/forlinx/3568-debian
 
 The following message indicates a successful synchronization:
 
-![Image](d01_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-using-rsync-for-incremental-synchronization-en/d01_img002.png)
 
 ### 2.5 Unmounting the File System in the Virtual Machine
 ```plain

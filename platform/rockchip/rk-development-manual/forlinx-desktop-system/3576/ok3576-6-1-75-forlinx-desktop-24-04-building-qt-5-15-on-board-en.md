@@ -120,12 +120,12 @@ After installation succeeds, launch Qt Creator from the command line.
 ./qtcreator
 ```
 
-![Image](d15_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-75-forlinx-desktop-24-04-building-qt-5-15-on-board-en/d15_img001.png)
 
 When the IDE opens, click Tools → External → Configure
 
 Then click Kits in the left list, find the GCC 13 toolchain (C, C++) in the Compiler list on the right, confirm the options as shown, and click Apply and then OK.
 
-![Image](d15_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-75-forlinx-desktop-24-04-building-qt-5-15-on-board-en/d15_img002.png)
 
 Once configured, click the green arrow in the lower-left corner to start building.

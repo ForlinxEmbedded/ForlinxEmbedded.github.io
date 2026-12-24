@@ -23,7 +23,7 @@ How to Install OpenCV 4.5.5 on Debian 11
 ## 1. Downloading the OpenCV Package
 [OpenCV 4.5.5 Is Now Available! - OpenCV](https://opencv.org/blog/opencv-4-5-5/) (version 4.5.5 is used here as an example)
 
-![Image](d03_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-opencv-4-5-5-en/d03_img001.png)
 
 ## 2. Extracting the Source Code
 ### After downloading, transfer the archive to the development board:
@@ -77,7 +77,7 @@ Add the following content:
 /usr/local/lib
 ```
 
-![Image](d03_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-opencv-4-5-5-en/d03_img002.png)
 
 ```plain
 root@ok3568:/# ldconfig
@@ -95,7 +95,7 @@ PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig
 export PKG_CONFIG_PATH
 ```
 
-![Image](d03_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/debian-os/ok3568-4-19-232-debian-11-installing-opencv-4-5-5-en/d03_img003.png)
 
 ## 5. Verifying the Installation
 Check the version:

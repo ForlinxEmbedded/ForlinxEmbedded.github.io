@@ -37,9 +37,9 @@ DeepX official website: [https://deepx.ai/products/dx-m1m/](https://deepx.ai/pro
 ### DXNN SDK Architecture
 The DXNN SDK is a complete software development platform covering the full workflow from AI model compilation and optimization to edge deployment and inference. It consists of two core parts: the AI model compilation environment on the left and the AI model runtime environment on the right. The compilation environment converts trained AI models into the proprietary `.dxnn` format for the DEEPX NPU; the runtime environment executes `.dxnn` models on the actual NPU hardware and integrates them into applications.
 
-![Image](d26_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img001.png)
 
-![Image](d26_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img002.png)
 
 As shown above, adapting the DeepX accelerator card requires setting up two environments: an AI compilation environment running on the PC and an AI runtime environment running on the SoM. The tools used in these two environments are briefly introduced below:
 
@@ -129,7 +129,7 @@ Then open [http://localhost:8080](http://localhost:8080) in a browser.
 [https://developer.deepx.ai/modelzoo/](https://developer.deepx.ai/modelzoo/)
 
 
-![Image](d26_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img003.png)
 
 
 ### Setting Up the Board Environment
@@ -270,7 +270,7 @@ forlinx@ok3588:/userdata/dx_app$ ./bin/mobilenetv2_async -m ./models/MobileNetV2
 
 Expected output:
 
-![Image](d26_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img004.png)
 
 #### YOLOv5-s Deployment Example
 **1) Model Conversion**
@@ -303,7 +303,7 @@ forlinx@ok3588:/userdata/dx_app$ ./bin/yolov5s_async -m ./models/YOLOV5S-1.dxnn 
 
 Expected output:
 
-![Image](d26_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img005.png)
 
 #### YOLOv5-s-face Deployment Example
 **1) Model Conversion**
@@ -336,7 +336,7 @@ forlinx@ok3588:/userdata/dx_app$ ./bin/yolov5s_face_async -m ./models/YOLOV5S_Fa
 
 Expected output:
 
-![Image](d26_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img006.png)
 
 ### Developing and Deploying a Custom-Trained Model
 Taking YOLOv8 as an example, refer to the following training workflow, then convert the trained model.
@@ -347,7 +347,7 @@ Converting to the DXNN format required by DeepX needs two files: the model ONNX 
 
 #### onnx
 Change `rknn` to `onnx` in the model conversion step
-![Image](d26_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img007.png)
 
 ```plain
 from ultralytics import YOLO
@@ -362,9 +362,9 @@ Download the JSON file directly from DX-ModelZoo: [https://developer.deepx.ai/mo
 
 Find and download the JSON file corresponding to the `yolov8n` model
 
-![Image](d26_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img008.png)
 
-![Image](d26_img009.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img009.png)
 
 Move the ONNX and JSON files to their respective directories. The conversion procedure is the same as in Chapter 5; then port the converted DXNN file to the board.
 
@@ -386,6 +386,6 @@ After building succeeds, load the model and run inference
 ./bin/yolov8n_async -m /home/forlinx/yolov8n.dxnn -i ./1.jpg
 ```
 
-![Image](d26_img010.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en/d26_img010.png)
 
 Reference document: [OK3588 + DEEPX Development Manual.docx](https://forlinx-book.yuque.com/attachments/yuque/0/2026/docx/60079601/1790577609738-2754eba6-f069-4e22-a160-70621dae79b0.docx)

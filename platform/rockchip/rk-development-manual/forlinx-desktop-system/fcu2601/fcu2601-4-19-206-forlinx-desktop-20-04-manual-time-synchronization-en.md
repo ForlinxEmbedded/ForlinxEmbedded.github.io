@@ -33,7 +33,7 @@ This is the default auto-start time synchronization service. Whenever external n
 
 The command above removes the service symlink and disables auto-start.
 
-![Image](d30_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-manual-time-synchronization-en/d30_img001.png)
 
 ### 2.2 Manual Time Synchronization
 Install the time synchronization program in the following order:
@@ -59,7 +59,7 @@ ntpd -gq
 
 
 ### 2.3 Saving the Time to the RTC
-![Image](d30_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-manual-time-synchronization-en/d30_img002.png)
 
 After manual synchronization with `ntp`, only the system time is updated. Decide whether to save the time to the RTC chip.
 

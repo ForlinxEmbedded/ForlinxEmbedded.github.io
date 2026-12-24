@@ -29,13 +29,13 @@ Case 1: Pressing the POWER button triggers the shutdown procedure; after shutdow
 
 The console output shows that the shutdown procedure runs and the board finally powers down
 
-![Image](d12_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img001.webp)
 
 Press the POWER button again; the board wakes up and boots normally
 
 Case 2: Long-press the POWER button (about 5 s) to power off the board directly; the heartbeat LED turns off immediately and no shutdown messages are printed.
 
-![Image](d12_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img002.webp)
 
 Press the POWER button again; the board boots normally
 
@@ -46,7 +46,7 @@ Press the POWER button again; the board boots normally
 etc/systemd/logind.conf
 ```
 
-![Image](d12_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img003.webp)
 
 2. Modify line 21:
 
@@ -56,7 +56,7 @@ Save the configuration file, run `sync`, and reboot the development board (the s
 
 Suspends the system (enters sleep mode) when the power button is pressed
 
-![Image](d12_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img004.webp)
 
 Observed behavior:
 
@@ -68,13 +68,13 @@ If the button press is slow (about 1 s between press and release), the board ent
 
 In addition, the Bluetooth module repeatedly reports errors; there is currently no solution to this issue
 
-![Image](d12_img005.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img005.webp)
 
 (2) Uncomment the line and change the value after `=` to `ignore`
 
 Pressing the power button performs no action, but long-press shutdown is still provided by the RK809 PMIC by default, so a long press on the power button still triggers shutdown
 
-![Image](d12_img006.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img006.webp)
 
 Observed behavior:
 
@@ -82,20 +82,20 @@ A quick press of the POWER button has no effect; a long press (about 6 s) powers
 
 Press the POWER button quickly again and the board boots.
 
-![Image](d12_img007.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img007.webp)
 
 (3) Uncomment the line and change the value after `=` to `reboot`
 
-![Image](d12_img008.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img008.webp)
 
 Observed behavior:
 
 Immediately after pressing the POWER button, the board powers off and then reboots
 
-![Image](d12_img009.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img009.webp)
 
 A long press of the POWER button (about 5 s) powers off the board directly, and the console output stops at the 5th second of the shutdown procedure
 
-![Image](d12_img010.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-optional-power-button-parameters-en/d12_img010.webp)
 
 Press the POWER button again and the board boots.

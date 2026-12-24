@@ -56,7 +56,7 @@ afptool  rk3588-mkupdate.sh  rkImageMaker  unpack.sh
 forlinx@ubuntu:~/pxy/fcu3501/Image_pack_tools$ ./unpack.sh
 ```
 
-![Image](d33_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-5-10-209-forlinx-desktop-22-04-modifying-the-firmware-en/d33_img001.png)
 
 #### 4. Modifying the File System
 Enter the generated `Image` folder in the terminal, create a new directory, and mount `rootfs.img`.
@@ -74,7 +74,7 @@ forlinx@ubuntu:~/pxy/fcu3501/Image_pack_tools$ cd target/
 forlinx@ubuntu:~/pxy/fcu3501/Image_pack_tools/target$
 ```
 
-![Image](d33_img002.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-5-10-209-forlinx-desktop-22-04-modifying-the-firmware-en/d33_img002.png)
 
 Modifying the `target` directory directly modifies the final file system.
 
@@ -111,6 +111,6 @@ forlinx@ubuntu:~/pxy/fcu3501/Image_pack_tools$ sudo umount target
 $ ./rk3588-mkupdate.sh
 ```
 
-![Image](d33_img003.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-5-10-209-forlinx-desktop-22-04-modifying-the-firmware-en/d33_img003.png)
 
-![Image](d33_img004.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-5-10-209-forlinx-desktop-22-04-modifying-the-firmware-en/d33_img004.png)

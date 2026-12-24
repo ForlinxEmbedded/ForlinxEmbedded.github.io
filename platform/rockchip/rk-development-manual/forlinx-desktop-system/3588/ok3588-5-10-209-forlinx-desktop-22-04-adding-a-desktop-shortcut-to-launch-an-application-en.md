@@ -46,6 +46,6 @@ After adding the file as above, the icon appears on the desktop.
 
 Right-click the desktop icon and select "Allow Launching":
 
-![Image](d22_img001.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-adding-a-desktop-shortcut-to-launch-an-application-en/d22_img001.png)
 
 3. Double-click the icon to launch the application
