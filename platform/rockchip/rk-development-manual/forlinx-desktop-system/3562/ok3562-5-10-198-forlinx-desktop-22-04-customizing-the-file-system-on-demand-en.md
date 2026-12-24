@@ -69,14 +69,14 @@ sudo apt-get install qemu-user-static
 ```text
 sudo cp /usr/bin/qemu-arm-static usr/bin/
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755485843394-1ddee727-65b2-48ee-a54f-11315c728041.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_38%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1755485843394_1ddee727_65b2_48ee_a54f_11315c728041.png)
 
 2. Copy the host DNS configuration because installing programs requires network access:
 
 ```text
 sudo cp -b /etc/resolv.conf  etc/resolv.conf
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755485872426-062083d2-7564-4268-b283-ee3232d14bfd.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_47%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1755485872426_062083d2_7564_4268_b283_ee3232d14bfd.png)
 
 3. Modify the package sources:
 
@@ -106,7 +106,7 @@ sudo chmod 777 ch-mount.sh
 ```text
 sudo ./ch-mount.sh -m ./
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/47472596/1761900497294-407e2736-069c-4b88-a0ff-cc742b2d082d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761900497294_407e2736_069c_4b88_a0ff_cc742b2d082d.png)
 
 ### 1.5 Install Software
 
@@ -124,22 +124,22 @@ chmod 777 /tmp
 ```text
 2. Install the required software with `apt-get`. Here `minicom` is installed as an example:
 
-![](https://cdn.nlark.com/yuque/0/2025/webp/47472596/1761900548090-34312fa5-4950-48a2-945f-27526ec241be.webp)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761900548090_34312fa5_4950_48a2_945f_27526ec241be.webp)
 
 3. After installation, exit QEMU with `exit`.
 4. Unmount the file system by running `ch-mount.sh -u`:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/47472596/1761900583467-61cdd830-7a8b-422e-a1f8-a452dadde57d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761900583467_61cdd830_7a8b_422e_a1f8_a452dadde57d.png)
 
 **Note:** Running `exit` only leaves the QEMU emulator; it does not unmount the file system. You must run the script to unmount it.
 
 To modify scripts or configuration files in the file system, edit the corresponding files in the mounted state shown below, then unmount in the same way.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/47472596/1761900497294-407e2736-069c-4b88-a0ff-cc742b2d082d.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761900497294_407e2736_069c_4b88_a0ff_cc742b2d082d.webp)
 
 **Note:** If `apt` installation fails with the error shown below, fix it with the following commands and retry:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/47472596/1761901015301-855e965b-0595-419e-b7bc-cfc7e897f663.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3562/ok3562-5-10-198-forlinx-desktop-22-04-customizing-the-file-system-on-demand-en/1761901015301_855e965b_0595_419e_b7bc_cfc7e897f663.png)
 
 ```text
 mkdir -p /var/cache/apt/archives/partial

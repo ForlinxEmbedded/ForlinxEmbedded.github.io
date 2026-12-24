@@ -31,9 +31,9 @@ Prerequisites: connect the 4G module and insert the SIM card before powering on 
 
 **When testing, pay attention to the SIM card insertion direction (silkscreen marking on the carrier board), connect the antenna, and use a standard SIM card.**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/48486201/1729754962298-bfa3fd66-80ec-487e-abf2-632a98c43c61.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_33%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-rc-local-service-en/1729754962298_bfa3fd66_80ec_487e_abf2_632a98c43c61.webp)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/48486201/1729754991601-4e2f64dd-7238-48e5-9259-09fd794b4a4d.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_35%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-rc-local-service-en/1729754991601_4e2f64dd_7238_48e5_9259_09fd794b4a4d.webp)
 
 System information:
 
@@ -204,8 +204,8 @@ exit 0
 ```text
 Run `sync` and reboot to test:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/48486201/1729761816740-5c22591f-0245-4e54-80c6-a370ea631c8a.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_42%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-rc-local-service-en/1729761816740_5c22591f_0245_4e54_80c6_a370ea631c8a.webp)
 
 Network test after reboot:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/48486201/1729761864463-308d9d74-f2b1-43f6-b506-1273e8349865.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_34%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-em05-ce-auto-dial-up-via-rc-local-service-en/1729761864463_308d9d74_f2b1_43f6_b506_1273e8349865.webp)

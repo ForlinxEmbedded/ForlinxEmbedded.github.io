@@ -47,7 +47,7 @@ Online user manual: [04_OK3576 Command-Line Tool Applications and Tests](https:/
 
 Refer to section 4.11, Ethernet Configuration, to make sure the development board can access the network.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1760598533383-089b74ab-bb9c-4e63-91f9-97346bceba5c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-installing-docker-en/1760598533383_089b74ab_bb9c_4e63_91f9_97346bceba5c.png)
 
 ```text
 root@localhost:~# nmcli con mod 'Ethernet connection 1' ipv4.method manual ipv4.addresses 172.20.2.165/24 ipv4.gateway 172.20.2.254 ipv4.dns 8.8.8.8 connection.autoconnect yes
@@ -207,7 +207,7 @@ CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
 ```text
 If you encounter the following error:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1784787329248-8c6b9942-9cde-4613-b3ea-8b39546262d6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-installing-docker-en/1784787329248_8c6b9942_9cde_4613_b3ea_8b39546262d6.png)
 
 Refer to the following workaround:
 

@@ -34,13 +34,13 @@ Software-level exception handling and process supervision cannot handle a comple
 
 Hardware relationship between the CPU and the watchdog: the WDT is an independent block inside the chip, running in parallel with the CPU. Only two unidirectional signal lines connect them — the watchdog feed input and the reset output — and the counting clock is supplied independently.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796800967793-5f13128c-086d-4f03-97fa-3a80ff575725.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796800967793_5f13128c_086d_4f03_97fa_3a80ff575725.png)
 
 ### 2.2 Operating Principle
 
 Every watchdog is built on the same core model, shown in the following flowchart:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796800976267-94dbdf81-d807-4a54-b11c-05dbae5c3242.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796800976267_94dbdf81_d807_4a54_b11c_05dbae5c3242.png)
 
 Crash dump data is stored at `/sys/fs/pstore/`.
 
@@ -100,7 +100,7 @@ The watchdog built into the RK3568 is directly supported by the generic kernel d
 
 For comparison, a window watchdog such as the STM32 WWDG:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801002408-12666a02-1ad3-4b5e-a94e-08ce06628ea5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801002408_12666a02_1ad3_4b5e_a94e_08ce06628ea5.png)
 
 ### 2.5 Register Description
 
@@ -117,7 +117,7 @@ To use interrupt mode, enable the corresponding kernel configuration and have th
 
 In short: CR controls enable, TORR sets the timeout step, CCVR shows the heartbeat, and CRR is the feed register.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796879844974-d349ebd9-a1ba-44e2-9425-785c25ea2c7a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796879844974_d349ebd9_a1ba_44e2_9425_785c25ea2c7a.png)
 
 ## 3. Software Architecture
 
@@ -192,7 +192,7 @@ static int dw_wdt_ping(struct watchdog_device *wdd)
 
 If NOWAYOUT is enabled (`WDOG_NO_WAY_OUT` set), software cannot stop the watchdog once started; it can only keep feeding it, and expiry causes a reset. This is suitable for production environments where accidental stopping of the watchdog must be prevented.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801055371-1df0eab3-4b5b-475f-aa8e-748e7dc2139f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801055371_1df0eab3_4b5b_475f_aa8e_748e7dc2139f.png)
 
 ### 4.2 Probe Flow
 
@@ -227,7 +227,7 @@ Here `rate` is determined to be 24 MHz, sourced from the 24 MHz crystal (`xin24m
 GATE(TCLK_WDT_NS, "tclk_wdt_ns", "xin24m", 0,
         RK3568_CLKGATE_CON(26), 14, GFLAGS),
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796880276229-edc75365-1766-45ee-a1d6-49e89d636a69.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796880276229_edc75365_1766_45ee_a1d6_49e89d636a69.png)
 
 Resource configuration code:
 
@@ -300,8 +300,8 @@ if (data & WDOG_COMP_PARAMS_1_USE_FIX_TOP) {
 }
 dw_wdt_handle_tops(dw_wdt, tops);    // convert to seconds/milliseconds and sort ascending into timeouts[]
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801065068-0721bdea-f189-408c-85f7-082f5fe88645.png)
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796880535089-bdc2ad2e-caf9-4815-9a9c-3c82db1437f1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801065068_0721bdea_f189_408c_85f7_082f5fe88645.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796880535089_bdc2ad2e_caf9_4815_9a9c_3c82db1437f1.png)
 
 Formula: timeout (seconds) = (counter value + 1) / watchdog clock frequency
 
@@ -343,7 +343,7 @@ int main(void)
     }
 }
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801075539-626b83fe-1647-4d3b-98f0-fc1d55042fcc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801075539_626b83fe_1647_4d3b_98f0_fc1d55042fcc.png)
 
 This corresponds to step 12. The derivation is as follows.
 
@@ -513,7 +513,7 @@ The `ls` output on the board matches this dual-node structure:
 
 Both nodes point to the same `wd_data`; opening either node runs the same logic.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801166113-5ebf62ab-5c7a-4934-9ea0-cdf4d73e208a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801166113_5ebf62ab_5c7a_4934_9ea0_cdf4d73e208a.png)
 
 Reason both nodes exist: `/dev/watchdog` is the original Linux watchdog interface, hardcoded in many legacy programs. Later the kernel added support for multiple watchdog devices and introduced the numbered `/dev/watchdog0` interface. To avoid breaking legacy programs, the kernel additionally registers `/dev/watchdog` as an alias for the first watchdog. The two names refer to the same watchdog, so after opening either node the other returns `-EBUSY`. The alias exists only for the first watchdog (`watchdog0`), not for a second watchdog.
 
@@ -580,7 +580,7 @@ static inline bool watchdog_need_worker(struct watchdog_device *wdd)
 
 When neither condition holds, the worker does not intervene and feeding is entirely the application's responsibility.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801188760-ffe4879f-7f1c-4302-8645-80baf86a0458.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801188760_ffe4879f_7f1c_4302_8645_80baf86a0458.png)
 
 Four typical scenarios:
 
@@ -612,7 +612,7 @@ watchdog_update_worker(wdd);                             // decide whether kerne
 ```text
 Watchdog state after the application exits:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801200626-24845862-1ae7-4c1e-b092-bb0bfeedbf85.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801200626_24845862_1ae7_4c1e_b092_bb0bfeedbf85.png)
 
 `0x00000008` = disabled, `0x00000009` = hardware enabled. `0x9` only indicates enablement, not that anyone is feeding.
 
@@ -665,7 +665,7 @@ Prerequisite: `/dev/watchdog` is not held by an application. The shell `echo` co
 ```text
 echo V > /dev/watchdog
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801206680-1b82d650-6aa7-4850-b7d6-ae06435f379a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801206680_1b82d650_6aa7_4850_b7d6_ae06435f379a.png)
 
 This triggers the stop flow; the kernel worker takes over feeding, and the watchdog no longer resets the system.
 
@@ -682,7 +682,7 @@ The `echo` method only makes the kernel feed the watchdog; the hardware enable b
 ```text
 devmem 0xfe600000 32 0x00000008     # write CR, attempt to clear the enable bit
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/58711201/1796801214515-aeb352d0-1ef5-499b-9b91-1d3605f6826a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/general-platform-skills-knowledge/watchdog-principles-and-driver-guide-en/1796801214515_aeb352d0_1ef5_499b_9b91_1d3605f6826a.png)
 
 Reason: once the enable bit of the DesignWare WDT is set to 1, it is locked by hardware and cannot be cleared by a register write.
 

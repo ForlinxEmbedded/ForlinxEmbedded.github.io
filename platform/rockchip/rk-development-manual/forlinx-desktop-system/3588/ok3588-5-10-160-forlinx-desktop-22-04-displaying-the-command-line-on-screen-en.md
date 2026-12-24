@@ -78,4 +78,4 @@ This command disables the GDM desktop service.
 
 Reboot the development board to see the command line on the screen.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1753408164851-f5440f92-6782-4e47-9943-90493fc27329.png)![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1753408187488-b51ad02c-e768-4a0f-a6aa-70db78d84c5c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-displaying-the-command-line-on-screen-en/1753408164851_f5440f92_6782_4e47_9943_90493fc27329.png)![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-displaying-the-command-line-on-screen-en/1753408187488_b51ad02c_e768_4a0f_a6aa_70db78d84c5c.png)

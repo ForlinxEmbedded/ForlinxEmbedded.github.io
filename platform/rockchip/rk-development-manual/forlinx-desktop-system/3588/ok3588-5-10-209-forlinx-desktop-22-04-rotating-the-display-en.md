@@ -27,11 +27,11 @@ This manual addresses rotating the display orientation in the Forlinx Desktop 22
 
 After booting into the desktop, open the **Settings** toolbox:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471242/1761352796568-24965692-2990-42af-b9fd-e7a4266c4886.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-rotating-the-display-en/1761352796568_24965692_2990_42af_b9fd_e7a4266c4886.png)
 
 Select **Displays**, choose the desired orientation under **Orientation** (default: Landscape), and click **Apply**:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471242/1761352950105-987180a8-3226-4575-9297-955b88a8a144.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-rotating-the-display-en/1761352950105_987180a8_3226_4575_9297_955b88a8a144.png)
 
 After rotation succeeds, select **Keep Changes** in the pop-up window; otherwise the setting reverts automatically after 20 seconds.
 
@@ -99,7 +99,7 @@ sudo umount target
 
 OK3588 Forlinx Desktop 22.04 supports two display frameworks, Wayland and X11, selected according to the number of VPs enabled during U-Boot display selection. When only one VP is enabled, the Wayland framework is used; when multiple VPs are enabled, X11 is used. You can check the current framework in **Settings → About → Windowing System**:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471242/1761283311952-90c52d10-2bd8-4d4b-b750-20351e2617c4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-forlinx-desktop-22-04-rotating-the-display-en/1761283311952_90c52d10_2bd8_4d4b_b750_20351e2617c4.png)
 
 You can also set `WaylandEnable=false` in the GDM configuration so that a single display uses X11 after restarting GDM:
 

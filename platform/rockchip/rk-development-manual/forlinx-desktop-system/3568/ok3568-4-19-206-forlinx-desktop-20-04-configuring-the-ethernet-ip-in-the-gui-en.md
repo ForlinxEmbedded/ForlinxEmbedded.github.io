@@ -25,7 +25,7 @@ Verified on the R4 image.
 
 Ubuntu 20.04 does not support changing the Ethernet IP address in the GUI.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966677465-d39ba329-5c3a-4b90-b680-f75c8e1c6298.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966677465_d39ba329_5c3a_4b90_b680_f75c8e1c6298.png)
 
 In the network connection settings, the buttons for `ethX` are greyed out and cannot be selected, and **Edit Connections** is empty with no editable entries.
 
@@ -53,7 +53,7 @@ With this configuration, even when NetworkManager detects `eth0` and `eth1`, bot
 ```text
 root@ok3568:~# nmcli device status
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966749915-62fb40c0-17f5-4023-b90c-49e84e9ebeb6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966749915_62fb40c0_17f5_4023_b90c_49e84e9ebeb6.png)
 
 Check `systemd-networkd`:
 
@@ -63,15 +63,15 @@ root@ok3568:~# networkctl list
 root@ok3568:~# networkctl status eth0
 root@ok3568:~# networkctl status eth1
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966767317-3b2318ec-6df8-44fb-9eab-5190455fe602.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966767317_3b2318ec_6df8_44fb_9eab_5190455fe602.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966776907-119ce3c6-3c4d-49ec-947e-35d616b853b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966776907_119ce3c6_3c4d_49ec_947e_35d616b853b4.png)
 
 This confirms that the Ethernet devices are completely taken over by `systemd-networkd`. To modify the IP address in the GUI, `NetworkManager` must take over both network interfaces.
 
 The system has `network-manager-gnome` installed by default, which is the official NetworkManager graphical front end used by Ubuntu's network settings. Its two key components for configuring Ethernet IPs in the GUI are `nm-connection-editor` (the standalone configuration window) and `nm-applet` (the tray icon in the lower-right corner of the desktop).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966808005-48603089-aa40-4f30-8e28-c256059ed10b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966808005_48603089_aa40_4f30_8e28_c256059ed10b.png)
 
 ## 3. Implementation
 
@@ -92,15 +92,15 @@ root@ok3568:~# systemctl restart NetworkManager
 ```text
 It is recommended to reboot afterwards. Then open the tray icon and choose **Edit Connections** at the bottom (if most options are greyed out, the Ethernet cable is not plugged in; connect the cable first).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966834799-8e5daecf-f1e4-4d58-96b0-b9b12d0dcc95.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966834799_8e5daecf_f1e4_4d58_96b0_b9b12d0dcc95.png)
 
 Two devices appear. Select one and click the gear icon in the lower-left corner to open the IPv4 settings:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966853770-18b7485a-67bc-4f2a-9368-9368dfdd30ad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966853770_18b7485a_67bc_4f2a_9368_9368dfdd30ad.png)
 
 After entering the configuration, click **Save** in the lower-right corner:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1780966865862-5505cbed-ef6a-435c-b613-a4bdcfb528ec.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-configuring-the-ethernet-ip-in-the-gui-en/1780966865862_5505cbed_ef6a_435c_b613_a4bdcfb528ec.png)
 
 The system connects automatically. You can then verify the network from a terminal:
 

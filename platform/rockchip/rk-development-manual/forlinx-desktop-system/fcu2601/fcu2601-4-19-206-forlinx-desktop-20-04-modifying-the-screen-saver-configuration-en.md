@@ -31,33 +31,33 @@ The screen saver program consumes considerable CPU and memory resources. If you 
 
 First, open the screen saver settings panel: click the Start button in the lower-left corner → Preferences → Screensaver.
 
-![](https://cdn.nlark.com/yuque/0/2025/jpeg/45471259/1750406335538-bd2bd284-abeb-46e1-b7cb-1358fc83ad18.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-screen-saver-configuration-en/1750406335538_bd2bd284_abeb_46e1_b7cb_1358fc83ad18.jpeg)
 
 ### 2.1 Disable the screen saver
 
 Wait for the screen saver settings panel to open, then select the mode shown below.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471259/1750406625584-ec8a6553-81fa-43b5-b70f-e8267fd6483f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-screen-saver-configuration-en/1750406625584_ec8a6553_81fa_43b5_b70f_e8267fd6483f.png)
 
 Select **Disable Screen Saver** and close the window. The screen saver will no longer start.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471259/1750406771299-4697863d-f8a5-4344-a574-5c06a047f8ee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-screen-saver-configuration-en/1750406771299_4697863d_f8a5_4344_a574_5c06a047f8ee.png)
 
 ### 2.2 Use a blank screen only
 
 If you still need a screen saver but do not want it to consume resources, select **Blank Screen Only** in the settings panel to use a plain black screen.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471259/1750407059237-fb738adb-545a-4b76-be20-db6abe1bb811.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-screen-saver-configuration-en/1750407059237_fb738adb_545a_4b76_be20_db6abe1bb811.png)
 
 ### 2.3 Change the screen saver delay and cycle time
 
 This option sets how long the system waits without input before starting the screen saver:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471259/1750407274398-7580cd0a-63f9-495c-978d-8137f52d360d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-screen-saver-configuration-en/1750407274398_7580cd0a_63f9_495c_978d_8137f52d360d.png)
 
 This option sets how long a screen saver runs before switching to the next one:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45471259/1750407402328-2d8b7ae1-2c75-4870-be01-68a0053efb45.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-4-19-206-forlinx-desktop-20-04-modifying-the-screen-saver-configuration-en/1750407402328_2d8b7ae1_2c75_4870_be01_68a0053efb45.png)
 
 ### 2.4 Apply the change in the system image
 

@@ -37,7 +37,7 @@ forlinx@ubuntu18:~/3568-ubuntu/OK3568-linux-source/kernel$ make ARCH=arm64 menuc
 ```text
 Search for `bridge`, enable the options shown below, then save and exit.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45781369/1738899041750-fafb5a80-be26-44d0-b020-b52b84b9fef9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-network-sharing-via-bridge-en/1738899041750_fafb5a80_be26_44d0_b020_b52b84b9fef9.png)
 
 ### 2.2 Override defconfig with the Saved .config and Rebuild the Kernel
 
@@ -83,4 +83,4 @@ root@ok3568:/etc# route add default gw 172.20.2.254						# Add the default gatew
 
 Connect a PC to the development board's `eth1` interface and verify that it can access the internet.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45781369/1738911195208-016e6bee-1978-4794-ac50-aa3f7c465c7a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-network-sharing-via-bridge-en/1738911195208_016e6bee_1978_4794_ac50_aa3f7c465c7a.png)

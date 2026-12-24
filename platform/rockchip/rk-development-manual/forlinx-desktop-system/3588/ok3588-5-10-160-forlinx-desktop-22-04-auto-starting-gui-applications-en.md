@@ -81,7 +81,7 @@ fltest_qt_4g &
 
 Run `sync`, then reboot to verify auto-start:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730198470293-9cd66ab7-0172-4b27-b28a-bb43afce2198.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730198470293_9cd66ab7_0172_4b27_b28a_bb43afce2198.png)
 
 ## 2. Using the GUI Startup Application Configuration
 
@@ -95,13 +95,13 @@ forlinx@ok3588:~$ gnome-session-properties
 ```text
 The following window appears on the board:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730198077541-3fe23078-d716-482f-9a76-0ff5e31a7661.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730198077541_3fe23078_d716_482f_9a76_0ff5e31a7661.png)
 
 Select **Add** to add your own startup script.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730198223232-26b9f6d1-a453-4c0e-9ffd-12349dddcb30.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730198223232_26b9f6d1_a453_4c0e_9ffd_12349dddcb30.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730198250739-b1e4b498-4c69-45ae-ba12-c107369e253b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730198250739_b1e4b498_4c69_45ae_ba12_c107369e253b.png)
 
 Save and exit as prompted. The `test.sh` script added here contains:
 
@@ -115,7 +115,7 @@ Grant executable permission to the script: `chmod +x /home/forlinx/test.sh`.
 
 Run `sync`, then reboot to verify auto-start:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730198470293-9cd66ab7-0172-4b27-b28a-bb43afce2198.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730198470293_9cd66ab7_0172_4b27_b28a_bb43afce2198.png)
 
 ## Tips
 
@@ -125,8 +125,8 @@ Run `sync`, then reboot to verify auto-start:
 
 ### Hiding the Dock When Running an Application
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730268338621-4a9ff69b-a0ab-43a0-9d37-d8c3ce669e9d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730268338621_4a9ff69b_a0ab_43a0_9d37_d8c3ce669e9d.png)
 
 Enable **Auto-hide the dock** in System Settings; the dock then hides when running Qt or other applications:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1730268302029-a74774c7-4fca-44ea-8df3-71af7f1abc15.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en/1730268302029_a74774c7_4fca_44ea_8df3_71af7f1abc15.png)

@@ -58,11 +58,11 @@ Currently the FCU2601 unit supports SD card flashing only. Known cards that cann
 
 1. Some JD Jingzao SD cards
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46863139/1780276051816-b720f428-0751-4382-a023-ecb2e23d63f5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1780276051816_b720f428_0751_4382_a023_ecb2e23d63f5.png)
 
 2. Lenovo SD cards
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46863139/1780279851667-dcc5eab4-6b84-4a60-bb37-f8548a996815.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1780279851667_dcc5eab4_6b84_4a60_bb37_f8548a996815.png)
 
 ## Interface Issues
 
@@ -72,17 +72,17 @@ The DEBUG port on the industrial PC is actually RS232 routed to an RJ45 connecto
 
 Customers can make a cable using the pinout below or buy a USB-to-RJ45 console cable.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1758794314425-1500e538-39ce-4ac7-b983-e6eb7bd5f4e7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1758794314425_1500e538_39ce_4ac7_b983_e6eb7bd5f4e7.png)
 
 ### 2. Serial Ports
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1758791565411-2ebfe33a-c66c-4cd6-a0de-c7f2fd9d8caf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1758791565411_2ebfe33a_c66c_4cd6_a0de_c7f2fd9d8caf.png)
 
 RS232 `T10/R10` and RS485 `A10/B10` are multiplexed; only one can be used at a time, and devices cannot be connected to both simultaneously.
 
 ### 3. DI & DO
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1758794528294-74f668e9-440e-42ca-9237-359a87d71f6e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1758794528294_74f668e9_440e_42ca_9237_359a87d71f6e.png)
 
 DI is a dry contact and does not support external input; it can only connect to the COM connector on the industrial PC.
 
@@ -110,7 +110,7 @@ Device 'mlan0' successfully activated with '8b568cbb-157e-44e8-a5c5-4ac2faa8e430
 
 The same Wi-Fi SSID appears three times due to the driver. Connect to the second or third entry from the top for normal operation.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/45781369/1719213396934-b28eb5ba-4b17-4d53-82a3-23a61fccca63.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1719213396934_b28eb5ba_4b17_4d53_82a3_23a61fccca63.jpeg)
 
 ### 2. Ethernet
 
@@ -155,7 +155,7 @@ If this step is abnormal, check whether the account is suspended, the card is ag
 
 The correct orientation is the notched corner facing outward and the chip facing downward:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46863139/1775714914227-15fdbcb8-6869-4218-bfaa-56d30e6468ac.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu2601/fcu2601-troubleshooting-guide-en/1775714914227_15fdbcb8_6869_4218_bfaa_56d30e6468ac.png)
 
 Signal strength (`rssi`) interpretation:
 

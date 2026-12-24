@@ -85,14 +85,14 @@ root@ubuntu:~# echo 23000000.usb > /sys/kernel/config/usb_gadget/rockchip/UDC
 
 PC result:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1743493843115-b22aaf06-763e-4073-ac9c-cf3d170476a1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-pc-does-not-recognize-the-board-as-an-adb-device-en/1743493843115_b22aaf06_763e_4073_ac9c_cf3d170476a1.png)
 
 Development board result:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45535139/1743493948215-40e4dff0-e5e3-478b-ae14-0f1b46c18d75.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-pc-does-not-recognize-the-board-as-an-adb-device-en/1743493948215_40e4dff0_e5e3_478b_ae14_0f1b46c18d75.png)
 
 ### 2.2 Check Device Manager on the PC
 
 Open Device Manager and check whether an Android Device appears when the development board is connected.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1782122601829-e9cc7803-2bd1-4347-afbc-2696c7029072.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-pc-does-not-recognize-the-board-as-an-adb-device-en/1782122601829_e9cc7803_2bd1_4347_afbc_2696c7029072.png)

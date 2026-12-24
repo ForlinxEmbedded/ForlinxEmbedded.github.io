@@ -58,7 +58,7 @@ forlinx@ok3568:~$ sudo chmod 777 /usr/bin/wifi.sh
 ```text
 Then turn off Wi-Fi in the GUI, run `sync`, and reboot the development board:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534390/1735608678473-3d42c626-999f-40cd-a4a1-2e93d83bec73.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-enabling-wi-fi-ap-mode-from-the-command-line-en/1735608678473_3d42c626_999f_40cd_a4a1_2e93d83bec73.png)
 
 After reboot, run `sudo wifi.sh`:
 
@@ -92,7 +92,7 @@ The phone can now find the Wi-Fi network named `forlinx`; the default password i
 
 `hostapd.conf` configures the wireless network information (SSID and password), and `dhcpd.conf` configures dynamic IP assignment for the Wi-Fi AP.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534390/1735611017441-754d07b6-dca7-47ac-af37-6038fca1504d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-enabling-wi-fi-ap-mode-from-the-command-line-en/1735611017441_754d07b6_dca7_47ac_af37_6038fca1504d.png)
 
 If the phone connects to the hotspot but still cannot access the internet, configure network forwarding as follows.
 
@@ -126,7 +126,7 @@ mlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 
 Internet access works normally.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45534390/1735611089198-8d0703eb-2b5a-4ee0-adc1-bf882311f905.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-enabling-wi-fi-ap-mode-from-the-command-line-en/1735611089198_8d0703eb_2b5a_4ee0_adc1_bf882311f905.png)
 
 ## 3. Attachment
 

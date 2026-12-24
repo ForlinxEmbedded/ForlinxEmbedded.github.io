@@ -39,15 +39,15 @@ wget http://fishros.com/install -O fishros && bash fishros
 ```text
 Before running this command, make sure the system time is accurate, because it must match the time of the remote repository.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109043578-f721419b-e7e3-49d4-9f57-5dc3571e3cb7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109043578_f721419b_e7e3_49d4_9f57_5dc3571e3cb7.png)
 
 ### 1.3 Change the System Package Repository
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109135621-e1e8f309-5335-42a2-b2d1-78f1ce08d8d0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109135621_e1e8f309_5335_42a2_b2d1_78f1ce08d8d0.png)
 
 Result after changing the download source:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109367949-ccad4eb7-fa32-40c2-a176-c1557349e62f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109367949_ccad4eb7_fa32_40c2_a176_c1557349e62f.png)
 
 ### 1.4 Install ROS 2
 
@@ -56,19 +56,19 @@ After changing the repository, run the command again and select `1`:
 ```text
 wget http://fishros.com/install -O fishros && bash fishros
 ```text
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109186240-592f0391-39e3-475a-b655-44c441e8b018.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109186240_592f0391_39e3_475a_b655_44c441e8b018.png)
 
 Then select `3`: this is the version officially recommended by ROS 2 for Ubuntu 22.04, offering the best compatibility and long-term support (LTS).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109335610-b34bf2da-ca57-41ef-98ba-9cc418668e1e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109335610_b34bf2da_ca57_41ef_98ba_9cc418668e1e.png)
 
 Name the `humble` container and select the recommended local installation package.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109346667-76559654-5801-4d08-bc49-7fe276e78255.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109346667_76559654_5801_4d08_bc49_7fe276e78255.png)
 
 ### 1.5 Installation Result
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109317245-bff58980-d020-4a31-b9d2-a37a066dd11a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109317245_bff58980_d020_4a31_b9d2_a37a066dd11a.png)
 
 ## 2. Verifying the ROS 2 Installation
 
@@ -77,7 +77,7 @@ Name the `humble` container and select the recommended local installation packag
 ```text
 source /opt/ros/humble/setup.bash
 ```text
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109404340-fa589c78-69aa-45d7-b9ea-09942f684bad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109404340_fa589c78_69aa_45d7_b9ea_09942f684bad.png)
 
 ### 2.2 Install turtlesim
 
@@ -98,7 +98,7 @@ turtlesim mimic
 turtlesim turtle_teleop_key
 turtlesim turtlesim_node
 ```text
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109454307-4bb28f65-73db-437b-a7d5-b29fe8c97408.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109454307_4bb28f65_73db_437b_a7d5_b29fe8c97408.png)
 
 ### 2.3 Run turtlesim
 
@@ -114,4 +114,4 @@ ros2 run turtlesim turtle_teleop_key
 ```text
 You should now see three windows: two terminals and a graphical window. Use the arrow keys on the numeric keypad to move the turtle.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1733109503765-28863ced-28c4-480c-b9a0-83a0c7841cd3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-ros-2-en/1733109503765_28863ced_28c4_480c_b9a0_83a0c7841cd3.png)

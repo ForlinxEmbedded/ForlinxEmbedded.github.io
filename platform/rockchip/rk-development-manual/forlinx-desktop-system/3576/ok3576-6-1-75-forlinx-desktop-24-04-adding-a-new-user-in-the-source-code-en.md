@@ -105,4 +105,4 @@ forlinx@ubuntu20:~/nas/3576/ubuntu24/OK3576-linux6.1.84-source/ubuntu$ sudo umou
 
 Flash the system and enter the login screen. After entering the account and password, the command-line user name changes to `csh`, indicating the change succeeded.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/27963280/1785460186017-d0b87448-0824-4425-8055-b6ecef0979df.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-75-forlinx-desktop-24-04-adding-a-new-user-in-the-source-code-en/1785460186017_d0b87448_0824_4425_8055_b6ecef0979df.png)

@@ -25,7 +25,7 @@ This manual describes the issue where the debug serial console freezes when comm
 
 When the `forlinx` user runs `sudo tail` to view more than 1,500 lines of system logs, the debug serial console freezes. The command can only be terminated forcefully with Ctrl+C or Ctrl+Z.
 
-![](https://cdn.nlark.com/yuque/0/2026/jpeg/67652719/1782956507630-dbcfea04-126c-46a2-a6b1-9cde95db4c97.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-forlinx-desktop-22-04-serial-console-freezes-when-tail-prints-logs-en/1782956507630_dbcfea04_126c_46a2_a6b1_9cde95db4c97.jpeg)
 
 ## 2. Root Cause
 

@@ -54,7 +54,7 @@ Is the information correct? [Y/n] y
 ```text
 vi /etc/sudoers
 ```text
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554272432-b9fae21b-e901-49da-bc9b-15bb1c516820.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-changing-the-forlinx-username-en/1719554272432_b9fae21b_e901_49da_bc9b_15bb1c516820.png)
 
 Edit with `vi` and save using `:wq!` (or force-quit with `:q!` if needed).
 
@@ -119,7 +119,7 @@ Remove the `bbb` privilege entry from `/etc/sudoers`.
 
 After these changes, an error may appear on each reboot:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554272702-0367b219-5236-47bd-b20b-c8228442e3bf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-changing-the-forlinx-username-en/1719554272702_0367b219_5236_47bd_b20b_c8228442e3bf.png)
 
 To fix it, create `/home/forlinx/Downloads`, reboot, and run in the serial console:
 
@@ -128,7 +128,7 @@ sudo blueman-services
 ```text
 A window opens on the display:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719554273100-83cb63c8-2d28-4bb4-8964-7de18a7c49cd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-changing-the-forlinx-username-en/1719554273100_83cb63c8_2d28_4bb4_8964_7de18a7c49cd.png)
 
 Select **Other**, then choose the `Downloads` folder under the `newname` home directory.
 

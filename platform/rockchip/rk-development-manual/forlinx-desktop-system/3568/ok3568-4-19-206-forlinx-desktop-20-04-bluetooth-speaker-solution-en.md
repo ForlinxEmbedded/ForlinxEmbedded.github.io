@@ -29,7 +29,7 @@ The customer wants to connect a phone to the board over Bluetooth and play audio
 
 1. The board uses the AW-CM358 Wi-Fi + Bluetooth module with the BT baud rate set to 115200. Bluetooth audio playback is choppy with pop-like noise, and the debug console is flooded with messages:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45387297/1765764451155-039f50cf-d3eb-497a-a33c-2b4e02697023.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765764451155_039f50cf_d3eb_497a_a33c_2b4e02697023.png)
 
 2. Bluetooth is configured interactively with `bluetoothctl`: power on, pair, connect, and confirm the passkey:
 
@@ -82,11 +82,11 @@ hciattach /dev/ttyS8 any -s 3000000 3000000 flow
 hciconfig hci0 up
 hciconfig
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/45387297/1765764883254-ac6736c7-52a9-41ba-bc87-df83d45870b7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765764883254_ac6736c7_52a9_41ba_bc87_df83d45870b7.png)
 
 `0xc0 0xc6 0x2d 0x00` encodes the baud rate in little-endian byte order:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45387297/1765764851078-08aa7940-c29a-4159-96b0-62e8581487b1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765764851078_08aa7940_c29a_4159_96b0_62e8581487b1.png)
 
 After changing the baud rate, reconnect Bluetooth and play music; audio now plays normally.
 
@@ -99,10 +99,10 @@ bluetoothctl discoverable on # Make Bluetooth discoverable
 ```text
 Forlinx Desktop uses `bt-agent` from `bluez-tools` to listen for and handle these events automatically:
 
-![](https://cdn.nlark.com/yuque/0/2025/gif/45387297/1765767152216-84af0420-e46d-474c-a122-7906a1af04a7.gif)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765767152216_84af0420_e46d_474c_a122_7906a1af04a7.gif)
 
 [View the Yuque card](https://www.yuque.com/docs/248848134#Om8rF)
 
 Test results: without an antenna, playback is smooth up to about 1.5 m; with an antenna attached, playback is smooth up to about 29 m.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45387297/1765768476149-c44119e3-c367-4267-ab43-a072f1974db0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-bluetooth-speaker-solution-en/1765768476149_c44119e3_c367_4267_ab43_a072f1974db0.png)

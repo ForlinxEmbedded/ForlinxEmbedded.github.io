@@ -49,13 +49,13 @@ forlinx@ubuntu:~/3576/OK3576_linux_source$ ./build.sh cleanall
 ```text
 Then run `./build.sh` to generate the update image.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1786093205530-d3111b95-873d-4684-b089-61ad92fdc5e3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-a-b-partitioning-en/1786093205530_d3111b95_873d_4684_b089_61ad92fdc5e3.png)
 
 ## 3. Testing
 
 Reading the device partition table shows the A/B image and system:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45411062/1773983635830-49bade52-219f-467e-8611-0caf5455fe4f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-a-b-partitioning-en/1773983635830_49bade52_219f_467e_8611_0caf5455fe4f.png)
 
 The file system also needs symlinks for the image partitions; otherwise switching partitions will fail:
 

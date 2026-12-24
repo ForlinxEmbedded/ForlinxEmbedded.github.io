@@ -93,7 +93,7 @@ boot          etc             media            root  sys
 ```text
 Development board side:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45534390/1743414398077-75effbe3-5fcd-4c23-bed1-401b4a5adbed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-enabling-adb-debugging-en/1743414398077_75effbe3_5fcd_4c23_bed1_401b4a5adbed.png)
 
 ## 3. Attachment
 

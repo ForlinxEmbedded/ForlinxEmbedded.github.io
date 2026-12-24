@@ -25,7 +25,7 @@ For the Forlinx FCU1501 embedded control unit, this manual describes how to add 
 
 1. Extract the packaging tool in any directory of the virtual machine: [Image_pack_tools.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/45444988/1779088485812-f5bf9e41-9982-4602-950b-bf62f74bbcef.rar)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088417638-84093f78-6f13-449a-bda6-6418b4e40992.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088417638_84093f78_6f13_449a_bda6_6418b4e40992.png)
 
 2. Prepare a default image and the files to be added to it.
 
@@ -38,13 +38,13 @@ For the Forlinx FCU1501 embedded control unit, this manual describes how to add 
 ```text
 forlinx@ubuntu:~/test/Image_pack_tools$ ./myunpack.sh update.img
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088522523-079f8827-1be1-436e-93a1-e97726edd46a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088522523_079f8827_1be1_436e_93a1_e97726edd46a.png)
 
 ### Step 2: Mount the userdata Image Partition
 
 On the FCU1501, the `userdata` partition occupies all remaining space after the other partitions, so it is very large in the system. Therefore, **custom files are placed in `userdata` by default** and you do not need to worry about exceeding the partition limit.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088538518-8ad28c13-bb9c-4e69-a3b8-0787146be520.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088538518_8ad28c13_bb9c_4e69_a3b8_0787146be520.png)
 
 **If you need to place files in another partition (for example `root`), contact a Forlinx engineer.**
 
@@ -56,7 +56,7 @@ forlinx@ubuntu:~/test/Image_pack_tools$ sudo mount Image/userdata.img userdate-m
 forlinx@ubuntu:~/test/Image_pack_tools$ cd userdate-mount/
 forlinx@ubuntu:~/test/Image_pack_tools/userdate-mount$ ls
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088573229-2d502aa9-a1e0-4d7f-820c-d0d51725a6f0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088573229_2d502aa9_a1e0_4d7f_820c_d0d51725a6f0.png)
 
 If the corresponding `/dev/loopX` device shows **Use% = 100%**, you must perform the expansion in Step 3 first. If there is sufficient space, skip to Step 4.
 
@@ -87,7 +87,7 @@ _You must wait until all 5 passes complete successfully._
 ```text
 resize2fs ./userdata.img
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088665078-c9e1b4c8-2889-4474-a529-d4cbe1e524b6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088665078_c9e1b4c8_2889_4474_a529_d4cbe1e524b6.png)
 
 ### Step 4: Mount the Image and Write Files
 
@@ -96,14 +96,14 @@ resize2fs ./userdata.img
 ```text
 sudo mount ~/test/Image_pack_tools/Image/userdata.img ~/test/Image_pack_tools/userdate-mount/
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088681088-aac09b81-5f54-4e8c-8e32-5822f09b84d9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088681088_aac09b81_5f54_4e8c_8e32_5822f09b84d9.png)
 
 2. Copy the custom files (for example `control_paint-3568-5-10`) into the mount directory. Adding `-u` updates only changed files:
 
 ```text
 forlinx@ubuntu:~/test/Image_pack_tools$ sudo cp control_paint-3568-5-10 userdate-mount/ -r -u
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088696114-0700d498-6614-43cb-82d9-f1de73b1a76d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088696114_0700d498_6614_43cb_82d9_f1de73b1a76d.png)
 
 3. Flush disk caches to ensure all data is written from memory into the image file:
 
@@ -128,6 +128,6 @@ Run the packaging script and **give the new image a new name**:
 ```text
 forlinx@ubuntu:~/test/Image_pack_tools$ ./mymkupdate.sh -o update_new.img
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45444988/1779088715003-849f6313-34d0-461c-b7ec-d6db0723ebfe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu1501/fcu1501-custom-image-modification-and-expansion-en/1779088715003_849f6313_34d0_461c_b7ec_d6db0723ebfe.png)
 
 Finally, flash the new image to the board for verification.

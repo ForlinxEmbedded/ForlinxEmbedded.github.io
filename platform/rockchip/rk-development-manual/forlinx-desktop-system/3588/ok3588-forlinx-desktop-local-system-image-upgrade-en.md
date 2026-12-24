@@ -29,7 +29,7 @@ The OK3588 Ubuntu system requires rebuilding the tool.
 
 The source is located as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1770254683545-a35fb35d-5143-425b-b11a-096abfeb2650.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-forlinx-desktop-local-system-image-upgrade-en/1770254683545_a35fb35d_5143_425b_b11a_096abfeb2650.png)
 
 Copy the source to the development board and build with `make`:
 

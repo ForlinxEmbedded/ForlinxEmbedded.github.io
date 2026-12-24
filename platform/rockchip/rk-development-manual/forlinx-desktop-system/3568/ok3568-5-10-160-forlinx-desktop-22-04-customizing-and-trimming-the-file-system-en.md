@@ -33,7 +33,7 @@ Forlinx Desktop (Ubuntu) runs Lubuntu, Ubuntu's official operating system for em
 
 First, locate the file system directory of the `OK3568-desktop-release` source and mount the image at `OK3568_Linux_fs/ubuntu/2`. Entering this directory shows the folders below:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755485610744-b879d96e-bc9a-4fc6-93cb-bf867f5a4d6e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755485610744_b879d96e_bc9a_4fc6_93cb_bf867f5a4d6e.png)
 
 ### 1.2 Install QEMU
 
@@ -56,14 +56,14 @@ sudo apt-get install qemu-user-static
 ```text
 sudo cp /usr/bin/qemu-arm-static usr/bin/
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755485843394-1ddee727-65b2-48ee-a54f-11315c728041.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755485843394_1ddee727_65b2_48ee_a54f_11315c728041.png)
 
 2. Copy the host DNS configuration because installing programs requires network access:
 
 ```text
 sudo cp -b /etc/resolv.conf  etc/resolv.conf
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755485872426-062083d2-7564-4268-b283-ee3232d14bfd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755485872426_062083d2_7564_4268_b283_ee3232d14bfd.png)
 
 3. Modify the package sources:
 
@@ -78,7 +78,7 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-updates main restricted univ
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-security main restricted universe multiverse
 deb-src http://ports.ubuntu.com/ubuntu-ports/ jammy-backports main restricted universe multiverse
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486065035-fff21336-3102-4210-b190-1d82f37b632b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486065035_fff21336_3102_4210_b190_1d82f37b632b.png)
 
 ### 1.4 Mount the File System
 
@@ -95,7 +95,7 @@ sudo chmod 777 ch-mount.sh
 ```text
 sudo ./ch-mount.sh -m ./
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486379356-04ee2aeb-366a-4f30-ab72-36e870afe6b2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486379356_04ee2aeb_366a_4f30_ab72_36e870afe6b2.png)
 
 ### 1.5 Install Software
 
@@ -113,12 +113,12 @@ chmod 777 /tmp
 ```text
 2. Install the required software with `apt-get`. Here `minicom`, a serial testing tool, is installed as an example:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486447355-1fcfe9fe-f9a0-44b0-bf0d-61fcc0a9b6cb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486447355_1fcfe9fe_f9a0_44b0_bf0d_61fcc0a9b6cb.png)
 
 3. After installation, exit QEMU with `exit`.
 4. Unmount the file system by running `ch-mount.sh -u`:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486482379-a7a3a068-392b-4045-89e8-007693119539.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486482379_a7a3a068_392b_4045_89e8_007693119539.png)
 
 **Note:** Running `exit` only leaves the QEMU emulator; it does not unmount the file system. You must run the script to unmount it.
 
@@ -134,11 +134,11 @@ sudo tar -cvzf OK3568-linux-ubuntu.tar.gz ./*
 ```text
 sudo chmod a+w OK3568-linux-ubuntu.tar.gz
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486546565-2f9f5cba-9489-4a12-9b25-83f96486233a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486546565_2f9f5cba_9489_4a12_9b25_83f96486233a.png)
 
 3. Replace the old file system archive in the parent directory with the newly created one:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486620995-a76034f7-2efa-4f58-b488-41b1c9f2aee2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486620995_a76034f7_2efa_4f58_b488_41b1c9f2aee2.png)
 
 4. Rebuild and package the image, then flash it to the development board.
 
@@ -146,7 +146,7 @@ sudo chmod a+w OK3568-linux-ubuntu.tar.gz
 
 After flashing, start `minicom` in a terminal to verify that it was installed:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486663423-376464c9-b151-4ade-850b-5fe8c2f582f0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486663423_376464c9_b151_4ade_850b_5fe8c2f582f0.png)
 
 `minicom` starts from the terminal, confirming that the QEMU installation succeeded. In this way, you can customize the Ubuntu file system to install the software you need and remove factory software you do not need, reducing workload and supporting mass production.
 
@@ -158,19 +158,19 @@ Trimming the file system removes preinstalled software to free storage space. Th
 
 1. Run `dpkg --list` and press Enter; the terminal lists all installed packages:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486689291-622a49d5-c222-4aa6-aa5e-13473c22b31c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486689291_622a49d5_c222_4aa6_aa5e_13473c22b31c.png)
 
 2. Find the names of the packages you want to remove (the list is sorted alphabetically):
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486728744-0e6695fc-f6ed-4fbe-9fa3-10fb92ef90d1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486728744_0e6695fc_f6ed_4fbe_9fa3_10fb92ef90d1.png)
 
 3. Use `apt-get remove` to uninstall unneeded packages. The example removes `firefox`, `git`, and `QtCreator`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722679792-07bd375b-cb5e-4511-a458-e7296da4e681.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1728722679792_07bd375b_cb5e_4511_a458_e7296da4e681.webp)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722680045-6b67f3bc-15a1-41c2-91e7-3065b8689922.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1728722680045_6b67f3bc_15a1_41c2_91e7_3065b8689922.webp)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722680265-ca850da5-77fc-4ede-b44b-c90a57b3a1dd.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1728722680265_ca850da5_77fc_4ede_b44b_c90a57b3a1dd.webp)
 
 Remove software according to your needs. The test audio files and test programs included in the file system can also be deleted to free space.
 
@@ -180,7 +180,7 @@ Remove software according to your needs. The test audio files and test programs 
 
 After flashing the built image to the board, run `df -h` to check disk usage; the trimmed file system shows more free space:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/58711201/1755486821013-eba10752-a3be-4195-9c7e-6ff177e6aadb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-5-10-160-forlinx-desktop-22-04-customizing-and-trimming-the-file-system-en/1755486821013_eba10752_a3be_4195_9c7e_6ff177e6aadb.png)
 
 ## Attachment
 

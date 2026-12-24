@@ -29,11 +29,11 @@ The customer installed software packages on an FCU3501 Ubuntu 22.04 image and no
 
 Original board partitions:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792726098539-704aaacf-86ee-4a2d-a122-5ef5549ffe0a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792726098539_704aaacf_86ee_4a2d_a122_5ef5549ffe0a.png)
 
 You can create test files in the original system to verify that the exported image and recreated flashing card contain the expected data:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792737420273-f2db55b6-f2d8-446f-aae7-0c8cab2bdcc6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792737420273_f2db55b6_f2d8_446f_aae7_0c8cab2bdcc6.png)
 
 ## Attachment
 
@@ -43,23 +43,23 @@ You can create test files in the original system to verify that the exported ima
 
 Prepare a TF card of 64 GB or larger (depending on image size) and format it as NTFS. Copy `ntfs-3g`, `update.sh`, and `Image_pack_tools` to the TF card:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792981093833-8953c868-449f-4b70-bf2c-7ab09114a5d5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792981093833_8953c868_449f_4b70_bf2c_7ab09114a5d5.png)
 
 Unpack the complete `update.img`:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792981602123-77138f53-7471-4bbe-877e-45ad48ec994b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792981602123_77138f53_7471_4bbe_877e_45ad48ec994b.png)
 
 Copy `MiniLoaderAll.bin`, `package-file`, and `parameter.txt` from `Output/Android` into `Image_pack_tools`:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792981716780-e2abf291-838f-497e-abd5-6bdac746aae3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792981716780_e2abf291_838f_497e_abd5_6bdac746aae3.png)
 
 Copy `misc.img`, `oem.img`, `recovery.img`, and `uboot.img` from `Output/Android/Image` into `Image_pack_tools`:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792981750118-f58c4615-0932-47c5-8020-65ce9d154809.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792981750118_f58c4615_0932_47c5_8020_65ce9d154809.png)
 
 If you modified the kernel image yourself, copy your generated `boot.img` into `Image_pack_tools` (otherwise copy the unpacked `boot.img`):
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792981822195-7eb37217-9062-4f4e-ac9d-df1577e18275.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792981822195_7eb37217_9062_4f4e_ac9d_df1577e18275.png)
 
 ## 2. Exporting Partition Images on the Board
 
@@ -74,7 +74,7 @@ root@ok3588-recovery:/# cp /media/udisk0/update.sh ./
 root@ok3588-recovery:/# chmod 777 update.sh
 root@ok3588-recovery:/# ./update.sh
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1787725736647-10a8726a-44ab-4ecc-bb68-44a7ccd6c4d3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1787725736647_10a8726a_44ab_4ecc_bb68_44a7ccd6c4d3.png)
 
 After copying completes, the SoM's blue LED changes from steady on to a heartbeat pattern.
 
@@ -82,13 +82,13 @@ After copying completes, the SoM's blue LED changes from steady on to a heartbea
 
 #### 2.2.1 Creating a Boot Card
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986051487-eb75f5ac-fcb1-4103-b962-3d8ed87bc3f6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986051487_eb75f5ac_fcb1_4103_b962_3d8ed87bc3f6.png)
 
 **Note: If card creation fails, try using v1.69 of the card-creation tool.**
 
 Insert the boot card and power on the board:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986029102-340f1470-393a-4511-a5d1-2a488d36a1e9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986029102_340f1470_393a_4511_a5d1_2a488d36a1e9.png)
 
 Check the root file system mount source:
 
@@ -213,9 +213,9 @@ boot.img  misc.img           parameter.txt  rkImageMaker        unpack.sh
 Image     oem.img            recovery.img   rootfs.img          userdata.img
 forlinx@ubuntu:~/1/Mirror_Export/Image_pack_tools$ ./rk3588-mkupdate.sh  # Package firmware
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986289191-f53f8ea5-dcce-4a8f-8ee3-8c93fd3e916f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986289191_f53f8ea5_dcce_4a8f_8ee3_8c93fd3e916f.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986368620-c6d3ebbe-c81b-4522-86be-d9aaffbbb687.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986368620_c6d3ebbe_c81b_4522_86be_d9aaffbbb687.png)
 
 Transfer `update.img` from `Image_pack_tools` to the PC to create the flashing card.
 
@@ -242,8 +242,8 @@ Filesystem at /dev/mmcblk0p8 is mounted on /userdata; on-line resizing required
 old_desc_blocks = 1, new_desc_blocks = 2
 The filesystem on /dev/mmcblk0p8 is now 3813371 (4k) blocks long.
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986310106-93bf5df0-095c-446a-9854-2872dee037c2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986310106_93bf5df0_095c_446a_9854_2872dee037c2.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986329188-e737bdbe-aef2-46f9-90cf-350bbcc52fee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986329188_e737bdbe_aef2_46f9_90cf_350bbcc52fee.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60826624/1792986346600-f3f44fee-b262-4918-ada2-3d2f6e8e4474.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/fcu3501/fcu3501-exporting-the-file-system-for-flashing-en/1792986346600_f3f44fee_b262_4918_ada2_3d2f6e8e4474.png)

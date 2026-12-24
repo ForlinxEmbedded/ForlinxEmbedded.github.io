@@ -40,7 +40,7 @@ Create a password (using `root` as an example):
 ```text
 sudo x11vnc -storepasswd
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761613322999-8ea728be-1dea-4d36-bcf2-9e3b0db827bf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761613322999_8ea728be_1dea_4d36_bcf2_9e3b0db827bf.png)
 
 ## 2. Installing LightDM
 
@@ -52,7 +52,7 @@ Install and switch to LightDM, select `lightdm` in the configuration screen, and
 sudo apt install -y lightdm
 sudo dpkg-reconfigure lightdm
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761613455260-1345c7eb-1e25-4d67-bb02-5fe349df737a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761613455260_1345c7eb_1e25_4d67_bb02_5fe349df737a.png)
 
 ## 3. Enabling x11vnc at Boot
 
@@ -85,7 +85,7 @@ sudo reboot
 ```text
 After rebooting, the login screen changes:
 
-![](https://cdn.nlark.com/yuque/0/2025/jpeg/27963280/1761613967690-5d06bc58-a72e-4d95-8e10-e2e65493cca7.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761613967690_5d06bc58_a72e_4d95_8e10_e2e65493cca7.jpeg)
 
 ## 4. Starting the x11vnc Service
 
@@ -99,23 +99,23 @@ Run `ps -aux | grep x11vnc` to check whether the VNC service is running.
 
 OK3588 Ubuntu 22.04 (X11 display framework):
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761614885713-d845131e-6d17-4e77-9584-71e60d4db96d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761614885713_d845131e_6d17_4e77_9584_71e60d4db96d.png)
 
 OK3576 Ubuntu 20.04 (X11 display framework):
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1772084945698-73b73945-ecab-431f-a134-e91b2d02e12a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772084945698_73b73945_ecab_431f_a134_e91b2d02e12a.png)
 
 ### 4.2 Checking Whether Port 5901 Is Listening
 
 Normal startup looks like this:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1772084727068-cb6795cc-b2ee-46d7-8850-6ed31811261b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772084727068_cb6795cc_b2ee_46d7_8850_6ed31811261b.png)
 
 If the result matches the image above, skip to section 4.3.
 
 Abnormal case (VNC fails to start):
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1772084843514-0b85870f-8b4b-42be-93ca-f17efcf4a136.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772084843514_0b85870f_8b4b_42be_93ca_f17efcf4a136.png)
 
 In this case, `ps` shows the `x11vnc` process, but it has not bound the port successfully.
 
@@ -127,13 +127,13 @@ Run `x11vnc` directly without the service and without complex parameters to insp
 killall x11vnc
 x11vnc -display :0 -nopw -forever -rfbport 5901
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1772085205470-bb239c8a-25e6-4a1b-8a25-9063b03e358a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772085205470_bb239c8a_25e6_4a1b_8a25_9063b03e358a.png)
 
 The key error is `XOpenDisplay(":0") failed.`, meaning the correct display was not found. Moreover, X11 uses **MIT-MAGIC-COOKIE** authentication, and `root` cannot read the desktop user `forlinx`'s `.Xauthority` by default.
 
 Running the command shown below reveals that `:1` is the actual X11 display:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1772085532836-0e3364d0-1263-4081-9752-8ec797c7e1e1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772085532836_0e3364d0_1263_4081_9752_8ec797c7e1e1.png)
 
 With this display number, remote desktop works as the desktop user (`forlinx`); see section 4.3:
 
@@ -145,7 +145,7 @@ If you must start remote desktop from the serial console, first find the `Xautho
 ```text
 ps aux | grep Xorg
 ```text
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1772086986555-f745073b-2216-483a-96c3-90ee2ff421be.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1772086986555_f745073b_2216_483a_96c3_90ee2ff421be.png)
 
 You see something like:
 
@@ -291,8 +291,8 @@ Then run `systemctl restart x11vnc` again.
 
 Besides downloading a VNC client on Windows, you can also use MobaXterm to connect remotely:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761614071178-4da33a9c-ede0-4d6e-9a12-a8c2bc780cba.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761614071178_4da33a9c_ede0_4d6e_9a12_a8c2bc780cba.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761614510126-1dfff086-010e-4352-88aa-b0665e848b54.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761614510126_1dfff086_010e_4352_88aa_b0665e848b54.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761614527116-cf4d0232-387a-4bc3-a770-b884eb7198ed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-160-forlinx-desktop-22-04-installing-vnc-remote-desktop-en/1761614527116_cf4d0232_387a_4bc3_a770_b884eb7198ed.png)

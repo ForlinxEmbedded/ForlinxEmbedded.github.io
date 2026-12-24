@@ -29,9 +29,9 @@ The `parameter.txt` path is `device/rockchip/.chips/ok3576/parameter.txt`.
 
 If the `oem` or `userdata` partition is deleted, the system enters emergency mode on boot and requires a check. Enter `root` at the prompt to access emergency mode.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761550341495-d7c71318-2aff-443a-b733-fdbf0e79df2e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761550341495_d7c71318_2aff_443a_b733_fdbf0e79df2e.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761631838593-3b5a18a9-82d0-4104-944c-5eaf664fc2cd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761631838593_3b5a18a9_82d0_4104_944c_5eaf664fc2cd.png)
 
 Emergency mode is a special state provided by the Linux kernel so that a system administrator can still perform limited operations after a serious error. In this mode the root file system is usually mounted read-only and non-essential services are not started, minimizing potential damage.
 
@@ -39,7 +39,7 @@ Emergency mode is a special state provided by the Linux kernel so that a system 
 
 ### Method 1: Change the eMMC Partition Layout
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761632945447-1f5c353b-e065-4288-9f7c-c594b1ee8246.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761632945447_1f5c353b_e065_4288_9f7c_c594b1ee8246.png)
 
 From the source code, the `userdata` image size is 199 MB. Allocating too little space to `userdata` may cause the kernel to fail to boot. The following example allocates 1 GB to `userdata`:
 
@@ -48,7 +48,7 @@ CMDLINE: mtdparts=:0x00002000@0x00004000(uboot),0x00002000@0x00006000(misc),0x00
 ```text
 The memory allocation after a full build and flash is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761636995098-1782ebb7-a00e-4467-b9c0-dff622aa0812.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761636995098_1782ebb7_a00e_4467_b9c0_dff622aa0812.png)
 
 ### Method 2: Modify File System Mount Checks
 
@@ -67,11 +67,11 @@ forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ sudo mount no
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ cd rootfs/
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu/rootfs$ sudo vi etc/fstab
 ```text
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761638842697-689e2ff2-0630-441c-bbe5-7299473c3f6b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761638842697_689e2ff2_0630_441c_bbe5_7299473c3f6b.png)
 
 ```text
 forlinx@OK3576:~/work/ubuntu-git/OK3576-linux6.1.84-source/ubuntu$ sudo umount rootfs
 ```text
 Result after modification:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/27963280/1761640043339-beb3a565-25f0-46bb-beb9-1087ca4d8194.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-modifying-emmc-partitions-en/1761640043339_beb3a565_25f0_46bb_beb9_1087ca4d8194.png)

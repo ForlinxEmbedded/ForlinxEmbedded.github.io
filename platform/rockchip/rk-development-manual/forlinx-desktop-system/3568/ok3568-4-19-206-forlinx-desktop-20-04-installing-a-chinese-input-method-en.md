@@ -42,11 +42,11 @@ Reboot the development board after installing fcitx.
 
 Open **Language Support** in Settings (on first launch the system may prompt that the installation is incomplete; confirm the installation).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802315497-4c401e06-27c9-494a-9c1a-b1abcd32a573.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_16%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_564%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-a-chinese-input-method-en/1718802315497_4c401e06_27c9_494a_9c1a_b1abcd32a573.webp)
 
 Set **Keyboard input method system** in Language Support to `fcitx`. Note that `fcitx` will not appear here unless the first step has been completed.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802334730-3b3b5007-6f04-4d7b-af2f-28ed2b0a7c77.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_20%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_700%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-a-chinese-input-method-en/1718802334730_3b3b5007_6f04_4d7b_af2f_28ed2b0a7c77.webp)
 
 In a terminal, run `sudo dpkg -i sogoupinyin` and press Tab to auto-complete the version number (using the `.deb` package obtained in the first step), then reboot.
 
@@ -64,6 +64,6 @@ After the command completes, run the virtual keyboard test demo:
 ```text
 The result is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45387297/1718802387036-b1b97490-2bce-4c42-bec3-a65391ebd1b2.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_22%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_770%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-a-chinese-input-method-en/1718802387036_b1b97490_2bce_4c42_bec3_a65391ebd1b2.webp)
 
 This method supports multiple languages **but not Chinese**. To use Chinese with it, you would need to rebuild `qtvirtualkeyboard5` to obtain a `.so` library with Chinese support; the package installed by `apt-get` does not support Chinese directly.

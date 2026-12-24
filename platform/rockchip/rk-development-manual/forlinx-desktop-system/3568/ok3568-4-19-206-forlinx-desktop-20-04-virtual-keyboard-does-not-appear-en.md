@@ -39,11 +39,11 @@ The customer requires an on-screen keyboard on the login screen and normal on-sc
 
 #### 2.1 onboard Configuration
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1762416078351-f703da49-eaf1-45d1-8db7-4b6ada66fbb9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-virtual-keyboard-does-not-appear-en/1762416078351_f703da49_eaf1_45d1_8db7_4b6ada66fbb9.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1762416108122-3d4d8154-07a5-4524-83ae-4b081efb6e03.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-virtual-keyboard-does-not-appear-en/1762416108122_3d4d8154_07a5_4524_83ae_4b081efb6e03.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1762416154509-be601b89-6537-46c4-8b69-f218102b0dcc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-virtual-keyboard-does-not-appear-en/1762416154509_be601b89_6537_46c4_8b69_f218102b0dcc.png)
 
 #### 2.2 Auto-Start at Boot
 
@@ -62,7 +62,7 @@ X-LXDE-Autostart-enabled=true
 ```text
 An `onboard` icon in the lower-right corner after boot indicates that the configuration is correct.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1762416027632-c585687e-dc33-4e97-8ebb-1b2097f9b925.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-virtual-keyboard-does-not-appear-en/1762416027632_c585687e_dc33_4e97_8ebb_1b2097f9b925.png)
 
 #### 2.3 Add an On-Screen Keyboard Button to LightDM
 
@@ -92,4 +92,4 @@ keyboard=onboard		# Added line
 
 Reboot the system for the configuration to take effect. Click the button in the upper-right corner to show the on-screen keyboard.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/46863139/1762416359269-73f96119-0eab-4595-bb50-54f87f776347.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-virtual-keyboard-does-not-appear-en/1762416359269_73f96119_0eab_4595_bb50_54f87f776347.png)

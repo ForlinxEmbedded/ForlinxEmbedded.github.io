@@ -51,7 +51,7 @@ Make sure both hosts can ping each other and can both reach the internet.
 ```text
 sudo vi /etc/ssh/sshd_config
 ```text
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719546934790-265dd1ff-8a0b-4ae9-82bf-6461fefd3e05.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546934790_265dd1ff_8a0b_4ae9_82bf_6461fefd3e05.png)
 
 3. Restart the sshd service: `service sshd restart`.
 4. Mount `ubuntu.img` from the source (mount it to `target` in the same directory), in `OK3568-desktop-release/ubuntu-20.04-release/`:
@@ -86,13 +86,13 @@ Run on the development board:
 ```text
 forlinx@ok3568:~$ sudo rsync -avx --delete --exclude="rootfs" / root@172.16.0.174:/home/forlinx/ubuntu-3568/OK3568-linux-source/ubuntu-20.04-release/target
 ```text
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719546935024-0ee890ef-193e-4154-905a-0559e61bd938.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546935024_0ee890ef_193e_4154_905a_0559e61bd938.png)
 
 On the first run, enter `yes` to confirm the host key. The `forlinx` password is `forlinx`, and the `root` password is `root`.
 
 5. Check in the development environment whether `cutecom` is present:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719546935337-99f1f3b9-959e-44d4-aeba-a3b0fb76b98b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546935337_99f1f3b9_959e_44d4_aeba_a3b0fb76b98b.png)
 
 `cutecom` installed on the board has now been synchronized into `ubuntu.img`. Next, unmount `ubuntu.img` (`sudo umount target`) and run the build script in `OK3568-linux-source`:
 
@@ -103,6 +103,6 @@ forlinx@ubuntu: ~/3568/OK3568-linux-source$ ./build.sh updateimg
 ```text
 Flash the resulting image to the board and verify that `cutecom` is present and runs normally.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45781369/1719546935570-5f40a371-9483-471d-9147-682a0f3347c2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546935570_5f40a371_9483_471d_9147_682a0f3347c2.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/45781369/1719546935772-a1a211de-4999-46c0-ba5e-fdc650782d7f.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-creating-an-image-with-rsync-en/1719546935772_a1a211de_4999_46c0_ba5e_fdc650782d7f.jpeg)

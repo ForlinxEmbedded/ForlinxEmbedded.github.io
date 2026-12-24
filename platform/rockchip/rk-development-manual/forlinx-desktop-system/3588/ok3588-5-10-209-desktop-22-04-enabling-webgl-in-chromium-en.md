@@ -38,7 +38,7 @@ Press Enter to open the experimental features page.
 
 Other options can be adjusted as needed.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/34340616/1769656154239-f0c5f5ac-a408-4eeb-a85e-c047d11f13e7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-desktop-22-04-enabling-webgl-in-chromium-en/1769656154239_f0c5f5ac_a408_4eeb_a85e_c047d11f13e7.png)
 
 3. After making the changes, click **Relaunch** at the bottom right of the page to restart the browser.
 
@@ -56,17 +56,17 @@ Check that the following items show **Hardware accelerated**:
 
 If **Hardware accelerated** is displayed, GPU acceleration has been enabled successfully.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/34340616/1769656123516-c644df20-1c36-449b-8ce2-804e6e37b6fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-desktop-22-04-enabling-webgl-in-chromium-en/1769656123516_c644df20_1c36_449b_8ce2_804e6e37b6fa.png)
 
 5. Run a performance test on a standard WebGL benchmark page:
 
 [https://get.webgl.org/](https://get.webgl.org/) — if the rotating cube is displayed normally, WebGL is working.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/34340616/1769655977020-bcd02821-7cc7-4304-ba5c-05ec7ff21960.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-desktop-22-04-enabling-webgl-in-chromium-en/1769655977020_bcd02821_7cc7_4304_ba5c_05ec7ff21960.png)
 
 You can also try a stress test: [https://toolwa.com/vsbm/](https://toolwa.com/vsbm/)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/34340616/1769656022967-ca5f4fe0-533e-4b61-9634-7c1a4c7487aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3588/ok3588-5-10-209-desktop-22-04-enabling-webgl-in-chromium-en/1769656022967_ca5f4fe0_533e_4b61_9634_7c1a4c7487aa.png)
 
 While the test is running, observe GPU utilization:
 
