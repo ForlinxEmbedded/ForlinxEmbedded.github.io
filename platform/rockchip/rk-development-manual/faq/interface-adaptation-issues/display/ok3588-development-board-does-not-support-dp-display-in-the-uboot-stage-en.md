@@ -23,7 +23,7 @@ The OK3588 development board with a Forlinx carrier board does not support Displ
 
 ## Vendor Description
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43555823/1795508856211-04650cc2-7f19-478a-94d2-f8a5e549d9e1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/display/ok3588-development-board-does-not-support-dp-display-in-the-uboot-stage-en/1795508856211_04650cc2_7f19_478a_94d2_f8a5e549d9e1.png)
 
 Forlinx OK3588 carrier boards use DP display over the Type-C interface, so a DP boot logo cannot be displayed.
 

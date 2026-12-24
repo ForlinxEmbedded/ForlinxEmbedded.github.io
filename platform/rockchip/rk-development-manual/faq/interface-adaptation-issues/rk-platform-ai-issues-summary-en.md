@@ -39,7 +39,7 @@ CNN models mostly involve YOLO models. Refer to [OK3568 5.10.160 Forlinx Desktop
 
 For other vision models, refer to the RK examples in `rknn-model-zoo`:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789983237381-1a0ff932-a243-407a-9cb8-1dbf69545bed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1789983237381_1a0ff932_a243_407a_9cb8_1dbf69545bed.png)
 
 If an RK example is not available and your development capability permits, follow the RK manuals for model conversion, performance analysis, deployment, and debugging. For details, refer to the corresponding `rknn-toolkit2` and `rknn-toolkit3` documentation.
 
@@ -51,7 +51,7 @@ Link:
 
 Only the `rknn-llm` repository needs to be pulled to compile the corresponding demo:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789983847028-86e21de5-a0e5-4e10-baba-3ca496b10f19.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1789983847028_86e21de5_a0e5_4e10_baba_3ca496b10f19.png)
 
 The VLM demo is on the left and the LLM demo is in the middle.
 
@@ -63,7 +63,7 @@ Path: `RKNN3_SDK/rknn3_models/v1.1.0`.
 
 Compile and run the demo in `rknn3-model-zoo`. For details, refer to [RK1820/RK1828 Compute Card Development Guide](https://forlinx-book.yuque.com/rh74yu/rk18xx/qtrtzd2odvt4fp55#eRqj9).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790038080523-3f6423d8-0e41-45da-8374-f878c80ed670.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1790038080523_3f6423d8_0e41_45da_8374_f878c80ed670.png)
 
 ### Q: Overview of Git Repositories for the RK Platform
 
@@ -122,7 +122,7 @@ export LD_LIBRARY_PATH=./lib
 
 ### Q: Differences Between the Supported YOLO Models
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1793179052595-17aa8a11-851f-4266-b4e8-43c91b10c579.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1793179052595_17aa8a11_851f_4266_b4e8_43c91b10c579.png)
 
 There are few differences in application. Actual training results depend more directly on the dataset. If there are no special requirements, YOLOv8 is a good choice when considering inference frame rate.
 
@@ -130,7 +130,7 @@ There are few differences in application. Actual training results depend more di
 
 ### Q: Compute Power Summary for RK Platform Boards
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1793173987795-537c0276-0dcc-469c-8105-855676f0a5a3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1793173987795_537c0276_0dcc_469c_8105_855676f0a5a3.png)
 
 ### Q: Inference Frame Rates of Models on Different Boards
 
@@ -152,26 +152,26 @@ Reference: [RK182x Compute Card Assembly and Power-On Guide](https://forlinx-boo
 
 Insert the compute card into a PCIe-to-M.2 adapter board:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789982250495-611e471d-c5da-4b59-b74f-7ef007d8010c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1789982250495_611e471d_c5da_4b59_b74f_7ef007d8010c.png)
 
 Connect the power cable at the other end and supply power with a 12 V 3 A power adapter:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789982293776-9c1d72b7-1d9c-4e4c-a5ed-ca33f95d841e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1789982293776_9c1d72b7_1d9c_4e4c_a5ed_ca33f95d841e.png)
 
 Insert the whole assembly into the development board. **Power off both the compute card and the board before insertion.**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790057460772-8bd93588-2dc0-4714-a7d3-c6828d574f4f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1790057460772_8bd93588_2dc0_4714_a7d3_c6828d574f4f.png)
 
 For software adaptation, refer to [https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8](https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8).
 
 The compute card driver is built by porting the build script into the corresponding system source tree:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790060396023-27c8e5e4-4d64-44fe-aaca-08d07f3eb706.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1790060396023_27c8e5e4_4d64_44fe_aaca_08d07f3eb706.png)
 
 Obtain the build script from your Forlinx sales engineer. Its location after extraction is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790061299974-776d5421-d12e-4662-8248-757185ad76a6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1790061299974_776d5421_d12e_4662_8248_757185ad76a6.png)
 
 ### Q: Operating Temperature Range Supported by RK1828 (0–85 °C)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1787723087576-aba7c001-0f24-4927-98d1-65b019996bad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/rk-platform-ai-issues-summary-en/1787723087576_aba7c001_0f24_4927_98d1_65b019996bad.png)

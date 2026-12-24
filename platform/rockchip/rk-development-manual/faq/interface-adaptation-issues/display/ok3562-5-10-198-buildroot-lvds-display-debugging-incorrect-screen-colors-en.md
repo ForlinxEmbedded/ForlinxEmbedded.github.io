@@ -29,10 +29,10 @@ Ferrite beads on the carrier board can affect the display colors of the screen.
 
 After the LVDS screen parameters are modified as normal during display debugging, the displayed colors are abnormal, and testing confirms that the issue is unrelated to the JEIDA or VESA LVDS signal format. The color issue is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45576790/1724121940583-56317c14-96e9-49c6-b0de-04444bfa46dd.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_36%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/display/ok3562-5-10-198-buildroot-lvds-display-debugging-incorrect-screen-colors-en/1724121940583_56317c14_96e9_49c6_b0de_04444bfa46dd.webp)
 
 This color issue is related to the hardware ferrite beads. Replacing the ferrite beads with 0-ohm resistors restores normal colors.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/45576790/1724122126905-c226ce97-ce6f-440b-b011-6d6fd7769d1f.jpeg?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_55%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_937%2Climit_0%2Finterlace%2C1)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/display/ok3562-5-10-198-buildroot-lvds-display-debugging-incorrect-screen-colors-en/1724122126905_c226ce97_ce6f_440b_b011_6d6fd7769d1f.webp)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45576790/1724122203978-8f77ad97-3089-4eef-9fd9-755fe5f46588.png?x-oss-process=image%2Fwatermark%2Ctype_d3F5LW1pY3JvaGVp%2Csize_25%2Ctext_Rk9STElOWA%3D%3D%2Ccolor_FFFFFF%2Cshadow_50%2Ct_80%2Cg_se%2Cx_10%2Cy_10%2Fformat%2Cwebp%2Fresize%2Cw_888%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/faq/interface-adaptation-issues/display/ok3562-5-10-198-buildroot-lvds-display-debugging-incorrect-screen-colors-en/1724122203978_8f77ad97_3089_4eef_9fd9_755fe5f46588.webp)
