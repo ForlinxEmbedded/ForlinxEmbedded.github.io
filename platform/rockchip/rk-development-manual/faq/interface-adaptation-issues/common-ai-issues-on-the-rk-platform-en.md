@@ -1,0 +1,153 @@
+# Common AI Issues on the RK Platform
+
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
+
+## Copyright
+
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
+
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
+
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
+
+## Revision History
+
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
+| 24/12/2026 | V1.0 | Initial release |
+
+
+## Q: Model Deployment
+
+Take the common CNN, LLM, and VLM models as examples.
+
+CNN models mostly involve YOLO models. Refer to [this guide](https://forlinx-book.yuque.com/rh74yu/rkword/ng0qiu59e6gc13l4#mFm66).
+
+For other vision models, refer to the RK examples in `rknn-model-zoo`:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789983237381-1a0ff932-a243-407a-9cb8-1dbf69545bed.png)
+
+If an RK example is not available and your development capability permits, follow the RK manuals for model conversion, performance analysis, deployment, and debugging. For details, refer to the corresponding `rknn-toolkit2` and `rknn-toolkit3` documentation.
+
+LLM and VLM models are language models whose practical application is text (or image) input and text output. They do not require training to select specific objects to recognize from a pre-trained model as CNN models do, so using the models provided by Rockchip is recommended.
+
+Link:
+
+`rknn-toolkit2`: [https://console.box.lenovo.com/l/l0tXb8](https://console.box.lenovo.com/l/l0tXb8), access code `rkllm`.
+
+Only the `rknn-llm` repository needs to be pulled to compile the corresponding demo:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789983847028-86e21de5-a0e5-4e10-baba-3ca496b10f19.png)
+
+The VLM demo is on the left and the LLM demo is in the middle.
+
+For `rknn3-toolkit`, quantize the model following the RK manual or pull it from the RK cloud drive. Compile and run the demo in `rknn3-model-zoo`. For details, refer to [this guide](https://forlinx-book.yuque.com/rh74yu/rk18xx/1920a6b89f4c7538ed31aee4e7cbaafb#LK9NT).
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790038080523-3f6423d8-0e41-45da-8374-f878c80ed670.png)
+
+## Q: Overview of Git Repositories for the RK Platform
+
+| Name | Supported Platforms | Purpose |
+| --- | --- | --- |
+| rknn-toolkit2 | RK3588, RK3576, RK3568, RK3562, RV1126B | Model conversion, inference, and performance evaluation |
+| rknn_model_zoo | RK3588, RK3576, RK3568, RK3562, RV1126B | Official Rockchip model test library (requires rknn-toolkit2 for model conversion) |
+| rknn-llm | RK3588, RK3576, RK3562, RV1126B | Model conversion for LLMs |
+| rknn3-toolkit | RK1820, RK1828, RK3572 | Model conversion, inference, and performance evaluation |
+| rknn3-model-zoo | RK1820, RK1828, RK3572 | Official Rockchip model test library (requires rknn3-toolkit for model conversion) |
+
+## Q: Reference Materials for AI Development
+
+RKNPU3 version 1.0.4: [doc.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/60079601/1790039674041-10391921-4ec2-4e95-b59d-1386572ed257.rar)
+
+RKNPU version 2.3.2: [doc.rar](https://forlinx-book.yuque.com/attachments/yuque/0/2026/rar/60079601/1790039724898-90d21d95-41b5-45b8-a7d8-10e8fe38c2e6.rar)
+
+## Q: Checking the NPU Driver Version on RK Boards
+
+```text
+dmesg | grep -i "rknpu"
+```
+
+Preliminary findings:
+
+- RK3588 Linux 6.1.118: 0.9.8
+- RK3572 Linux 6.12.58: 1.0.1
+
+## Q: Compute Cards and Their Driver Adaptation
+
+| Name | Compute Power | Adaptation Guide |
+| --- | --- | --- |
+| RK1820/RK1828 | 20 TOPS | [https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8](https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8) |
+| DeepX | 25 TOPS | |
+| Hailo8 | 26 TOPS | [https://forlinx-book.yuque.com/rh74yu/rkword/wcmad74pz7octpv6](https://forlinx-book.yuque.com/rh74yu/rkword/wcmad74pz7octpv6) |
+
+## Q: Checking NPU Utilization on Each Platform
+
+RK3588, RK3576, RK3568, RK3562, RV1126B:
+
+```text
+cat /sys/kernel/debug/rknpu/load
+```
+
+RK1820, RK1828:
+
+```text
+rknn-smi info
+```
+
+Note: The `rknn-smi` command is available only after the RK182x driver has been adapted.
+
+## Q: Inference Frame Rates of Models on Different Boards
+
+Refer to [https://github.com/airockchip/rknn_model_zoo](https://github.com/airockchip/rknn_model_zoo) and scroll down to the frame-rate table:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789984903243-ca62f20b-9f59-4551-8fe3-6f0191f0a8c5.png)
+
+For RV1126B, refer to [https://www.forlinx.com/article-new-c22/1458.html](https://www.forlinx.com/article-new-c22/1458.html).
+
+For RK182x, refer to [this guide](https://forlinx-book.yuque.com/rh74yu/rk18xx/1920a6b89f4c7538ed31aee4e7cbaafb#plbNH).
+
+## Q: Hardware Connection and Software Adaptation Between RK1828 and the Development Board
+
+Insert the compute card into a PCIe-to-M.2 adapter board:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789982250495-611e471d-c5da-4b59-b74f-7ef007d8010c.png)
+
+Connect the power cable at the other end and supply power with a 12 V 3 A power adapter:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789982293776-9c1d72b7-1d9c-4e4c-a5ed-ca33f95d841e.png)
+
+Insert the whole assembly into the development board. **Power off both the compute card and the board before insertion.**
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790057460772-8bd93588-2dc0-4714-a7d3-c6828d574f4f.png)
+
+For software adaptation, refer to [https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8](https://forlinx-book.yuque.com/rh74yu/rk18xx/1de07a288e59ad6443282a397cb4dab8).
+
+The compute card driver is built by porting the build script into the corresponding system source tree:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790060396023-27c8e5e4-4d64-44fe-aaca-08d07f3eb706.png)
+
+Obtain the build script from your Forlinx sales engineer. Its location after extraction is shown below:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1790061299974-776d5421-d12e-4662-8248-757185ad76a6.png)
+
+## Q: Model Deployment Fails with a Warning That the NPU Driver Version Is Too Old
+
+First check whether the libraries in the demo's `lib` directory have replaced the original libraries in the environment.
+
+If you do not want to replace them, declare an environment variable for a temporary test:
+
+```text
+export LD_LIBRARY_PATH=./lib
+```
+
+## Q: Which Models Are Currently Supported on RK1828
+
+The supported model types for the current release are listed in `rknn/rknn3-toolkit/doc/00_Rockchip_RKNPU3_ReleaseNote_RKNN3_SDK_V1.0.4_CN.pdf` under the extracted `RK1820_RK1828_AI_SDK_Vx.x.x` source directory:
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1789981766250-1fc25f3e-0954-4b75-887b-8347800bf62f.png)
+
+Note: Use the source version actually released by Forlinx.
+
+## Q: Operating Temperature Range Supported by RK1828 (0–85 °C)
+
+![](https://cdn.nlark.com/yuque/0/2026/png/60079601/1787723087576-aba7c001-0f24-4927-98d1-65b019996bad.png)
