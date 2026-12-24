@@ -67,41 +67,41 @@ Visit the [VMware official Fusion and Workstation page](https://www.vmware.com/p
 
 The download page redirects to the Broadcom Support portal. Sign in with a Broadcom account and select the current VMware Workstation Pro release for Windows.
 
-![VMware download page](images/figure-001.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-001.png)
 
 ### 1.2 VMware Workstation Installation
 
 1. Double-click the installer to open the installation wizard.
 
-   ![Start the installation wizard](images/figure-002.png)
+   ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-002.png)
 
 2. Click **Next**.
 
-   ![Installation wizard - Next](images/figure-003.png)
+   ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-003.png)
 
 3. Accept the license agreement and click **Next**.
 
-   ![Accept the license agreement](images/figure-004.png)
+   ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-004.png)
 
 4. Select an installation directory on a suitable local disk partition, and then click **Next**.
 
-   ![Select the installation location](images/figure-005.png)
+   ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-005.png)
 
 5. Configure the requested installation options and click **Next**.
 
-   ![Installation options](images/figure-006.png)
+   ![Installation options](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-006.png)
 
 6. Select the shortcut options and click **Next**.
 
-   ![Shortcut options](images/figure-007.png)
+   ![Shortcut options](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-007.png)
 
 7. Click **Install**.
 
-   ![Start VMware Workstation installation](images/figure-008.png)
+   ![Start VMware Workstation installation](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-008.png)
 
 8. Wait for the installation to complete.
 
-   ![Installation in progress](images/figure-009.png)
+   ![Installation in progress](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-009.png)
 
 9. Click **Finish**. You may begin a trial or enter a valid license key for long-term use.
 
@@ -131,18 +131,18 @@ This chapter describes how to load an existing environment.
 
 If the values match, the download is complete and intact. If they differ, redownload the package because the file may be damaged.
 
-![MD5 verification](images/figure-010.png)
+![MD5 verification](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-010.png)
 
 ### 2.2 Development Environment Extraction
 
 1. Select all package archive parts.
 2. Right-click and extract them to the current directory or another target directory.
 
-   ![Extract the environment package](images/figure-011.png)
+   ![Extract the environment package](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-011.png)
 
 3. After extraction, locate `OK3576-VM15.1.0-Ubuntu22.04`. The `OK3576-VM15.1.0-Ubuntu22.04.vmx` file is the VMware virtual machine configuration.
 
-   ![Extracted development environment](images/figure-012.png)
+   ![Extracted development environment](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-012.png)
 
 ### 2.3 Virtual Machine Startup
 
@@ -150,7 +150,7 @@ If the values match, the download is complete and intact. If they differ, redown
 2. Open `OK3576-VM15.1.0-Ubuntu22.04.vmx`.
 3. Double-click the virtual machine file to load it.
 
-   ![Load the virtual machine](images/figure-013.png)
+   ![Load the virtual machine](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-013.png)
 
 4. Click **Power On This Virtual Machine**.
 
@@ -170,63 +170,63 @@ The virtual machine includes the following accounts:
 1. Open VMware Workstation.
 2. Select **File** > **New Virtual Machine**.
 
-   ![Create a new virtual machine](images/figure-014.png)
+   ![Create a new virtual machine](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-014.png)
 
 3. Select **Custom** and click **Next**.
 
-   ![Select custom configuration](images/figure-015.png)
+   ![Select custom configuration](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-015.png)
 
 4. Select the VMware compatibility level. You can find the VMware version under **Help** > **About VMware Workstation**. Click **Next**.
 
-   ![Select VMware compatibility](images/figure-016.png)
+   ![Select VMware compatibility](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-016.png)
 
 5. Select **I will install the operating system later** and click **Next**.
 
-   ![Install the operating system later](images/figure-017.png)
+   ![Install the operating system later](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-017.png)
 
 6. Keep the default guest operating system option and click **Next**.
 
-   ![Select the guest operating system](images/figure-018.png)
+   ![Select the guest operating system](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-018.png)
 
 7. Enter the virtual machine name and select the installation location. Click **Next**.
 
-   ![Name the virtual machine](images/figure-019.png)
+   ![Name the virtual machine](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-019.png)
 
 8. Configure the processor count according to available physical resources.
 
-   ![Configure processors](images/figure-020.png)
+   ![Configure processors](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-020.png)
 
 9. Configure memory. A minimum of 20 GB is recommended for Android compilation.
 
-   ![Configure memory](images/figure-021.png)
+   ![Configure memory](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-021.png)
 
 10. Select the network type. NAT is the default network mode. Click **Next**.
 
-    ![Configure networking](images/figure-022.png)
+    ![Configure networking](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-022.png)
 
 11. Keep the default I/O controller type and click **Next**.
 
-    ![Select the I/O controller](images/figure-023.png)
+    ![Select the I/O controller](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-023.png)
 
 12. Keep the default disk type and click **Next**.
 
-    ![Select the disk type](images/figure-024.png)
+    ![Select the disk type](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-024.png)
 
 13. Select **Create a new virtual disk**.
 
-    ![Create a new virtual disk](images/figure-025.png)
+    ![Create a new virtual disk](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-025.png)
 
 14. Set the virtual disk size to 500 GB, select a disk storage format, and click **Next**.
 
-    ![Configure disk capacity](images/figure-026.png)
+    ![Configure disk capacity](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-026.png)
 
 15. Keep the default virtual disk file name and location.
 
-    ![Specify the virtual disk file](images/figure-027.png)
+    ![Specify the virtual disk file](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-027.png)
 
 16. Click **Finish**.
 
-    ![Complete virtual machine creation](images/figure-028.png)
+    ![Complete virtual machine creation](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-028.png)
 
 The virtual machine is now created.
 
@@ -240,37 +240,37 @@ Download the Ubuntu 22.04.4 desktop AMD64 image from the [Tsinghua University Op
 
 1. Right-click the Ubuntu 64-bit virtual machine and select **Settings**.
 
-   ![Open virtual machine settings](images/figure-029.png)
+   ![Open virtual machine settings](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-029.png)
 
 2. Open the **Virtual Machine Settings** dialog.
 
-   ![Virtual Machine Settings](images/figure-030.png)
+   ![Virtual Machine Settings](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-030.png)
 
 3. Select **CD/DVD (SATA)**, select **Use ISO image file**, browse to the downloaded Ubuntu ISO, and click **OK**.
 
-   ![Mount the Ubuntu ISO](images/figure-031.png)
+   ![Mount the Ubuntu ISO](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-031.png)
 
 4. Ensure that network access is available and power on the virtual machine.
 
-   ![Start the Ubuntu installer](images/figure-032.png)
+   ![Start the Ubuntu installer](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-032.png)
 
 5. Wait for the Ubuntu installer to start.
 
-   ![Ubuntu installer welcome page](images/figure-033.png)
+   ![Ubuntu installer welcome page](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-033.png)
 
 6. Select the installation language and click **Install Ubuntu**.
 
-   ![Select the installation language](images/figure-034.png)
+   ![Select the installation language](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-034.png)
 
 7. Use the default keyboard layout and click **Continue**.
 
-   ![Configure the keyboard layout](images/figure-035.png)
+   ![Configure the keyboard layout](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-035.png)
 
 8. Continue through the remaining installation prompts.
 
-   ![Installation options](images/figure-036.png)
+   ![Installation options](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-036.png)
 
-   ![Installation confirmation](images/figure-037.png)
+   ![Installation confirmation](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-037.png)
 
 9. Enter the username and password, click **Continue**, and wait for the installation to finish.
 
@@ -293,7 +293,7 @@ forlinx@ubuntu:~$ sudo swapon /swapfile
 
 #### 3.3.2 Network Configuration
 
-![Network configuration](images/figure-038.png)
+![Network configuration](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-038.png)
 
 **NAT Mode**
 
@@ -448,67 +448,67 @@ Run `3-Tools\android-studio-2024.1.1.12-windows.exe`.
 
 1. Click **Next**.
 
-   ![Android Studio setup - welcome](images/figure-039.png)
+   ![Android Studio setup - welcome](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-039.png)
 
 2. Click **Next**.
 
-   ![Android Studio setup](images/figure-040.png)
+   ![Android Studio setup](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-040.png)
 
 3. Click **Install**.
 
-   ![Begin Android Studio installation](images/figure-041.png)
+   ![Begin Android Studio installation](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-041.png)
 
 4. Click **Next**.
 
-   ![Installation complete](images/figure-042.png)
+   ![Installation complete](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-042.png)
 
 5. Click **Finish**.
 
-   ![Finish Android Studio setup](images/figure-043.png)
+   ![Finish Android Studio setup](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-043.png)
 
 ### 5.2 Android SDK Configuration
 
 1. Start Android Studio and click **Next** in the setup wizard.
 
-   ![SDK setup](images/figure-044.png)
+   ![SDK setup](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-044.png)
 
 2. Continue through the setup pages.
 
-   ![SDK configuration](images/figure-045.png)
+   ![SDK configuration](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-045.png)
 
-   ![SDK components](images/figure-046.png)
+   ![SDK components](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-046.png)
 
 3. Select **Accept**, and then click **Finish**.
 
-   ![Accept SDK licenses](images/figure-047.png)
+   ![Accept SDK licenses](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-047.png)
 
 4. Wait for the SDK download to complete, and then click **Finish**.
 
-   ![SDK installation complete](images/figure-048.png)
+   ![SDK installation complete](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-048.png)
 
 ### 5.3 Android Project Creation
 
 1. Click **New Project**.
 
-   ![Create a new project](images/figure-049.png)
+   ![Create a new project](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-049.png)
 
 2. Select **Empty Views Activity**.
 
-   ![Select the Empty Views Activity template](images/figure-050.png)
+   ![Select the Empty Views Activity template](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-050.png)
 
 3. Configure the project name and location, and then click **Finish**.
 
-   ![Configure project details](images/figure-051.png)
+   ![Configure project details](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-051.png)
 
 The first project creation may automatically download SDK components and Gradle dependencies. Installation progress appears in the status bar.
 
-![SDK download progress](images/figure-052.png)
+![SDK download progress](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-052.png)
 
-![Project setup progress](images/figure-053.png)
+![Project setup progress](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-053.png)
 
 If a JDK error occurs, click **Setup SDK** and select the first SDK/JDK option.
 
-![Resolve JDK configuration](images/figure-054.png)
+![Resolve JDK configuration](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-054.png)
 
 ### 5.4 Development Board Application Execution
 
@@ -518,7 +518,7 @@ If a JDK error occurs, click **Setup SDK** and select the first SDK/JDK option.
 
 Android Studio builds the project and installs it on the connected development board.
 
-![Run the application](images/figure-055.png)
+![Run the application](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-055.png)
 
 ### 5.5 APK Platform Certificate Signing
 
@@ -574,13 +574,13 @@ The key alias and passwords may be changed if required. Store `debug.keystore` i
 
 3. Select **File** > **Project Structure**.
 
-   ![Open Project Structure](images/figure-056.png)
+   ![Open Project Structure](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-056.png)
 
 4. Click **OK**.
 
 5. Select **Build** > **Edit Build Types**.
 
-   ![Edit build types](images/figure-057.png)
+   ![Edit build types](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-057.png)
 
 6. Configure the signing settings:
 
@@ -588,11 +588,11 @@ The key alias and passwords may be changed if required. Store `debug.keystore` i
    - Set the release signing configuration to `$signingConfigs.release`.
    - Click **OK**.
 
-   ![Configure signing configurations](images/figure-058.png)
+   ![Configure signing configurations](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-058.png)
 
 Rebuild and run the application. The process should appear as a `system_app` process when inspected with the `ps` command.
 
-![Verify the system application](images/figure-059.png)
+![Verify the system application](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-059.png)
 
 ### 5.6 Android System APK Preinstallation
 
