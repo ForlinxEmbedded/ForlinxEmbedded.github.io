@@ -21,3 +21,4 @@ General Platform Skills Knowledge
    overview-of-flashing-methods-for-the-rk-platform-en
    patch-files-and-how-to-use-them-en
    re-partition-the-emmc-size-on-the-rk-platform
+   watchdog-principles-and-driver-guide-en
