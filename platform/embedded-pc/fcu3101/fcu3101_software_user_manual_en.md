@@ -1218,7 +1218,7 @@ rtt min/avg/max/mdev = 116.629/1216.718/2879.427/1063.166 ms, pipe 3
 
 #### 2.16.2 4G Connection Daemon
 
-The 4G connection daemon is built into the file system as the `mobilemgmt` image; compile and flash it as usual. For details, see *4G Daemon Application Guide for Linux, V7.6, 2025-09-19*.
+The 4G connection daemon is built into the file system as the `mobilemgmt` image; compile and flash it as usual. For details, see *4G Daemon Application Guide for Linux, V7.6, 19/09/2025*.
 
 Run the command below to test it; it also reports SIM card status and signal strength:
 

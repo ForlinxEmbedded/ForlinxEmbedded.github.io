@@ -10,6 +10,10 @@ Forlinx adheres to copyrights of all graphics and texts used in all publications
 
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
+## Application Scope
+
+This manual applies to OKMX6ULL-S boards with 512 MB RAM and 4 GB or 8 GB eMMC, or 256 MB RAM and 256 MB NAND flash.
+
 ## Revision History
 
 | Date       | Manual Version | Revision History                                             |
@@ -30,10 +34,6 @@ The drivers and utilities used for the components are subject to the copyrights 
 ## Overview
 
 This manual describes the OKMX6ULL-S development board, startup procedures, functional tests, and system flashing under Linux.
-
-## Application Scope
-
-This manual applies to OKMX6ULL-S boards with 512 MB RAM and 4 GB or 8 GB eMMC, or 256 MB RAM and 256 MB NAND flash.
 
 ## 1. Development Board Overview
 

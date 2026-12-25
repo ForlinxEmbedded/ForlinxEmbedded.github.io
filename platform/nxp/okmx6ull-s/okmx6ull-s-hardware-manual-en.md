@@ -10,6 +10,9 @@ Forlinx adheres to copyrights of all graphics and texts used in all publications
 
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
+## Application Scope
+This manual applies to OKMX6ULL-S development boards with 512 MB RAM and 4 GB or 8 GB eMMC, or 256 MB RAM and 256 MB NAND flash.
+
 ## Revision History
 
 | Date       | Manual Version | SoM Version | Carrier Board Version | Revision                                                     |
@@ -23,8 +26,6 @@ The drivers and utilities used for the components are subject to the copyrights 
 
 ## Overview
 This manual describes the OKMX6ULL-S development board hardware, including the processor, SoM, and embedded development platform.
-## Application Scope
-This manual applies to OKMX6ULL-S development boards with 512 MB RAM and 4 GB or 8 GB eMMC, or 256 MB RAM and 256 MB NAND flash.
 ## 1. Freescale i.MX 6ULL Processor Overview
 
 The Freescale i.MX 6ULL extends the i.MX 6 series with a high-performance, power-efficient, low-cost processor family based on the Arm Cortex-A7 core, operating at up to 800 MHz. Its integrated power management module reduces external power supply complexity and simplifies power sequencing. Target applications include:

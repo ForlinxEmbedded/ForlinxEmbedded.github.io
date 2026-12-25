@@ -15,10 +15,6 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 24/05/2025 | V1.0 | Initial release |
 
-DISCLAIMER
-The copyright of this manual is owned by Forlinx Embedded Technology Co., Ltd. Without the written permission of the Company, no entity or individual has the right to copy, distribute, or reproduce any part of this manual in any form. Violators will be held legally liable.
-All services provided by Forlinx Embedded Co., Ltd. are intended to assist users in accelerating the development of their products. Any programs, documents, test results, solutions, support, and other materials and information provided during the service process are for reference only. Users have the right not to use them or to modify them for their own reference. The company does not provide any guarantees regarding completeness, reliability, etc. The company shall not be held liable for any special, incidental, or consequential damages incurred by users during their use for any reason.
-General
 PTP (**Precision Time Protocol**) time synchronization requires at least **two devices**:
 
 1. **Master Clock,** responsible for sending accurate time information. In a network, it is generally the device with the most accurate time, such as a device connected to GPS.
@@ -29,7 +25,7 @@ View Changelog
 
 | **Date**    | **Manual Version**    | **Updates**    |
 | --- | --- | --- |
-| May 24, 2025    | V1.0    | Filing    |
+| 24/05/2025    | V1.0    | Filing    |
 
 
 #### Operating System: Ubuntu 20.04 r5

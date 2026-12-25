@@ -214,7 +214,7 @@ When designing the carrier board, appropriate fixing posts can be added at the s
 - PCB thickness: 1.2mm
 
 
-Connector 314p Gold Finger for detailed dimensions of the module structure, refer to “SMARC 2.1.1 Specification 2020-05-20” 5.3 Module Outline – 82x50mm Module.![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Hardware_Manual/a565f2b0773f46318987b18ca2c550fd.png)
+Connector 314p Gold Finger for detailed dimensions of the module structure, refer to “SMARC 2.1.1 Specification 20/05/2020” 5.3 Module Outline – 82x50mm Module.![Image](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8mpq-smarc/OK-MX8MPQ-SMARC_Hardware_Manual/a565f2b0773f46318987b18ca2c550fd.png)
 
 Figure 2-5: SMARC 2.1.1 82 x 50mm Module Outline
 

@@ -65,7 +65,7 @@ Driver point count < firmware point count -> missed reads + slot disorder.
 # Adapting the ft3518 Touch Controller
 Many FocalTech touch controllers are supported in edt-ft5x06.c, which covers a wide range of chips, but ft3518 was not adapted there. The latest version was only found in the official Linux source tree:
 
-[https://github.com/torvalds/linux/blob/v7.2-rc2/drivers/input/touchscreen/edt-ft5x06.c](https://github.com/torvalds/linux/blob/v7.2-rc2/drivers/input/touchscreen/edt-ft5x06.c), which added ft3518 support on January 20, 2026.
+[https://github.com/torvalds/linux/blob/v7.2-rc2/drivers/input/touchscreen/edt-ft5x06.c](https://github.com/torvalds/linux/blob/v7.2-rc2/drivers/input/touchscreen/edt-ft5x06.c), which added ft3518 support on 20/01/2026.
 
 However, because the new driver uses regmap (regmap_bulk_read / regmap_read / guard(mutex) and other new APIs), while the default driver in the 5.10.209 kernel uses the older hand-written edt_ft5x06_ts_readwrite() + edt_ft5x06_register_read/write() I2C transfers, porting the whole driver encounters numerous API incompatibilities.
 

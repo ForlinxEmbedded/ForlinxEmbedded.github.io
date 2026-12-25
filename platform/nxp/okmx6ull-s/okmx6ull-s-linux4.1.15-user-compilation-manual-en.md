@@ -10,6 +10,10 @@ Forlinx adheres to copyrights of all graphics and texts used in all publications
 
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
+## Application Scope
+
+This manual applies to OKMX6ULL-S development boards with 512 MB of RAM and 4 GB or 8 GB of eMMC storage, or 256 MB of RAM and 256 MB of NAND flash.
+
 ## Revision History
 
 | Date       | Manual Version | Revision History |
@@ -19,10 +23,6 @@ The drivers and utilities used for the components are subject to the copyrights 
 ## Overview
 
 This manual describes VMware installation, Ubuntu development environment setup, and software compilation for the OKMX6ULL-S development board.
-
-## Application Scope
-
-This manual applies to OKMX6ULL-S development boards with 512 MB of RAM and 4 GB or 8 GB of eMMC storage, or 256 MB of RAM and 256 MB of NAND flash.
 
 ## 1. VMware Workstation Installation
 

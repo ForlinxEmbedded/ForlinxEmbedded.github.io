@@ -14,7 +14,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 2025/05/30 | V1.0 | Initial release |
+| 30/05/2025 | V1.0 | Initial release |
 
 ## Requirements
 + In a project, the two native Gigabit Ethernet ports on the OK3568 are insufficient, so an additional Gigabit Ethernet port is needed. This document uses a PCIe single-port Gigabit Ethernet RTL8111H as an example.

@@ -15,16 +15,13 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 24/02/2025 | V1.0 | Initial release |
 
-# <font style="color:rgb(51, 51, 51);"> Disclaimer </font>
-<font style="color:rgb(51, 51, 51);"> The copyright of this manual is owned by Forlinx Embedded Technology Co., Ltd. Without the written permission of the company, no entity or individual has the right to copy, distribute, or reproduce any part of this manual in any form. Violators will be held legally liable. All services provided by Baoding Forlinx Embedded Technology Co., Ltd. are intended to assist users in accelerating the development of their products. Any programs, documents, test results, solutions, support, and other materials and information provided during the service process are for reference only. Users have the right not to use them or to modify them for their own reference. The company does not provide any guarantees regarding completeness, reliability, etc. The company shall not be held liable for any special, incidental, or indirect losses incurred by users during use for any reason. </font>
-
 # <font style="color:rgb(51, 51, 51);"> Overview </font>
 <font style="color:rgb(51, 51, 51);"> This article describes how to support HDMI1 using the 3588 core board. Users can refer to the document for instructions. </font>**<font style="color:rgb(51, 51, 51);">Scope of Application</font>**<font style="color:rgb(51, 51, 51);">This document primarily applies to the various operating systems on the Forlinx OK3588 platform, but there may be some differences between different systems.</font>
 
 # <font style="color:rgb(51, 51, 51);"> Update History </font>
 | **<font style="color:rgb(51, 51, 51);">Date</font>** | **<font style="color:rgb(51, 51, 51);">Manual Version</font>** | **<font style="color:rgb(51, 51, 51);">Update Contents</font>** |
 | :--- | :--- | :--- |
-| <font style="color:rgb(51, 51, 51);">02/24/2025</font> | <font style="color:rgb(51, 51, 51);">V1.0</font> | <font style="color:rgb(51, 51, 51);">Archiving</font> |
+| <font style="color:rgb(51, 51, 51);">24/02/2025</font> | <font style="color:rgb(51, 51, 51);">V1.0</font> | <font style="color:rgb(51, 51, 51);">Archiving</font> |
 
 
   

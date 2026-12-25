@@ -9,14 +9,18 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
+
+This hardware guide applies to Forlinx OK3576-C/OK3576-C21 development boards.
+
 ## Revision History
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 2026.05.08 | V1.3 | 1. Added description of the FET3576-C2 SoM. |
-| 2025.05.08 | V1.2 | 1. Updated PCIe 2.1 PCB trace impedance control requirements. |
-| 2024.07.24 | V1.1 | 1. Updated the Boot startup sequence configuration table. |
-| 2024.05.07 | V1.0 | Initial release. |
+| 08/05/2026 | V1.3 | 1. Added description of the FET3576-C2 SoM. |
+| 08/05/2025 | V1.2 | 1. Updated PCIe 2.1 PCB trace impedance control requirements. |
+| 24/07/2024 | V1.1 | 1. Updated the Boot startup sequence configuration table. |
+| 07/05/2024 | V1.0 | Initial release. |
 
 ## Overview
 
@@ -24,14 +28,10 @@ This document applies to the FET3576-C/FET3576-C2 SoM. It describes the schemati
 The reference designs in this document are for reference only. Customers should design according to their actual scenarios and conditions. If you have any questions, please contact Forlinx technical support.
 This hardware guide applies to Forlinx OK3576-C/OK3576-C21 development boards.
 | **Date** | **Manual Version** | **Revision History** |
-| 20260508 | V1.3 | 1. Added description of the FET3576-C2 SoM. |
-| 20250508 | V1.2 | 1. Updated PCIe 2.1 PCB trace impedance control requirements. |
-| 20240724 | V1.1 | 1. Updated the Boot startup sequence configuration table. |
-| 20240507 | V1.0 | Initial release. |
-
-## Application Scope
-
-This hardware guide applies to Forlinx OK3576-C/OK3576-C21 development boards.
+| 08/05/2026 | V1.3 | 1. Added description of the FET3576-C2 SoM. |
+| 08/05/2025 | V1.2 | 1. Updated PCIe 2.1 PCB trace impedance control requirements. |
+| 24/07/2024 | V1.1 | 1. Updated the Boot startup sequence configuration table. |
+| 07/05/2024 | V1.0 | Initial release. |
 
 ## 1. Schematic Design
 
@@ -56,7 +56,6 @@ The power supply pins are listed in the table below:
 |  |  |  |  | P3_100 |
 | | `Carry_Board_PEN` | Power Enable | Used to enable power to carrier board peripherals | P3_87 |
 | | `GND` | Ground | SoM power ground; all GND pins must be connected | — |
-
 
 #### 1.1.2 Power-On Sequence
 The main supply range of the FET3576-C/FET3576-C2 SoM is 5–13 V DC; a stable 5–13 V power supply is recommended. After power-on, the SoM outputs `CARRIER_BOARD_EN` at a high level (3.3 V). Use this signal as the enable for powering on the carrier board, and strictly control the sequence so that the SoM powers on before the carrier board. It is strongly recommended to refer to the development board design when designing a carrier board; otherwise, excessive inrush current at power-on, failure to boot, or even irreversible damage to the processor may occur.

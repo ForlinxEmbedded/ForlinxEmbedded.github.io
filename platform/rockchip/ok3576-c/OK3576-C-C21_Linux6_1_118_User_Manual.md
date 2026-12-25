@@ -9,13 +9,15 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
 
+This manual mainly applies to the Linux 6.1.118 operating system on the Forlinx OK3576-C&C21 platform. Other platforms may also refer to it, but differences exist between platforms; customers should make appropriate modifications for their own use.
 
 ## Revision History
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 2026.05.08 | V1.0 | Initial release |
+| 08/05/2026 | V1.0 | Initial release |
 
 ## Overview
 
@@ -42,10 +44,6 @@ Example: Check the loading status of the AW-CM358 module driver:
 + `//`: Interpretation of the command or printed information; do not enter it.
 + `lsmod`: Blue on gray indicates a command that must be entered manually.
 + **moal 602112 0**: Black font on a gray background is the output after entering the command; bold font indicates key information, here indicating that the module driver is loaded.
-
-## Application Scope
-
-This manual mainly applies to the Linux 6.1.118 operating system on the Forlinx OK3576-C&C21 platform. Other platforms may also refer to it, but differences exist between platforms; customers should make appropriate modifications for their own use.
 
 ## 1. OK3576 Development Board Description
 

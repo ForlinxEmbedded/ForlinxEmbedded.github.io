@@ -163,16 +163,16 @@ For the 3576, RKCAN supports CANFD and all known issues have been resolved.
 
 ---
 
-Updated 27 July 2024: The description of the CAN section has been removed from the 3588RK original manufacturer’s data sheet.
+Updated 27/07/2024: The description of the CAN section has been removed from the 3588RK original manufacturer’s data sheet.
 
 ---
 
-Updated 21 August 2024: The 3562 CAN bus still experiences an issue where it may occasionally enter a state in which it neither receives nor transmits data (bus arbitration anomaly).
+Updated 21/08/2024: The 3562 CAN bus still experiences an issue where it may occasionally enter a state in which it neither receives nor transmits data (bus arbitration anomaly).
 
 [RK3562-CAN-Errata Notice.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2024/pdf/45387297/1726714687583-cc6a43a9-a7b1-436f-8dcd-6d063de5893d.pdf)
 
 ---
 
-Updated 25 November 2024: Reference test data for the SPI-to-CANFD conversion solution:
+Updated 25/11/2024: Reference test data for the SPI-to-CANFD conversion solution:
 
 [ok3568 mcp2518 spi to can_single can_canfd interface performance testing report.pdf](https://forlinx-book.yuque.com/attachments/yuque/0/2024/pdf/45387297/1732506489088-5b23b3e4-e09b-4850-bf5f-70f5b03fe2e6.pdf)

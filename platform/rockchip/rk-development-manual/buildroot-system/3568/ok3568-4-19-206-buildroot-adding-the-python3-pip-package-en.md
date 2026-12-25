@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 | Date| Version| Revision History|
 |----------|----------|----------|
-| 01/23/2025| V1.0| Initial Version|
+| 23/01/2025| V1.0| Initial Version|
 
 ## Adding the Python3 - pip Installation Package
 

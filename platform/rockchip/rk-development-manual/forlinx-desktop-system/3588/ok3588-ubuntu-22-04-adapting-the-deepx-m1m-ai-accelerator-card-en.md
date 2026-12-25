@@ -14,7 +14,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 2026/09/28 | V1.0 | Initial release |
+| 28/09/2026 | V1.0 | Initial release |
 
 ## 1. Accelerator Card Specifications
 | Compute | 25 TOPS |

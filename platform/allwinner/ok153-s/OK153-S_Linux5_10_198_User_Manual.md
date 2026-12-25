@@ -8,6 +8,10 @@ The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co.,
 Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.  
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.  
 
+## Application Scope
+
+This software manual is designed for the OK153-S platform running Linux5.10.198. While other platforms may also reference this manual, there could be differences that require adjustments for the specific use.
+
 ## Revision History
 
 | **Date**| **Version**| **Revision History**|
@@ -25,10 +29,6 @@ There are five chapters:
 + Chapter 3. covers functional testing of the QT interface;
 + Chapter 4. explains how to perform functional tests using command line operations;
 + Chapter 5. details methods for updating the image to storage devices, allowing you to choose the appropriate flashing method based on your actual needs.
-
-## Application Scope
-
-This software manual is designed for the OK153-S platform running Linux5.10.198. While other platforms may also reference this manual, there could be differences that require adjustments for the specific use.
 
 ## 1\. OK153-S Development Board Description
 

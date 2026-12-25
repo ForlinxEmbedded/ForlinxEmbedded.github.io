@@ -10,6 +10,10 @@ Forlinx respects the copyrights of graphics and text used in its publications, w
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable operating system and application licensing fees must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
+
+This manual applies primarily to the OK-MX8MM-C running Linux 6.1.36. It may serve as a reference for other platforms, but platform-specific adaptations are the responsibility of the user.
+
 ## Revision History
 
 |    Date    | Manual Version | SoM Version | Carrier Board Version | Revision History                                             |
@@ -55,10 +59,6 @@ boot-mmcblk1p1  mmcblk2p1
 - `//`: explanatory comment; do not enter it.
 - <font style="color:blue;">`ls`</font>: blue text indicates a command to be entered manually.
 - **`boot-mmcblk1p1`**: output produced by the command; bold text marks key information, here the TF card mount point.
-
-## Application Scope
-
-This manual applies primarily to the OK-MX8MM-C running Linux 6.1.36. It may serve as a reference for other platforms, but platform-specific adaptations are the responsibility of the user.
 
 ## 1. Hardware and Software Overview
 

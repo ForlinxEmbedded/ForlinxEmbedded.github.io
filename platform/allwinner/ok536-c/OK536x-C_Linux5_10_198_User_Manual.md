@@ -8,16 +8,16 @@ The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co.,
 Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.  
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.  
 
+## Application Scope
+
+This software manual is applicable to the OK536 platform with Linux5.10 operating system from Forlinx.
+
 ## Revision History
 
 | **Date**| **Version**| **SoM Version**| **Carrier Board Version**| **Revision History**|
 |:----------:|:----------:|:----------:|:----------:|----------|
 | 03/03/2025 | V1.0| V1.0| V1.1 and above| Linux5.10 User’s Manual Initial Version|
 | <font style="color:rgb(51, 51, 51);">28/07/2025</font>| <font style="color:rgb(51, 51, 51);">V1.1</font>| <font style="color:rgb(51, 51, 51);">V1.0</font>| <font style="color:rgb(51, 51, 51);">V1.1 and above</font>| 1\. Adding codec testing;                                                        2\. Adding sleep/wake methods;                                                 3\. Adding USB camera testing. |
-
-## Application Scope
-
-This software manual is applicable to the OK536 platform with Linux5.10 operating system from Forlinx.
 
 ## Overview
 

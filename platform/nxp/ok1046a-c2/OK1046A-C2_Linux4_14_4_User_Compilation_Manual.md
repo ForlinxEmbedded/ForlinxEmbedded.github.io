@@ -14,7 +14,7 @@ The drivers and utilities used for the components are subject to the copyrights 
 
 |  **Date**  | **User Manual Version** | **Revision History**                                  |
 | :--------: | :---------------------: | ----------------------------------------------------- |
-| 2022/02/10 |          V1.0           | OK1046A-C2\_User’s Compilation Manual Initial Version |
+| 10/02/2022 |          V1.0           | OK1046A-C2\_User’s Compilation Manual Initial Version |
 
 ## Overview
 

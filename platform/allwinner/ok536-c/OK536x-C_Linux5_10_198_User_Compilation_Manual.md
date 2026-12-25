@@ -8,16 +8,16 @@ The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co.,
 Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.  
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.  
 
+## Application Scope
+
+This software manual is applicable to the OK536 platform with Linux5.10 operating system from Forlinx.
+
 ##  Revision History
 
 | **Date**| **Version**| **Revision History**|
 |:----------:|:----------:|----------|
 | 03/03/2025 | V1.0| OK536-C Linux5.10.198 + Qt5.15.8 User’s Compilation Manual Initial Version|
 | <font style="color:rgb(51, 51, 51);">28/07/2025</font>| <font style="color:rgb(51, 51, 51);">V1.1</font>| Adding command-line test program source code directory in section 4.1.3.|
-
-## Application Scope
-
-This software manual is applicable to the OK536 platform with Linux5.10 operating system from Forlinx.
 
 ## Overview
 

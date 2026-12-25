@@ -14,7 +14,7 @@ The drivers and utilities used for the components are subject to the copyrights 
 
 | **Date**| **Manual Version** | Revision History |
 |----------|----------|----------|
-| 4/17/2025| V1.0||
+| 17/04/2025| V1.0||
 
 ## Description
 

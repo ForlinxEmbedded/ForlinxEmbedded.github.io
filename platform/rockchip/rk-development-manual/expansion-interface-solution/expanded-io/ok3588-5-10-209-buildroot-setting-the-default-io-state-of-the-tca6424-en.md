@@ -14,7 +14,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 2026/06/08 | V1.0 | Initial release |
+| 08/06/2026 | V1.0 | Initial release |
 
 ## Overview
 

@@ -10,6 +10,10 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
+
+This manual applies to the Linux 6.1.141 operating system on the Forlinx RK3588-UP5 platform. Adapt the examples as required for other platforms.
+
 ## Revision History
 
 | Date | Manual Version | SoM Version | Carrier Board Version | Revision History |
@@ -48,10 +52,6 @@ OK3588-linux-source  OK3588-linux-source.tar.bz2
 ## Intended Readers
 
 This manual is intended for software developers.
-
-## Application Scope
-
-This manual applies to the Linux 6.1.141 operating system on the Forlinx RK3588-UP5 platform. Adapt the examples as required for other platforms.
 
 ## Preparation
 

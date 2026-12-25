@@ -167,4 +167,4 @@ Effect
 4. Detection of device insertion or removal is not supported in sleep/standby mode.
 
 <x id="1"/>Reference Documentation
-Rockchip Linux PCIe Development Guide, Version V7.0.0, updated on March 5, 2026
+Rockchip Linux PCIe Development Guide, Version V7.0.0, updated on 05/03/2026

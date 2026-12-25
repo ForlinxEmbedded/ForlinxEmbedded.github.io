@@ -10,6 +10,10 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
+
+This manual applies to Linux on the Forlinx OK3588 platform. Adapt the examples as necessary for other platforms.
+
 ## Revision History
 
 | Date | Manual Version | Revision History |
@@ -23,10 +27,6 @@ This manual describes the C-language hardware interface examples for the evaluat
 ## Intended Readers
 
 This manual is intended for software developers.
-
-## Application Scope
-
-This manual applies to Linux on the Forlinx OK3588 platform. Adapt the examples as necessary for other platforms.
 
 ## Preparation
 

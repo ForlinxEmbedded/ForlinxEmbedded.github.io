@@ -18,7 +18,7 @@ This manual is mainly applicable to the Android14.0 operating system on the Forl
 
 |  **Date**  | **Manual Version** | **Revision History**                                         |
 | :--------: | :----------------: | ------------------------------------------------------------ |
-| 2025.09.01 |        V1.0        | OK3588-C_Android14.0_User’s Compilation Manual Initial Version |
+| 01/09/2025 |        V1.0        | OK3588-C_Android14.0_User’s Compilation Manual Initial Version |
 
 ## Overview
 

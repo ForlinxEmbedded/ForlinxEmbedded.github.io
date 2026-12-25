@@ -10,15 +10,15 @@ Forlinx adheres to copyrights of all graphics and texts used in all publications
 
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
+## Application Scope
+
+This manual is mainly applicable to the Forlinx OK-MA35-S21 platform. Other platforms can also refer to it, but there will be differences between different platforms. Please make modifications according to the actual conditions.
+
 ## Revision History
 
 |    Date    | Manual Version | SoM Version | Carrier Board Version | Revision History |
 | :--------: | :------------: | :---------: | :-------------------: | ---------------- |
 | 10/12/2024 |      V1.0      |    V1.0     |    V1.1 and Above     | Initial Version  |
-
-## Application Scope
-
-This manual is mainly applicable to the Forlinx OK-MA35-S21 platform. Other platforms can also refer to it, but there will be differences between different platforms. Please make modifications according to the actual conditions.
 
 ## Overview
 

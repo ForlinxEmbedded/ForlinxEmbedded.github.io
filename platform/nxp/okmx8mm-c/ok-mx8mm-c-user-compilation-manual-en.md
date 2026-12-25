@@ -10,6 +10,10 @@ Forlinx respects the copyrights of graphics and text used in its publications, w
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable operating system and application licensing fees must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
+
+This manual applies to the OK-MX8MM-C running Linux 6.1.36. Other platforms may use it as a reference, but platform-specific adaptations are required.
+
 ## Revision History
 
 |  **Date**  | **Manual version** | **SoM version** | **Carrier board version** | Revision History |
@@ -56,10 +60,6 @@ OK-MX8MM-linux-sdk.tar.bz2.00
 - `//`: an explanation of the operation command; do not type it.
 - `ls`: shown in blue, indicating a command that must be entered manually.
 - `OK-MX8MM-linux-sdk.tar.bz2.00`: shown in black as the output after the command is entered; bold indicates key information — here, the packaged SDK.
-
-## Application Scope
-
-This manual applies to the OK-MX8MM-C running Linux 6.1.36. Other platforms may use it as a reference, but platform-specific adaptations are required.
 
 ## 1. VMware Workstation Installation
 

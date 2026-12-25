@@ -15,10 +15,6 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 16/01/2025 | V1.0 | Initial release |
 
-DISCLAIMER
-The copyright of this manual is owned by Forlinx Embedded Technology Co., Ltd. Without the written permission of the Company, no entity or individual has the right to copy, distribute, or reproduce any part of this manual in any form. Violators will be held legally liable.
-All services provided by Forlinx Embedded Co., Ltd. are intended to assist users in accelerating the development of their products. Any programs, documents, test results, solutions, support, and other materials and information provided during the service process are for reference only. Users have the right not to use them or to modify them for their own reference. The company does not provide any guarantees regarding completeness, reliability, etc. The company shall not be held liable for any special, incidental, or consequential damages incurred by users during their use for any reason.
-General
 This method tests the FCU2601 4.19.206 Forlinx Desktop 20.04 R3 version image.
 
 The main implementation is to use the 2601 as a router. Other devices connect to the 2601 device through the network port, and network forwarding can be achieved through iptables, relying on Wi-Fi to connect to the external network.
@@ -26,7 +22,7 @@ View Changelog
 
 | **Date**    | **Manual Version**    | **Updates**    |
 | --- | --- | --- |
-| January 16, 2025    | V1.0    | Filing    |
+| 16/01/2025    | V1.0    | Filing    |
 
 
 1. Introduction

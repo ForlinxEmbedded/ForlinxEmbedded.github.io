@@ -14,7 +14,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 2026/11/27 | V1.0 | Initial release |
+| 27/11/2026 | V1.0 | Initial release |
 
 ## Common to Buildroot and Ubuntu 22.04 Systems
 ---
