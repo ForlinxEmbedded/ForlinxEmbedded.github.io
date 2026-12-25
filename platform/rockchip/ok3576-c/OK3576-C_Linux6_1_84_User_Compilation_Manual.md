@@ -221,7 +221,7 @@ Go to the Ubuntu official website to download ubuntu-22.04.4-desktop-amd64.iso. 
 
 Right-click on the newly created Ubuntu 64-bit and select Settings from the pop-up menu.
 
-**![Image](./1726292000834_30c3dc16_166f_4def_ad82_6963dc34a49a-1757660780425-1.png)**
+**![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Linux6_1_84_User_Compilation_Manual/1726292000834_30c3dc16_166f_4def_ad82_6963dc34a49a.png)**
 
 The "Virtual Machine Settings Menu" pops up as shown below:
 

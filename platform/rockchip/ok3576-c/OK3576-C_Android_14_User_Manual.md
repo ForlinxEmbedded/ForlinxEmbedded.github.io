@@ -1,4 +1,4 @@
-# OK3576-C\_Android14.0\_User’s Manual_V1.0
+# OK3576-C\_Android14.0\_User’s Manual_V1.1
 
 Document classification: □ Top secret □ Secret □ Internal information ■ Open
 
@@ -68,6 +68,7 @@ Please ask your sales representative for the download link.
 | **Date**| **Manual Version**| **SoM Version**| **Carrier Board Version**| **Revision History**|
 |:----------:|:----------:|:----------:|:----------:|----------|
 | 08/11/2024 | V1.0| V1.0| V1.0 and Above| OK3576-C_Android14_User's Manual Initial Version |
+| 27/10/2025 | V1.1| V1.0| V1.0 and Above| Adding Section 5.1.2 OTA Remote Upgrade |
 
 ## 1\. OK3576 Development Board Description
 
@@ -456,8 +457,6 @@ Tap "Pair with new device" and turn on Bluetooth mouse pairing mode.
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793556289_f28501f0_7db8_420e_97b8_01a3af1b402d.png)
 
 Click the device corresponding to the Bluetooth mouse.
-
-![Image](./images/OK3576-C_Android_14_User_Manual/1730793556381_a8e67080_26e8_4a4c_b43f_b3512f2ac180.png)
 
 Click "Match".
 
@@ -962,6 +961,8 @@ Refer to the “OK3576-C\_Android14\_User’s Compilation Manual” for compilat
 
 ### **5.1 OTA Upgrade**
 
+#### 5.1.1 Local Upgrade
+
 Copy the compiled upgrade package to the root directory of USB, TF card, or /storage/emulated/0 directory, the system will automatically detect it and pop up the upgrade dialog box.
 
 The following is done in adb mode:
@@ -977,8 +978,6 @@ After uploading the upgrade package using ADB, it is necessary to restart the de
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android_14_User_Manual/1730793568208_703b6412_01c4_48c4_b33b_774c7c79d1f8.png)
 
 Click "Installation”.
-
-![Image](./1730793568347_35138ed0_9b5d_4ac1_bb52_230f851c2067.png)
 
 The debugging window prints the following information:
 
@@ -996,4 +995,44 @@ Click "Yes".
 
 Finally, you can verify that the android system has been modified.
 
-**Note**: **After the system restarts, the prompt to perform a firmware upgrade is a normal prompt. Since the update.zip file exists, the system will pop up a prompt after waiting for a few minutes. After deleting the update.zip file, the firmware upgrade prompt dialog box will no longer appear.** 
+**Note**: **After the system restarts, the prompt to perform a firmware upgrade is a normal prompt. Since the update.zip file exists, the system will pop up a prompt after waiting for a few minutes. After deleting the update.zip file, the firmware upgrade prompt dialog box will no longer appear.**
+
+#### 5.1.2 Remote Upgrade
+
+**1. Server**
+
+A static HTTP server is used. The root directory of the server must contain a `cmd.json` file. The development board sends a GET request to obtain `cmd.json` and then determines whether an upgrade is required.
+
+The `cmd.json` file contains the following fields:
+
++ Multiple products can be added to the `products` array:
+  + `name`: Product name, which must be unique.
+  + `version`: Version number, which must be in `x.y` format (a decimal string).
+  + `path`: Relative path to the image directory.
+
+**2. Board**
+
+`device/rockchip/rk3576/ok3576_c/ok3576_c.mk`
+
++ `ro.vendor.ota.host=192.168.1.39:8000`: OTA server.
++ `ro.vendor.ota.product.name=OK3576-C`: Product name, corresponding to `cmd.json`.
++ `ro.vendor.ota.product.version=1.0`: Version number, corresponding to `cmd.json`.
+
+Before upgrading, the current version is checked against the image version on the server; an update is performed only when the server version number is greater than the current version.
+
+**Note:** The actual version number of `update.zip` is not verified; the upgrade decision is based only on `cmd.json`. Please ensure that `cmd.json` and `update.zip` correspond to each other.
+
+`vendor/forlinx/FLUpdate/`
+
++ OTA remote upgrade:
+  + Checks the network status. When the network is connected (Ethernet and Wi-Fi only), it connects to the server and reads `cmd.json`.
+  + Determines whether an upgrade is required based on `cmd.json`.
+  + If an upgrade is required, downloads the image first (saved to `/storage/emulated/0/update_dl.zip`).
+
+**3. HTTP Server**
+
+`gohttpserver_1.1.4_windows_amd64` is a simple HTTP server that meets the requirements for OTA use:
+
+`https://github.com/codeskyblue/gohttpserver`
+
+Please refer to its README for usage details.

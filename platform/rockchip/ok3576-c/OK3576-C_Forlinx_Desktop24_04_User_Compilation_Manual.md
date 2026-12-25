@@ -135,7 +135,7 @@ Turn on this virtual machine after loading is complete to run it and enter the s
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Forlinx_Desktop24_04_User_Compilation_Manual/1726291990280_09eace25_36da_4f07_8e8e_f479dd385778.png)
 
-![Image](./images/OK3576-C_Forlinx_Desktop24_04_User_Compilation_Manual/1726291990450_b1f74516_c288_4574_baf3_ab9f4d6c3ebd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Linux6_1_84_User_Compilation_Manual/1726291990450_b1f74516_c288_4574_baf3_ab9f4d6c3ebd.png)
 
 The account providing the development environment is forlinx, and the password is forlinx. After filling in the password, select Sign in to log in.
 

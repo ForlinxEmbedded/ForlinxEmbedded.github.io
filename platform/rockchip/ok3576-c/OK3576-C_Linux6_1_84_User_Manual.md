@@ -1647,16 +1647,16 @@ Table of hardware codec parameters for the OK3576 platform:
 | Video Encoder| H.264| multi-stream| 4K@60fps
 | | H.265| multi-stream| 4K@60fps
 
-### 5.1 Audio and Video Playback Experience
+### 5.1 Audio and Video Playback
 
 #### 5.1.1 Playing Audio and Video with Gst-play
 
 Gplay is an audio/video player based on GStreamer that can automatically select the right plugin for audio/video play according to the hardware, and it is easy to run.
 
 ```plain
-root@ok3576-buildroot:/#<font style="color:#0000FF;"> gst-play-1.0 /userdata/1080p_30fps_h265-30S.mp4</font>
+root@ok3576-buildroot:/# gst-play-1.0 /userdata/1080p_30fps_h265-30S.mp4
 
-//Play the video file with sound, and test the sound by the earphone
+//Play the video file with sound, and test the sound played by the earphone
 
 Press 'k' to see a list of keyboard shortcuts.
 
@@ -1686,7 +1686,7 @@ Reached end of play list.
 #### 5.1.2 Playing Video with Gst-launch
 
 ```plain
-root@ok3576-buildroot:/#<font style="color:#0000FF;"> gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux ! queue ! h265parse ! mppvideodec ! waylandsink</font>
+root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux ! queue ! h265parse ! mppvideodec ! waylandsink
 
 //Only play video
 
@@ -1722,7 +1722,7 @@ Freeing pipeline ...
 #### 5.1.3 Playing Audio with Gst-launch
 
 ```plain
-root@ok3576-buildroot:/#<font style="color:#0000FF;"> gst-launch-1.0 filesrc location=/userdata/piano2-CoolEdit.mp3 ! id3demux ! mpegaudioparse ! mpg123audiodec ! alsasink device=plughw:1,0</font>
+root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/piano2-CoolEdit.mp3 ! id3demux ! mpegaudioparse ! mpg123audiodec ! alsasink device=plughw:1,0
 
 //Only play audio
 
@@ -1754,7 +1754,7 @@ Freeing pipeline ...
 #### 5.1.4 Playing Video and Audio with Gst-launch
 
 ```plain
-root@ok3576-buildroot:/#<font style="color:#0000FF;"> gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux name=dec dec. ! queue ! h265parse ! mppvideodec ! waylandsink dec. ! queue ! decodebin ! alsasink device=plughw:1,0</font>
+root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux name=dec dec. ! queue ! h265parse ! mppvideodec ! waylandsink dec. ! queue ! decodebin ! alsasink device=plughw:1,0
 
 //Play a video file with sound
 
@@ -1796,7 +1796,7 @@ Freeing pipeline ...
 #### 5.2.1 Video Hardware Encoding H.264
 
 ```plain
-root@ok3576-buildroot:/#<font style="color:#0000FF;"> gst-launch-1.0 videotestsrc num-buffers=600 ! video/x-raw,framerate=30/1,width=3840,height=2160 ! mpph264enc ! h264parse ! mp4mux ! filesink location=test.mp4</font>
+root@ok3576-buildroot:/# gst-launch-1.0 videotestsrc num-buffers=600 ! video/x-raw,framerate=30/1,width=3840,height=2160 ! mpph264enc ! h264parse ! mp4mux ! filesink location=test.mp4
 
 Setting pipeline to PAUSED ...
 
@@ -1826,7 +1826,7 @@ Freeing pipeline ...
 #### 5.2.2 Video Hardware Encoding H.265
 
 ```plain
-root@ok3576-buildroot:/#<font style="color:#0000FF;"> gst-launch-1.0 videotestsrc num-buffers=600 ! video/x-raw,framerate=60/1,width=3840,height=2160 ! mpph265enc ! h265parse ! mp4mux ! filesink location=test.mp4</font>
+root@ok3576-buildroot:/# gst-launch-1.0 videotestsrc num-buffers=600 ! video/x-raw,framerate=60/1,width=3840,height=2160 ! mpph265enc ! h265parse ! mp4mux ! filesink location=test.mp4
 
 Setting pipeline to PAUSED ...
 
@@ -1852,866 +1852,6 @@ New clock: GstSystemClock
 ### 5.3 Video Hardware Decoding
 
 #### 5.3.1 Decoding and Playing H.264 Format Video
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 filesrc location=/userdata/1080p_30fps_h264-30S.mp4 ! qtdemux ! queue ! h264parse ! mppvideodec ! waylandsink</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-======> lhj add func:mpp_dec_init line:608 ok mpp_dec_debug:0
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstSystemClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:30.000555181
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-#### 5.3.2 Decoding and Playing H264 Format Video with Audio
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 filesrc location=/userdata/1080p_30fps_h264-30S.mp4 ! qtdemux name=demux demux.video_0 ! queue ! h264parse ! mppvideodec ! waylandsink demux.audio_0 ! queue ! aacparse ! faad ! alsasink device=plughw:1,0</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-======> lhj add func:mpp_dec_init line:608 ok mpp_dec_debug:0
-
-Redistribute latency...
-
-Redistribute latency...
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstAudioSinkClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:30.002234765
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-#### 5.3.3 Decoding and Playing H.265 Format Video
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux ! h265parse ! mppvideodec ! waylandsink</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-======> lhj add func:mpp_dec_init line:608 ok mpp_dec_debug:0
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstSystemClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:30.000445014
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-#### 5.3.4 Decoding and Playing H265 Format Video with Audio
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;"> gst-launch-1.0 filesrc location=/userdata/4k_60fps_h265-30S.mp4 ! qtdemux name=demux demux.video_0 ! queue ! h265parse ! mppvideodec ! waylandsink demux.audio_0 ! queue ! aacparse ! faad ! alsasink</font>
-
-Pipeline is PREROLLING ...
-
-[ 1705.438451] dwhdmi-rockchip fde80000.hdmi: Rate 266625000 missing; computeRedistribute latency. ..
-
-NRedistribute latency...
-
- dynamically
-
-Pipeline is PREROLLED ...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstAudioSinkClock
-
-0:00:01.4 / 0:00:30.0 (4.8 %)
-```
-
-#### 5.3.5 Decoding and Playing VP9 Format Video
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 filesrc location=/userdata/1080p_60fps_vp9-30S.mp4  ! qtdemux ! vp9parse ! mppvideodec ! waylandsink</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstSystemClock
-
-^Chandling interrupt. (10.3 %)
-
-Interrupt: Stopping pipeline ...
-
-Execution ended after 0:00:03.189342028
-```
-
-#### 5.3.6 Decoding and Playing VP9 Format Video with Audio
-
-```plain
-root@ok3576-buildroot:/#  <font style="color:#0000FF;">gst-launch-1.0 filesrc location=/userdata/1080p_60fps_vp9-30S.mp4 ! qtdemux name=demux demux.video_0 ! queue ! vp9parse ! mppvideodec ! waylandsink demux.audio_0 ! queue ! aacparse ! faad ! alsasink device=plughw:2,0</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-[  341.745740] dwhdmi-rockchip 27da0000.hdmi: Rate 149430000 missing; compute N dynamically
-
-Redistribute latency...
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstAudioSinkClock
-
-^Chandling interrupt. (1.3 %)
-
-Interrupt: Stopping pipeline ...
-
-Execution ended after 0:00:00.451334462
-```
-
-### 5.4 Camera Test
-
-OK3576 supports OV13855 MIPI camera and UVC camera. First, test the UVC camera with Logitech C270 process. Insert the USB camera into the development board, and the UVC driver will be installed automatically.
-
-#### 5.4.1 UVC Camera Test
-
-##### **5.4.1.1 Camera Recognition Detection and Format Support Queries**
-
-Camera Recognition Detection
-
-root@ok3576-buildroot:/# <font style="color:#0000ff;">v4l2-ctl --list-devices		</font>//View the UVC camera device node, and see that/dev/video20 \& 21 is the USB camera node
-
-UVC Camera (046d:0825) (usb-xhci-hcd.0.auto-1.1):
-
-```plain
-    /dev/video20
-
-    /dev/video21
-
-    /dev/media2
-```
-
-Format Support Queries
-
-root@ok3576-buildroot:/# <font style="color:#0000ff;">v4l2-ctl --list-formats-ext -d /dev/video20 	</font>//View formats supported by the camera
-
-ioctl: VIDIOC\_ENUM\_FMT
-
-```plain
-    Type: Video Capture
-
-
-
-    [0]: 'YUYV' (YUYV 4:2:2)
-
-            Size: Discrete 640x480
-
-                    Interval: Discrete 0.033s (30.000 fps)
-
-                    Interval: Discrete 0.040s (25.000 fps)
-
-                    Interval: Discrete 0.050s (20.000 fps)
-
-                    Interval: Discrete 0.067s (15.000 fps)
-
-                    Interval: Discrete 0.100s (10.000 fps)
-
-                    Interval: Discrete 0.200s (5.000 fps)
-
-            Size: Discrete 160x120
-
-                    Interval: Discrete 0.033s (30.000 fps)
-
-                    Interval: Discrete 0.040s (25.000 fps)
-
-                    Interval: Discrete 0.050s (20.000 fps)
-
-                    Interval: Discrete 0.067s (15.000 fps)
-
-                    Interval: Discrete 0.100s (10.000 fps)
-
-                    Interval: Discrete 0.200s (5.000 fps)
-
-            Size: Discrete 176x144
-
-                    Interval: Discrete 0.033s (30.000 fps)
-
-                    Interval: Discrete 0.040s (25.000 fps)
-
-                    Interval: Discrete 0.050s (20.000 fps)
-
-                    Interval: Discrete 0.067s (15.000 fps)
-
-                    Interval: Discrete 0.100s (10.000 fps)
-
-                    Interval: Discrete 0.200s (5.000 fps)
-
-            Size: Discrete 320x176
-
-                    Interval: Discrete 0.033s (30.000 fps)
-
-                    Interval: Discrete 0.040s (25.000 fps)
-
-                    Interval: Discrete 0.050s (20.000 fps)
-
-                    Interval: Discrete 0.067s (15.000 fps)
-
-                    Interval: Discrete 0.100s (10.000 fps)
-
-                    Interval: Discrete 0.200s (5.000 fps)
-```
-
-##### **5.4.1.2 Camera Capture Format Queries and Modifications**
-
-Camera Capture Format Queries
-
-root@ok3576-buildroot:/# <font style="color:#0000ff;">v4l2-ctl -V -d /dev/video20</font>
-
-Format Video Capture:
-
-```plain
-    Width/Height      : 640/480
-
-    Pixel Format      : 'YUYV' (YUYV 4:2:2)
-
-    Field             : None
-
-    Bytes per Line    : 1280
-
-    Size Image        : 614400
-
-    Colorspace        : sRGB
-
-    Transfer Function : Rec. 709
-
-    YCbCr/HSV Encoding: ITU-R 601
-
-    Quantization      : Default (maps to Limited Range)
-
-    Flags             :
-```
-
-##### **5.4.1.3 Camera Image Preview and Taking Pictures**
-
-Camera Image Preview
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0  v4l2src device=/dev/video20 ! videoconvert ! video/x-raw,format=NV12,width=640,height=480  ! waylandsink</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is live and does not need PREROLL ...
-
-Pipeline is PREROLLED ...
-
-Setting pipeline to PLAYING ...
-
-New clock: GstSystemClock
-
-Redistribute latency...
-
-0:00:04.8 / 99:99:99.
-```
-
-camera to take pictures
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 v4l2src device=/dev/video20 num-buffers=1 ! videoconvert ! video/x-raw,format=NV12,width=640,height=480 ! jpegenc ! filesink location=pic.jpg</font>
-
-Setting pipeline to PAUSED ...
-
-Pipeline is live and does not need PREROLL ...
-
-Pipeline is PREROLLED ...
-
-Setting pipeline to PLAYING ...
-
-New clock: GstSystemClock
-
-Redistribute latency...
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:00.941724595
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-
-//After the execution, view the pic. jpg file generated under the root directory
-```
-
-#### 5.4.2 OV13855 Test
-
-When the ov13855 camera is called in the current data, the image is displayed in green. It is currently being improved. Please choose carefully.
-
-##### 5.4.2.1 Camera Recognition Detection and Format Support Queries
-
-root@ok3576-buildroot:/#   v4l2-ctl --list-devices
-
-rkcif (platform:rkcif-mipi-lvds):
-
-```plain
-    /dev/video0
-
-    /dev/video1
-
-    /dev/video2
-
-    /dev/video3
-
-    /dev/video4
-
-    /dev/video5
-
-    /dev/video6
-
-    /dev/video7
-
-    /dev/video8
-
-    /dev/video9
-
-    /dev/video10
-
-    /dev/media0
-```
-
-rkisp\_mainpath (platform:rkisp-vir0): //cam1
-
-```plain
-    /dev/video55
-
-    /dev/video56
-
-    /dev/video57
-
-    /dev/video58
-
-    /dev/video59
-
-    /dev/video60
-
-    /dev/video63
-
-    /dev/media5
-```
-
-##### **5.4.2.2 Camera Previews**
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 v4l2src device=/dev/video55 ! video/x-raw, format=NV12, width=1920, height=1080, framerate=30/1 ! waylandsink</font>
-
-Setting pipeline to PAUSED ...
-
-Using mplane plugin for capture
-
-Pipeline is live and does not need PREROLL ...
-
-Pipeline is PREROLLED ...
-
-Setting pipeline to PLAYING ...
-
-New clock: GstSystemClock
-
-[  314.354521] rkisp_hw 27c00000.isp: set isp clk = 702000000Hz
-
-[  314.361618] rkisp rkisp-vir0: first params buf queue
-
-[  314.362034] rkcif-mipi-lvds: stream[0] start streaming
-
-[  314.362194] rockchip-mipi-csi2 mipi0-csi2: stream on, src_sd: 000000003df896bb, sd_name:rockchip-csi2-dphy0
-
-[  314.362209] rockchip-mipi-csi2 mipi0-csi2: stream ON
-
-[  314.362247] rockchip-csi2-dphy0: dphy0, data_rate_mbps 1080
-
-[  314.362523] rockchip-csi2-dphy csi2-dcphy0: csi2_dphy_s_stream stream on:1, dphy0, ret 0
-
-[  314.362537] ov13855 3-0036: ov13855_s_stream: on: 1, 4224x3136@30
-
-Redistribute latency...
-
-0:00:02.0 / 99:99:99.
-```
-
-##### **5.4.2.3 Camera to Take Pictures**
-
-```plain
-root@ok3576-buildroot:/# <font style="color:#0000FF;">gst-launch-1.0 v4l2src device=/dev/video5 num-buffers=1 ! video/x-raw,format=NV12,width=640,height=480 ! mppjpegenc ! filesink location=pic.jpg</font>
-
-//Camera to take pictures (front)
-
-Setting pipeline to PAUSED ...
-
-Using mplane plugin for capture
-
-Pipeline is live and does not need PREROLL ...
-
-Pipeline is PREROLLED ...
-
-Setting pipeline to PLAYING ...
-
-New clock: GstSystemClock
-
-[  434.443953] rkisp_hw 27c00000.isp: set isp clk = 702000000Hz
-
-[  434.451747] rkisp rkisp-vir0: first params buf queue
-
-[  434.452082] rkcif-mipi-lvds: stream[0] start streaming
-
-[  434.452177] rockchip-mipi-csi2 mipi0-csi2: stream on, src_sd: 000000003df896bb, sd_name:rockchip-csi2-dphy0
-
-[  434.452187] rockchip-mipi-csi2 mipi0-csi2: stream ON
-
-[  434.452217] rockchip-csi2-dphy0: dphy0, data_rate_mbps 1080
-
-[  434.452685] rockchip-csi2-dphy csi2-dcphy0: csi2_dphy_s_stream stream on:1, dphy0, ret 0
-
-[  434.452695] ov13855 3-0036: ov13855_s_stream: on: 1, 4224x3136@30
-
-[  434.587464] rkisp-vir0: MIPI drop frame
-
-Redistribute latency...
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:00.149978098
-
-Setting pipeline to NULL ...
-
-[  434.668086] rkisp-vir0: MIPI drop frame
-
-[  434.668485] rkcif-mipi-lvds: stream[0] start stopping, total mode 0x2, cur 0x2
-
-[  434.708426] rockchip-mipi-csi2 mipi0-csi2: stream off, src_sd: 000000003df896bb, sd_name:rockchip-csi2-dphy0
-
-[  434.708454] rockchip-mipi-csi2 mipi0-csi2: stream OFF
-
-[  434.709488] rockchip-csi2-dphy csi2-dcphy0: csi2_dphy_s_stream_stop stream stop, dphy0
-
-[  434.709501] rockchip-csi2-dphy csi2-dcphy0: csi2_dphy_s_stream stream on:0, dphy0, ret 0
-
-[  434.709528] ov13855 3-0036: ov13855_s_stream: on: 0, 4224x3136@30
-
-[  434.709842] rkcif-mipi-lvds: stream[0] stopping finished, dma_en 0x0
-
-root@ok3576-buildroot:/# ls
-
-//Check whether the pic. jpg is generated, which can be copied to PC for viewing
-
-bin               data  etc   lib    linuxrc     media  oem  pic.jpg  rockchip-test  run   sdcard  system  udisk     usr  vendor
-
-busybox.fragment  dev   info  lib64  lost+found  mnt    opt  proc     root           sbin  sys     tmp     userdata  var
-```
-
-#### 5.2.3 OV5645 Test
-
-**Camera Corresponding Nodes**
-
-CAM2 :rkcif-mipi-lvds1
-
-CAM3 :rkcif-mipi-lvds2
-
-CAM4 :rkcif-mipi-lvds4
-
-CAM5 :rkcif-mipi-lvds3
-
-Take testing CAM5 as an example.
-
-##### **5.2.3.1. Camera Recognition Detection**
-
-root@rk3576-buildroot:/#   v4l2-ctl --list-devices
-
-rkcif (platform:rkcif-mipi-lvds4):
-
-```plain
-    /dev/video44
-
-    /dev/video45
-
-    /dev/video46
-
-    /dev/video47
-
-    /dev/video48
-
-    /dev/video49
-
-    /dev/video50
-
-    /dev/video51
-
-    /dev/video52
-
-    /dev/video53
-
-    /dev/video54
-
-    /dev/media4
-```
-
-##### **5.2.3.2. View Supported Formats**
-
-root@ok3576-buildroot:/#  v4l2-ctl --list-formats-ext -d /dev/video44
-
-ioctl: VIDIOC\_ENUM\_FMT
-
-```plain
-    Type: Video Capture Multiplanar
-
-
-
-    [0]: 'NV16' (Y/UV 4:2:2)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [1]: 'NV61' (Y/VU 4:2:2)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [2]: 'NV12' (Y/UV 4:2:0)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [3]: 'NV21' (Y/VU 4:2:0)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [4]: 'YUYV' (YUYV 4:2:2)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [5]: 'YVYU' (YVYU 4:2:2)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [6]: 'UYVY' (UYVY 4:2:2)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-
-    [7]: 'VYUY' (VYUY 4:2:2)
-
-            Size: Stepwise 64x64 - 1920x1080 with step 8/8
-```
-
-##### **5.2.3.3. Camera Previews**
-
-root@ok3576-buildroot:/#   gst-launch-1.0 v4l2src device=/dev/video11 ! video/x-raw, format=NV12, width=1920,height=1080, framerate=30/1 ! waylandsink
-
-Setting pipeline to PAUSED ...
-
-Using mplane plugin for capture
-
-Pipeline is live and does not need PREROLL ...
-
-Pipeline is PREROLLED ...
-
-Setting pipeline to PLAYING ...
-
-New clock: GstSystemClock
-
-Redistribute latency...
-
-0:00:06.3 / 99:99:99.
-
-## 6\. OK3576 Platform Multimedia Test
-
-Some application layer software for audio and video on the OK3576 platform uses Gstreamer, which supports hardware codecs. All examples in this section based on the GStreamer command line form. If users need a player with an interface, they can also use qt's multimedia classes, which also support codecs, see the Qt Tests chapter.
-
-The OK3576 platform has an internal video processing unit, the VPU, which supports hardware codecs for video in the following formats:
-
-Video Decoding: H.264, H.265, VP9,AV1,AVS2.
-
-Video Encoding: H264, H.265
-
-Table of hardware codec parameters for the OK3576 platform:
-
-| Video Decoder| Format| Profile| Resolution \& Frame rate
-|----------|----------|----------|----------
-| | H.265| main 10| 8K@30fps or 4K@120fps
-| | H.264| main 10| 4K@60fps
-| | VP9| Profile 0/2| 8K@30fps or 4K@120fps
-| | AV1| Profile 0/2| 8K@30fps or 4K@120fps
-| | AVS2| main 10| 8K@30fps or 4K@120fps
-| Video Encoder| H.264| multi-stream| 4K@60fps
-| | H.265| multi-stream| 4K@60fps
-
-### 6.1 Audio and Video Playback
-
-#### 6.1.1 Playing Audio and Video with Gst-play
-
-Gplay is an audio/video player based on GStreamer that can automatically select the right plugin for audio/video play according to the hardware, and it is easy to run.
-
-```plain
-root@ok3576-buildroot:/# gst-play-1.0 /userdata/1080p_30fps_h265-30S.mp4
-
-//Play the video file with sound, and test the sound played by the earphone
-
-Press 'k' to see a list of keyboard shortcuts.
-
-Now playing /userdata/1080p_30fps_h265-30S.mp4
-
-Redistribute latency...
-
-======> lhj add func:mpp_dec_init line:608 ok mpp_dec_debug:0
-
-[  112.236844] dwhdmi-rockchip 27da0000.hdmi: Rate 149430000 missing; compute N dynamically
-
-Redistribute latency...
-
-[  112.282339] dwhdmi-rockchip 27da0000.hdmi: Rate 149430000 missing; compute N dynamically
-
-Redistribute latency...
-
-Redistribute latency...
-
-Redistribute latency...
-
-0:00:30.0 / 0:00:30.0
-
-Reached end of play list.
-```
-
-#### 6.1.2 Playing Video with Gst-launch
-
-```plain
-root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux ! queue ! h265parse ! mppvideodec ! waylandsink
-
-//Only play video
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-======> lhj add func:mpp_dec_init line:608 ok mpp_dec_debug:0
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstSystemClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:30.000513681
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-#### 6.1.3 Playing Audio with Gst-launch
-
-```plain
-root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/piano2-CoolEdit.mp3 ! id3demux ! mpegaudioparse ! mpg123audiodec ! alsasink device=plughw:1,0
-
-//Only play audio
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstAudioSinkClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:06.360500639
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-#### 6.1.4 Playing Video and Audio with Gst-launch
-
-```plain
-root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux name=dec dec. ! queue ! h265parse ! mppvideodec ! waylandsink dec. ! queue ! decodebin ! alsasink device=plughw:1,0
-
-//Play a video file with sound
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-======> lhj add func:mpp_dec_init line:608 ok mpp_dec_debug:0
-
-Redistribute latency...
-
-Redistribute latency...
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstAudioSinkClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:30.001881098
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-### 6.2 Video Hardware Encoding
-
-#### 6.2.1 Video Hardware Encoding H.264
-
-```plain
-root@ok3576-buildroot:/# gst-launch-1.0 videotestsrc num-buffers=600 ! video/x-raw,framerate=30/1,width=3840,height=2160 ! mpph264enc ! h264parse ! mp4mux ! filesink location=test.mp4
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstSystemClock
-
-Got EOS from element "pipeline0".
-
-Execution ended after 0:00:31.765292066
-
-Setting pipeline to NULL ...
-
-Freeing pipeline ...
-```
-
-#### 6.2.2 Video Hardware Encoding H.265
-
-```plain
-root@ok3576-buildroot:/# gst-launch-1.0 videotestsrc num-buffers=600 ! video/x-raw,framerate=60/1,width=3840,height=2160 ! mpph265enc ! h265parse ! mp4mux ! filesink location=test.mp4
-
-Setting pipeline to PAUSED ...
-
-Pipeline is PREROLLING ...
-
-Redistribute latency...
-
-Pipeline is PREROLLED ...
-
-Prerolled, waiting for async message to finish...
-
-Setting pipeline to PLAYING ...
-
-Redistribute latency...
-
-New clock: GstSystemClock
-
-0:00:06.9 / 0:00:10.0 (69.5 %)
-
-
-```
-
-### 6.3 Video Hardware Decoding
-
-#### 6.3.1 Decoding and Playing H.264 Format Video
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_30fps_h264-30S.mp4 ! qtdemux ! queue ! h264parse ! mppvideodec ! waylandsink
@@ -2745,7 +1885,7 @@ Setting pipeline to NULL ...
 Freeing pipeline ...
 ```
 
-#### 6.3.2 Decoding and Playing H264 Format Video with Audio
+#### 5.3.2 Decoding and Playing H264 Format Video with Audio
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_30fps_h264-30S.mp4 ! qtdemux name=demux demux.video_0 ! queue ! h264parse ! mppvideodec ! waylandsink demux.audio_0 ! queue ! aacparse ! faad ! alsasink device=plughw:1,0
@@ -2783,7 +1923,7 @@ Setting pipeline to NULL ...
 Freeing pipeline ...
 ```
 
-#### 6.3.3 Decoding and Playing H.265 Format Video
+#### 5.3.3 Decoding and Playing H.265 Format Video
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_h265-30S.mp4 ! qtdemux ! h265parse ! mppvideodec ! waylandsink
@@ -2817,7 +1957,7 @@ Setting pipeline to NULL ...
 Freeing pipeline ...
 ```
 
-#### 6.3.4 Decoding and Playing H265 Format Video \& Audio 
+#### 5.3.4 Decoding and Playing H265 Format Video \& Audio 
 
 ```plain
 root@ok3576-buildroot:/#  gst-launch-1.0 filesrc location=/userdata/4k_60fps_h265-30S.mp4 ! qtdemux name=demux demux.video_0 ! queue ! h265parse ! mppvideodec ! waylandsink demux.audio_0 ! queue ! aacparse ! faad ! alsasink
@@ -2841,7 +1981,7 @@ New clock: GstAudioSinkClock
 0:00:01.4 / 0:00:30.0 (4.8 %)
 ```
 
-#### 6.3.5 Decoding and Playing VP9 Format Video
+#### 5.3.5 Decoding and Playing VP9 Format Video
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_vp9-30S.mp4  ! qtdemux ! vp9parse ! mppvideodec ! waylandsink
@@ -2867,7 +2007,7 @@ Interrupt: Stopping pipeline ...
 Execution ended after 0:00:03.189342028
 ```
 
-#### 6.3.6 Decoding and Playing VP9 Format Video with Audio
+#### 5.3.6 Decoding and Playing VP9 Format Video with Audio
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 filesrc location=/userdata/1080p_60fps_vp9-30S.mp4 ! qtdemux name=demux demux.video_0 ! queue ! vp9parse ! mppvideodec ! waylandsink demux.audio_0 ! queue ! aacparse ! faad ! alsasink device=plughw:2,0
@@ -2899,13 +2039,13 @@ Interrupt: Stopping pipeline ...
 Execution ended after 0:00:00.451334462
 ```
 
-### 6.4 Camera Test
+### 5.4 Camera Test
 
 OK3576 supports OV13855 MIPI camera and UVC camera. First, test the UVC camera with Logitech C270 process. Insert the USB camera into the development board, and the UVC driver will be installed automatically.
 
-#### 6.4.1 UVC Camera Test
+#### 5.4.1 UVC Camera Test
 
-##### **6.4.1.1 Camera Recognition Detection and Format Support Queries**
+##### **5.4.1.1 Camera Recognition Detection and Format Support Queries**
 
 Camera Recognition Detection
 
@@ -2988,7 +2128,7 @@ root@ok3576-buildroot:/# v4l2-ctl --list-formats-ext -d /dev/video20 	//View for
                     Interval: Discrete 0.200s (5.000 fps)
 ```
 
-##### **6.4.1.2 Camera Capture Format Queries and Modifications**
+##### **5.4.1.2 Camera Capture Format Queries and Modifications**
 
 Camera Capture Format Queries
 
@@ -3018,7 +2158,7 @@ Camera Capture Format Queries
     Flags             :
 ```
 
-##### **6.4.1.3 Camera Image Preview and Taking Pictures**
+##### **5.4.1.3 Camera Image Preview and Taking Pictures**
 
 Camera Image Preview
 
@@ -3068,11 +2208,11 @@ Freeing pipeline ...
 //After the execution, check the pic. jpg file generated under the root directory
 ```
 
-#### 6.4.2 OV13855 Test
+#### 5.4.2 OV13855 Test
 
 When the ov13855 camera is called in the current data, the image is displayed in green. It is currently being improved. Please choose carefully.
 
-##### 6.4.2.1 Camera Recognition Detection and Format Support Queries
+##### 5.4.2.1 Camera Recognition Detection and Format Support Queries
 
 ```plain
    root@ok3576-buildroot:/#   v4l2-ctl --list-devices
@@ -3124,7 +2264,7 @@ When the ov13855 camera is called in the current data, the image is displayed in
     /dev/media5
 ```
 
-##### **6.4.2.2. Camera Previews**
+##### **5.4.2.2. Camera Previews**
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 v4l2src device=/dev/video55 ! video/x-raw, format=NV12, width=1920, height=1080, framerate=30/1 ! waylandsink
@@ -3162,7 +2302,7 @@ Redistribute latency...
 0:00:02.0 / 99:99:99.
 ```
 
-##### **6.4.2.3 Camera to Take Pictures**
+##### **5.4.2.3 Camera to Take Pictures**
 
 ```plain
 root@ok3576-buildroot:/# gst-launch-1.0 v4l2src device=/dev/video5 num-buffers=1 ! video/x-raw,format=NV12,width=640,height=480 ! mppjpegenc ! filesink location=pic.jpg
@@ -3232,7 +2372,7 @@ bin               data  etc   lib    linuxrc     media  oem  pic.jpg  rockchip-t
 busybox.fragment  dev   info  lib64  lost+found  mnt    opt  proc     root           sbin  sys     tmp     userdata  var
 ```
 
-#### 6.4.3 OV5645 Test
+#### 5.4.3 OV5645 Test
 
 **Camera Corresponding Nodes**
 
@@ -3246,7 +2386,7 @@ CAM5 :rkcif-mipi-lvds3
 
 Take testing CAM5 as an example.
 
-##### **6.4.3.1 Camera Recognition Detection**
+##### **5.4.3.1 Camera Recognition Detection**
 
 ```plain
   root@rk3576-buildroot:/#   v4l2-ctl --list-devices
@@ -3278,7 +2418,7 @@ Take testing CAM5 as an example.
     /dev/media4
 ```
 
-##### **6.4.3.2 View Supported Formats**
+##### **5.4.3.2 View Supported Formats**
 
 root@ok3576-buildroot:/#  v4l2-ctl --list-formats-ext -d /dev/video44
 
@@ -3325,7 +2465,7 @@ ioctl: VIDIOC_ENUM_FMT
             Size: Stepwise 64x64 - 1920x1080 with step 8/8
 ```
 
-##### **6.4.3.3 Camera Previews**
+##### **5.4.3.3 Camera Previews**
 
 ```plain
 root@ok3576-buildroot:/#   gst-launch-1.0 v4l2src device=/dev/video11 ! video/x-raw, format=NV12, width=1920,height=1080, framerate=30/1 ! waylandsink
@@ -3347,15 +2487,15 @@ Redistribute latency...
 0:00:06.3 / 99:99:99.
 ```
 
-## 7\. System Flashing
+## 6\. System Flashing
 
 ```plain
 OK3576-C development board currently supports OTG programming mode. Corresponding programming tools are provided in the user profile.
 ```
 
-### 7.1 OTG System Flashing
+### 6.1 OTG System Flashing
 
-#### 7.1.1 OTG Driver Installation
+#### 6.1.1 OTG Driver Installation
 
 + Path: OK3576-C (Linux) User Profile \\ Linux \\ Tools DriverAssitant \_ v5.11.zip
 
@@ -3369,9 +2509,9 @@ Click "Driver Installation”
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Linux6_1_84_User_Manual/1726214251723_98517c31_82d2_4e6d_9c09_9a214f28b101.png)
 
-#### 7.1.2 OTG Full Flashing Test
+#### 6.1.2 OTG Full Flashing Test
 
-##### **7.1.2.1 RKDevTool Flashing Test**
+##### **6.1.2.1 RKDevTool Flashing Test**
 
 + Path: OK3576-C (Linux) User Profile\\Linux\\Tool\\RKDevTool\_Release\_v3.31.zip
 
@@ -3397,7 +2537,7 @@ Click the "Upgrade Firmware" button-> "Upgrade" to upgrade.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Linux6_1_84_User_Manual/1750319645988_ab89d472_d74b_4ef3_abdd_44fb5ac64af7.png)
 
-#### 7.1.3 OTG Step Flashing Test
+#### 6.1.3 OTG Step Flashing Test
 
 In the development phase, it is very time-consuming to burn all of them every time, so here is the method of using OTG burning tool to burn in separate partitions.
 
@@ -3437,7 +2577,7 @@ At this time, the system will prompt the discovery of a maskrom device. The flas
 
 **Note: Don't click "Device Partition Table" in maskrom mode, it is invalid.**
 
-### 7.2 TF Card Flashing
+### 6.2 TF Card Flashing
 
 TF card flashing and testing 
 

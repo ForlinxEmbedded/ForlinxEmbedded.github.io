@@ -202,7 +202,7 @@ Specify the disk file, the default one here is fine.
 
 Click “Finish” by default.
 
-![Image](./1730964229273_3d038bb3_f89a_4502_a3e8_e10a15a13cca.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C_Android14_User_Compilation_Manual/1730964229273_3d038bb3_f89a_4502_a3e8_e10a15a13cca.png)
 
 At this point, virtual machine creation is complete.
 
@@ -387,7 +387,7 @@ Generated`v1.0--v2.0.zip`is the incremental upgrade package from v1.0 to v2.0.
 
 5. Rename`v1.0--v2.0.zip`to`update.zip`, which can be used for OTA incremental upgrade (the development board needs to be a v1.0 system)
 
-## 5\. Ubuntu Application Development
+## 5\. Android Application Development
 
 This chapter explains how to set up the Android application development environment, including downloading and installing the Android SDK and Android Studio integrated development environment, as well as using the OK3576 development board for on-device debugging. It is highly suitable for Android beginners to learn from and refer to.
 
