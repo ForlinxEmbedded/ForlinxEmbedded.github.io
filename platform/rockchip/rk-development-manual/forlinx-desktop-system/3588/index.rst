@@ -45,3 +45,10 @@
    ok3588-forlinx-desktop-local-system-image-upgrade-en
    ok3588-ubuntu-22-04-adapting-the-deepx-m1m-ai-accelerator-card-en
    ok3588-ubuntu-export-filesystem-and-rebuild-update-img-en
+   ok3588-forlinx-desktop-compiling-the-kernel-on-the-development-board-v2-en
+   ok3588-5-10-160-forlinx-desktop-22-04-yolov5-test-demo-v2-en
+   ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-v2-en
+   ok3588-5-10-209-forlinx-desktop-22-04-deploying-deepseek-v2-en
+   ok3588-5-10-209-forlinx-desktop-22-04-upgrading-the-xm458-wi-fi-driver-v2-en
+   ok3588-ubuntu-export-filesystem-and-rebuild-update-img-v2-en
+   ok3588-ubuntu-export-filesystem-and-rebuild-update-img-v3-en

@@ -29,3 +29,6 @@
    ok3576-issues-when-upgrading-to-6-1-84-kernel-and-ubuntu-24-file-system-via-tf-card-en
    ok3576-ubuntu-24-04-adding-a-boot-service-en
    ok3576-ubuntu-24-04-chromium-gpu-graphics-rendering-en
+   ok3576-6-1-75-forlinx-desktop-24-04-a-b-partitioning-en
+   ok3576-6-1-118-buildroot-a-b-partitioning-en
+   ok3576-6-1-84-forlinx-desktop-24-04-enabling-adb-debugging-v2-en

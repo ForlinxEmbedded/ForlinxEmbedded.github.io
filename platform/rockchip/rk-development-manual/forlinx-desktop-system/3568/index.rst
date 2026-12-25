@@ -49,3 +49,9 @@
    ok3568-5-10-160-forlinx-desktop-22-04-setting-a-static-ip-on-eth0-en
    ok3568-5-10-66-forlinx-desktop-22-04-expanding-the-ubuntu-image-en
    ok3568-forlinx-desktop-22-04-serial-console-freezes-when-tail-prints-logs-en
+   ok3568-4-19-206-forlinx-desktop-20-04-disabling-desktop-auto-suspend-and-lock-screen-en
+   ok3568-4-19-206-forlinx-desktop-20-04-disabling-touch-input-in-the-system-v2-en
+   ok3568-4-19-206-forlinx-desktop-20-04-installing-qtcreator-en
+   ok3568-4-19-206-forlinx-desktop-20-04-enabling-adb-debugging-v2-en
+   ok3568-4-19-206-forlinx-desktop-20-04-disabling-the-bluetooth-service-v2-en
+   ok3568-5-10-160-forlinx-desktop-22-04-deploying-docker-v2-en
