@@ -21,8 +21,7 @@ HARDWARE
    :maxdepth: 2
 
    OK3576-C_User_Hardware_Manual
-
-   
+   FET3576-C_FET3576-C2_Hardware_Design_Guide
 
 
 SOFTWARE 
@@ -33,6 +32,8 @@ SOFTWARE
 
    OK3576-C_Linux6_1_84_User_Manual
    OK3576-C_Linux6_1_84_User_Compilation_Manual
+   OK3576-C-C21_Linux6_1_118_User_Manual
+   OK3576-C-C21_Linux6_1_118_User_Compilation_Manual
    OK3576-C_Forlinx_Desktop24_04_User_Manual
    OK3576-C_Forlinx_Desktop24_04_User_Compilation_Manual
    OK3576-C_Android_14_User_Manual
@@ -46,6 +47,9 @@ APPLICATION NOTE
    :caption: APPLICATION NOTE
    :maxdepth: 2
    
+   OK3576-Android14_Whitelist_Keep_Alive
+   OK3576J_Switching_Frequency_to_Normal_Mode
+   OK3576-C_CAN_Interface_Modification
    RK Development Manual <https://forlinxembedded.github.io/rockchip/rk-development-manual/index.html>
 
 
