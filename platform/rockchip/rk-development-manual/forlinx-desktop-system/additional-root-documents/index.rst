@@ -2,7 +2,7 @@ Additional Root Documents
 =========================
 
 .. toctree::
-   :maxdepth: 1
+   :maxdepth: 2
 
    fcu1501-custom-image-modification-and-expansion-en-root-en
    fcu1501-faq-en-root-en
