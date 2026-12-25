@@ -24,7 +24,7 @@ This article describes how to use the Non-Protected OEM Zone on OK1126B. It appl
 
 The customer needs to write a unique serial number (SN) in a specified format into OTP instead of using the cpuid. The customer provided the latest official Rockchip manual dated 2026-04-08, which supports the Non-Protected OEM Zone.
 
-![](e15_10_img024.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-linux-6-1-141-using-the-non-protected-oem-zone-en/e15_10_img024.png)
 
 ## 2. Modification Method
 

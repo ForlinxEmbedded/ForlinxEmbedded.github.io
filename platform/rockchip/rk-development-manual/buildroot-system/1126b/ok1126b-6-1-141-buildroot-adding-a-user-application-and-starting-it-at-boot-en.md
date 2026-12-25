@@ -87,6 +87,6 @@ To build an image, follow Method 1 above to modify `OK1126B-linux-source/buildro
 
 Modify `/etc/init.d/S99matrix-browser` and replace `/usr/bin/matrixUi &` with your own Qt application:
 
-![](e15_04_img006.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-adding-a-user-application-and-starting-it-at-boot-en/e15_04_img006.png)
 
 To build an image, follow Method 1 above to modify `OK1126B-linux-source/buildroot/board/rockchip/common/base/etc/init.d/S99matrix-browser`, or follow Method 2 to mount the filesystem and modify it.

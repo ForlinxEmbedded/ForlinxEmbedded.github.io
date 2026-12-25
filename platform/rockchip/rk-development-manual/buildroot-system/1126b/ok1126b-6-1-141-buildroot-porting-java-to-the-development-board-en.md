@@ -97,7 +97,7 @@ root@OK1126B-buildroot:~# javac ArgsTest.java
 
 The following file is generated after compilation:
 
-![](e15_01_img001.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-porting-java-to-the-development-board-en/e15_01_img001.png)
 
 Run the test program:
 
@@ -107,4 +107,4 @@ root@OK1126B-buildroot:~# java ArgsTest
 hello world,java ok
 ```
 
-![](e15_01_img002.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-porting-java-to-the-development-board-en/e15_01_img002.png)

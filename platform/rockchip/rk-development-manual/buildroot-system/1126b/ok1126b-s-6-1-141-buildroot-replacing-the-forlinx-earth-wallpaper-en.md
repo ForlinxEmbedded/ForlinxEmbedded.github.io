@@ -30,13 +30,13 @@ Transfer it to `/usr/share/weston/` on the board and rename it to `2-1280x800.pn
 
 Finally run `sync && reboot`.
 
-![](e15_06_img007.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-s-6-1-141-buildroot-replacing-the-forlinx-earth-wallpaper-en/e15_06_img007.png)
 
 ## 2. Modifying on the Board (Method 2)
 
 Edit the `/etc/xdg/weston/weston.ini` configuration file and replace the corresponding image with your own.
 
-![](e15_06_img008.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-s-6-1-141-buildroot-replacing-the-forlinx-earth-wallpaper-en/e15_06_img008.png)
 
 ## 3. Modifying in the Source Code
 

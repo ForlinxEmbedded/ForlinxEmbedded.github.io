@@ -34,7 +34,7 @@ BusyBox v1.36.1 (2024-04-30 17:10:09 CST) multi-call binary.
 Usage: crond [-fbS] [-l N] [-d N] [-L LOGFILE] [-c DIR]
 ```
 
-![](e15_07_img009.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img009.png)
 
 A `crond` instance is already running on the board, started through the following chain:
 
@@ -51,7 +51,7 @@ root@OK1126B-buildroot:~# cat /etc/mycron/root
 0 0 * * * mmcinfo  /dev/mmcblk0 -y 10 -debug >> /dev/ttyFIQ0 2>&1
 ```
 
-![](e15_07_img010.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img010.png)
 
 It runs `mmcinfo` at 00:00 every day to record the eMMC status.
 
@@ -89,7 +89,7 @@ crond: USER root pid 1831 cmd date >> /tmp/mycron_test.log
 
 The task runs exactly on the whole minute, and `crond` records the execution in its log.
 
-![](e15_07_img011.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img011.png)
 
 ## 3. Alternative Method (Standard crontab)
 
@@ -108,9 +108,9 @@ fs-overlay/
 └── var/spool/cron/crontabs/                                          <- empty directory so it exists in factory images
 ```
 
-![](e15_07_img012.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img012.png)
 
-![](e15_07_img013.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img013.png)
 
 Unit file `/etc/systemd/system/crond.service`:
 
@@ -199,7 +199,7 @@ root@OK1126B-buildroot:~# systemctl enable --now crond
 root@OK1126B-buildroot:~# systemctl is-active crond; systemctl is-enabled crond
 ```
 
-![](e15_07_img014.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img014.png)
 
 ### 3.4 Verification After Reboot
 
@@ -215,7 +215,7 @@ root@OK1126B-buildroot:~# cat /tmp/cron_test.log
 
 Exactly one entry is added per minute, with no duplicate executions.
 
-![](e15_07_img015.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-scheduling-tasks-with-crond-en/e15_07_img015.png)
 
 ### 3.5 crontab Format
 

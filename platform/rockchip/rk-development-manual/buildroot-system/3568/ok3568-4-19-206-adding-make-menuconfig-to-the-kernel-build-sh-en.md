@@ -24,4 +24,4 @@ As shown in the figure below, edit the `build.sh` script in the kernel source di
  make ARCH=$RK_ARCH menuconfig
 ```
 
-![](e15_12_img025.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/3568/ok3568-4-19-206-adding-make-menuconfig-to-the-kernel-build-sh-en/e15_12_img025.png)

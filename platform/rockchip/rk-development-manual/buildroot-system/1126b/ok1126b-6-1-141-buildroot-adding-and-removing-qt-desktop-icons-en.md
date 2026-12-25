@@ -32,7 +32,7 @@ The default icon is a 96x96 PNG image stored in `/usr/bin/matrix-icon/` in the f
 
 Create your own image as needed and place it in `/usr/bin/matrix-icon/`. This article uses `helloworld.png` as an example.
 
-![](e15_02_img003.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-adding-and-removing-qt-desktop-icons-en/e15_02_img003.png)
 
 ```plain
 root@OK1126B-buildroot:~# cp /run/media/sda1/helloworld.png /usr/bin/matrix-icon/
@@ -84,7 +84,7 @@ Note: the contents of `apps.ini` must be consistent with the `.desktop` file.
 
 Save the changes, reboot the board with `reboot`, and the Helloworld application will appear on the desktop.
 
-![](e15_02_img004.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-adding-and-removing-qt-desktop-icons-en/e15_02_img004.png)
 
 ## 3. Removing a Desktop Icon
 

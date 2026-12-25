@@ -57,7 +57,7 @@ forlinx@ubuntu:~/work/1126B/OK1126B-linux-source$ ./build.sh bconfig
 
 > System configuration
 
-![](e15_03_img005.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-adding-a-new-user-en/e15_03_img005.png)
 
 Under **System configuration**, locate **Path to the users tables**, enter `system/user.txt`, and save the configuration.
 

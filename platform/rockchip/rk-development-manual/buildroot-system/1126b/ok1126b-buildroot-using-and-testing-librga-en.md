@@ -29,9 +29,9 @@ root@OK1126B-buildroot:~# ls /dev/rga
 root@OK1126B-buildroot:~# cat /sys/kernel/debug/rkrga/driver_version
 ```
 
-![](e15_09_img018.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-buildroot-using-and-testing-librga-en/e15_09_img018.png)
 
-![](e15_09_img019.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-buildroot-using-and-testing-librga-en/e15_09_img019.png)
 
 ## 2. Cross-Compilation
 
@@ -110,7 +110,7 @@ imcvtcolor(sn, dr, RK_FORMAT_YCbCr_420_SP, RK_FORMAT_RGB_888);
 
 Result of NV12 to RGB888 conversion:
 
-![](e15_09_img020.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-buildroot-using-and-testing-librga-en/e15_09_img020.png)
 
 ### 3.2 Using dma-heap File Descriptors
 
@@ -172,11 +172,11 @@ Note: within a single call, `src` and `dst` must both use handles or both use vi
 librga only supports the use of handles only or no handles
 ```
 
-![](e15_09_img021.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-buildroot-using-and-testing-librga-en/e15_09_img021.png)
 
 Result of 90° rotation:
 
-![](e15_09_img022.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-buildroot-using-and-testing-librga-en/e15_09_img022.png)
 
 ## 4. Measured Performance
 
@@ -210,4 +210,4 @@ Average over 200 iterations in synchronous mode on OK1126B:
 
 Conclusion: the dma-heap method is 3-4x faster than the virtual-address method with near-zero CPU usage, so the dma-heap method is recommended.
 
-![](e15_09_img023.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-buildroot-using-and-testing-librga-en/e15_09_img023.png)

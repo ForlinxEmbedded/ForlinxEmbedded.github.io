@@ -55,7 +55,7 @@ DEBOUNCE=2 # s
 
 You can also edit the same line directly in `/usr/bin/power-key.sh` on the board.
 
-![](e15_08_img016.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-customizing-the-power-key-en/e15_08_img016.png)
 
 ### 2.2 Disabling Short-Press Suspend (Long-Press Shutdown Only)
 
@@ -100,6 +100,6 @@ short_press()
 
 The `short_press()` function in `/usr/bin/power-key.sh` on the board:
 
-![](e15_08_img017.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/1126b/ok1126b-6-1-141-buildroot-customizing-the-power-key-en/e15_08_img017.png)
 
 After the change, a short press of the power key does nothing, while a long press of >= 3 seconds still triggers soft shutdown.
