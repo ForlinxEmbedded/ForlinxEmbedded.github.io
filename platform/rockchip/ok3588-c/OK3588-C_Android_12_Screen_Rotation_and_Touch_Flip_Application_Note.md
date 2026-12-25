@@ -34,7 +34,7 @@ SF_PRIMARY_DISPLAY_ORIENTATION := 0/90/180/270
 
 Taking a 90-degree screen rotation as an example, modify the file as shown below:
 
-![Image](OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note/screen_rotation_90.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note/screen_rotation_90.png)
 
 Perform a full build:
 
@@ -46,7 +46,7 @@ After the build completes, the `update.img` image will be generated in the `rock
 
 > **Note:** Multi-display is not supported after screen rotation, and the screen to be rotated must be set as the primary display in U-Boot. For example, to rotate the screen connected to the `hdmi0` interface, modify the configuration as shown below.
 
-![Image](OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note/uboot_primary_display.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note/uboot_primary_display.png)
 
 ## Touch Flip
 
@@ -54,7 +54,7 @@ Modify the device tree file `kernel-5.10/arch/arm64/boot/dts/rockchip/OK3588-C-c
 
 The example below shows how to flip the `mipi0` touch panel by 90 degrees:
 
-![Image](OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note/mipi0_touch_flip.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note/mipi0_touch_flip.png)
 
 Parameter description:
 

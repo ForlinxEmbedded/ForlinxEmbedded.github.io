@@ -40,7 +40,7 @@ forlinx@ubuntu20:~/work$ sudo apt-get install ffmpeg
 forlinx@ubuntu20:~/work$ mkdir part0
 ```
 
-![Image](OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/create_part0_directory.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/create_part0_directory.png)
 
    Run the following command to perform the conversion:
 
@@ -52,11 +52,11 @@ forlinx@ubuntu20:~/work$ ffmpeg -i animation.mp4 -f image2 -r 1 part0%02d.png
 
    Once the conversion is complete, the generated PNG images will appear in the `part0` directory:
 
-![Image](OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/png_frames_in_part0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/png_frames_in_part0.png)
 
 3. Create a `desc.txt` file:
 
-![Image](OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/desc_txt_content.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/desc_txt_content.png)
 
 | Attribute | Value 1 | Value 2 | Value 3 | Value 4 |
 | --- | --- | --- | --- | --- |
@@ -89,7 +89,7 @@ forlinx@ubuntu20:~/work$ adb devices
 
 If the connection succeeds, the board's device ID is returned, as shown below:
 
-![Image](OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/adb_devices.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/adb_devices.png)
 
 Push the packaged `bootanimation.zip` to the board:
 
@@ -114,7 +114,7 @@ Replace `OK3588-android-source/device/rockchip/rk3588/ok3588_c/bootanimation.zip
 
 **1. Compilation fails after replacing the boot logo image**
 
-![Image](OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/boot_img_too_large_error.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/boot_img_too_large_error.png)
 
 The error indicates that `boot.img` is too large and exceeds the specified size. This is usually caused by an oversized logo image.
 
@@ -123,7 +123,7 @@ Solutions:
 - Method 1: Reduce the image resolution to decrease its size.
 - Method 2: Increase the value of `BOARD_BOOTIMAGE_PARTITION_SIZE` in `device/rockchip/common/build/rockchip/Partitions.mk`.
 
-![Image](OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/board_bootimage_partition_size.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3588-c/OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note/board_bootimage_partition_size.png)
 
 ## Modifying the Boot Logo
 
