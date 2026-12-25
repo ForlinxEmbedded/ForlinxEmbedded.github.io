@@ -48,13 +48,13 @@ Warnings are printed in red on the debug console.
 
 **Warning:** The eMMC exceeds its expected lifespan. Replace the eMMC.
 
-![eMMC lifespan warning](images_emmc_health/01_lifespan_warning.png)
+![eMMC lifespan warning](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_emmc_health_monitoring_tool_user_guide-en/01_lifespan_warning.png)
 
 **Excessive Write Volume**
 
 **Warning:** Host write volume during the previous check period exceeded the configured threshold. Continued usage may prevent the eMMC from reaching its expected lifespan.
 
-![Host write volume warning](images_emmc_health/02_write_volume_warning.png)
+![Host write volume warning](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_emmc_health_monitoring_tool_user_guide-en/02_write_volume_warning.png)
 
 Bad-block Growth
 
@@ -64,7 +64,7 @@ Bad-block Growth
 
 The following example uses an 8 GB Longsys eMMC. After running `mmcinfo`, `health.info` contains output similar to the following:
 
-![Example health information](images_emmc_health/03_example_health_info.png)
+![Example health information](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_emmc_health_monitoring_tool_user_guide-en/03_example_health_info.png)
 
 ## 6. Health Check
 
