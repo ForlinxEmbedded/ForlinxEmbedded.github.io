@@ -43,7 +43,7 @@ This hardware guide applies to Forlinx OK3576-C/OK3576-C21 development boards.
 ### 1.1 Minimum System Design
 The FET3576-C SoM integrates power and storage circuits on a compact module, requiring minimal external circuitry. To form a minimum system, only a 5–13 V power supply, a reset button, a flashing SD card, and boot configuration are needed to run, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/45533316/1766456414580-650edf86-ec9b-4fc5-933d-f570fe09ee14.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1766456414580_650edf86_ec9b_4fc5_933d_f570fe09ee14.png)
 
 In general, besides the minimum system, it is recommended to connect some external devices, such as a debug serial port for viewing print messages and a reserved OTG interface for outputting debug information. After that, add the functions required by the user based on the default interface definitions of the Forlinx SoM.
 
@@ -72,8 +72,8 @@ The main supply range of the FET3576-C/FET3576-C2 SoM is 5–13 V DC; a stable 5
 The `RESET_L` pin of the SoM is the reset input, active low, with a reset pulse width ≥ 10 ms.
 
 The `PWRON_L` pin of the SoM is the power-on/off signal input. For ease of debugging, it is recommended to connect both pins to buttons on the carrier board, with a 0.1 uF capacitor and a TVS diode in parallel with each button. Place the TVS close to the button and in series on the signal trace for proper debouncing and protection.
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197042186-16aed0ba-2c53-4cc5-9340-c0b235ac22d4.png)
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197048725-a650d794-ca7b-40dd-b13f-4dec4ad9907b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197042186_16aed0ba_2c53_4cc5_9340_c0b235ac22d4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197048725_a650d794_ca7b_40dd_b13f_4dec4ad9907b.png)
 
 **Note: The SoM powers on and boots by default. Contact Forlinx if button-based power on/off is required.**
 
@@ -114,11 +114,11 @@ Table 1.1.3.1 Boot Sequence Configuration
 
 `SARADC_VIN0_BOOT` on the SoM is configured with a 10 kΩ pull-up, so the SoM boots from eMMC by default. A pull-down resistor can be added on the carrier board to implement other boot sequences. Following Config1 above, OK3576-C connects `SARADC_VIN0_BOOT` to GND through a tactile button to enter Maskrom mode.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197065152-85e66a37-5b02-4f0c-b8b6-110c4b9ab9a0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197065152_85e66a37_5b02_4f0c_b8b6_110c4b9ab9a0.png)
 
 `SARADC_VIN1` is shorted to ground to enter Recovery mode; the SoM pulls it up to 1.8 V through a 10 kΩ resistor. On OK3576-C, the key array uses a parallel configuration; key values can be adjusted by adding/removing keys and changing the divider resistor ratio to support multiple keys. In the design, it is recommended that the key value difference between any two keys be greater than ±35, i.e., the center voltage difference must be greater than 123 mV, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/50461850/1751880024639-ef44c1ca-aaca-4233-ad95-019afca3faed.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1751880024639_ef44c1ca_aaca_4233_ad95_019afca3faed.png)
 
 **Note:**
 
@@ -129,7 +129,7 @@ The UART Debug of FET3576 defaults to `UART0_TX_M0_DEBUG` (P2_7) / `UART0_RX_M0_
 
 For convenient debugging, the OK3576-C/OK3576-C21 development board uses a USB-to-UART chip to convert the UART Debug signal to USB and brings it out through a Type-C receptacle. Users connect P16 of OK3576-C/OK3576-C21 to a PC with a USB Type-A to USB Type-C cable and install the CP2102 driver. The schematic is shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197101825-3e261dc0-996b-490c-bcd6-1a313cade809.png)![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197105717-c8585744-69f0-4528-b69c-7a7f01cc504a.png)![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197110589-ddaada5a-31dd-4acb-b3d7-bb316a3f81bd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197101825_3e261dc0_996b_490c_bcd6_1a313cade809.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197105717_c8585744_69f0_4528_b69c_7a7f01cc504a.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197110589_ddaada5a_31dd_4acb_b3d7_bb316a3f81bd.png)
 
 **Note:**
 
@@ -158,8 +158,8 @@ SDIO v3.0，4-bit data bus widths。
 On the OK3576-C/OK3576-C21 carrier board, SDMMC0 is connected to the TF card and SDMMC1 to the Wi-Fi module.
 
 The development board is designed with a TF Card interface supporting SD 3.0 mode. In SDR104 mode, the signal level changes to 1.8 V with a maximum frequency of 208 MHz and a maximum transfer speed of 104 MB/s.
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197122408-179f5ef5-61c2-40f3-bffc-8297426d87ff.png)
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1721197130235-fe9ba271-59c5-477b-88bc-c2d26a22846f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197122408_179f5ef5_61c2_40f3_bffc_8297426d87ff.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1721197130235_fe9ba271_59c5_477b_88bc_c2d26a22846f.png)
 
 **Note:**
 
@@ -255,78 +255,78 @@ DisplayPort TX interface: DisplayPort v1.4, supports 1/2/4 lanes with lane speed
 6. Follow the 3W rule between different buses and between interfering and sensitive signals wherever possible.
 7. Keep differential signal bends symmetrical (left and right turns consistent) and make entries/exits to pads and vias symmetrical, as shown below.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597532989-52bef7d2-710e-4911-ab19-c0c9a4a1c987.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597532989_52bef7d2_710e_4911_ab19_c0c9a4a1c987.png)
 
 8. When adding serpentine tuning, keep the corner segment width at least equal to the trace width; if unavoidable, ensure the trace width and spacing at corners still meet design rules, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597533359-fe0b0a94-4b7d-4140-ab0d-03d2c72ff9e1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597533359_fe0b0a94_4b7d_4140_ab0d_03d2c72ff9e1.png)
 
 9. Place decoupling/filter capacitors close to IC power input pins.
 10. Trace length includes vias and package lengths.
 11. Intra-pair skew is the delay difference between the two traces of a differential pair; inter-pair skew is the delay difference between different differential pairs. Signal spacing refers to physical clearance.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597533647-57dac78b-12d0-4e8a-87cb-d830715c9188.png)![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597533842-196c454f-7f4d-4083-a386-d49b347d0e9f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597533647_57dac78b_12d0_4e8a_87cb_d830715c9188.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597533842_196c454f_7f4d_4083_a386_d49b347d0e9f.png)
 
 12. Traces should have a complete, continuous reference plane; avoid splitting the reference plane.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597534053-d19bca47-6e0d-4683-89cd-f5dae9db38ae.png)![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597534402-d8f78591-de96-4538-8783-bceffdd2fde0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597534053_d19bca47_6e0d_4683_89cd_f5dae9db38ae.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597534402_d8f78591_de96_4538_8783_bceffdd2fde0.png)
 
 13. SMD pads cause impedance reduction. To minimize impedance discontinuities, it is recommended to remove a layer of the reference plane directly underneath SMD pads matching the pad size. Common SMD components include capacitors, ESD devices, common-mode chokes, and connectors.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597534657-f5c11339-ffa8-4117-b28a-c2d6e160488c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597534657_f5c11339_ffa8_4117_b28a_c2d6e160488c.png)
 
 14. Keep traces at least 4 times the trace width away from ground copper of the same layer.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597535054-9a5a5485-c9ce-45a1-95b3-5571b29e7801.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597535054_9a5a5485_c9ce_45a1_95b3_5571b29e7801.png)
 
 15. Avoid routing high-speed signals across plane splits; keep high-speed traces at least 40 mil from the edge of the reference plane.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597535312-fa340f73-a664-479f-971d-2b612ec8d635.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597535312_fa340f73_a664_479f_971d_2b612ec8d635.png)
 
 16. Avoid placing test points on high-speed signals.
 17. Minimize corners in routing; use 135° bends instead of 90°; avoid 90° and acute-angle traces.
 18. Place AC-coupling capacitors as close as possible to connectors and devices.
 19. Add stitching vias around high-speed IC signals to shorten the return current path.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597535556-c24a84cc-52c5-406f-813c-93b6389909ab.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597535556_c24a84cc_52c5_406f_813c_93b6389909ab.png)
 
 20. Avoid routing near clock devices (crystals, oscillators, clock generators, clock buffers), switching power supplies, magnetic components, and through-hole via arrays.
 21. Remove all non-functional pads.
 22. Add one ground via for each ground pin of every ESD device, placed as close to the pad as possible.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/jpeg/45533325/1720597535802-57a8bfd4-6140-49b1-bb2d-369a61234875.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597535802_57a8bfd4_6140_49b1_bb2d_369a61234875.jpeg)
 
 23. Differential pairs must be length-matched within the pair (P/N skew as small as possible). When P/N skew occurs, compensate locally with serpentine tuning. Pay attention to the tuning geometry shown below to reduce impedance discontinuities.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597536126-1b0351c2-d792-4559-b478-ffec5ff0b6de.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597536126_1b0351c2_d792_4559_b478_ffec5ff0b6de.png)
 
 24. Compensate intra-pair length mismatch (within 300 mil) as early as possible.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597536493-156f6742-42ba-464d-ad6f-99fd45cc3a89.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597536493_156f6742_42ba_464d_ad6f_99fd45cc3a89.png)
 
 25. When a trace changes layer and the reference planes before and after the change are ground planes, place a return via next to the signal via to maintain return path continuity.
 
 For differential signals, place signal vias and return vias symmetrically; for single-ended signals, place a return via next to the signal via to reduce crosstalk between vias.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597536800-4093eabc-24b6-4bf5-9691-220d9cb5f627.png)![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597537038-2c3da14c-974e-44e4-87cb-3ab001c695ba.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597536800_4093eabc_24b6_4bf5_9691_220d9cb5f627.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597537038_2c3da14c_974e_44e4_87cb_3ab001c695ba.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597537260-8509f585-6b50-4a89-aa33-ad629b5e7826.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597537260_8509f585_6b50_4a89_aa33_ad629b5e7826.png)
 
 26. Route differential traces symmetrically.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597537565-b4b382f6-fea9-4743-b69f-d57ccb38836a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597537565_b4b382f6_fea9_4743_b69f_d57ccb38836a.png)
 
 27. Add at least one ground via at each ground pad of high-speed connectors, as close to the pad as possible.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/jpeg/45533325/1720597537773-9393ac43-2e55-41f0-8f27-83acb7265a16.jpeg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597537773_9393ac43_2e55_41f0_8f27_83acb7265a16.jpeg)
 
 28. When pouring copper around connectors, ensure the ground copper does not extend beyond the ground pads.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597538023-f25335b3-e715-4040-84b1-a96665e5a956.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597538023_f25335b3_e715_4040_84b1_a96665e5a956.png)
 
 29. Keep the ground copper of connectors at least 3 times the trace width away from signal pads.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597538812-c6d44a1e-c052-4add-ae44-6cd919eae774.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597538812_c6d44a1e_c052_4add_ae44_6cd919eae774.png)
 
 30. Recommended ground-guarding method:
 
@@ -334,26 +334,26 @@ For differential signals, place signal vias and return vias symmetrically; for s
 
 `D` is the spacing between the guard trace and the signal trace, recommended ≥ 4*W.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597539242-d60cf7de-d2d7-4e43-a927-a80897f5c907.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597539242_d60cf7de_d2d7_4e43_a927_a80897f5c907.png)
 
 31. Ground-guard important high-speed single-ended signals such as clocks and resets (for example `emmc_clk`, `emmc_datastrobe`, `RGMII_CLK`, etc.). Place at least one ground via every 500 mil on the guard trace.
 
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597539696-ff8d3de3-40c2-43a4-af3b-c77e586acbf8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597539696_ff8d3de3_40c2_43a4_af3b_c77e586acbf8.png)
 
 32. Use serpentine routing as shown below to reduce crosstalk caused by tuning.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597540051-5c94fb23-6527-429c-a3ba-0020230e3dae.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597540051_5c94fb23_6527_429c_a3ba_0020230e3dae.png)
 
 33. Minimize stub length; ideally the stub length should be zero.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597540251-db342d00-9fd4-4e69-900b-8ae9968f7a31.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597540251_db342d00_9fd4_4e69_900b_8ae9968f7a31.png)
 
 34. When traces cross regions, add a stitching capacitor between the two reference planes nearby; when a reference plane is split, add a stitching capacitor near the split to provide a complete return path.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597540470-fb02fc44-26e8-44d9-a567-fd48f298b891.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597540470_fb02fc44_26e8_44d9_a567_fd48f298b891.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597540673-0367a4f0-f5a4-4382-9ddc-61961e4504f1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597540673_0367a4f0_f5a4_4382_9ddc_61961e4504f1.png)
 
 **Avoid Fiberglass Weave Effect**
 
@@ -361,7 +361,7 @@ The fiberglass weave effect refers to the dielectric constant difference between
 
 When the D+ trace of a differential pair runs over resin-filled area while D- runs over glass fiber, the characteristic impedances of the two traces differ, resulting in different propagation delays and intra-pair skew, which degrades eye diagram quality.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597540947-ec990dee-9348-4987-954c-a35a96b54477.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597540947_ec990dee_9348_4987_954c_a35a96b54477.png)
 
 When an interface signal rate reaches Gbps and the trace length exceeds 1.5 inch, the fiberglass weave effect must be handled carefully. Use one of the following
 
@@ -369,11 +369,11 @@ methods to avoid the impact of the fiberglass weave effect:
 
 Method 1: Change the routing angle (for example 10°–35°), or rotate the PCB panel material by 10° during fabrication so that no trace runs parallel to the glass fibers.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597541267-4086f076-8676-4c5e-91fd-3783d092b452.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597541267_4086f076_8676_4c5e_91fd_3783d092b452.png)
 
 Method 2: Use zigzag routing as shown below. `W` must be at least 3 times the fiberglass weave pitch. Recommended values: W = 60 mil, θ = 10°, L = 340 mil:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597541491-93ad7851-8413-428a-b69f-299629929c52.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597541491_93ad7851_8413_428a_b69f_299629929c52.png)
 
 ### 2.2 Crystal / Clock / Reset Circuits
 In the PCB design of clock circuits, note the following:
@@ -385,7 +385,7 @@ In the PCB design of clock circuits, note the following:
 5. A ground ring may be placed around the top layer beneath the crystal and connected to the adjacent ground plane through vias to isolate noise.
 6. Keep the second layer beneath the crystal as a complete ground reference plane without any splitting traces, to isolate noise and maintain stable crystal output.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597541692-a372a0aa-90f3-4b3e-b30a-05a6ce3063a3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597541692_a372a0aa_90f3_4b3e_b30a_05a6ce3063a3.png)
 
 7. In the PCB design of the Reset circuit, note the following:
 8. During placement, keep the `RESETn` reset signal away from board edges and metal connectors to prevent ESD-induced abnormalities that could hang the reset module.
@@ -397,7 +397,7 @@ Capacitor (close to CPU & PMIC) ---> CPU & PMIC. Under ESD events, the ESD curre
 ### 2.3 I2C
 1. Bus topology is shown below.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597541896-03d18dac-9006-486a-adf6-dd010f1bd3a0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597541896_03d18dac_9006_486a_adf6_dd010f1bd3a0.png)
 
 2. Place I2C pull-up resistors as close as possible to the source end.
 3. If an I2C device is sensitive to I2C edges and can be falsely triggered by small glitches, or if plugging in another device on the same bus causes a sensitive device to fail, add an RC filter at the I2C device end with a pF-level capacitor. Avoid long routing on the bus to that device, and ground-guard the clock line where possible.
@@ -508,7 +508,7 @@ PCIe Routing Rules Reference
 7. Intra-pair length matching < 2 mil.
 
 ### 2.14 DC-DC Power Device Placement Recommendations
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45533325/1720597542211-72cd6969-4fe1-4727-a5cc-ac9794242450.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/FET3576-C_FET3576-C2_Hardware_Design_Guide/1720597542211_72cd6969_4fe1_4727_a5cc_ac9794242450.png)
 
 1. Place input capacitor `Cin` and output capacitor `Cout` close to the Vin and Vout pins.
 2. Ensure the shortest, unobstructed return path from the input capacitor ground pad to the IC ground pad and from the output capacitor ground pad to the IC ground pad, so ripple noise returns to ground through a shorter path instead of radiating outward.

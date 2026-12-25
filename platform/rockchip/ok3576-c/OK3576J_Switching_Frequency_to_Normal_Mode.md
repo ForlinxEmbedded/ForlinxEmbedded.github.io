@@ -24,7 +24,7 @@ All services provided by Forlinx Embedded Co., Ltd. are intended to assist users
 
 According to the official Rockchip document *Rockchip RK3576J Datasheet V1.2-20260420.pdf*:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783406123334-eac797b0-2455-478b-9e35-f49dd551ef7f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576J_Switching_Frequency_to_Normal_Mode/1783406123334_eac797b0_2455_478b_9e35_f49dd551ef7f.png)
 
 The RK3576J CPU supports two operating modes: normal mode, suitable for industrial-grade environments, and overdrive mode, which runs at a higher frequency with correspondingly higher voltage and temperature, but a shorter lifespan. Customers should select the mode based on their product characteristics.
 
@@ -46,7 +46,7 @@ forlinx@ubuntu20:~/3576/OK3576-linux-source$ vi kernel/arch/arm64/boot/dts/rockc
 
 2. Modify the `.dtsi` file as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783405833823-60e8e57c-b543-4ea6-b068-2d4c3171e660.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576J_Switching_Frequency_to_Normal_Mode/1783405833823_60e8e57c_b543_4ea6_b068_2d4c3171e660.png)
 
 3. Compile the kernel image separately, or perform a full build.
 
@@ -68,8 +68,8 @@ root@ok3576:/#  cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequ
 
 Before switching (in overdrive mode), the tested frequencies are as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783405989679-90d8e176-3466-4ec3-af43-8e9225b36e00.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576J_Switching_Frequency_to_Normal_Mode/1783405989679_90d8e176_3466_4ec3_af43_8e9225b36e00.png)
 
 After switching (in normal mode), the tested frequencies are as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1783406010831-f06a3ca2-8162-4531-a6fb-6dac234ba6c6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576J_Switching_Frequency_to_Normal_Mode/1783406010831_f06a3ca2_8162_4531_a6fb_6dac234ba6c6.png)

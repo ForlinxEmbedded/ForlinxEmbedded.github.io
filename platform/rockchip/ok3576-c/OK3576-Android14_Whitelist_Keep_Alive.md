@@ -36,27 +36,27 @@ The external interface of the whitelist is defined in the `WhiteAppProcessListMa
 
 There are currently two whitelist control interfaces: `setWhiteAppProcessList` for adding a process name to the whitelist, and `getWhiteAppProcessList` for obtaining the whitelist.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1773449375300-a753eca6-946c-4be8-9db6-77ab5ff5f857.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-Android14_Whitelist_Keep_Alive/1773449375300_a753eca6_946c_4be8_9db6_77ab5ff5f857.png)
 
 Currently, the `com.forlinx.logtest` test app is added to the whitelist in the constructor of `WhiteAppProcessListManagerService`.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1773449394011-e5ee5c68-e8f2-4dad-b0f0-651fafe18bf4.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-Android14_Whitelist_Keep_Alive/1773449394011_e5ee5c68_e8f2_4dad_b0f0_651fafe18bf4.png)
 
 ### 2. Whitelist Monitoring Service
 
 The monitoring service restarts whitelisted processes when they are manually killed (for example, swiped away from the UI or killed via the shell terminal), and sends a `StartMode` message to the process via an Intent. This tells the process that it was restarted by the monitoring service, so the app can handle different launch modes accordingly.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1773449412017-33af11fb-c8b1-4c82-be9a-39131c9db36a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-Android14_Whitelist_Keep_Alive/1773449412017_33af11fb_c8b1_4c82_be9a_39131c9db36a.png)
 
 ### 3. Test App
 
 The test app `logtest` receives the `StartMode` message in its `onCreate` function and checks whether the message content is `Background` to identify how the app was launched. If it was started by the whitelist monitoring service, it places itself in the background.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1773449426049-53a1c131-5f05-48c4-82c7-36e6761b2c07.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-Android14_Whitelist_Keep_Alive/1773449426049_53a1c131_5f05_48c4_82c7_36e6761b2c07.png)
 
 The test app `logtest` also has a test thread that prints an incrementing counter every 1 second, which can be viewed through `logcat`, so you can clearly confirm that the app is still running continuously in the background.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/jpg/49874024/1730963683037-8e0e331e-17b2-406b-949c-ea9c838fc1b9.jpg)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-Android14_Whitelist_Keep_Alive/1730963683037_8e0e331e_17b2_406b_949c_ea9c838fc1b9.jpg)
 
 ## Additional Notes and Recommendations
 

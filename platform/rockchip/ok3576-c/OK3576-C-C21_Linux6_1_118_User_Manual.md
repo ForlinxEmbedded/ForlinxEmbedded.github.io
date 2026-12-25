@@ -57,11 +57,11 @@ The RK3576 is a low-power, high-performance processor based on the ARM64 archite
 
 The SoM and carrier board of the Forlinx OK3576-C development platform are connected via board-to-board connectors. The main interfaces are shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231440836-a6b36198-981a-47d6-a7cd-43a4ae6fafb9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231440836_a6b36198_981a_47d6_a7cd_43a4ae6fafb9.png)
 
 **Front View**
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231441016-370a3cc1-e777-4477-b66b-b4e37a880985.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231441016_370a3cc1_e777_4477_b66b_b4e37a880985.png)
 
 **Back View**
 
@@ -169,22 +169,22 @@ The following uses PuTTY as an example to introduce serial login:
 
 Step 1: First confirm the COM port number connected to the PC, which can be checked in Device Manager. Use the port number actually recognized by your PC.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231442664-e0a65478-4f43-40bf-aacf-f3fdb90359d7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231442664_e0a65478_4f43_40bf_aacf_f3fdb90359d7.png)
 
 Step 2: Open PuTTY and configure it; set the Serial line to the COM port in use on your PC and the baud rate to 115200.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231442750-176c07b6-e37c-4f86-bd73-608ffb2b39bd.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231442750_176c07b6_e37c_4f86_bd73_608ffb2b39bd.png)
 
 Step 3: After the above settings, you can enter the COM port used by the PC in Saved Sessions. The figure below takes COM24 as an example; save the settings so that next time you can directly click the saved port to open the serial terminal.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231442836-89613454-318d-45a9-b8fa-ad77432fc169.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231442836_89613454_318d_45a9_b8fa_ad77432fc169.png)
 
 #### 2.3.2 Serial Login
 After configuring the terminal software on the PC, connect the PC and development board with the serial cable, then power on the board. You can view boot messages in the terminal software.
 
 The boot information shown below indicates a successful boot; press Enter to create a command line:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231442940-a05fc69a-3e00-44f5-b240-66047fbd8414.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231442940_a05fc69a_3e00_44f5_b240_66047fbd8414.png)
 
 ### 2.4 Network Login
 #### 2.4.1 Network Connection Test
@@ -199,11 +199,11 @@ Before network login, ensure the direct network connection between the PC and th
 
 2. **Disable the PC firewall (this is a standard Windows operation and is not described here)** and open the Run command on the PC.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443028-ad2abeba-3fcc-48b3-b3a8-ebbc82740347.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443028_ad2abeba_3fcc_48b3_b3a8_ebbc82740347.png)
 
 3. Open the administrator command prompt via `cmd` and use `ping` to test the network connection between the PC and the development board.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443116-8ecdf076-8abc-46b9-bd1c-c4b8eccd5fa7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443116_8ecdf076_8abc_46b9_bd1c_c4b8eccd5fa7.png)
 
 #### 2.4.2 SSH Server
 📚 **Note:**
@@ -213,9 +213,9 @@ Before network login, ensure the direct network connection between the PC and th
 
 1. Log in to the development board using SSH.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443202-35b02811-c38e-4258-981d-830de2a76bcb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443202_35b02811_c38e_4258_981d_830de2a76bcb.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443324-b676e47a-3267-4dca-8540-fe767752b20a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443324_b676e47a_3267_4dca_8540_fe767752b20a.png)
 
 #### 2.4.3 SFTP
 The OK3576 development board supports the SFTP service, which is enabled automatically at boot. The following describes how to transfer files using an FTP tool.
@@ -224,9 +224,9 @@ The OK3576 development board supports the SFTP service, which is enabled automat
 + **Note**: This function requires an Ethernet cable connected to the development board, with the host IP and the client on the same subnet and in the same LAN. **Username: root, no password.**
 + **Note**: The test below uses the board IP 192.168.0.232; modify it according to your actual setup.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443407-af70b044-804e-4f45-af58-da5c96862d43.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443407_af70b044_804e_4f45_af58_da5c96862d43.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443512-29552cfe-25c9-4d4f-bfda-bc0204581b2d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443512_29552cfe_25c9_4d4f_bfda_bc0204581b2d.png)
 
 ### 2.5 Display Switching
 The OK3576 supports multiple display interfaces including HDMI, MIPI, and DP, and can drive three displays simultaneously with either mirrored or independent content. There are two ways to control display switching: dynamic control via the U-Boot menu, or specification in the kernel device tree.
@@ -293,7 +293,7 @@ The device tree path is: `arch/arm64/boot/dts/rockchip/OK3576-C-common.dtsi`
 
 Open the device tree `.dtsi` file in the kernel source and find the following node:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443605-d8c23eb5-c93d-4b34-b420-4b5b48ed8220.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443605_d8c23eb5_c93d_4b34_b420_4b5b48ed8220.png)
 
 This node is `disabled` by default; change it to `okay` to enable it, according to your display requirements.
 
@@ -301,7 +301,7 @@ Example:
 
 Disable the HDMI display.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231443683-99ce2dbc-02ab-4491-95d6-5d98fd811819.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231443683_99ce2dbc_02ab_4491_95d6_5d98fd811819.png)
 
 After saving, recompile to generate the image.
 
@@ -347,58 +347,58 @@ The OK3576 platform has comprehensive Qt support. The desktop is demonstrated be
 ### 3.1 Interface Function Overview
 After the development board boots, the desktop is displayed as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445231-1ad5a739-4709-4a41-9ae8-01f3f13ccca5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445231_1ad5a739_4709_4a41_9ae8_01f3f13ccca5.png)
 
 ### 3.2 Hardware Decoding Experience
 Click the desktop icon to open the video player.
 
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214228266-4c65bcfc-5268-4aa0-9b4e-5d9913205fc3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214228266_4c65bcfc_5268_4aa0_9b4e_5d9913205fc3.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445338-d4356815-670b-4762-bbe2-e2e1451651f0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445338_d4356815_670b_4762_bbe2_e2e1451651f0.png)
 
 **Note: Test video files are located in `/userdata/media/*.mp4`**
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214228874-3e037ce1-6b1a-4f20-b5b0-15b80728f417.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214228874_3e037ce1_6b1a_4f20_b5b0_15b80728f417.png)
 
 ### 3.3 Music Playback Test
 “musicplayer” is a simple audio test application that can be used to verify whether the sound card works properly, and also serves as a simple audio player.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214227676-b80f741f-452d-458d-8b73-d80b67053e45.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214227676_b80f741f_452d_458d_8b73_d80b67053e45.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445500-c9495779-70ff-45c8-8347-e421fbf584aa.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445500_c9495779_70ff_45c8_8347_e421fbf584aa.png)
 
 Click the button in the lower-left corner and select the test audio file `/userdata/piano2-CoolEdit.mp3`.
 
 ### 3.4 4G/5G Test
 Note: This test requires an Internet-enabled SIM card. For details, refer to Section 4.4.18 4G EM05 Module Test.
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214229079-150b5f1d-396b-45b4-bf86-03973e783ed9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214229079_150b5f1d_396b_45b4_bf86_03973e783ed9.png)
 
 The "4G/5G" test program is used to test the external 5G module (RM500U) on the OK3576. Before testing, power off the board, install the 5G module, insert the SIM card, then power on the board and open the test application.
 
 The test also supports the 4G module (EM05). With the board powered off, install the 4G module and SIM card, then power on the system and open the test application.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214229267-90283dfc-46f2-4a86-93d8-f0620660106c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214229267_90283dfc_46f2_4a86_93d8_f0620660106c.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445624-0cb6fe56-b758-462e-a7ca-45156281f128.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445624_0cb6fe56_b758_462e_a7ca_45156281f128.png)
 
 Click the Start button. The program will automatically start dial-up, obtain an IP address, configure DNS, etc. Wait a few seconds; once the IP address is displayed, exit the application. Refer to the Browser Test chapter for verification: if the Forlinx Embedded official website opens normally, the connection is successful.
 
 ### 3.5 Network Configuration Test
 The OK3576 provides the "Network" configuration application to select between `dhcp` and `static` modes. In `static` mode, you can configure the IP address, netmask, gateway, and DNS.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214232653-722a1602-c466-446c-9b06-565a0da24c53.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214232653_722a1602_c466_446c_9b06_565a0da24c53.png)
 
 Application icon
 
 The interface is shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445704-af0b4786-32fa-4834-873e-3a6d145fd4c2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445704_af0b4786_32fa_4834_873e_3a6d145fd4c2.png)
 
 Select `eth0` or `eth1`, then select DHCP, and click "Setting" at the bottom of the interface to restart the network and obtain an IP address automatically.
 
@@ -408,45 +408,45 @@ After clicking Setting, Enable is checked automatically, indicating that the net
 
 Enter a URL and click the ping button; the ping result is displayed in the box on the left, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445809-e7b4f61f-f7ca-439b-aa0a-740bad82eb67.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445809_e7b4f61f_f7ca_439b_aa0a_740bad82eb67.png)
 
 Note: Information such as the IP set in STATIC mode is saved to the system configuration files, so the same network settings are used after every reboot. In DHCP mode, an IP address is dynamically assigned on each reboot.
 
 ### 3.6 Browser Test
 “DemoBrowser” is a simple and practical web browser. Ensure the network is available and DNS works before accessing external websites. By default, the browser opens the Forlinx Embedded official website at startup.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214226648-2771740f-da63-4879-9913-03ba40e64139.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214226648_2771740f_da63_4879_9913_03ba40e64139.png)
 
 Application icon
 
 **Note: An abnormal system time on the development board may cause certificate issues. Do not power off immediately after using the browser; run `sync` at the command line before powering off, otherwise the browser may exit abnormally and fail to run properly, requiring reflashing to recover.**
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214226871-0fc03104-21a8-41cc-91fb-dd11c845aad2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214226871_0fc03104_21a8_41cc_91fb_dd11c845aad2.png)
 
 The interface is shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231445896-bc7e2841-1168-448d-903e-94b2e266f728.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231445896_bc7e2841_1168_448d_903e_94b2e266f728.png)
 
 Exit the browser via File -> Quit in the upper navigation bar.
 
 ### 3.7 Watchdog Test
 “WatchDog” is an application used to test the watchdog function.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214229698-74c9df3e-0602-4147-b1cc-a78adc7a5c61.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214229698_74c9df3e_0602_4147_b1cc_a78adc7a5c61.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446027-f4352a4b-9fe6-4622-a6e5-36e48aec5d3d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446027_f4352a4b_9fe6_4622_a6e5_36e48aec5d3d.png)
 
 Click Start to enable feeding the watchdog periodically; the system will not reboot. When "feed dog" is unchecked, the system reboots after a 5-second countdown, indicating the watchdog works properly.
 
 ### 3.8 Key Test
 “Keypad” is used to test the onboard keys of the platform:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214231838-9a47e29c-e792-46a9-ad17-e8ee94d589f0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214231838_9a47e29c_e792_46a9_ad17_e8ee94d589f0.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446113-d67e4b10-45e9-4650-9d8c-29564c662a64.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446113_d67e4b10_45e9_4650_9d8c_29564c662a64.png)
 
 The OK3576 platform maps the four physical keys V+, V-, MENU, and ESC to Volume Up, Volume Down, Menu, and Back respectively. When a key is pressed, the corresponding button in the test application turns blue, indicating normal operation.
 
@@ -454,11 +454,11 @@ The OK3576 platform maps the four physical keys V+, V-, MENU, and ESC to Volume 
 The "RTC" application lets you view and set the current system time:
 
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214232233-c20b7acc-55c0-45d7-b50a-3149c846ea40.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214232233_c20b7acc_55c0_45d7_b50a_3149c846ea40.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446196-a5bd00dc-fac5-44ad-90e2-3ac27e1c496a.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446196_a5bd00dc_fac5_44ad_90e2_3ac27e1c496a.png)
 
 After selecting Manual, you can set the time manually: select date and time, then click apply. With the RTC backup battery installed, the time is retained across power cycles.
 
@@ -467,11 +467,11 @@ Click Auto for network time synchronization, then click apply to complete synchr
 ### 3.10 Serial Port Test
 Click the desktop icon to test the onboard UART interfaces of the OK3576 board.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446290-306d8764-72cf-4c57-9af2-f0e04d61b695.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446290_306d8764_72cf_4c57_9af2_f0e04d61b695.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446372-07f6fe4d-210b-4db0-a08f-974e02731442.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446372_07f6fe4d_210b_4db0_a08f_974e02731442.png)
 
 Interface display
 
@@ -479,30 +479,30 @@ The carrier board schematic of the OK3576 platform indicates four routed serial 
 
 The test uses UART5 and UART6 for RS485 loopback. Before testing, connect the A and B pins of both RS485 interfaces (A to A, B to B). The carrier board interfaces: UART5 corresponds to PIN12 and PIN11; UART6 corresponds to PIN10 and PIN9.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214230529-fa0dbbaf-c747-4962-8628-29af59f43202.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214230529_fa0dbbaf_c747_4962_8628_29af59f43202.png)
 
 Test method:
 
 Set `ttyS6` in the interface, baud rate `9600`, `8` data bits, `1` stop bit, and click apply. Once the parameters are set successfully, click the first button on the right to connect.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446463-7873349e-698a-4b25-b08b-1b7963bba8cb.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446463_7873349e_698a_4b25_b08b_1b7963bba8cb.png)
 
 Also log in to the development board via the serial port and enter `echo "forlinx_uart_test.1234567890..." > /dev/ttyS5` in the serial terminal. The test interface receives the data:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446617-8347cbfb-6a9d-49e9-950b-fcee0a84da61.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446617_8347cbfb_6a9d_49e9_950b_fcee0a84da61.png)
 
 Run `cat /dev/ttyS5` in the serial terminal, then click the input box under send in the application, type `abcdefg` using the keyboard, and click send. `ttyS5` will receive the message.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446703-2fbc9636-b636-4005-a106-d71947580f71.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446703_2fbc9636_b636_4005_a106_d71947580f71.png)
 
 ### 3.11 Backlight Test
 “BackLight” is an application for adjusting LCD backlight:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214231371-bcbdb36a-6185-48fa-befb-cc14ebce017b.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214231371_bcbdb36a_6185_48fa_befb_cc14ebce017b.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446794-b9015bd3-0227-4075-b395-4ed7f55fb3b9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446794_b9015bd3_0227_4075_b395_4ed7f55fb3b9.png)
 
 Application interface
 
@@ -512,20 +512,20 @@ Drag the slider in the interface to set the LCD backlight brightness.
 Click the desktop icon to test the database with Sqlite.
 
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214233115-c6117ccb-4349-43f0-a2b9-4dce83d63b3f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214233115_c6117ccb_4349_43f0_a2b9_4dce83d63b3f.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231446881-f17b2e43-97d3-4631-a4c0-e5640c0f2531.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231446881_f17b2e43_97d3_4631_a4c0_e5640c0f2531.png)
 
 ### 3.13 System Information Test
 Click the desktop icon to display system information.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231447024-7a9d5dc7-3bd7-4e33-a951-ad52c5f04e91.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231447024_7a9d5dc7_3bd7_4e33_a951_ad52c5f04e91.png)
 
 Application icon
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231447150-25235b70-078c-4c8c-831b-e0f86ef34a31.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231447150_25235b70_078c_4c8c_831b_e0f86ef34a31.png)
 
 
 ## 4. OK3576 Command Line Tool Application and Test
@@ -669,12 +669,12 @@ root@OK3576-C-buildroot:/# memory_bandwidth.sh
 
 The following takes OK3576-C as an example; the printed information is as follows:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231448880-b0e78c82-3eb1-44c9-ad09-ae43ede984b3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231448880_b0e78c82_3eb1_44c9_ad09_ae43ede984b3.png)
 
 The write bandwidth of OK3576-C is about 1859 MB/s and the read bandwidth is about 3747 MB/s.
 
 ### 4.5 Key Test
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231448972-6447d8f3-bd0a-4a26-860c-e49d872e1eb1.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231448972_6447d8f3_bd0a_4a26_860c_e49d872e1eb1.png)
 
 Use the `fltest_keytest` command-line tool to test keys. Currently `fltest_keytest` supports the four carrier board keys VOL+, VOL-, MENU, and ESC, with key codes 115, 114, 139, and 158 respectively.
 
@@ -710,7 +710,7 @@ The carrier board schematic of the OK3576 platform indicates four routed serial 
 
 The test uses UART5 and UART6 for RS485 loopback. Before testing, connect the A and B pins of both RS485 interfaces (A to A, B to B). The carrier board interfaces: UART5 corresponds to PIN12 and PIN11; UART6 corresponds to PIN10 and PIN9.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214233983-62fe5bd5-29ce-453f-966d-ada949156ff8.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214233983_62fe5bd5_29ce_453f_966d_ada949156ff8.png)
 
 Log in to the development board using two terminals: one via the UART0 debug port and the other via SSH.
 
@@ -803,7 +803,7 @@ Therefore, when the application requests a timeout of 10 s, the actual final wat
 The OK3576 platform supports the AW-CM358 Wi-Fi/Bluetooth combo module.
 
 Note: Only one mode (STA or AP) is supported at a time; STA and AP cannot run simultaneously.
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214229079-150b5f1d-396b-45b4-bf86-03973e783ed9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214229079_150b5f1d_396b_45b4_bf86_03973e783ed9.png)
 
 #### 4.8.1 STA Mode
 Configure as follows before using Wi-Fi:
@@ -1266,7 +1266,7 @@ root@OK3576-C-buildroot:~# systemctl restart systemd-networkd
 ### 4.17 Audio Playback and Recording Test
 The OK3576 provides a NAU88C22YG codec with a standard 3.5 mm audio jack, a white XH2.0-2P connector P25, and a white PH2.0-4P connector P48; it can drive an 8 Ω speaker with a maximum output power of 1 W. Before the playback test, insert prepared headphones into the headphone jack or connect a speaker to the corresponding connector on the carrier board, then run the following command:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449111-25559c30-8118-4ba2-afd1-d210a19a8952.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449111_25559c30_8118_4ba2_afd1_d210a19a8952.png)
 
 + Note: Before the recording test, insert a prepared microphone into the 3.5 mm headphone jack.
 
@@ -1305,7 +1305,7 @@ The OK3576 supports 4G modules. Connect the 4G module and insert the SIM card be
 
 + **Note: Pay attention to the SIM card insertion direction (silkscreen marked on the carrier board), connect the antenna, and use a standard SIM card for testing.**
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449671-f38010ef-84cf-4174-acd6-ef045d1965ef.png)![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449805-6910f9e8-cec1-43b0-be48-e4d2b2586936.png)![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449901-e6d91e4a-ac57-4c57-9bcf-2cc2c5eae35c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449671_f38010ef_84cf_4174_acd6_ef045d1965ef.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449805_6910f9e8_cec1_43b0_be48_e4d2b2586936.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449901_e6d91e4a_ac57_4c57_9bcf_2cc2c5eae35c.png)
 
 1. After connecting the module and powering on the board and module, check the USB status with the `lsusb` command:
 
@@ -1399,7 +1399,7 @@ The default supported 5G module model is the Quectel RM500U.
 
 + ⁉️ **Note: Pay attention to the SIM card insertion direction (silkscreen marked on the carrier board), connect the antenna, and use a standard SIM card for testing.**
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231450009-35fcd2d0-3b0c-4919-bcac-25382903cf58.png)![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449805-6910f9e8-cec1-43b0-be48-e4d2b2586936.png)![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449901-e6d91e4a-ac57-4c57-9bcf-2cc2c5eae35c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231450009_35fcd2d0_3b0c_4919_bcac_25382903cf58.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449805_6910f9e8_cec1_43b0_be48_e4d2b2586936.png)![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449901_e6d91e4a_ac57_4c57_9bcf_2cc2c5eae35c.png)
 
 1. After connecting the module and powering on the board and module, check the USB status with the `lsusb` command:
 
@@ -1583,7 +1583,7 @@ The OK3576-C platform has two CAN bus interfaces. CAN wiring: connect the H term
 
 Short-circuit CAN0 and CAN1, as shown:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214235546-083fb982-828e-4f08-98bb-8f9e5a3b1438.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214235546_083fb982_828e_4f08_98bb_8f9e5a3b1438.png)
 
 Run the following commands in the development board terminal:
 
@@ -1694,26 +1694,26 @@ OK3576-C&C21 includes one TYPE-C interface with automatic HOST/DEVICE mode detec
 
 Device mode:
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214235121-28bd722d-f2f4-4e7f-8f27-7b7e00f4a327.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214235121_28bd722d_f2f4_4e7f_8f27_7b7e00f4a327.png)
 
 Host mode:
 
 Connect a USB flash drive and check the insertion information.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449208-372e1c86-a6bf-47bb-85eb-4c5659c01e84.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449208_372e1c86_a6bf_47bb_85eb_4c5659c01e84.png)
 
 ### 4.23 PCIE Test
 OK3576-C&C21 has one PCIe 2.0 interface.
 
 Insert the PCIe module into the PCIe slot on the carrier board before powering on the system. After boot, `lspci` shows that the device is enumerated successfully.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449298-ccdaaa1a-54db-40a0-bc55-de2e7bc87dd5.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449298_ccdaaa1a_54db_40a0_bc55_de2e7bc87dd5.png)
 
 Because there are many types of PCIe devices, the kernel may not support a device by default; you may need to add and compile the corresponding driver.
 
 Taking a PCIe SSD as an example, `ls /dev` shows the following `nvme` nodes:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449403-e394e3f9-f22d-4469-89fe-9a89f54cac16.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449403_e394e3f9_f22d_4469_89fe_9a89f54cac16.png)
 
 Check the mount directory:
 
@@ -1730,7 +1730,7 @@ Write:
 root@OK3576-C-buildroot:/# dd if=/dev/zero of=/run/media/nvme0n1p1/test bs=1M count=100 conv=fsync
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449486-1837626a-03e4-48ae-a01a-57333533c7d9.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449486_1837626a_03e4_48ae_a01a_57333533c7d9.png)
 
 Read:
 
@@ -1738,7 +1738,7 @@ Read:
 root@OK3576-C-buildroot:/# dd if=/run/media/nvme0n1p1/test of=/dev/null bs=1M
 ```
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231449578-d2dfdc66-a646-4ae1-823b-dca1b3e913fe.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231449578_d2dfdc66_a646_4ae1_823b_dca1b3e913fe.png)
 
 ### 4.24 SQLite3 Test
 SQLite3 is a lightweight, ACID-compliant relational database management system with low resource usage. The OK3576-C development board ports SQLite version 3.21.0.
@@ -1764,7 +1764,7 @@ sqlite> .quit //Exit the database (or use the .exit command)
 ### 4.25 ADC Test
 The OK3576-C&C21 development board provides 8 ADC channels internally, with `saradc2`, `saradc4`, `saradc5`, `saradc6`, and `saradc7` available on port P18. You can use a jumper cap to connect to the adjacent adjustable resistor for testing. The ADC pin hardware diagram is shown below; the chip currently uses a 1.8 V reference voltage corresponding to a 12-bit ADC maximum value of 4096. Select `saradc4` for testing and use a jumper cap to connect PIN3 and PIN4 of port P18.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214234240-0c30d0ad-ed41-40ae-aaa4-96e802c801ef.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214234240_0c30d0ad_ed41_40ae_aaa4_96e802c801ef.png)
 
 Check the adjustable resistor value:
 
@@ -1777,7 +1777,7 @@ root@OK3576-C-buildroot:/sys/bus/iio/devices/iio:device0# cat in_voltage4_raw
 ### 4.26 GPIO Test
 The carrier board schematic of the OK3576 platform shows expanded IO pins at P17 on the carrier board.
 
-![Image](https://cdn.nlark.com/yuque/0/2024/png/45535139/1726214236474-4de50a3c-a5f8-4478-bf1f-e47929ad1cc0.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1726214236474_4de50a3c_a5f8_4478_bf1f_e47929ad1cc0.png)
 
 Take `GPIO_P17` PIN as an example for testing:
 
@@ -2578,11 +2578,11 @@ Extract the file at the path above to any directory and run it with administrato
 
 Open `DriverInstall.exe`.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231453848-4a461bc3-2b1e-456c-b9ac-238e722fcf39.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231453848_4a461bc3_2b1e_456c_b9ac_238e722fcf39.png)
 
 Click "Driver Install".
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231454095-721f3cce-393d-4326-ac7c-e5c78a803ab6.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231454095_721f3cce_393d_4326_ac7c_e5c78a803ab6.png)
 
 #### 6.1.2 OTG Full Flashing Test
 ##### 6.1.2.1 RKDevTool Flashing Test
@@ -2592,29 +2592,29 @@ Click "Driver Install".
 
 This is a development tool provided by Rockchip. Before use, extract it to a path containing only ASCII characters. Connect the development board's TYPE-C0 port to the host with a Type-C cable, hold down the recovery button on the board, then briefly press the reset button; release the recovery button about two seconds later. Rockchip Development Tool will indicate that a loader device has been found.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/50461850/1753348198195-8aa2eddc-e547-41b7-9d83-c30324af1575.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1753348198195_8aa2eddc_e547_41b7_9d83_c30324af1575.png)
 
 + Note: To identify the device, the recovery button must be held down when the development board powers on.
 + Note: In theory, the extraction directory of Rockchip Development Tool can be arbitrary, but some users have reported that it must be an all-English path. If the tool does not look like the figure below after opening, consider extracting it to an all-English directory.
 + Note: When performing OTG flashing, connect the OTG cable to the Type-C port of the board, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/43555823/1750318796237-22e349ae-0114-48aa-9d91-8d325204fb91.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1750318796237_22e349ae_0114_48aa_9d91_8d325204fb91.png)
 
 Open Rockchip Development Tool:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231454264-beac68b8-cedc-48b9-99f1-7b93889bd9b2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231454264_beac68b8_cedc_48b9_99f1_7b93889bd9b2.png)
 
 Click the "Upgrade Firmware" tab, then click the "Firmware" button to select the complete upgrade image `update.img`. The program will parse the firmware, so wait a moment.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231454505-6bd90d3f-9ed5-4088-9639-48795ca51e90.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231454505_6bd90d3f_9ed5_4088_9639_48795ca51e90.png)
 
 Click "Advanced Function" -> "Erase All" to perform the erase operation.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231454697-01271a45-0e03-4d64-8f43-007a32c6a0b2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231454697_01271a45_0e03_4d64_8f43_007a32c6a0b2.png)
 
 Click "Upgrade Firmware" -> "Upgrade" to start the upgrade.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231454844-a70d880a-4887-4928-9d21-16d856681952.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231454844_a70d880a_4887_4928_9d21_16d856681952.png)
 
 ##### 6.1.2.2 FactoryTool Flashing Test
 FactoryTool is used for batch OTG flashing in production. It does not need to read the image, supports batch flashing, and can flash certain larger image files. If RKDevTool compatibility is insufficient, you may also try this method. Before use, extract it to an all-English path, connect the development board and host with a Type-C cable, hold down the recovery button, then briefly press the reset button; release the recovery button about two seconds later. Rockchip Development Tool will indicate that a loader device has been found.
@@ -2622,19 +2622,19 @@ FactoryTool is used for batch OTG flashing in production. It does not need to re
 + Note: To identify the device, the recovery button must be held down when the development board powers on.
 + Note: In theory, the extraction directory can be arbitrary, but some users have reported that it must be an all-English path. If the tool does not look like the figure below after opening, consider extracting it to an all-English directory.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231454972-623811d2-4b6f-42e4-97c9-ef20c33c4da7.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231454972_623811d2_4b6f_42e4_97c9_ef20c33c4da7.png)
 
 Click to select the firmware, then click "Start"; when a loader device is detected, flashing starts automatically.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455099-149488d1-2283-4bcc-9837-63447e32a886.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455099_149488d1_2283_4bcc_9837_63447e32a886.png)
 
 Downloading firmware:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455178-fa58f51c-8979-412c-9c17-a92bda6d1995.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455178_fa58f51c_8979_412c_9c17_a92bda6d1995.png)
 
 Upgrade succeeded. The system will not reboot automatically; power cycle the board to start, as shown below:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455265-314b6f31-48ad-47c2-8189-9a6af0b833d2.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455265_314b6f31_48ad_47c2_8189_9a6af0b833d2.png)
 
 #### 6.1.3 OTG Step-by-Step Flashing Test
 During development, performing a full flash every time is time-consuming. This section introduces how to flash an individual partition using the OTG flashing tool.
@@ -2643,37 +2643,37 @@ During development, performing a full flash every time is time-consuming. This s
 
 First, after building `OK3576-linux-source`, individual partition images can be found in the `rockdev` directory.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455372-9339d0c0-98a0-4100-8e55-f679f1a9789e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455372_9339d0c0_98a0_4100_8e55_f679f1a9789e.png)
 
 Take flashing the `userdata` partition alone as an example to demonstrate the procedure.
 
 Connect the development board and host with a Type-C cable, hold down the recovery button and press the reset button, then release the recovery button about two seconds later. The system will indicate that a loader device has been found. Change the name field in the last row to `userdata`.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455494-db1d68d2-7d16-448d-9cde-513860e1934d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455494_db1d68d2_7d16_448d_9cde_513860e1934d.png)
 
 Click the "Device Partition Table" button to read the partition addresses automatically.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455628-7ef801b4-0feb-46b2-a2ae-63a6147fdb1c.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455628_7ef801b4_0feb_46b2_a2ae_63a6147fdb1c.png)
 
 A prompt asks whether to update the download address; click "Yes" and the partition table is read successfully.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455752-00d4ac58-99ef-477e-b6db-64aaa9ae81df.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455752_00d4ac58_99ef_477e_b6db_64aaa9ae81df.png)
 
 Click the area to the right of the partition to select the partition image and check the partition.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455878-0f2dfc69-1542-4581-b748-d0d45fab0849.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455878_0f2dfc69_1542_4581_b748_d0d45fab0849.png)
 
 Click "Run" to flash automatically and reboot.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231455974-35ca06c4-6f7c-4963-b765-741ca8352d75.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231455974_35ca06c4_6f7c_4963_b765_741ca8352d75.png)
 
 **MASKROM Mode Introduction**
 
 If the loader is damaged and Loader mode cannot be entered, hold down the maskrom button (next to the RTC battery) and press the reset button to enter maskrom mode for flashing.
 
-![Image](https://cdn.nlark.com/yuque/0/2025/png/50461850/1753348268538-3803338d-4526-4661-ae3c-2fc0c9a41306.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1753348268538_3803338d_4526_4661_ae3c_2fc0c9a41306.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231456102-0ee9cba4-5d34-4eb7-a5b2-6f270a62553d.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231456102_0ee9cba4_5d34_4eb7_a5b2_6f270a62553d.png)
 
 The system will indicate that a maskrom device has been found. The flashing procedure is the same as Loader mode; it is best to flash using `update.img`.
 
@@ -2688,13 +2688,13 @@ Copy `SDDiskTool_v1.78.zip` from the User Materials tools directory to any direc
 
 SD_Firmware_Tool.exe。
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231456207-7ef38922-ae68-44c3-b4e8-77cb65d72ff3.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231456207_7ef38922_ae68_44c3_b4e8_77cb65d72ff3.png)
 
 Select the disk device, check "Firmware Upgrade", and select `update.img`. Click "Start" to create the flashing card.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231456313-f04a3bf0-700c-4ece-a033-e0186c82c846.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231456313_f04a3bf0_700c_4ece_a033_e0186c82c846.png)
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231456436-bedae16a-17dd-40a0-b3ac-eb6e664d072e.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231456436_bedae16a_17dd_40a0_b3ac_eb6e664d072e.png)
 
 Insert the TF card into the development board and power it on; the system automatically enters the flashing process.
 
@@ -2725,7 +2725,7 @@ During mass production, you can judge whether flashing is complete from the hear
 
 Flashing status serial information:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/50461850/1778231456565-b365ed9a-7802-47d2-a41a-735e0a26e93f.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231456565_b365ed9a_7802_47d2_a41a_735e0a26e93f.png)
 
 If the system does not reboot automatically after removing the TF card, a manual reboot can also complete the flashing. Please be patient during flashing.
 
@@ -2733,11 +2733,11 @@ If the system does not reboot automatically after removing the TF card, a manual
 #### Graphical Interface
 If you are unsure whether flashing is normal, you can also judge via the graphical interface. A MIPI interface display must be connected. After inserting the TF card and powering on the board, the Forlinx logo flashes first, then the flashing process is displayed, as shown below.
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1781079166091-43cb4ff4-2b0a-46bc-b0e8-30f960450d38.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1781079166091_43cb4ff4_2b0a_46bc_b0e8_30f960450d38.png)
 
 After flashing completes, the following is displayed:
 
-![Image](https://cdn.nlark.com/yuque/0/2026/png/45535139/1781079209142-410fe067-fff8-4d8e-9632-99a3b329a658.png)
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1781079209142_410fe067_fff8_4d8e_9632_99a3b329a658.png)
 
 Flashing progress can be judged from the white progress bar.
 
