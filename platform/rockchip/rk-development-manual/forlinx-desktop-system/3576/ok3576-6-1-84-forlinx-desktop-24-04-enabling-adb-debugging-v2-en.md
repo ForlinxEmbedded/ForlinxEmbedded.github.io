@@ -61,11 +61,11 @@ root        2395    2367  0 03:56 ttyFIQ0  00:00:00 grep --color=auto adbd
 
 PC side:
 
-![ADB device detected on PC](ok3576-6-1-84-forlinx-desktop-24-04-enabling-adb-debugging-v2-en/pc_adb.png)
+![ADB device detected on PC](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-enabling-adb-debugging-v2-en/pc_adb.png)
 
 Board side:
 
-![ADB debugging on the board](ok3576-6-1-84-forlinx-desktop-24-04-enabling-adb-debugging-v2-en/board_adb.png)
+![ADB debugging on the board](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3576/ok3576-6-1-84-forlinx-desktop-24-04-enabling-adb-debugging-v2-en/board_adb.png)
 
 ## 3. Attachment
 

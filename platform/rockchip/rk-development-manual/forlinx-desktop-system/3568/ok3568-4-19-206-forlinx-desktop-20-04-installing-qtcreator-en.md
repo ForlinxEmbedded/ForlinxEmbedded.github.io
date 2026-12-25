@@ -59,7 +59,7 @@ sudo apt-get install qtbase5-dev qtchooser qt5-qmake qtbase5-dev-tools
 sudo apt-get install qtcreator
 ```
 
-![Qt Creator installation](ok3568-4-19-206-forlinx-desktop-20-04-installing-qtcreator-en/qtcreator.jpeg)
+![Qt Creator installation](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/forlinx-desktop-system/3568/ok3568-4-19-206-forlinx-desktop-20-04-installing-qtcreator-en/qtcreator.jpeg)
 
 5. Open the Ubuntu desktop Start menu in the lower-left corner → **Program** → **Qt Creator**.
 
