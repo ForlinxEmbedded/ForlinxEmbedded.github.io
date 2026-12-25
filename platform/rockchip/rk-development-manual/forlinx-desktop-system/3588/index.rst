@@ -5,6 +5,7 @@
 
 .. toctree::
    :maxdepth: 2
+
    ok3588-5-10-160-forlinx-desktop-22-04-auto-starting-gui-applications-en
    ok3588-5-10-160-forlinx-desktop-22-04-displaying-the-command-line-on-screen-en
    ok3588-5-10-160-forlinx-desktop-22-04-fixing-the-usbvideo-node-en
