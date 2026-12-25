@@ -1,4 +1,4 @@
-# OK3588 5.10.166 Forlinx Desktop 22.04 Installing VNC remote desktop
+# OK3588 5.10.166 Forlinx Desktop 22.04 Installing VNC Remote Desktop
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

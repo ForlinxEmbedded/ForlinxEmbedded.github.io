@@ -1,4 +1,4 @@
-# OK3399 4.4.189 Forlinx Desktop 18.04 Touch and display rotation
+# OK3399 4.4.189 Forlinx Desktop 18.04 Touch and Display Rotation (Alternate)
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

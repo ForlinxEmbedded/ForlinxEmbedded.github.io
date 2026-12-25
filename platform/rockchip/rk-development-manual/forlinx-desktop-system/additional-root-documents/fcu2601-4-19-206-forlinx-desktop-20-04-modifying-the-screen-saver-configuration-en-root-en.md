@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Forlinx Desktop 20.04 Modifying the screen saver configuration
+# FCU2601 4.19.206 Forlinx Desktop 20.04 Modifying the Screen Saver Configuration
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

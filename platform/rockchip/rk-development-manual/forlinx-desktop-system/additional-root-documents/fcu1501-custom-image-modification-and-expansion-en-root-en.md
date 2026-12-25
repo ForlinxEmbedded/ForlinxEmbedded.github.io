@@ -1,4 +1,4 @@
-# FCU1501 Custom image modification and expansion
+# FCU1501 Custom Image Modification and Expansion
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

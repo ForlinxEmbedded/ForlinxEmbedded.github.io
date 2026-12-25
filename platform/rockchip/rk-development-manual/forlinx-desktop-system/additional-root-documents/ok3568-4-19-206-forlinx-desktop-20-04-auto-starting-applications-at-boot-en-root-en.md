@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Auto starting applications at boot
+# OK3568 4.19.206 Forlinx Desktop 20.04 Auto-Starting Applications at Boot
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

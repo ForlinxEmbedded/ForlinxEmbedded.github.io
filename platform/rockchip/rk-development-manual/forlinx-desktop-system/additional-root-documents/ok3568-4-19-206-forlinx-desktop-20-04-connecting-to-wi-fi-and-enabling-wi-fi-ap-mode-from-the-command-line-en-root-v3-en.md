@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Connecting-to-wi-fi-from-the-command-line
+# OK3568 4.19.206 Forlinx Desktop 20.04 Connecting to Wi-Fi from the Command Line (Alternate)
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

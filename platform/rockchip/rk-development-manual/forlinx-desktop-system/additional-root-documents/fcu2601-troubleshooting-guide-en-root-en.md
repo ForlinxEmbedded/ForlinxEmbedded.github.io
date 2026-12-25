@@ -1,4 +1,4 @@
-# FCU2601 Troubleshooting guide
+# FCU2601 Troubleshooting Guide
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Forlinx Desktop 20.04 Expanding virtual memory
+# FCU2601 4.19.206 Forlinx Desktop 20.04 Expanding Virtual Memory
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

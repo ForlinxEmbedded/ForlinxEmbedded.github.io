@@ -1,4 +1,4 @@
-# OK3399 4.4.189 Forlinx Desktop 18.04 Modifying the file system with apt-get in a pc virtual machine
+# OK3399 4.4.189 Forlinx Desktop 18.04 Modifying the File System with apt-get in a PC Virtual Machine
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

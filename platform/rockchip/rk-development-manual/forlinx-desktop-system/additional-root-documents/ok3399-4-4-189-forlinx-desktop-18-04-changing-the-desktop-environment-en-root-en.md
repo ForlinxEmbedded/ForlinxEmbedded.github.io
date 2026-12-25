@@ -1,4 +1,4 @@
-# OK3399 4.4.189 Forlinx Desktop 18.04 Changing the desktop environment
+# OK3399 4.4.189 Forlinx Desktop 18.04 Changing the Desktop Environment
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

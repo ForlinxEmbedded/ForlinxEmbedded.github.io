@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Changing the display output resolution
+# OK3568 4.19.206 Forlinx Desktop 20.04 Changing the Display Output Resolution
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

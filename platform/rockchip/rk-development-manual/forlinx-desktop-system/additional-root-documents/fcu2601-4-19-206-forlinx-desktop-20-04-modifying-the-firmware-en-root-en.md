@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Forlinx Desktop 20.04 Modifying the firmware
+# FCU2601 4.19.206 Forlinx Desktop 20.04 Modifying the Firmware
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

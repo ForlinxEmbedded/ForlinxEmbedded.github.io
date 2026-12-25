@@ -1,4 +1,4 @@
-# OK3588 5.10.160 Forlinx Desktop 22.04 Auto starting gui applications
+# OK3588 5.10.160 Forlinx Desktop 22.04 Auto-Starting GUI Applications
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

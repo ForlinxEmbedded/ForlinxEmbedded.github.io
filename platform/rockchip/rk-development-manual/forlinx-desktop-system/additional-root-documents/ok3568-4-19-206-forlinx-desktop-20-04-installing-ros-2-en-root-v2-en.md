@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Installing ROS 2
+# OK3568 4.19.206 Forlinx Desktop 20.04 Installing ROS 2 (Alternate)
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

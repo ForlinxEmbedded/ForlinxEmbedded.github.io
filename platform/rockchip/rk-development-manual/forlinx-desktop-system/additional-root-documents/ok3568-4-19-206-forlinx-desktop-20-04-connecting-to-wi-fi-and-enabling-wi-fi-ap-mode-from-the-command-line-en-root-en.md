@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Enabling-wi-fi-ap-mode-from-the-command-line
+# OK3568 4.19.206 Forlinx Desktop 20.04 Enabling Wi-Fi AP Mode from the Command Line
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

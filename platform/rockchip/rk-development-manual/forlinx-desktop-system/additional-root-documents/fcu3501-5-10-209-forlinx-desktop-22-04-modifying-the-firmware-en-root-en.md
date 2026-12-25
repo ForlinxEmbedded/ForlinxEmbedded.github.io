@@ -1,4 +1,4 @@
-# FCU3501 5.10.209 Forlinx Desktop 22.04 Modifying the firmware
+# FCU3501 5.10.209 Forlinx Desktop 22.04 Modifying the Firmware
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

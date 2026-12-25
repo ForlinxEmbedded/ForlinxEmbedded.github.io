@@ -1,4 +1,4 @@
-# OK3588 5.10.160 Forlinx Desktop 22.04 Fixing the USBVideo node
+# OK3588 5.10.160 Forlinx Desktop 22.04 Fixing the usbvideo Node
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

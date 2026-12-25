@@ -1,4 +1,4 @@
-# FCU1501 Faq
+# FCU1501 FAQ
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

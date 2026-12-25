@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Adjusting the reboot logic on power restoration
+# FCU2601 4.19.206 Adjusting the Reboot Logic on Power Restoration
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

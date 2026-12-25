@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Forlinx Desktop 20.04 Using the 4G daemon
+# FCU2601 4.19.206 Forlinx Desktop 20.04 Using the 4G Daemon
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

@@ -1,4 +1,4 @@
-# OK3588 5.10.160 Forlinx Desktop 22.04 Yolov5 test demo
+# OK3588 5.10.160 Forlinx Desktop 22.04 YOLOv5 Test Demo
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

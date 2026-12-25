@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Network sharing via bridge
+# OK3568 4.19.206 Forlinx Desktop 20.04 Network Sharing via Bridge
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

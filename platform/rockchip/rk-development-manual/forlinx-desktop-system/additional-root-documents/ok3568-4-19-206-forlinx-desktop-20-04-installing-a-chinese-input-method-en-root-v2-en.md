@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Installing a Chinese input method
+# OK3568 4.19.206 Forlinx Desktop 20.04 Installing a Chinese Input Method (Alternate)
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

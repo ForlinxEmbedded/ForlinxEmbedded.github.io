@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Forlinx Desktop 20.04 Manual time synchronization
+# FCU2601 4.19.206 Forlinx Desktop 20.04 Manual Time Synchronization
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

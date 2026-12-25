@@ -1,4 +1,4 @@
-# FCU2601 4.19.206 Forlinx Desktop 20.04 Creating an auto start script
+# FCU2601 4.19.206 Forlinx Desktop 20.04 Creating an Auto-Start Script
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

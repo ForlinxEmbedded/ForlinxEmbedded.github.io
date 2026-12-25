@@ -1,4 +1,4 @@
-# OK3588 5.10.160 Forlinx Desktop 22.04 Selecting the display at user level
+# OK3588 5.10.160 Forlinx Desktop 22.04 Selecting the Display at User Level
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

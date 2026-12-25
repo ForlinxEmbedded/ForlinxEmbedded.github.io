@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Em05 CE auto dial up via start service
+# OK3568 4.19.206 Forlinx Desktop 20.04 EM05-CE Auto Dial-Up via start.service
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

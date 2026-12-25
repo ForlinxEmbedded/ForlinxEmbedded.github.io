@@ -1,4 +1,4 @@
-# OK3568 4.19.206 Forlinx Desktop 20.04 Configuring optional power button parameters
+# OK3568 4.19.206 Forlinx Desktop 20.04 Configuring Optional POWER Button Parameters
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 
