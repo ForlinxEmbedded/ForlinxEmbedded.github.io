@@ -22,7 +22,7 @@ This document describes how to expand the disk space of the Ubuntu virtual machi
 
 If the error shown below occurs, the virtual machine is out of space and needs to be expanded:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748504212-14a9b75d-4692-41c1-8e68-f9bf5389a079.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748504212_14a9b75d_4692_41c1_8e68_f9bf5389a079.png)
 
 ## 2. Expansion Procedure
 
@@ -30,7 +30,7 @@ If the error shown below occurs, the virtual machine is out of space and needs t
 
 First, power off the virtual machine. In VMware's virtual machine settings, select Hard Disk and click Expand; here it is set to 200 GB:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748510229-fb931e27-b827-4544-b146-3915622fb051.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748510229_fb931e27_b827_4544_b146_3915622fb051.png)
 
 Then power on the virtual machine. At this point, the virtual machine only has an unallocated space that must be extended into the root directory.
 
@@ -38,7 +38,7 @@ Then power on the virtual machine. At this point, the virtual machine only has a
 
 Check the partition corresponding to the root directory; here the root directory is `/dev/sda3`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748524009-bd2db069-e722-4da1-881c-81408756aece.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748524009_bd2db069_e722_4da1_881c_81408756aece.png)
 
 Install and open the partition tool:
 
@@ -49,15 +49,15 @@ forlinx@ubuntu:~/test/OKMX93-linux-sdk$ sudo gparted &
 
 You can see that `sda3` is running low on space and there is a 120 GB unallocated area:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748533168-fc7aeff7-35b7-430f-8266-e10b9948cd3c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748533168_fc7aeff7_35b7_430f_8266_e10b9948cd3c.png)
 
 Select Resize/Move:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748538592-b60c2736-e6ac-427c-9ca3-0cd4f995c9e6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748538592_b60c2736_e6ac_427c_9ca3_0cd4f995c9e6.png)
 
 However, direct resizing will fail because `/dev/sda3` is mounted read-only:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748544332-d5b1727c-9582-4293-834f-2e8612a67266.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748544332_d5b1727c_9582_4293_834f_2e8612a67266.png)
 
 Check the information for `sda3`: it is mounted at two paths, `/` and `/var/snap/firefox/common/host-hunspell`. Remount them in the terminal:
 
@@ -68,14 +68,14 @@ forlinx@ubuntu:~$ sudo mount -o remount -rw /var/snap/firefox/common/host-hunspe
 
 Refresh the devices in GParted:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748552215-a4d1c6b5-77ba-46df-a875-d0425fe0d577.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748552215_a4d1c6b5_77ba_46df_a875_d0425fe0d577.png)
 
 Adjust the partition again:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748558215-f231f119-d0d7-4cd4-8d3f-878e4cbbab0b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748558215_f231f119_d0d7_4cd4_8d3f_878e4cbbab0b.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748562959-e19d5401-fe6d-412c-b994-4383b2c676e6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748562959_e19d5401_fe6d_412c_b994_4383b2c676e6.png)
 
 Click Apply in the upper right corner:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1724748568107-cd7d1358-b54e-436f-8cd9-dc4bcaab5078.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/expanding-virtual-machine-disk/1724748568107_cd7d1358_b54e_436f_8cd9_dc4bcaab5078.png)

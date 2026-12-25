@@ -18,4 +18,4 @@ This document applies to the i.MX93 development environment based on Ubuntu 22.0
 
 The i.MX93 development environment uses Ubuntu 22.04. Even with VMware Tools installed, file transfer from Windows to the virtual machine may not work. To resolve this, change the desktop session to Xorg as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723251439837-81996bde-7eab-414b-954e-d30fc2fee8e8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/file-transfer-between-windows-and-virtual-machine/1723251439837_81996bde_7eab_414b_954e_d30fc2fee8e8.png)

@@ -44,7 +44,7 @@ forlinx@ubuntu:~$ $CC -g 485-test.c -o 485_gdbtest
 
    Copy `485_gdbtest` to `/` on the development board:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870548434-b9597a6f-111a-41fc-b068-1decbd9ce1f0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-gdb-usage/1718870548434_b9597a6f_111a_41fc_b068_1decbd9ce1f0.png)
 
 2. Set the board's IP address and port number:
 
@@ -52,7 +52,7 @@ forlinx@ubuntu:~$ $CC -g 485-test.c -o 485_gdbtest
 root@ok-mx93:~# ifconfig eth0 172.16.0.177
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870548637-3ca74312-de2a-4cfe-bf93-2b3da72ebbf4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-gdb-usage/1718870548637_3ca74312_de2a_4cfe_bf93_2b3da72ebbf4.png)
 
 ```plain
 root@ok-mx93:/# chmod 777 485_gdbtest
@@ -64,7 +64,7 @@ Listening on port 2345
 3. Set an IP address in the same subnet for the virtual machine and make sure it can ping the board's IP.
 4. Start debugging:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870548944-6e2c42c7-f5ef-4f04-af7f-e6babe527b17.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-gdb-usage/1718870548944_6e2c42c7_f5ef_4f04_af7f_e6babe527b17.png)
 
 You can now debug as needed.
 
@@ -108,7 +108,7 @@ root@ok-mx93:~# ps
     783 ttyLP0   00:00:00 ps
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1727405978270-0483091a-6883-45ee-940d-e52a7b6bdec2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-gdb-usage/1727405978270_0483091a_6883_45ee_940d_e52a7b6bdec2.png)
 
 3. Use `pstree -p <id>` to view the relationship between the main thread and child threads:
 
@@ -118,7 +118,7 @@ test1(780)-+-{test1}(781)
            `-{test1}(782)
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1727406031854-a977a9e6-752a-4683-addb-e0bc9fb76d42.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-gdb-usage/1727406031854_a977a9e6_752a_4683_addb_e0bc9fb76d42.png)
 
 4. Enter `gdb test1 <id>` to attach for debugging, and use `bt` to view the stack.
 

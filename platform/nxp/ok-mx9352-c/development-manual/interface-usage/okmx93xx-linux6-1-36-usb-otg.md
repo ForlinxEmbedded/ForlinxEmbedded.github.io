@@ -90,7 +90,7 @@ Hardware: OKMX9352-C development board, Type-C data cable, Windows PC.
 
 Connect the development board's USB1 interface to the PC with a Type-C data cable, and ensure DIP switch S1-8 is OFF so that USB is in device mode:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733981908506-eccca27b-fddd-4fc0-97a5-bf7281728b15.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733981908506_eccca27b_fddd_4fc0_97a5_bf7281728b15.png)
 
 #### 2.3.2 Software Setup
 
@@ -144,7 +144,7 @@ Hardware: OKMX9352-C development board, Type-C data cable, Windows PC.
 
 Connect the development board's USB1 interface to the PC with a Type-C data cable, and ensure DIP switch S1-8 is OFF so that USB is in device mode:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733981908506-eccca27b-fddd-4fc0-97a5-bf7281728b15.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733981908506_eccca27b_fddd_4fc0_97a5_bf7281728b15.png)
 
 #### 3.3.2 Software Setup
 
@@ -165,7 +165,7 @@ root@ok-mx93:~# ls /dev/ttyGS0
 
 At this point, the corresponding COM port can be found on the PC:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982338890-93476001-b616-4ce6-bae7-32d126a9eef5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733982338890_93476001_b616_4ce6_bae7_32d126a9eef5.png)
 
 ## 4. FAQ
 
@@ -194,27 +194,27 @@ However, on a Windows 10 PC, it is recognized as a serial device rather than a n
 
 2. Open Device Manager, find the corresponding device, right-click the USB Serial Device, and open Properties:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733981997181-0aebf44d-cce8-420c-aa93-4268b8ac4583.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733981997181_0aebf44d_cce8_420c_aa93_4268b8ac4583.png)
 
 3. Open the Driver tab and select "Update Driver".
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982012631-13ab18ae-d875-465a-9466-ac59851c8e5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733982012631_13ab18ae_d875_465a_9466_ac59851c8e5b.png)
 
 4. Select "Browse my computer for drivers".
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982020209-b94eef86-e893-4334-af44-9a716ec03978.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733982020209_b94eef86_e893_4334_af44_9a716ec03978.png)
 
 5. Click "Browse" and select the extracted driver path:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982029747-f7fbf64a-36ce-42a8-8c14-bacee2977c14.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733982029747_f7fbf64a_36ce_42a8_8c14_bacee2977c14.png)
 
 6. The driver update will complete:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982035639-b5b435bc-c47e-4c42-a3d5-6ba0eab88e5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733982035639_b5b435bc_c47e_4c42_a3d5_6ba0eab88e5b.png)
 
 7. Under "Network adapters" in Device Manager, you will see `RNDIS/Ethernet Gadget`. The driver is now installed successfully:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982041994-58c2aa1d-7a27-47ae-ac25-3cebbfb6a71e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx93xx-linux6-1-36-usb-otg/1733982041994_58c2aa1d_7a27_47ae_ac25_3cebbfb6a71e.png)
 
 ## 5. Attachments
 

@@ -37,7 +37,7 @@ root@ok-mx93:~# tar -xvf jdk-8u381-linux-aarch64.tar.gz
 root@ok-mx93:~# ls
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870655469-73fada82-cbe2-4ac0-9d15-0f218d4b5833.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-jdk-usage/1718870655469_73fada82_cbe2_4ac0_9d15_0f218d4b5833.png)
 
 2. Add the following at the end of `/etc/profile`:
 
@@ -48,22 +48,22 @@ PATH=$JAVA_HOME/bin:$PATH
 export JAVA_HOME CLASSPATH PATH
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870655674-e8b52785-e595-4d98-bca2-87ab75be7ce3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-jdk-usage/1718870655674_e8b52785_e595_4d98_bca2_87ab75be7ce3.png)
 
 3. Run `source /etc/profile`.
 4. Run `java -version` to check the version:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870655883-47290c27-c1b1-4edc-8334-72f654fc7ae8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-jdk-usage/1718870655883_47290c27_c1b1_4edc_8334_72f654fc7ae8.png)
 
 5. Verification.
 
    Copy the test program into the current directory:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870656092-d551e9e4-5aa6-4b3f-96be-05e50a58bb50.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-jdk-usage/1718870656092_d551e9e4_5aa6_4b3f_96be_05e50a58bb50.png)
 
    Run the test program:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870656298-a0a57943-d7c5-4b8e-a284-5e6a9dcb034d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-jdk-usage/1718870656298_a0a57943_d7c5_4b8e_a284_5e6a9dcb034d.png)
 
    The result is correct, indicating that JDK is basically usable.
 
@@ -88,7 +88,7 @@ MergeDemo$Range.class          MergeSort.class
 MergeDemo.class                MergeSort.java
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870656519-1f3b0897-9f8d-489e-87f6-b840f6a6d669.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/tool-porting-and-usage/okmx9352-linux6-1-36-jdk-usage/1718870656519_1f3b0897_9f8d_489e_87f6_b840f6a6d669.png)
 
    Run the test:
 

@@ -22,7 +22,7 @@ Solution for Ubuntu being unable to connect to the network (the network icon has
 
 Ubuntu cannot connect to the network, the network connection icon is missing, and there is no network settings option in Settings, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723273289663-ceee8158-9834-41ec-bea3-c9b466d1e370.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/virtual-machine-cannot-connect-to-network/1723273289663_ceee8158_9834_41ec_bea3_c9b466d1e370.png)
 
 ## 2. Solution
 
@@ -42,4 +42,4 @@ $ sudo rm /var/lib/NetworkManager/NetworkManager.state
 $ sudo service NetworkManager start
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723273315074-92cd7346-9106-4078-bb40-b9f19cf96867.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/faq/virtual-machine-cannot-connect-to-network/1723273315074_92cd7346_9106_4078_bb40_b9f19cf96867.png)
