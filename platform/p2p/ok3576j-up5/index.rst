@@ -62,12 +62,12 @@ Demo Manuals
    :caption: Demo Manuals
    :maxdepth: 2
 
-   c-demo-case-manual-en.md
-   linuxrt-test-case-manual-en.md
    mqtt-test-case-manual-en.md
-   python-demo-case-manual-en.md
+   c-demo-case-manual-en.md
    shell-demo-case-manual-en.md
+   linuxrt-test-case-manual-en.md
    push-pull-streaming-test-case-manual-en.md
+   python-demo-case-manual-en.md
 
 
 
