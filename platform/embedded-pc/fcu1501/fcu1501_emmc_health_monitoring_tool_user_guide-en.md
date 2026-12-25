@@ -8,12 +8,6 @@ The copyright of this manual belongs to Baoding Forlinx Embedded Technology Co.,
 Forlinx adheres to copyrights of all graphics and texts used in all publications in original or license-free forms.
 The drivers and utilities used for the components are subject to the copyrights of the respective manufacturers. The license conditions of the respective manufacturer are to be adhered to. Related license expenses for the operating system and applications should be calculated/declared separately by the related party or its representatives.
 
-### Disclaimer
-
-All content contained in this manual — including but not limited to text, images, programs, documents, test results, technical solutions, and support recommendations — is provided for customer reference during product development. Customers may choose to use, modify, or disregard any of this content according to their own needs. The company makes no express or implied warranty as to its completeness, accuracy, reliability, or suitability.
-
-The company assumes no liability for any direct, indirect, incidental, or consequential losses (including but not limited to loss of profits, business interruption, or data loss) arising from the use of this manual or any information contained in it.
-
 ## 1. Introduction to Features of the eMMC Health Monitoring Tool
 
 - Monitor the daily write volume of the eMMC from the customer. If it is assessed that the daily write volume is excessively high and continued use at this rate will prevent the eMMC from reaching its expected service life, the customer will be notified promptly.
