@@ -1548,7 +1548,7 @@ Begin perf ...
 ```
 
 ### 4.21 CAN Test
-**<u>Note! The current RK3576 CAN has a byte-alignment issue with DMA, so CAN cannot use DMA. If you need to use CAN on RK3576, note the following two points:</u>**
+**Note! The current RK3576 CAN has a byte-alignment issue with DMA, so CAN cannot use DMA. If you need to use CAN on RK3576, note the following two points:**
 
 **1. CAN Initialization**
 
@@ -2456,13 +2456,13 @@ bin            boot              crond.pid     dev  home  lib    linuxrc     med
 #### 5.4.3 OV5645 Test
 **Camera Device Nodes**
 
-CAM2 ：rkcif-mipi-lvds1
+CAM2: rkcif-mipi-lvds1
 
-CAM3 ：rkcif-mipi-lvds2
+CAM3: rkcif-mipi-lvds2
 
-CAM4 ：rkcif-mipi-lvds4
+CAM4: rkcif-mipi-lvds4
 
-CAM5 ：rkcif-mipi-lvds3
+CAM5: rkcif-mipi-lvds3
 
 Take testing CAM2 as an example:
 
@@ -2684,9 +2684,7 @@ TF Card Creation and Flashing Test
 
 Note: The maximum tested TF card capacity is 32 GB; using a TF card larger than 32 GB may cause flashing to fail.
 
-Copy `SDDiskTool_v1.78.zip` from the User Materials tools directory to any directory on Windows and run it with administrator privileges.
-
-SD_Firmware_Tool.exe。
+Copy `SDDiskTool_v1.78.zip` from the User Materials tools directory to any directory on Windows, extract it, and run `SD_Firmware_Tool.exe` with administrator privileges.
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/ok3576-c/OK3576-C-C21_Linux6_1_118_User_Manual/1778231456207_7ef38922_ae68_44c3_b4e8_77cb65d72ff3.png)
 

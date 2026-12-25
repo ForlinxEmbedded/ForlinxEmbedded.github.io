@@ -81,7 +81,7 @@ The `PWRON_L` pin of the SoM is the power-on/off signal input. For ease of debug
 
 The RK3576 supports multiple boot modes. After reset is released, the on-chip boot code can boot from the following interface devices. The specific boot sequence can be selected according to actual application requirements:
 
-·Serial Flash(FSPI0、FSPI1_M0、FSPI1_M1)
+- Serial Flash (FSPI0, FSPI1_M0, FSPI1_M1)
 
 ·eMMC
 
@@ -153,7 +153,7 @@ The TF card interface supports system boot and flashing; refer to the OK3576-C d
 #### 1.1.6 TF Card
 The RK3576 supports two SDIO interfaces.
 
-SDIO v3.0，4-bit data bus widths。
+SDIO v3.0, 4-bit data bus width.
 
 On the OK3576-C/OK3576-C21 carrier board, SDMMC0 is connected to the TF card and SDMMC1 to the Wi-Fi module.
 
