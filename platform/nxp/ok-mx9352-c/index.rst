@@ -31,6 +31,15 @@ SOFTWARE
    OK-MX9352-C_Linux6_1_36_User_Manual
    OK-MX9352-C_Linux6_1_36_User_Compilation_Manual
 
+DEVELOPMENT MANUAL
+------------------
+
+.. toctree::
+   :caption: DEVELOPMENT MANUAL
+   :maxdepth: 2
+
+   development-manual/index
+
 APPLICATION NOTE
 -----------------
 
