@@ -20,3 +20,4 @@ Wifi-Bt
    ok3588-6-1-buildroot-adapting-the-rtl8822ce-module-en
    ok3588-buildroot-5-10-209-adapting-the-scm2625-wi-fi-module-en
    ok3588-forlinx-desktop-20-04-enabling-wifi-6-en
+   ok3588-ubuntu-20-04-enabling-wifi-6-en

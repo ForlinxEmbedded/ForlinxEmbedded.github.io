@@ -4,6 +4,7 @@
 .. toctree::
    :maxdepth: 2
 
+   ok3568-4-19-206-adding-make-menuconfig-to-the-kernel-build-sh-en
    ok3568-4-19-206-buildroot-adding-a-fortran-compiler-en
    ok3568-4-19-206-buildroot-adding-a-logo-animation-en
    ok3568-4-19-206-buildroot-adding-a-user-application-en
