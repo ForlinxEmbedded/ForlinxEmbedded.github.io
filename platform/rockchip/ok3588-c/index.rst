@@ -81,6 +81,9 @@ APPLICATION NOTE
    :caption: APPLICATION NOTE
    :maxdepth: 2
 
+   OK3588-C_Linux5_10_66_3588J_Switch_Frequency_to_Normal_Mode_Application_Note
+   OK3588-C_Android_12_Screen_Rotation_and_Touch_Flip_Application_Note
+   OK3588-C_Android_12_Boot_Logo_and_Animation_Application_Note
    RK Development Manual <https://forlinxembedded.github.io/rockchip/rk-development-manual/index.html>
 
 
