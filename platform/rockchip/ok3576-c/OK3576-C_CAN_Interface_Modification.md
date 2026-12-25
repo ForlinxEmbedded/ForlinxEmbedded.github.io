@@ -9,17 +9,15 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
+## Application Scope
 
+This document applies to the CAN and CAN-FD interfaces on the Forlinx OK3576-C and OK3576-C21 platforms.
 
 ## Revision History
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 20241108 | V1.0 | Initial release |
-
-## Application Scope
-
-This document applies to the CAN and CAN-FD interfaces on the Forlinx OK3576-C and OK3576-C21 platforms.
+| 08/11/2024 | V1.0 | Initial release |
 
 ## 1. Current Issue and Cause
 
@@ -31,7 +29,7 @@ Therefore, in the current version, if CAN or CAN-FD is required, please disable 
 
 ## 2. Modification Procedure
 
-### 1) Using CAN-FD
+### Using CAN-FD
 
 ```diff
 @@ -5437,8 +5437,8 @@ can0: can@2ac00000 {
@@ -54,7 +52,7 @@ reset-names = "can", "can-apb";
 };
 ```
 
-### 2) Using CAN
+### Using CAN
 
 ```diff
 @@ -5437,8 +5437,9 @@ can0: can@2ac00000 {
@@ -81,7 +79,7 @@ reset-names = "can", "can-apb";
 
 ## 3. Issues to Note During Use
 
-### 1) CAN Initialization
+### CAN Initialization
 
 To use the CAN protocol on the RK3576, CAN-FD must be disabled first. For normal CAN-FD usage, refer directly to the User Manual for configuration. The specific commands are as follows:
 
@@ -92,6 +90,6 @@ ip -details -statistics link show can0
 ip link set can0 up
 ```
 
-### 2) CAN-FD FIFO Full
+### CAN-FD FIFO Full
 
 When communicating over CAN-FD with very high CPU and memory load (over 85% on each core) and a very large CAN-FD data volume, the CAN-FD FIFO may become full, resulting in dropped or erroneous frames. If this occurs, consider reducing the CPU load or using a real-time kernel. The real-time kernel patch is located in the SDK root directory under `/docs/Patches/Real-Time-Performance/`; apply the patch as needed for testing.

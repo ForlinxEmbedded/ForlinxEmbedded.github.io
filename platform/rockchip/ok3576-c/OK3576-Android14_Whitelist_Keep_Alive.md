@@ -9,24 +9,19 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
-## Disclaimer
-The copyright of this manual is owned by Forlinx Embedded Technology Co., Ltd. Without the written permission of the Company, no entity or individual has the right to copy, distribute, or reproduce any part of this manual in any form. Violators will be held legally liable.
+## Application Scope
 
-All services provided by Forlinx Embedded Co., Ltd. are intended to assist users in accelerating the development of their products. Any programs, documents, test results, solutions, support, and other materials and information provided during the service process are for reference only. Users have the right not to use them or to modify them for their own reference. The company does not provide any guarantees regarding completeness, reliability, etc. The company shall not be held liable for any special, incidental, or indirect losses incurred by users during their use for any reason.
+This document mainly applies to the Android 14 operating system on the Forlinx OK3576-C platform. Other platforms may also refer to it, but differences exist between platforms; customers should make appropriate modifications for their own use.
 
 ## Revision History
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 20241108 | V1.0 | Initial release |
+| 08/11/2024 | V1.0 | Initial release |
 
 ## Overview
 
 The purpose of application keep-alive is to keep an app running continuously in the background and restart it when its process is killed. The current implementation ensures that processes in the whitelist are not restricted by the OOM Killer (Out Of Memory Killer), Low Memory Killer, Freeze (process freezing), forced stop from the Android UI, or screen-off. When a whitelisted process is manually killed (for example, swiped away from the UI or killed via the shell terminal), the app process in the whitelist can be restarted.
-
-## Application Scope
-
-This document mainly applies to the Android 14 operating system on the Forlinx OK3576-C platform. Other platforms may also refer to it, but differences exist between platforms; customers should make appropriate modifications for their own use.
 
 ## How to Use
 

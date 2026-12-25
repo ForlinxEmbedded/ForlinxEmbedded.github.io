@@ -9,8 +9,6 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
-
-
 ## Revision History
 
 | Date | Manual Version | Revision History |
@@ -537,7 +535,7 @@ PCIe Routing Rules Reference
 5. Use the `i2cdetect` tool to check which devices are attached to the bus:
 
        i2cdetect -l   //Check how many I2C buses are available on the system
-
+    
        i2cdetect -r -y 2   //Check devices attached to I2C bus 2
 
 ### 3.4 SPI

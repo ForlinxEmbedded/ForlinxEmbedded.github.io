@@ -9,16 +9,15 @@ Forlinx respects the copyrights of all graphics and text used in its publication
 
 Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
 
-## Disclaimer
-The copyright of this manual is owned by Forlinx Embedded Technology Co., Ltd. Without the written permission of the Company, no entity or individual has the right to copy, distribute, or reproduce any part of this manual in any form. Violators will be held legally liable.
+## Application Scope
 
-All services provided by Forlinx Embedded Co., Ltd. are intended to assist users in accelerating the development of their products. Any programs, documents, test results, solutions, support, and other materials and information provided during the service process are for reference only. Users have the right not to use them or to modify them for their own reference. The company does not provide any guarantees regarding completeness, reliability, etc. The company shall not be held liable for any special, incidental, or indirect losses incurred by users during their use for any reason.
+This document mainly applies to the various operating systems on the Forlinx OK3576 platform. Other platforms may also refer to it, but differences exist between platforms; customers should make appropriate modifications for their own use.
 
 ## Revision History
 
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
-| 20260707 | V1.0 | Initial release |
+| 07/07/2026 | V1.0 | Initial release |
 
 ## Overview
 
@@ -29,10 +28,6 @@ According to the official Rockchip document *Rockchip RK3576J Datasheet V1.2-202
 The RK3576J CPU supports two operating modes: normal mode, suitable for industrial-grade environments, and overdrive mode, which runs at a higher frequency with correspondingly higher voltage and temperature, but a shorter lifespan. Customers should select the mode based on their product characteristics.
 
 In our default software configuration, the FET3576J runs in overdrive mode. If you want it to run in normal mode, follow the modifications below.
-
-## Application Scope
-
-This document mainly applies to the various operating systems on the Forlinx OK3576 platform. Other platforms may also refer to it, but differences exist between platforms; customers should make appropriate modifications for their own use.
 
 ## Switching the Industrial-Grade SoM Frequency to Normal Mode
 
