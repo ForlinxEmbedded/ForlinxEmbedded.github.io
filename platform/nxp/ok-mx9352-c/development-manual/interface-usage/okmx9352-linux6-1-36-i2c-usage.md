@@ -34,7 +34,7 @@ The OKMX93 carrier board exposes the LCD interface via a pin header. When the LC
 
    Open `FET-MX93xx-C Pin Multiplexing Reference` in the hardware materials. In the first column, find GPIO under the function category; the first few columns show the functions on the development board, while the Alt0–Alt7 columns show the functions that each pin can be multiplexed to. Taking I2C4 as an example, the table shows that `GPIO_IO02` and `GPIO_IO03` can be used as I2C4:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871393454-c37b19e1-f61d-4cad-80a2-694ae52faa90.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871393454_c37b19e1_f61d_4cad_80a2_694ae52faa90.png)
 
 2. Check the macro definitions.
 
@@ -47,7 +47,7 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ vi OKMX93-linux-kernel/arch/arm64/boo
 
    Find `MX93_PAD_GPIO_IO02` to see the macro definitions for the I2C function:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871393807-8b157aeb-264e-4a31-918e-bf308d7083f3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871393807_8b157aeb_264e_4a31_918e_bf308d7083f3.png)
 
    To multiplex as I2C4, the following macro definitions are required:
 
@@ -66,7 +66,7 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ vi OKMX93-linux-kernel/arch/arm64/boo
 
    Configure the `lpi2c4` node as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871394000-36ff0be3-18ee-4749-bd6b-da801ce0f9a2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871394000_36ff0be3_18ee_4749_bd6b_da801ce0f9a2.png)
 
 ```plain
 &lpi2c4 {
@@ -84,7 +84,7 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ vi OKMX93-linux-kernel/arch/arm64/boo
 
    Configure pin multiplexing by creating the `pinctrl_i2c4` node under `&iomuxc`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871394225-48993cf6-9379-4b71-92d3-41d250d5e171.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871394225_48993cf6_9379_4b71_92d3_41d250d5e171.png)
 
 ```plain
 pinctrl_lpi2c4: lpi2c4grp {
@@ -97,15 +97,15 @@ pinctrl_lpi2c4: lpi2c4grp {
 
    Because LCD pins are used, disable the LCD node and comment out the conflicting pin multiplexing sections:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871394484-914a3869-273e-4a1f-a566-92cbfdf4205e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871394484_914a3869_273e_4a1f_a566_92cbfdf4205e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871394751-0978d02e-3bef-40da-9bca-c11e9cf66af8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871394751_0978d02e_3bef_40da_9bca_c11e9cf66af8.png)
 
    Turn off the RGB-LCD node:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871394959-a2ff544e-7adf-48ed-9650-9888c9749904.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871394959_a2ff544e_7adf_48ed_9650_9888c9749904.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871395167-ebac97a6-13c0-4213-adca-425167bd75a9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871395167_ebac97a6_13c0_4213_adca_425167bd75a9.png)
 
 4. Rebuild the device tree:
 
@@ -123,4 +123,4 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ ./build.sh kernel
 
    An `i2c-3` node is generated under `/dev`, corresponding to `i2c4` in the device tree:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718871395361-c2769ca4-0d07-440c-a600-a8955834cf28.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-i2c-usage/1718871395361_c2769ca4_0d07_440c_a600_a8955834cf28.png)

@@ -34,7 +34,7 @@ The OKMX93 carrier board exposes the LCD interface via a pin header. When the LC
 
 Open `FET-MX93xx-C Pin Multiplexing Reference` in the hardware materials. In the first column, find GPIO under the function category; the first few columns show the functions on the development board, while the Alt0–Alt7 columns show the functions that each pin can be multiplexed to. Taking SPI3 as an example, the table shows that `GPIO_IO07`–`GPIO_IO11` can be used as SPI3:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870385354-8bc46b80-53b2-40e5-b6ae-e762f86ddbed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870385354_8bc46b80_53b2_40e5_b6ae_e762f86ddbed.png)
 
 ### 1.2 Check the Macro Definitions
 
@@ -47,7 +47,7 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ vi OKMX93-linux-kernel/arch/arm64/boo
 
 Find `MX93_PAD_GPIO_IO07` to see the macro definitions for the SPI function:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870385640-7f07b029-3629-47a7-8a52-99ad11b6d300.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870385640_7f07b029_3629_47a7_8a52_99ad11b6d300.png)
 
 To multiplex as SPI3, the following macro definitions are required:
 
@@ -66,7 +66,7 @@ Open the device tree in use; the factory default is:
 forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ vi OKMX93-linux-kernel/arch/arm64/boot/dts/freescale/OK-MX93-C.dts
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870385873-4883b426-ea1d-4b4b-a698-4e305bdedfb7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870385873_4883b426_ea1d_4b4b_a698_4e305bdedfb7.png)
 
 Configure the `lpspi3` node as follows:
 
@@ -89,7 +89,7 @@ Configure the `lpspi3` node as follows:
 
 Configure pin multiplexing by creating the `pinctrl_spi3` node under `&iomuxc`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870386106-6955304e-a881-41a8-8500-dc900305f7a9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870386106_6955304e_a881_41a8_8500_dc900305f7a9.png)
 
 ```plain
 pinctrl_lpspi3: lpspi3grp {
@@ -104,15 +104,15 @@ pinctrl_lpspi3: lpspi3grp {
 
 Because LCD pins are used, disable the LCD node and comment out the conflicting pin multiplexing sections:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870386324-b2c3a198-305c-41f5-87a4-526972770a68.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870386324_b2c3a198_305c_41f5_87a4_526972770a68.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870386538-597bcc2c-5b67-401a-89e1-48b8f2646b1e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870386538_597bcc2c_5b67_401a_89e1_48b8f2646b1e.png)
 
 Turn off the RGB-LCD node:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870386741-350b9d75-6f60-46c0-b740-73ff6aebba07.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870386741_350b9d75_6f60_46c0_b740_73ff6aebba07.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870386920-f6faff80-81bc-4090-ae08-63a7151cc298.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870386920_f6faff80_81bc_4090_ae08_63a7151cc298.png)
 
 ### 1.4 Rebuild the Device Tree
 
@@ -132,13 +132,13 @@ Put `spi.c` from the attachments into `OKMX93-linux-sdk/appsrc/forlinx-cmd` and 
 
 Cross-compile with the following command; an executable named `fltest-spi` is generated in the current directory:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870387123-8de712ec-f7dd-4029-afb8-bc9803992a74.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870387123_8de712ec_f7dd_4029_afb8_bc9803992a74.png)
 
 ```plain
 forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk/appsrc/forlinx-cmd$ $CC spi.c -o fltest-spi
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870387384-a2e96b3d-a99c-43bd-b101-20eae4509e38.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870387384_a2e96b3d_a99c_43bd_b101_20eae4509e38.png)
 
 Copy the generated executable to `/usr/bin` on the development board, short pins 6 and 7 of P6, and test with the following command. If the received data is as shown, SPI communication is working normally:
 
@@ -146,21 +146,21 @@ Copy the generated executable to `/usr/bin` on the development board, short pins
 root@ok-mx93:~# fltest-spi -D /dev/spidev0.0
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870387587-cda2df61-111c-46f8-a04a-1b75a7a2ff91.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870387587_cda2df61_111c_46f8_a04a_1b75a7a2ff91.png)
 
 To attach multiple devices to one SPI bus, make the following changes:
 
 Add a CS pin:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870387800-2b569aba-a120-4127-8c04-abe8f46d0416.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870387800_2b569aba_a120_4127_8c04_abe8f46d0416.png)
 
 Create another SPI device:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870388003-5d950a4c-c13f-4254-a905-f5b547fd9bc8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870388003_5d950a4c_c13f_4254_a905_f5b547fd9bc8.png)
 
 After rebuilding the device tree, `spi0.0` and `spi0.1` nodes are generated under `/dev`; operating the corresponding nodes enables one-master/multiple-slave communication:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870388207-fadb161b-3635-4716-903b-3aa49424f1dc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1718870388207_fadb161b_3635_4716_903b_3aa49424f1dc.png)
 
 [spi.c](https://forlinx-book.yuque.com/attachments/yuque/0/2024/c/22794272/1730873160739-e18ccaf6-2ad6-4011-9a14-fac8d0adeaba.c)
 
@@ -176,7 +176,7 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk$ vi OKMX93-linux-kernel/arch/arm64/boo
 
 Add the `&lpspi` node:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957425535-3ed8b203-b195-4d06-b3d4-0cba067b5edc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957425535_3ed8b203_b195_4d06_b3d4_0cba067b5edc.png)
 
 ```plain
 &lpspi6{
@@ -193,7 +193,7 @@ Add the `&lpspi` node:
 
 Add the pin multiplexing:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957478373-3f01f033-53c8-496a-add3-1fb653cf872b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957478373_3f01f033_53c8_496a_add3_1fb653cf872b.png)
 
 ```plain
 pinctrl_lpspi6: lpspi6grp {
@@ -208,15 +208,15 @@ pinctrl_lpspi6: lpspi6grp {
 
 Because LCD pins are used, disable the LCD node and comment out the conflicting pin multiplexing sections:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957548040-0c944417-3878-4d56-beca-8b01913b6f6a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957548040_0c944417_3878_4d56_beca_8b01913b6f6a.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957595332-25ad187c-a521-47c8-b526-606efcf73edb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957595332_25ad187c_a521_47c8_b526_606efcf73edb.png)
 
 Turn off the RGB-LCD node:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957640417-175d4f69-4303-4097-91c0-7b9b11c1234e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957640417_175d4f69_4303_4097_91c0_7b9b11c1234e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957707014-49db7e84-5fef-49b9-a3f2-1e64237419c8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957707014_49db7e84_5fef_49b9_a3f2_1e64237419c8.png)
 
 ### 2.2 Rebuild the Device Tree
 
@@ -243,7 +243,7 @@ forlinx@ubuntu:~/ok-mx93/OKMX93-linux-sdk/appsrc/forlinx-cmd$ $CC spidev_test.c 
 
 > **Note:** Set up the compilation environment variables first.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1730957119620-04576ae0-5369-405d-bb44-bf952425e80d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730957119620_04576ae0_5369_405d_bb44_bf952425e80d.png)
 
 Copy the generated executable to `/usr/bin` on the development board.
 
@@ -266,7 +266,7 @@ Connect pins 5, 6, 7, and 8 of P6 on the OKMX9352 development board to pins 28, 
 - Pin 7 (`LPSPI3_SOUT`) ----- Pin 26 (`LPSPI6_SOUT`)
 - Pin 8 (`LPSPI3_SCK`) ----- Pin 25 (`LPSPI6_SCK`)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1730958636616-107c5796-1b32-461d-b87d-e7d8134d5305.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-spi-usage/1730958636616_107c5796_1b32_461d_b87d_e7d8134d5305.jpeg)
 
 Run the command on the slave device first; the device blocks waiting to receive:
 

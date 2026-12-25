@@ -34,7 +34,7 @@ This document describes how to use GPIO on the OKMX93xx series development board
 
 2. First, search in `OKMX93-linux-kernel/arch/arm64/boot/dts/freescale/imx93-pinfunc.h`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870132797-87f9755f-c355-45f8-80d2-b69323bab593.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870132797_87f9755f_c355_45f8_80d2_b69323bab593.png)
 
 The specific parameters are not explained here; refer to the corresponding registers in `imx93RM_RevD_alpha_customer.pdf`.
 
@@ -42,19 +42,19 @@ The specific parameters are not explained here; refer to the corresponding regis
 
 Device tree: `OKMX93-linux-sdk/OKMX93-linux-kernel/arch/arm64/boot/dts/freescale/OK-MX93-C.dts`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870133082-3a08f1a2-cce6-4db0-a65b-10d7ea63335e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870133082_3a08f1a2_cce6_4db0_a65b_10d7ea63335e.png)
 
 4. Add the `pinctrl_gpio1` pin multiplexing configuration:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870133289-ab393787-995c-4578-89f5-6297f9479678.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870133289_ab393787_995c_4578_89f5_6297f9479678.png)
 
    Also search the device tree for the pin name `MX93_PAD_SD2_DATA1` to check whether it is multiplexed for another function elsewhere:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870133527-12d3b0f9-a306-4da6-a05c-8cf320ae9a0a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870133527_12d3b0f9_a306_4da6_a05c_8cf320ae9a0a.png)
 
    The pin is multiplexed as `USDHC2`. Search for `pinctrl_usdhc2` and mask out the `USDHC2` function:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870133787-f2d55eab-500d-4d99-95a4-6d355c7411fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870133787_f2d55eab_500d_4d99_95a4_6d355c7411fa.png)
 
 5. Compile the device tree, replace the device tree file, and update it.
 
@@ -74,13 +74,13 @@ gpiochip3 [47400080.gpio] (32 lines)
 
 2. From the device tree pin configuration, the corresponding GPIO is `gpio@43820080` in the device tree, that is, `gpiochip1`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870133976-6e6b74d6-514b-4439-938c-f2b13450e270.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870133976_6e6b74d6_514b_4439_938c_f2b13450e270.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870134168-dde432f0-fc29-403c-9ece-55d2770539e4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870134168_dde432f0_fc29_403c_9ece_55d2770539e4.png)
 
 The specific mapping is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870134339-069b9deb-d5bb-41ab-be34-27774a2b6a96.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870134339_069b9deb_d5bb_41ab_be34_27774a2b6a96.png)
 
 3. Use the following command to see which GPIOs are currently in use:
 
@@ -206,11 +206,11 @@ The following example uses the button (K1) and LED (D6) on the development board
 
    First, comment out the default `led-1` and `keys` nodes to avoid conflicts:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870134561-9796033d-f7d7-4a00-a618-898d00111184.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870134561_9796033d_f7d7_4a00_a618_898d00111184.png)
 
    Add the `gpio_key` node below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870134769-3eaa3f39-28fd-4ef8-87bf-4010fff4dfed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870134769_3eaa3f39_28fd_4ef8_87bf_4010fff4dfed.png)
 
    Modify `pinctrl_gpio_key` to add the LED pin multiplexing.
 
@@ -218,7 +218,7 @@ The following example uses the button (K1) and LED (D6) on the development board
 
    Pin used by the LED: `MX93_PAD_CCM_CLKO3__GPIO4_IO28`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870135008-fa2f31da-f2da-4f26-9640-8cd2a9cdf0c7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870135008_fa2f31da_f2da_4f26_9640_8cd2a9cdf0c7.png)
 
    Save and exit, then rebuild the device tree. After compilation, re-flash `OK-MX93-C.dtb`.
 
@@ -226,11 +226,11 @@ The following example uses the button (K1) and LED (D6) on the development board
 
    Copy `gpiotest.c`, `gpio-toggle.c`, and `lib.tar.bz2` from the `Libgpiod` test source directory to the development environment:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870135227-f199e310-6090-43ce-aa60-f4253b7f98fe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870135227_f199e310_6090_43ce_aa60_f4253b7f98fe.png)
 
    Extract `lib.tar.bz2` in the current directory; it contains `gpiod.h` and the `libgpiod` library files used during compilation:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870135423-4ea584d3-ead5-472a-8615-97e86baeabab.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870135423_4ea584d3_ead5_472a_8615_97e86baeabab.png)
 
    **Example 1: Toggle the LED on and off every 1 second**
 
@@ -238,17 +238,17 @@ The following example uses the button (K1) and LED (D6) on the development board
 
    (1) Set the environment variables (note the space after the dot):
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870135672-0ceef33a-1c34-48f0-a0c3-e10591379781.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870135672_0ceef33a_1c34_48f0_a0c3_e10591379781.png)
 
    (2) Cross-compile:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870135884-79068eb8-c169-481a-a158-f98b1df4a511.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870135884_79068eb8_c169_481a_a158_f98b1df4a511.png)
 
    (3) Copy the executable `gpio-toggle` to the development board.
 
    (4) Run it; you can see LED (D6) on for 1 second and off for 1 second:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870136099-1dad1658-7477-4b6a-9b3a-a20418cc086e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870136099_1dad1658_7477_4b6a_9b3a_a20418cc086e.png)
 
    Here the input parameters `2` and `28` mean `gpiochip2 line 28`.
 
@@ -258,17 +258,17 @@ The following example uses the button (K1) and LED (D6) on the development board
 
    (1) Set the environment variables (note the space after the dot):
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870136410-df2e4fed-f32c-42ad-ac91-6fd606ea7c3b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870136410_df2e4fed_f32c_42ad_ac91_6fd606ea7c3b.png)
 
    (2) Cross-compile:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870136576-9135540d-6760-4389-a152-cf48b4b6095d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870136576_9135540d_6760_4389_a152_cf48b4b6095d.png)
 
    (3) Copy the executable `gpio-test` to the development board.
 
    (4) Run it; each press of the button toggles the LED state once:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870136790-78502c13-f6bc-4e58-97b3-7b220d870b84.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870136790_78502c13_f6bc_4e58_97b3_7b220d870b84.png)
 
    Here the input parameters `1` and `27` mean `gpiochip1 line 27`, and `2` and `28` mean `gpiochip2 line 28`.
 
@@ -282,20 +282,20 @@ In the following test, the PCAL6524 is connected to `i2c3` and uses `GPIO_IO1` a
 
 1. Add the `pcal6524` node under `i2c3`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870187922-9fe23c8f-9e8b-41c6-b235-5fa8d856dd17.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_750%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870187922_9fe23c8f_9e8b_41c6_b235_5fa8d856dd17.webp)
 
 2. Add `pinctrl_pcal6524` under the `&iomuxc` node:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870188128-d2eddf49-55a9-4ce3-ab6e-4ce093301827.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_750%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870188128_d2eddf49_55a9_4ce3_ab6e_4ce093301827.webp)
 
 3. Comment out the previous pin multiplexing to avoid reference conflicts:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870188336-81cbc4e3-05c1-4dde-a4be-22062c21ddcc.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_750%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870188336_81cbc4e3_05c1_4dde_a4be_22062c21ddcc.webp)
 
 4. Compile the device tree, replace the device tree file, and re-flash.
 
 5. Check the GPIO devices with `gpiodetect`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718870188536-a6cb8d7b-760e-4f62-b27c-1d89397cda4c.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_750%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ok-mx9352-c/development-manual/interface-usage/okmx9352-linux6-1-36-gpio-usage/1718870188536_a6cb8d7b_760e_4f62_b27c_1d89397cda4c.webp)
 
    You can see that `gpiochip4` with 24 lines has been added. For test methods, refer to section "1.1 Multiplexing GPIO".
