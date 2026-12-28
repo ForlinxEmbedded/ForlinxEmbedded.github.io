@@ -36,7 +36,8 @@ Take multiplexing the SD2 pins as general-purpose GPIO as an example:
 
 As shown in the figure, most SD2 pins affect TF card flashing. They can be changed if TF card flashing is not used; LD38 is used as an example here.
 
-+ **Note: LD44 is occupied by the system-on-module, so this pin must never be multiplexed for any other function.**
+**Note: LD44 is occupied by the system-on-module, so this pin must never be multiplexed for any other function.**
+
 2. Modify the pin definition in the kernel device tree.
 
 ```plain
