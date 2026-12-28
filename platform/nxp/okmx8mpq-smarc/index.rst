@@ -56,8 +56,3 @@ If you have any questions, please contact us at:
 *Thank you for choosing Forlinx Embedded. We're committed to supporting your development journey.*
 
 ----
-
-.. toctree::
-   :hidden:
-
-   development-manual/index
