@@ -40,7 +40,6 @@ DEVELOPMENT MANUAL
    :caption: DEVELOPMENT MANUAL
    :maxdepth: 2
 
-   OKMX8M Series Development Manual <https://docs.forlinx.net/nxp/okmx8m-development-manual/index.html>
    Linux+Qt System <https://docs.forlinx.net/nxp/okmx8m-development-manual/linux-qt-system/index.html>
    Android System <https://docs.forlinx.net/nxp/okmx8m-development-manual/android-system/index.html>
 
