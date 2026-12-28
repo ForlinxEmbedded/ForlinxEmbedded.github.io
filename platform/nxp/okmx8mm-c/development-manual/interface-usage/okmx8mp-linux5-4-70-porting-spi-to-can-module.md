@@ -381,7 +381,7 @@ pinctrl_ecspi2: ecspi2grp {
 
 ### 2.3 Verification After Boot
 
-1. Connect an MCP2518 adapter chip to the SPI2 interface on the development board (Forlinx does not sell an MCP2518 adapter module; customers must prepare their own module or a baseboard with MCP2518), and boot the board.
+1. Connect an MCP2518 adapter chip to the SPI2 interface on the development board (Forlinx does not sell an MCP2518 adapter module; customers must prepare their own module or a carrier board with MCP2518), and boot the board.
 2. Use `ifconfig -a` to check whether the node was created:
 
 ```plain

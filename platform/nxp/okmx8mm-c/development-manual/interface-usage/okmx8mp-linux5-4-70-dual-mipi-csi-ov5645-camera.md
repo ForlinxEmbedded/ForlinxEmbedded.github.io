@@ -24,7 +24,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This document describes how to support two OV5645 cameras on the OKMX8MP Linux 5.4.70 system.
 
-> **Note:** Customers need to design their own baseboard and modify the hardware to change the original MIPI_CSI1 interface to an OV5645 interface. This document only describes the software adaptation method.
+> **Note:** Customers need to design their own carrier board and modify the hardware to change the original MIPI_CSI1 interface to an OV5645 interface. This document only describes the software adaptation method.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-dual-mipi-csi-ov5645-camera/1719453024344_1b2ee60e_bc47_463e_959f_ca3bec179818.jpeg)
 

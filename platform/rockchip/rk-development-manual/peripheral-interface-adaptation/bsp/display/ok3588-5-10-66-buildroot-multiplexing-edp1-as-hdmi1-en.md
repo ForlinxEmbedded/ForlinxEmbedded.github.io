@@ -16,7 +16,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | 24/02/2025 | V1.0 | Initial release |
 
 # <font style="color:rgb(51, 51, 51);"> Overview </font>
-<font style="color:rgb(51, 51, 51);"> This article describes how to support HDMI1 using the 3588 core board. Users can refer to the document for instructions. </font>**<font style="color:rgb(51, 51, 51);">Scope of Application</font>**<font style="color:rgb(51, 51, 51);">This document primarily applies to the various operating systems on the Forlinx OK3588 platform, but there may be some differences between different systems.</font>
+<font style="color:rgb(51, 51, 51);"> This article describes how to support HDMI1 using the 3588 SoM. Users can refer to the document for instructions. </font>**<font style="color:rgb(51, 51, 51);">Scope of Application</font>**<font style="color:rgb(51, 51, 51);">This document primarily applies to the various operating systems on the Forlinx OK3588 platform, but there may be some differences between different systems.</font>
 
 # <font style="color:rgb(51, 51, 51);"> Update History </font>
 | **<font style="color:rgb(51, 51, 51);">Date</font>** | **<font style="color:rgb(51, 51, 51);">Manual Version</font>** | **<font style="color:rgb(51, 51, 51);">Update Contents</font>** |

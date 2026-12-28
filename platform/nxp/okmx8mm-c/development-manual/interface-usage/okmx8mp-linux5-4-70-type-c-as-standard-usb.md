@@ -28,7 +28,7 @@ This document describes how to convert the Type-C interface on the OKMX8MP Linux
 
 ### 1.1.1 Removing the Type-C Chip
 
-1. By default, the baseboard uses I2C to implement device role (host/device) switching:
+1. By default, the carrier board uses I2C to implement device role (host/device) switching:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-as-standard-usb/1719450933894_7830da1d_5702_431f_9b4c_719d5ccfa03c.png)
 

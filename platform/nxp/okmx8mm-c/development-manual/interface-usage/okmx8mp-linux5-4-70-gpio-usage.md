@@ -154,7 +154,7 @@ root@OK8MP:~# cat  /sys/class/gpio/gpio45/value
 1
 ```
 
-GPIO 45 is now configured as an output and driven high. Measure the voltage on the corresponding baseboard pin with a multimeter; it should be approximately 3.3 V. For the location of GPIO 45 on the board, refer to the hardware schematic:
+GPIO 45 is now configured as an output and driven high. Measure the voltage on the corresponding carrier board pin with a multimeter; it should be approximately 3.3 V. For the location of GPIO 45 on the board, refer to the hardware schematic:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-gpio-usage/1719391175031_efcf3fe4_9d80_48bf_9915_89e99f5286a8.png)
 

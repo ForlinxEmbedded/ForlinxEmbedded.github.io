@@ -2080,7 +2080,7 @@ The SoM uses an LGA package; units are in mm. For the package design, refer to t
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-manual-en/1797407063528_94.png)
 
-**Note: This product requires a stepped solder paste stencil. To ensure soldering yield, follow the "UP5 Series Core Board Mass Production Operation Guide".**
+**Note: This product requires a stepped solder paste stencil. To ensure soldering yield, follow the "UP5 Series SoM Mass Production Operation Guide".**
 
 ### 4.4 Hardware Design Requirements
 

@@ -2898,7 +2898,7 @@ The eMMC SoM supports both Qt and console filesystems. The Qt version is set as 
 ● Path of factory prebuilt images: `User Materials\Linux\Images`
 Factory-flashed images are provided in the OKMX6ULL-S development board user materials, which consist of the following components: BootLoader image, kernel image, device tree image, Logo picture, filesystem, and module files.
 
-Images for different core boards vary. The images required for flashing each type of core board are listed below:
+Images for different core boards vary. The images required for flashing each type of SoM are listed below:
 
 | Image | eMMC SoM | 256 MB NAND SoM |
 | --- | --- | --- |

@@ -65,7 +65,7 @@ fusb302: typec-portc@22 {
 […]
 ```
 
-+ **Note: The pins used here are the capacitive touch GT928 pins; adapt them to the pins reserved on your baseboard.**
++ **Note: The pins used here are the capacitive touch GT928 pins; adapt them to the pins reserved on your carrier board.**
 
 2. Modify `OK8MP-C_defconfig` to enable building the TSC2007 driver.
 + **Note: The Linux 5.4.70 kernel already includes the relevant driver; simply enable it in the configuration file and build it into the kernel.**
