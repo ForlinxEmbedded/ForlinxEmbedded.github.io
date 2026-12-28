@@ -38,11 +38,11 @@ In recent years, major chip vendors have launched single-chip heterogeneous mult
 
 The Messaging Unit (MU) module enables two cores within the chip to communicate and coordinate by passing messages (data, status, and control) through the MU interface. The MU also allows one core to signal the other with an interrupt.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630409947-a283b85f-f32e-4e95-bf73-94c71b3041df.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630409947_a283b85f_f32e_4e95_bf73_94c71b3041df.jpeg)
 
 ### 2.1.1 Register-Based Command Passing
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630410240-861724d9-99f6-432e-8627-1b29c15fe9bb.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630410240_861724d9_99f6_432e_8627_1b29c15fe9bb.jpeg)
 
 1. Core A writes data;
 2. MU clears the Tx-empty bit and sets the Rx-full bit;
@@ -53,7 +53,7 @@ The Messaging Unit (MU) module enables two cores within the chip to communicate 
 
 ### 2.1.2 Data Transfer Process
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630410475-a0731509-4a90-4eff-b7c9-e0932bed711e.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630410475_a0731509_4a90_4eff_b7c9_e0932bed711e.jpeg)
 
 ① Core A initiates data transfer
 
@@ -86,7 +86,7 @@ After processing the data, Core B notifies Core A that the data has been read an
 
 ## 3.1 Program Architecture
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719630416815-76e072f0-b68d-4ad3-a785-6417762180fb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630416815_76e072f0_b68d_4ad3_a785_6417762180fb.png)
 
 ## 3.2 Function Implementation
 
@@ -98,11 +98,11 @@ The official SDK and online materials provide no ready-made application-layer ex
 
 ① Enter `insmod /lib/modules/5.4.70-2.3.0-00009-gd79f62857237/kernel/drivers/rpmsg/imx_rpmsg_tty.ko` in the shell. This only needs to be done once; it is unnecessary after subsequent power-ons.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630417134-9a0721e2-4d28-4c07-90e9-072db83f5545.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630417134_9a0721e2_4d28_4c07_90e9_072db83f5545.jpeg)
 
 ② On subsequent power-ons, simply enter `modprobe imx_rpmsg_tty` or run it automatically from a script. Enter `ls /dev` to see the device file `ttyRPMSG30`. At this point the A-core sends the 12 characters `hello world!` to the M-core, which performs ping-pong send and receive processing.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630417409-52a015ff-09ef-4cc6-8b82-4dc39f40d0eb.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630417409_52a015ff_09ef_4cc6_8b82_4dc39f40d0eb.jpeg)
 
 **(2) Application Code**
 
@@ -443,25 +443,25 @@ Use a USB-to-serial cable to connect the PC to the DEBUG interface of the board.
 
 1. The M-core starts during U-Boot and outputs debug information on UART4, indicating that the task was created, RPMSG was initialized, and the notification message was sent.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630417632-82ceb153-d486-428f-a2eb-88f1560bd79b.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630417632_82ceb153_d486_428f_a2eb_88f1560bd79b.jpeg)
 
 Note: The M-core receive timeout is approximately 66 seconds. Enter `modprobe imx_rpmsg_tty` within this time, otherwise subsequent programs will fail to receive data.
 
 2. On the A-core, enter `modprobe imx_rpmsg_tty` on UART5 to load the module. The A-core sends `hello world!` to the M-core, and the M-core debug UART4 prints the received message.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630417836-0053ce57-e97e-4e1e-a33a-019f10bee225.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630417836_0053ce57_e97e_4e1e_a33a_019f10bee225.jpeg)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630418070-c6587945-121e-48e1-869f-104db108492e.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630418070_c6587945_121e_48e1_869f_104db108492e.jpeg)
 
 3. On the A-core, enter `cd /run/media/mmcblk2p1` and then `./rpmsg_pingpang` to start the ping-pong program.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630418286-58f97e2e-98a4-4e4b-9ecb-9de243c1b519.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630418286_58f97e2e_98a4_4e4b_9ecb_9de243c1b519.jpeg)
 
 4. The M-core and A-core debug serial ports will display the data each receives; the loop ends when the value exceeds 100.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630418520-f76fd92f-7b47-4294-a52c-d01f4d605825.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630418520_f76fd92f_7b47_4294_a52c_d01f4d605825.jpeg)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630418776-5656bd5b-867f-4f4d-b7a6-8102390a25b9.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630418776_5656bd5b_867f_4f4d_b7a6_8102390a25b9.jpeg)
 
 ## 4. Performance Testing
 
@@ -471,7 +471,7 @@ Dual-core communication offers bandwidth and real-time advantages over serial bu
 
 Principle: The A-core manually runs a single data-sending process with no sleep or task switching and sends 1 MB of data. The M-core receives the data, and both cores print the total sent and received counts. Comparing them confirms no data loss. Based on the total data and transfer time, the bandwidth is approximately 100 kbyte/s. Because the M-core has higher real-time performance than the A-core, the A-core can send continuously without delays between frames and the M-core can read in time.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719630425605-e92d5e55-016f-43c9-aa9a-92c0ea5bf435.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/m-core-related/okmx8mp-linux5-4-70-rpmsg-dual-core-communication/1719630425605_e92d5e55_016f_43c9_aa9a_92c0ea5bf435.jpeg)
 
 ## 4.2 M-Core Sends, A-Core Receives
 

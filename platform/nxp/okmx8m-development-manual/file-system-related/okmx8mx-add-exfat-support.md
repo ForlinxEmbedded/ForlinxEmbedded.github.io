@@ -30,7 +30,7 @@ The default kernel includes the exFAT driver; simply enable the configuration op
 
 `arch/arm64/configs/OK8MP-C_defconfig`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727681675581-6764c2dd-60db-43cf-b322-9dfd4cc17f8b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mx-add-exfat-support/1727681675581_6764c2dd_60db_43cf_b322_9dfd4cc17f8b.png)
 
 The exFAT driver is located by default under `drivers/staging/exfat/`.
 
@@ -62,7 +62,7 @@ In `Kconfig`, add the following under `source "fs/fat/Kconfig"`:
 source "fs/exfat/Kconfig"
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727659312439-fae27a36-7771-4060-9ae9-dda5448d288a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mx-add-exfat-support/1727659312439_fae27a36_7771_4060_9ae9_dda5448d288a.png)
 
 Add the following to `Makefile`:
 
@@ -70,7 +70,7 @@ Add the following to `Makefile`:
 obj-$(CONFIG_EXFAT_FS)  += exfat/
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727661493762-7a5677eb-fe63-47c3-9fb2-d3a8c21ed04b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mx-add-exfat-support/1727661493762_7a5677eb_fe63_47c3_9fb2_d3a8c21ed04b.png)
 
 Modify `defconfig` to add `CONFIG_EXFAT_FS`:
 
@@ -79,7 +79,7 @@ Modify `defconfig` to add `CONFIG_EXFAT_FS`:
  CONFIG_EXFAT_FS=y
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727680108239-fa21add6-a3fa-4821-ab9c-5ce3c7d08d81.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mx-add-exfat-support/1727680108239_fa21add6_a3fa_4821_ab9c_5ce3c7d08d81.png)
 
 Build the kernel:
 
@@ -95,4 +95,4 @@ After flashing the kernel, insert a USB drive formatted as exFAT into the develo
 fdisk -l
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727681481518-419b459b-4233-443a-ac9a-7baaf1dc16b8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mx-add-exfat-support/1727681481518_419b459b_4233_443a_ac9a_7baaf1dc16b8.png)

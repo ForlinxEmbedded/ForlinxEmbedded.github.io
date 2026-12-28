@@ -28,7 +28,7 @@ This document describes how to resolve the issue where overly long commands ente
 
 **Take entering a video playback command as an example:**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719371547139-6e775599-b33d-4307-a7ec-e5994e1d12a5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mm-linux4-14-78-long-command-line-wrap/1719371547139_6e775599_b33d_4307_a7ec_e5994e1d12a5.png)
 
 1. Boot the development board and open `/etc/profile` in the command line:
 
@@ -44,7 +44,7 @@ stty columns 200
 stty rows 50
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719371547324-dea9308c-52a9-43a2-a0d2-5c1a0b6b8b29.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mm-linux4-14-78-long-command-line-wrap/1719371547324_dea9308c_52a9_43a2_a0d2_5c1a0b6b8b29.png)
 
 Save the changes in `vi` and return to the command line.
 
@@ -57,6 +57,6 @@ root@okmx8mm:~# reboot
 
 The test result is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719371547514-458c91b8-599c-4d84-9696-342ea1ee7076.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mm-linux4-14-78-long-command-line-wrap/1719371547514_458c91b8_599c_4d84_9696_342ea1ee7076.png)
 
 > **Note: You can also modify the file directly in the virtual machine source directory; after flashing, automatic line wrapping takes effect. The source path is `OK8MM-linux-sdk/OK8MM-linux-fs/OK8MM-linux-fs/etc/profile`.**

@@ -62,13 +62,13 @@ drivers/hello/Kconfig:7:warning: ignoring unsupported character '�'
 
 The menuconfig interface will now open, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393580974-9f181f96-ad81-429a-8cd1-c465f76a7b83.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393580974_9f181f96_ad81_429a_8cd1_c465f76a7b83.png)
 
 If you still get the error shown below after following the steps above:
 
 `scripts/Makefile.host:9: recipe for target 'scripts/kconfig/lexer.lex.c' failed`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393581256-e8a8670e-5e0c-4167-bae5-f156ef30b965.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393581256_e8a8670e_5e0c_4167_bae5_f156ef30b965.png)
 
 Try installing:
 
@@ -88,7 +88,7 @@ forlinx@ubuntu:~$ sudo apt-get install flex
 
 Take `IIO callback buffer used for push in-kernel interfaces` as an example:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393581482-7f9e3d31-26a3-4b28-a5bc-83eec757b531.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393581482_7f9e3d31_26a3_4b28_a5bc_83eec757b531.png)
 
 + **Method 1:**
 1. First search for the keyword to locate the source of this description:
@@ -105,7 +105,7 @@ forlinx@ubuntu:~/work/OK8MP-linux-sdk/OK8MP-linux-kernel$
 forlinx@ubuntu:~/work/OK8MP-linux-sdk/OK8MP-linux-kernel$ vi drivers/iio/buffer/Kconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393581642-788421f0-e740-4055-83b9-8f15e171ab32.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393581642_788421f0_e740_4055_83b9_8f15e171ab32.png)
 
 You can see that the corresponding option is `IIO_BUFFER_CB`. Add this option to `defconfig` to complete the configuration.
 
@@ -114,7 +114,7 @@ You can see that the corresponding option is `IIO_BUFFER_CB`. Add this option to
 + **Method 2:**
 1. Save the `.config` before `make menuconfig` and the `.config` after selecting the item above in `make menuconfig`, then compare them. The following line is added:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393581816-8bec57fd-5105-4597-aa91-dd83f1d79a6a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393581816_8bec57fd_5105_4597_aa91_dd83f1d79a6a.png)
 
 2. Open `defconfig` and manually add the configuration:
 
@@ -122,7 +122,7 @@ You can see that the corresponding option is `IIO_BUFFER_CB`. Add this option to
 forlinx@ubuntu:~/work/OK8MP-linux-sdk/OK8MP-linux-kernel$ vi arch/arm64/configs/defconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393582033-107f6c31-391b-474f-9239-abb690f7b8e7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393582033_107f6c31_391b_474f_9239_abb690f7b8e7.png)
 
 Checking `defconfig` shows that neither `CONFIG_IIO_BUFFER` nor `CONFIG_IIO_BUFFER_CB` is currently present, so both lines must be added manually.
 
@@ -145,4 +145,4 @@ forlinx@ubuntu:~/work/OK8MP-linux-sdk/OK8MP-linux-kernel$
 
 After the build completes, the corresponding driver files are generated:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719393582278-9822b7a9-d009-4fe7-b026-784afa51ff63.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/development-environment-and-source-compilation/okmx8mp-linux5-4-70-menuconfig-usage/1719393582278_9822b7a9_d009_4fe7_b026_784afa51ff63.png)

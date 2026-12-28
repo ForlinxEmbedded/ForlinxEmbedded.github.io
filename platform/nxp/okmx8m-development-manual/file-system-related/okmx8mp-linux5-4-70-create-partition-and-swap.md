@@ -36,7 +36,7 @@ This document first describes how to create a partition on the OKMX8MP. A 1 GB p
 root@OK8MP:~# fdisk -l
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727598069965-f591bf2d-149b-4445-a21a-ab32931f8123.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mp-linux5-4-70-create-partition-and-swap/1727598069965_f591bf2d_149b_4445_a21a_ab32931f8123.png)
 
 As shown above, `/dev/mmcblk2p2` is 14.6 GB, starting at block 186752 and ending at block 30777343, for a total of 30590592 blocks. Each block is 512 bytes, so 30590592 * 512 = 14.6 GB.
 
@@ -44,7 +44,7 @@ As shown above, `/dev/mmcblk2p2` is 14.6 GB, starting at block 186752 and ending
 root@OK8MP:~# df -h
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727598049921-113c0328-2fb3-47a8-a1a0-87981d15e9b1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mp-linux5-4-70-create-partition-and-swap/1727598049921_113c0328_2fb3_47a8_a1a0_87981d15e9b1.png)
 
 `df -h` shows 9 GB of free space, so a 1 GB swap partition can be created.
 
@@ -54,7 +54,7 @@ root@OK8MP:~# df -h
 
 By default, partition creation is completed on first power-on after flashing, in `OK8MP-linux-fs/rootfs/etc/init.d/Init.sh` in the SDK; the script deletes itself after expansion. Therefore, modify this script in the SDK and repackage the image. The modified form below creates partition 3 with a size of 1 GB.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727604199333-19ce4702-6271-42c4-ae1d-796a56dae5b6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mp-linux5-4-70-create-partition-and-swap/1727604199333_19ce4702_6271_42c4_ae1d_796a56dae5b6.png)
 
 Main `fdisk` parameters:
 
@@ -68,7 +68,7 @@ Main `fdisk` parameters:
 
 Repackage and flash, then boot the development board and query the partitions; an additional `/dev/mmcblk2p3` partition of 1 GB is present.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727605044730-2cecd414-0570-4eaf-b61a-ee9af454c2f2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mp-linux5-4-70-create-partition-and-swap/1727605044730_2cecd414_0570_4eaf_b61a_ee9af454c2f2.png)
 
 ### (3) Enabling the Swap Partition
 
@@ -105,4 +105,4 @@ To mount the swap partition permanently:
 
 Edit `/etc/fstab` and add `/dev/mmcblk2p3 none swap sw 0 0`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727605478010-7cbe82b2-a1c3-4deb-acc9-e57e228ee79a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/file-system-related/okmx8mp-linux5-4-70-create-partition-and-swap/1727605478010_7cbe82b2_a1c3_4deb_acc9_e57e228ee79a.png)

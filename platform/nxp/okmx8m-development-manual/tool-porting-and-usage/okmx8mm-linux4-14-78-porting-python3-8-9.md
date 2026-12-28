@@ -28,7 +28,7 @@ This document describes how to port Python 3.8.9.
 
 1. First obtain the source from the official Python site ([https://www.python.org/downloads/source/](https://www.python.org/downloads/source/)). Version 3.8.9 is used in this chapter.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719371110876-82e1777e-4f27-4c93-b6b1-a30400884f18.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/tool-porting-and-usage/okmx8mm-linux4-14-78-porting-python3-8-9/1719371110876_82e1777e_4f27_4c93_b6b1_a30400884f18.png)
 
 After downloading the source, place it under `/home/forlinx` in the development environment. Extracting the archive creates the directory `Python-3.8.9`.
 
@@ -89,7 +89,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 > **Note: If creating the symbolic link produces the error shown below, another Python executable already exists in `/usr/bin` of the development environment. Delete or rename the previous one and rerun the command.**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719371111088-ff005bf2-495b-4a17-afef-34bddf6d3734.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/tool-porting-and-usage/okmx8mm-linux4-14-78-porting-python3-8-9/1719371111088_ff005bf2_495b_4a17_afef_34bddf6d3734.png)
 
 ```plain
 forlinx@ubuntu:~/Python-3.8.9/build.pc$ cd /usr/bin/

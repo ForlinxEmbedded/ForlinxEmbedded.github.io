@@ -129,10 +129,10 @@ include 'generate.php';
 
 After completing the above modifications, run `sync` and reboot. The new Qt application icon will appear on the desktop:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719454919123-888c6726-4734-4596-8dd2-d2609a8bcd38.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mx-linux-add-qt-application-to-desktop/1719454919123_888c6726_4734_4596_8dd2_d2609a8bcd38.png)
 
 Click the icon to launch the application:
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719454919444-c8e65e16-2c58-4c55-8a20-0ef299cb3d98.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mx-linux-add-qt-application-to-desktop/1719454919444_c8e65e16_2c58_4c55_8a20_0ef299cb3d98.jpeg)
 
 > **Note: If `index.php` is not modified, the desktop will not appear after boot and the error `json.txt file is empty or doesn't exist` will be shown on screen; a new `json.txt` will also not be generated under `/www/pages/matrix-gui-2.0/`.**

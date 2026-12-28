@@ -32,11 +32,11 @@ In the default image, the RNDIS driver is built as a loadable module, so it must
 root@OK8MP:~# insmod /lib/modules/5.4.70-2.3.0-g97f524a73/kernel/drivers/usb/gadget/legacy/g_ether.ko
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727573113132-35908475-9873-4b19-bfe2-ce2cbd5944f4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727573113132_35908475_9873_4b19_bfe2_ce2cbd5944f4.png)
 
 At this point, a new USB serial device appears in Windows Device Manager, indicating that the RNDIS driver is not yet installed on the PC.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727573183287-892749bd-9537-4b05-8d3e-577fc7195a63.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727573183287_892749bd_9537_4b05_8d3e_577fc7195a63.png)
 
 ## 2. Installing the RNDIS Driver on the PC
 
@@ -46,21 +46,21 @@ To install the driver:
 
 Select the corresponding device in Device Manager, right-click **Properties** -> **Driver** -> **Update Driver**.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727590612028-1c11b508-8646-419b-9e2f-e879cc2038e8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727590612028_1c11b508_8646_419b_9e2f_e879cc2038e8.png)
 
 Select the extracted driver files. After installation, the result is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727590980306-8674f6d1-15d0-42a8-b170-887907ad0b49.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727590980306_8674f6d1_15d0_42a8_b170_887907ad0b49.png)
 
 A new network device appears under Network Adapters in Device Manager.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727591025776-bb97dd7a-b962-4aa0-bcb7-132822778822.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727591025776_bb97dd7a_b962_4aa0_bcb7_132822778822.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727591175837-6e2d0c53-753a-48b1-930f-c62eefcb3b21.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727591175837_6e2d0c53_753a_48b1_930f_c62eefcb3b21.png)
 
 ## 3. Configuring the PC IP Address
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727591263299-7c31159c-50c6-4e4b-b8ad-d4a8453847c7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727591263299_7c31159c_50c6_4e4b_b8ad_d4a8453847c7.png)
 
 ## 4. Configuring the Board IP Address
 
@@ -68,8 +68,8 @@ A new network device appears under Network Adapters in Device Manager.
 root@OK8MP:~# ifconfig usb0 192.168.2.232
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727591340116-0a29a38c-c160-4c5d-9376-523e0eac3289.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727591340116_0a29a38c_c160_4c5d_9376_523e0eac3289.png)
 
 ## 5. Test
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43555360/1727591394769-7cf36730-90be-493a-a7fa-208e01668f34.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-rndis-virtual-ethernet/1727591394769_7cf36730_90be_493a_a7fa_208e01668f34.png)

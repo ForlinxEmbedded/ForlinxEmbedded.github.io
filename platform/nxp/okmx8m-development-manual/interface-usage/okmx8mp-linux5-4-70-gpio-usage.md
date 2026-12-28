@@ -32,7 +32,7 @@ Take multiplexing the SD2 pins as general-purpose GPIO as an example:
 
 1. Check the pin multiplexing table to determine which pins are available.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391174612-06a4679e-4cd8-4f80-b231-a4b9c4a2f746.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-gpio-usage/1719391174612_06a4679e_4cd8_4f80_b231_a4b9c4a2f746.png)
 
 As shown in the figure, most SD2 pins affect TF card flashing. They can be changed if TF card flashing is not used; LD38 is used as an example here.
 
@@ -124,7 +124,7 @@ Add the command to multiplex `SD2_CLK` as GPIO in this node:
 
 You can check the other functions available for each pin in `OK8MP-linux-kernel/arch/arm64/boot/dts/freescale/imx8mp-pinfunc.h`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391174836-bef382f1-e193-4198-95d5-395f87c5391a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-gpio-usage/1719391174836_bef382f1_e193_4198_95d5_395f87c5391a.png)
 
 5. After completing the above modifications, save the device tree and return to the command line to build:
 
@@ -156,7 +156,7 @@ root@OK8MP:~# cat  /sys/class/gpio/gpio45/value
 
 GPIO 45 is now configured as an output and driven high. Measure the voltage on the corresponding baseboard pin with a multimeter; it should be approximately 3.3 V. For the location of GPIO 45 on the board, refer to the hardware schematic:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391175031-efcf3fe4-9d80-48bf-9915-89e99f5286a8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-gpio-usage/1719391175031_efcf3fe4_9d80_48bf_9915_89e99f5286a8.png)
 
 ```plain
 root@OK8MP:~# echo 0 > /sys/class/gpio/gpio45/value
@@ -262,7 +262,7 @@ After the build finishes, flash the image to the development board for verificat
 
 1. Connect a push button to the corresponding pin on the hardware.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719391170019-a2ec61d6-4b13-4840-9029-34659840d915.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-gpio-usage/1719391170019_a2ec61d6_4b13_4840_9029_34659840d915.jpeg)
 
 2. Verify on the development board using the existing `fltest_keytest` utility:
 

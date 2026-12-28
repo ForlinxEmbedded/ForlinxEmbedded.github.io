@@ -66,4 +66,4 @@ transform=rotate-90
 
 After following the steps above, the result is as shown:
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719453676596-9b6dbbbc-8553-4163-b241-b2d0f9678c04.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-screen-rotation/1719453676596_9b6dbbbc_8553_4163_b241_b2d0f9678c04.jpeg)

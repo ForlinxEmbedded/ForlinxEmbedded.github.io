@@ -30,11 +30,11 @@ This document describes how to convert the Type-C interface on the OKMX8MP Linux
 
 1. By default, the baseboard uses I2C to implement device role (host/device) switching:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719450933894-7830da1d-5702-431f-9b4c-719d5ccfa03c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-as-standard-usb/1719450933894_7830da1d_5702_431f_9b4c_719d5ccfa03c.png)
 
 2. After removing the Type-C chip, the USB data lines connect directly to the system-on-module, and role switching is controlled by GPIO, as shown by `USB_ID` and `USB_VBUS_3V3` below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719450934194-172baaef-8ae6-4339-8711-99add4540d01.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-type-c-as-standard-usb/1719450934194_172baaef_8ae6_4339_8711_99add4540d01.png)
 
 ## 1.2 Source Code Modification
 

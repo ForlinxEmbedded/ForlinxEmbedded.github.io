@@ -28,7 +28,7 @@ This document describes how to demonstrate independent three-screen display on t
 
 **Note: OKMX8MPQ-C supports MIPI DSI, HDMI, and LVDS display interfaces and can drive three screens with independent content at the same time. HDMI also supports 4K output. By default all three screens are enabled; only the MIPI panel shows the Qt desktop, while LVDS and HDMI show the Forlinx Embedded logo.**
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719453687990-76252d2b-076d-44a8-8cea-7a10ad4f5773.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-triple-display/1719453687990_76252d2b_076d_44a8_8cea_7a10ad4f5773.jpeg)
 
 This evaluation briefly demonstrates the independent triple-display function; users can build on it according to their actual requirements.
 
@@ -111,7 +111,7 @@ root@OK8MP:~# gst-launch-1.0 filesrc location=/media/forlinx/video/1080p_60fps_h
 
 The final result is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719453688313-920fe3f8-eeb2-4962-8db1-f7f94828650c.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-triple-display/1719453688313_920fe3f8_eeb2_4962_8db1_f7f94828650c.jpeg)
 
 + **Playing video simultaneously on all three screens:**
 
@@ -130,7 +130,7 @@ root@OK8MP:~# gst-launch-1.0 playbin uri=file:///media/forlinx/video/1080p_60fps
 
 The final result is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719453688750-aaefc82a-d76d-42c2-acf8-abae365c6175.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-triple-display/1719453688750_aaefc82a_d76d_42c2_acf8_abae365c6175.jpeg)
 
 The figure above shows the same video playing on all three screens at a size of 1024×600, so the video is not full screen on LVDS and HDMI but centered using `window-x` and `window-y`.
 
@@ -140,4 +140,4 @@ For full-screen display, add `window-height` and `window-width` to the command a
 root@OK8MP:~# gst-launch-1.0 playbin uri=file:///media/forlinx/video/1080p_60fps_h264.mp4 video-sink="waylandsink window-x=0 window-y=0" & gst-launch-1.0 playbin uri=file:///media/forlinx/video/1080p_60fps_h264.mp4 video-sink="waylandsink window-x=1024 window-y=0 window-height=800 window-width=1280" & gst-launch-1.0 playbin uri=file:///media/forlinx/video/1080p_60fps_h264.mp4 video-sink="waylandsink window-x=2304 window-y=0 window-height=1080 window-width=1920"
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/27181473/1719453689104-c062dee1-50f7-47a4-b9d8-bbc5e5d7c948.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-triple-display/1719453689104_c062dee1_50f7_47a4_b9d8_bbc5e5d7c948.jpeg)

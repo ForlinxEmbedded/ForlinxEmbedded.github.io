@@ -45,11 +45,11 @@ The archive exists in three paths: `out` is the output file, `device/google` is 
 
 To replace the animated logo, use a tool to convert the animation into individual `.png` frames, create a folder named `part0`, and place the numbered PNG images in order inside it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719647137884-ed508640-756c-4cdd-98fc-d07282998a56.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mp-android11-boot-animation/1719647137884_ed508640_756c_4cdd_98fc_d07282998a56.png)
 
 For a static display, put only one `.png` image in `part0`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719647138135-a1af1064-b08f-4ccd-9300-151374df731f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mp-android11-boot-animation/1719647138135_a1af1064_b08f_4ccd_9300_151374df731f.png)
 
 2. Create a text file named `desc.txt` with the following content:
 
@@ -64,7 +64,7 @@ Line 2: `p` stands for play; the first number `0` means loop continuously, `1` m
 
 3. Compress `part0` and `desc.txt` using RAR and name the archive `bootanimation.zip`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719647138355-5ecb5b0c-9b3b-4666-8d6b-70a43ab2c7c5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mp-android11-boot-animation/1719647138355_5ecb5b0c_9b3b_4666_8d6b_70a43ab2c7c5.png)
 
 ## 1.3 Replacing and Building
 

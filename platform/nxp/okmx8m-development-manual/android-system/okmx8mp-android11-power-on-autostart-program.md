@@ -32,7 +32,7 @@ Open the application to be autostarted in Android Studio and modify `manifests/A
 android:sharedUserId="android.uid.system"
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719646804922-c39d2590-5951-4685-ba90-68e7b0f739e9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mp-android11-power-on-autostart-program/1719646804922_c39d2590_5951_4685_ba90_68e7b0f739e9.png)
 
 Add:
 
@@ -41,7 +41,7 @@ Add:
 <category android:name="android.intent.category.DEFAULT" />
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719646805204-e2a6634d-629e-4561-8e6f-9d63362b351d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mp-android11-power-on-autostart-program/1719646805204_e2a6634d_629e_4561_8e6f_9d63362b351d.png)
 
 Add a signature file to the application and build the APK.
 

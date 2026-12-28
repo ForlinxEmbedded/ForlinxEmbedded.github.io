@@ -180,4 +180,4 @@ static const struct drm_display_mode drm_dmt_modes[] = {
 
 Driver path: `OK8MP-linux-sdk/OK8MP-linux-kernel/drivers/phy/freescale/phy-fsl-samsung-hdmi.c`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719453671769-de2d55bf-a641-41d3-b987-8294e41a53f9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-hdmi-fixed-custom-resolution/1719453671769_de2d55bf_a641_41d3_b987_8294e41a53f9.png)

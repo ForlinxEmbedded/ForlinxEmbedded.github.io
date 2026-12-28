@@ -36,7 +36,7 @@ Download address:
 https://github.com/libts/tslib/releases
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392896964-61238764-464a-4dec-8036-15be35513dac.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/touch/okmx8mp-linux5-4-70-porting-tslib/1719392896964_61238764_464a_4dec_8036_15be35513dac.png)
 
 ### 1.2 Copying to the Virtual Machine and Extracting
 
@@ -64,7 +64,7 @@ forlinx@ubuntu:~/work/tslib/tslib-1.21$ . /opt/fsl-imx-xwayland/5.4-zeus/environ
 forlinx@ubuntu:~/work/tslib/tslib-1.21$ ./configure --host=aarch64-poky-linux --prefix=
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392897169-2e64bbce-3d5f-4886-b0d6-055185112444.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/touch/okmx8mp-linux5-4-70-porting-tslib/1719392897169_2e64bbce_3d5f_4886_b0d6_055185112444.png)
 
 ### 2.3 Building tslib
 
@@ -72,7 +72,7 @@ forlinx@ubuntu:~/work/tslib/tslib-1.21$ ./configure --host=aarch64-poky-linux --
 forlinx@ubuntu:~/work/tslib/tslib-1.21$ make & make install DESTDIR=$PWD/tmp
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392897632-ff67ec56-d336-40b7-bcc2-132d36190c0a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/touch/okmx8mp-linux5-4-70-porting-tslib/1719392897632_ff67ec56_d336_40b7_bcc2_132d36190c0a.png)
 
 ### 2.4 Copying All Files in `tmp` to the Development Board After `make`
 
@@ -82,7 +82,7 @@ forlinx@ubuntu:~/work/tslib/tslib-1.21$ make & make install DESTDIR=$PWD/tmp
 forlinx@ubuntu:~/work/tslib/tslib-1.21$ sudo cp -r tmp/ /media/forlinx/boot/ -Lvr
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392897839-f6eac84a-97ff-45a3-ba6a-c11614d989a8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/touch/okmx8mp-linux5-4-70-porting-tslib/1719392897839_f6eac84a_97ff_45a3_ba6a_c11614d989a8.png)
 
 (2) Insert the USB drive into the development board, enter the USB drive directory, and run the following command:
 
@@ -98,7 +98,7 @@ root@OK8MP:/run/media/sda1# cp tmp/lib/ts /lib -fr
 
 (1) Open `/etc/ts.conf` and locate the following line:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392898062-7509149d-d96e-42c8-a85f-5c42d7aa68b2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/touch/okmx8mp-linux5-4-70-porting-tslib/1719392898062_7509149d_d96e_42c8_a85f_5c42d7aa68b2.png)
 
 If there is a `#` in front of `module_raw input`, remove it.
 

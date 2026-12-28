@@ -46,7 +46,7 @@ forlinx@ubuntu:~$ cd psplash/
 forlinx@ubuntu:~/psplash$ ls
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372500180-0098bf9d-93ea-4e07-a1e0-9e55247091f5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372500180_0098bf9d_93ea_4e07_a1e0_9e55247091f5.png)
 
 You will see a `make-image-header.sh` script, which will be used later to convert images into header files.
 
@@ -73,15 +73,15 @@ Reading state information... Done
 
 Main image `logo-1024x600.png`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372500429-de859075-2c18-4bae-b942-6a99ff68c0a5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372500429_de859075_2c18_4bae_b942_6a99ff68c0a5.png)
 
 Progress bar image `logo-bar.png`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372500704-2e4e1f6d-7714-4f92-8071-27f1afa0cb34.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372500704_2e4e1f6d_7714_4f92_8071_27f1afa0cb34.png)
 
 Copy both images into the `psplash` source directory, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372500905-17cdef82-c00c-4303-aad9-503a695f7fe9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372500905_17cdef82_c00c_4303_aad9_503a695f7fe9.png)
 
 ## 2. Creating the Logo and Progress Bar
 
@@ -92,7 +92,7 @@ forlinx@ubuntu:~/psplash$ ./make-image-header.sh logo-1024x600.png POKY
 forlinx@ubuntu:~/psplash$ ls
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372501138-315f1154-d71a-4dd3-b6ee-39a36dc37840.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372501138_315f1154_d71a_4dd3_b6ee_39a36dc37840.png)
 
 The `POKY` parameter is simply a variable passed into `logo-1024x600-img.h`; you can open the file to inspect it.
 
@@ -100,7 +100,7 @@ The `POKY` parameter is simply a variable passed into `logo-1024x600-img.h`; you
 forlinx@ubuntu:~/psplash$ vi logo-1024x600-img.h
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372501345-6c5dc38e-6c5f-4265-ae21-6a1d59f9a756.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372501345_6c5dc38e_6c5f_4265_ae21_6a1d59f9a756.png)
 
 As can be seen, the `POKY` parameter is required because this macro definition is used elsewhere.
 
@@ -111,7 +111,7 @@ forlinx@ubuntu:~/psplash$ ./make-image-header.sh logo-bar.png BAR
 forlinx@ubuntu:~/psplash$ ls
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372501552-185b8c87-204a-4bf5-8703-703557a2d322.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372501552_185b8c87_204a_4bf5_8703_703557a2d322.png)
 
 Likewise, open `logo-bar-img.h`. It must include the `BAR` parameter because this macro definition is used elsewhere.
 
@@ -119,7 +119,7 @@ Likewise, open `logo-bar-img.h`. It must include the `BAR` parameter because thi
 forlinx@ubuntu:~/psplash$ vi logo-bar-img.h
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372501741-b2898e98-9263-4d26-8282-322bcd9d884d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372501741_b2898e98_9263_4d26_8282_322bcd9d884d.png)
 
 3. Open `psplash.c` and change `#include "psplash-poky-img.h"` to `#include "logo-1024x600-img.h"`, and `#include "psplash-bar-img.h"` to `#include "logo-bar-img.h"`. The result is shown below.
 
@@ -127,7 +127,7 @@ forlinx@ubuntu:~/psplash$ vi logo-bar-img.h
 forlinx@ubuntu:~/psplash$ vi psplash.c
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372502562-d25fa61f-2fd4-45c7-bd80-e08b23a74cb1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372502562_d25fa61f_2fd4_45c7_bd80_e08b23a74cb1.png)
 
 Save and exit `psplash.c`, then return to the source directory.
 
@@ -167,7 +167,7 @@ forlinx@ubuntu:~/psplash$ vi Makefile.am
 
 The modified `Makefile.am` is shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372502776-72ceda23-4d54-4418-b215-69e6d9e35717.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372502776_72ceda23_4d54_4418_b215_69e6d9e35717.png)
 
 Save and exit `Makefile.am`, then return to the source directory.
 
@@ -211,7 +211,7 @@ aarch64-poky-linux-gcc  --sysroot=/opt/fsl-imx-xwayland/4.14-sumo/sysroots/aarch
 
 After the build completes, the `psplash` and `psplash-write` files are generated in the source directory.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372502958-9ec8394a-4b49-4bdd-afcf-ea1fb430e7ec.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372502958_9ec8394a_4b49_4bdd_afcf_ea1fb430e7ec.png)
 
 ## 3. Replacing the Factory Logo
 
@@ -232,4 +232,4 @@ root@okmx8mm:/usr/bin# sync
 
 Save and reboot; the boot animation has now been replaced. The result is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719372503352-8c75ad42-f798-4d82-b6fc-a8177d0c7fa4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mm-linux4-14-78-boot-animation/1719372503352_8c75ad42_f798_4d82_b6fc_a8177d0c7fa4.png)

@@ -52,4 +52,4 @@ background-type=scale
 
 Run `sync` to save and reboot the development board; the status bar will now be shown on the Qt desktop.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719454911076-409c9144-65f3-4f34-a6b2-65805bc2402e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/display/okmx8mp-linux5-4-70-desktop-top-status-bar/1719454911076_409c9144_65f3_4f34_a6b2_65805bc2402e.png)

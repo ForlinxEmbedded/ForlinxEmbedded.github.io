@@ -32,7 +32,7 @@ RAUC 1.6 is required, so download the Ubuntu 22.04 ISO image.
 
 Download URL: [https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/](https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629008657-3ac6bdfc-e757-43b5-bac3-71c0f5b85b64.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629008657_3ac6bdfc_e757_43b5_bac3_71c0f5b85b64.png)
 
 ## 1.2 Changing the GCC Version of the Development Environment
 
@@ -48,7 +48,7 @@ sudo gedit /etc/apt/sources.list
 deb [arch=amd64] http://archive.ubuntu.com/ubuntu focal main universe
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629008839-a09737d7-25a2-469e-b2e8-889298300441.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629008839_a09737d7_25a2_469e_b2e8_889298300441.png)
 
 ### 1.2.3 Updating the Package Sources
 
@@ -85,11 +85,11 @@ g++ --version
 
 GCC test result:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629009060-4ffb23fc-191b-41e8-9e3c-4353534ee3eb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629009060_4ffb23fc_191b_41e8_9e3c_4353534ee3eb.png)
 
 G++ test result:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629009256-ae09c0ce-3408-4a95-9a1f-96a7c9747774.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629009256_ae09c0ce_3408_4a95_9a1f_96a7c9747774.png)
 
 ## 1.3 Installing the RAUC Tool
 
@@ -97,7 +97,7 @@ G++ test result:
 sudo apt install rauc
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629009440-14b5a917-772e-497f-9ad2-550de0e87cef.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629009440_14b5a917_772e_497f_9ad2_550de0e87cef.png)
 
 ## 2. Source Code Configuration
 
@@ -194,7 +194,7 @@ Delete the original content and add only:
 /dev/mmcblk2 0x400000 0x2000
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629013447-68ff53bf-ecae-48a2-828b-4e5e2a67b162.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629013447_68ff53bf_ecae_48a2_828b_4e5e2a67b162.png)
 
 ### 2.3.2 Modifying the RAUC Configuration File
 
@@ -204,7 +204,7 @@ Delete the original content and add only:
 gedit system.conf
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629013676-cb932902-57c1-4f3a-904a-d31594dae9d1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629013676_cb932902_57c1_4f3a_904a_d31594dae9d1.png)
 
 > **Note: Make sure `compatible` matches the update bundle and the partition contents are correct.**
 
@@ -216,7 +216,7 @@ forlinx@ubuntu:~/OK8MP-linux-sdk$ gedit tools/fakeroot.fs
 
 This part of the script must be commented out:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629013873-6e3fe35f-d3d4-4d7c-bf35-d080c0fd53e3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629013873_6e3fe35f_d3d4_4d7c_bf35_d080c0fd53e3.png)
 
 ### 2.3.4 Modifying the Mount Configuration File
 
@@ -231,7 +231,7 @@ Modify `OK8MP-linux-fs/rootfs/etc/fstab` as follows:
 /dev/mmcblk2p4    /run/media/mmcblk2p4  auto       defaults,sync,noauto  0   0
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629014087-9b4d612f-3a19-442b-8adb-964788144725.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629014087_9b4d612f_3a19_442b_8adb_964788144725.png)
 
 > **Note: This prevents automatic partition mounting by services, which would otherwise cause a "partition already mounted" error during upgrade.**
 
@@ -267,7 +267,7 @@ forlinx@ubuntu:~/rauc$ mkdir bundle
 forlinx@ubuntu:~/rauc$ tar -xvf key.tar.bz2
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629018508-b7a0c939-d6b0-4fd8-bc39-61ec4b29f00b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629018508_b7a0c939_d6b0_4fd8_bc39_61ec4b29f00b.png)
 
 ### 3.3 Creating the Update Bundle Configuration File
 
@@ -326,7 +326,7 @@ forlinx@ubuntu:~/rauc$ ./run.do_bundle.sh
 
         The `bundle.raucb` update bundle is generated in the `build` folder.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629018723-1747a072-d47e-4e11-8a0b-df7817920a07.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629018723_1747a072_d47e_4e11_8a0b_df7817920a07.png)
 
 **Note:** Transfer `bundle.raucb` to the ext4 partition of the development board to avoid permission issues.
 
@@ -340,7 +340,7 @@ root@OK8MP:~# rauc info bundle.raucb
 
 1. Check the archive information
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629024540-060d010b-b3e9-4a09-aa31-51020a2292a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629024540_060d010b_b3e9_4a09_aa31_51020a2292a4.png)
 
 2. Check the system status
 
@@ -348,7 +348,7 @@ root@OK8MP:~# rauc info bundle.raucb
 root@OK8MP:~# rauc status
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629024761-a47144ed-2a19-468a-80bd-0c13afdf3263.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629024761_a47144ed_2a19_468a_80bd_0c13afdf3263.png)
 
 3. Upgrade the system
 
@@ -356,7 +356,7 @@ root@OK8MP:~# rauc status
 root@OK8MP:~# rauc install bundle.raucb
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629024956-cacf5c25-6e56-487b-bd06-3126f6758b3b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629024956_cacf5c25_6e56_487b_bd06_3126f6758b3b.png)
 
 ## 4.2 Switching the Boot Partition
 
@@ -380,7 +380,7 @@ root@OK8MP:~# reboot
 root@OK8MP:~# rauc status
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719629025175-2ca28e70-5148-489c-aaea-98048e938983.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/other/okmx8mp-linux5-4-70-ota-system-upgrade/1719629025175_2ca28e70_5148_489c_aaea_98048e938983.png)
 
 ## 5. Rolling Back the Version
 

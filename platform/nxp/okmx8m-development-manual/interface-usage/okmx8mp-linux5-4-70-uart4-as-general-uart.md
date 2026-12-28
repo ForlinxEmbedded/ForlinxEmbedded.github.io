@@ -34,20 +34,20 @@ forlinx@ubuntu:~/imx8mp/OK8MP-linux-sdk$ vi OK8MP-linux-kernel/arch/arm64/boot/d
 
 2. Add UART4 by following the UART3 configuration:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391489375-6fddadc8-8bf2-4eca-b8a9-f294a750ebd2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-uart4-as-general-uart/1719391489375_6fddadc8_8bf2_4eca_b8a9_f294a750ebd2.png)
 
 3. Add the pin configuration for UART4:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391489549-aeb8a10e-ef54-4ec1-b46c-2c732440281a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-uart4-as-general-uart/1719391489549_aeb8a10e_ef54_4ec1_b46c_2c732440281a.png)
 
 4. After completing the modifications, build and flash the image, then boot the board. The UART4 device node **`ttymxc3`** will be created under `/dev/`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391489736-ad20e73f-2d2d-4f36-8501-cb61688e47c2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-uart4-as-general-uart/1719391489736_ad20e73f_2d2d_4f36_8501_cb61688e47c2.png)
 
 ## 1.2 Serial Port Test
 
 On the i.MX8MP, both UART4 and UART2 are routed to the same Type-C port, so verification can be performed from a PC using the SerialTool utility:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719391489945-924958d2-6b20-4dec-8b2c-168410654f6e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-uart4-as-general-uart/1719391489945_924958d2_6b20_4dec_8b2c_168410654f6e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392550744-818d5e4d-3eb8-4b17-9c10-89a77b833adc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/interface-usage/okmx8mp-linux5-4-70-uart4-as-general-uart/1719392550744_818d5e4d_3eb8_4b17_9c10_89a77b833adc.png)

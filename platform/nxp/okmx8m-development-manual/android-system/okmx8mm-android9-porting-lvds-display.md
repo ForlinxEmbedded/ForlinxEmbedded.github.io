@@ -54,17 +54,17 @@ forlinx@ubuntu:~/imx8mm/OK8MM-android-source$ vi vendor/nxp-opensource/kernel_im
 
 Inside the driver, display parameters are distinguished by the matched `data` value. The `data` values corresponding to different `compatible` entries are as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552638838-726f495d-6fa0-459d-8503-6bc7a43acc73.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552638838_726f495d_6fa0_459d_8503_6bc7a43acc73.png)
 
 Because we use custom mode, modify the data in the structure shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552639071-00d44b85-a0bf-4406-bd66-618c398370bb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552639071_00d44b85_a0bf_4406_bd66_618c398370bb.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552639248-3d06fa59-3cf0-481d-b525-215fcaf90ea9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552639248_3d06fa59_3cf0_481d_b525_215fcaf90ea9.png)
 
 The calculation method for the data shown is defined as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552639459-20429314-b5dd-4b28-9b10-ab35e993a248.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552639459_20429314_b5dd_4b28_9b10_ab35e993a248.png)
 
 The additions in the parameters above are: `back`
 
@@ -74,7 +74,7 @@ The additions in the parameters above are: `back`
 
 Modified panel parameters:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552639664-7ca3260d-812b-4e77-8176-483d5ec435e0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552639664_7ca3260d_812b_4e77_8176_483d5ec435e0.png)
 
 2. Make the following modification in `lt8912.h`:
 
@@ -82,7 +82,7 @@ Modified panel parameters:
 forlinx@ubuntu:~/imx8mm/OK8MM-android-source$ vi vendor/nxp-opensource/kernel_imx/drivers/gpu/drm/bridge/lt8912.h
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552639873-526cbcd8-b7e6-413c-9200-9dbef36c59af.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552639873_526cbcd8_b7e6_413c_9200_9dbef36c59af.png)
 
 Add the command shown in the red box.
 
@@ -94,13 +94,13 @@ forlinx@ubuntu:~/imx8mm/OK8MM-android-source$ vi vendor/nxp-opensource/kernel_im
 
 Under `i2c4` there is a node as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552640093-f3acaf21-9368-4303-9543-2e2907df2ad5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552640093_f3acaf21_9368_4303_9543_2e2907df2ad5.png)
 
 Modify all panel parameters here according to the newly ported LVDS panel.
 
 If the device tree does not contain the section shown above, add it to the original `lt8912_bridge`, replace the original configuration, and change the `panel` in the `mipi_dsi` node as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552640320-7daa6380-24cd-464d-b316-56ed4a808c7f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552640320_7daa6380_24cd_464d_b316_56ed4a808c7f.png)
 
 ## 1.3 Modifying the DSI Driver in the Kernel
 
@@ -112,13 +112,13 @@ Make the following changes to `sec-dsim.c`:
 
 + **Note: These changes are provided as a patch: [sec.patch](https://forlinx-book.yuque.com/attachments/yuque/0/2024/patch/43555360/1727062266852-ce30554d-b829-4c13-a578-386e25c0e73e.patch).**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552640582-5ce9c334-018f-407d-a3be-5a1a0e0e8f56.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552640582_5ce9c334_018f_407d_a3be_5a1a0e0e8f56.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552640764-670c3fe1-d10d-45af-812c-cea69d77874c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552640764_670c3fe1_d10d_45af_812c_cea69d77874c.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552641006-63efaa4f-93d8-4422-9212-ca8405ed4ccf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552641006_63efaa4f_93d8_4422_9212_ca8405ed4ccf.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552641243-dd5f4551-add7-473d-9998-91579261fef2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552641243_dd5f4551_add7_473d_9998_91579261fef2.png)
 
 ## 1.4 Adding PMS
 
@@ -138,7 +138,7 @@ forlinx@ubuntu:~/imx8mm/OK8MM-android-source$ vi vendor/nxp-opensource/kernel_im
 
 Add the calculated values at the location shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552641451-e14bcd0a-5a4c-4f23-a395-56e703a00b54.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552641451_e14bcd0a_5a4c_4f23_a395_56e703a00b54.png)
 
 ## 1.5 Adding Hpar
 
@@ -146,11 +146,11 @@ The file modified in this step is still `OK8MM-android-source/vendor/nxp-opensou
 
 Add the parameters you calculated at the location shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552641651-44e47a62-de36-4df4-a1cc-26333dacbe0f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552641651_44e47a62_de36_4df4_a1cc_26333dacbe0f.png)
 
 + **Note: The meanings of the values filled in above can be found below:**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552641862-46732b66-8e1e-469f-af9a-67b7035a1fb1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552641862_46732b66_8e1e_469f_af9a_67b7035a1fb1.png)
 
 + **name**: resolution; in this document `name=1024x768`
 + **vrefresh**: refresh rate; here `vf=60`
@@ -169,7 +169,7 @@ Modify the location shown in the figure and add your own panel parameters:
 forlinx@ubuntu:~/imx8mm/OK8MM-android-source$ vi vendor/nxp-opensource/imx/display/display/KmsDisplay.cpp
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719552642065-084f7662-b7ec-43c7-990c-54847ed91138.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mm-android9-porting-lvds-display/1719552642065_084f7662_b7ec_43c7_990c_54847ed91138.png)
 
 Add your panel parameters at the last line of this function and change the value in the red box above to `18`.
 

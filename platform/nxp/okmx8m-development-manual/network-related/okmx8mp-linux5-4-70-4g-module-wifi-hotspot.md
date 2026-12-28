@@ -32,7 +32,7 @@ To create a hotspot with the 4G module, first establish a 4G dial-up connection 
 
 Because the network node created by the 4G module is `usb0`, change the corresponding part of the `/usr/bin/fltest_hostapd.sh` script to `usb0`, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719453577550-273a834c-c391-4812-afe9-8d8f86587ac5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/network-related/okmx8mp-linux5-4-70-4g-module-wifi-hotspot/1719453577550_273a834c_c391_4812_afe9_8d8f86587ac5.png)
 
 Use `iptables` to forward the network from `usb0` to Wi-Fi.
 

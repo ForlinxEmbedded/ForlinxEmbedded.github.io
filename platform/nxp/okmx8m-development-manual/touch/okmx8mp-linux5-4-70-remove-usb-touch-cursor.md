@@ -87,7 +87,7 @@ B: MSC=10
 
 2. Once the device name recognized as a mouse event is known to be `ILITEK ILITEK-TP Mouse`, add the content shown in the red box to the driver source file `/home/forlinx/work/OK8MP-linux-sdk/OK8MP-linux-kernel/drivers/input/evdev.c` at the location shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719392901571-5d6d5330-e926-41c0-9485-1a5a64562d3a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/touch/okmx8mp-linux5-4-70-remove-usb-touch-cursor/1719392901571_5d6d5330_e926_41c0_9485_1a5a64562d3a.png)
 
 + **Note: `strncmp` compares strings and filters out events whose name contains the specified keyword. Refer to https://jingyan.baidu.com/article/636f38bb5cb6e897b9461042.html for usage details.**
 

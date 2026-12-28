@@ -298,7 +298,7 @@ The procedure is the same as the full-package upgrade; follow 2.3.1.
 
 1. If an incremental upgrade does not succeed, check `logcat -s update_engine` for `Update successfully applied, waiting to reboot`. If not present, check whether the log contains the information shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/27181473/1719646608403-8b2ada68-c7b7-4304-a029-a1455098c531.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx8m-development-manual/android-system/okmx8mp-android11-ota-upgrade/1719646608403_8b2ada68_c7b7_4304_a029_a1455098c531.png)
 
 **Cause:**
 
