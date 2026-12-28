@@ -38,6 +38,8 @@ html_logo = '_static/forlinx-logo.png'
 html_favicon = '_static/forlinx.png'
 html_theme_options = {
     'logo_only': True,
+    'collapse_navigation': False,
+    'navigation_depth': 2,
 }
 
 html_css_files = [
