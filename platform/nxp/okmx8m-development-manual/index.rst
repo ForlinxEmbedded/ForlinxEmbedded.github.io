@@ -21,17 +21,9 @@ DEVELOPMENT MANUAL
 
 .. toctree::
    :caption: DEVELOPMENT MANUAL
-   :maxdepth: 3
+   :maxdepth: 2
 
-   interface-usage/index
-   network-related/index
-   touch/index
-   display/index
-   file-system-related/index
-   development-environment-and-source-compilation/index
-   tool-porting-and-usage/index
-   m-core-related/index
-   other/index
+   linux-qt-system/index
    android-system/index
 
 ===========

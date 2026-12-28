@@ -3,7 +3,7 @@ Android System
 
 .. toctree::
    :caption: Android System
-   :maxdepth: 2
+   :maxdepth: 1
 
    okmx8mm-android9-porting-lvds-display
    okmx8mp-android11-boot-animation
