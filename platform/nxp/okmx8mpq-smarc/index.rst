@@ -33,6 +33,15 @@ SOFTWARE
    OK-MX8MPQ-SMARC_Linux_User_Compilation_Manual
 
 
+DEVELOPMENT MANUAL
+------------------
+
+.. toctree::
+   :caption: DEVELOPMENT MANUAL
+   :maxdepth: 2
+
+   OKMX8M Series Development Manual <https://docs.forlinx.net/nxp/okmx8m-development-manual/index.html>
+
 ===========
 Contact Us
 ===========

@@ -49,6 +49,15 @@ APPLICATION NOTE
 
 
 
+DEVELOPMENT MANUAL
+------------------
+
+.. toctree::
+   :caption: DEVELOPMENT MANUAL
+   :maxdepth: 2
+
+   OKMX8M Series Development Manual <https://docs.forlinx.net/nxp/okmx8m-development-manual/index.html>
+
 ===========
 Contact Us
 ===========
