@@ -10,9 +10,7 @@ Android System
    okmx8mp-android11-ota-upgrade
    okmx8mp-android11-power-on-autostart-program
 
-===========
-Contact Us
-===========
+**Contact Us**
 
 If you have any questions, please contact us at:
 

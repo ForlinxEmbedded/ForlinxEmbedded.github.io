@@ -16,9 +16,7 @@ Linux+Qt System
    ../m-core-related/index
    ../other/index
 
-===========
-Contact Us
-===========
+**Contact Us**
 
 If you have any questions, please contact us at:
 
