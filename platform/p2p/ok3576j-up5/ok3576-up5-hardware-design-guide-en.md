@@ -300,7 +300,7 @@ At the LGA differential pad locations on the carrier board, cut out the referenc
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3588j-up5/ok3588j-up5-hardware-design-guide-en/1796864826985_a39d9169_00c6_4831_8d85_9900afae04af.jpg)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/12459611/1798185458992-72310f48-a704-4612-94e5-1cf3f33fa787.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-hardware-design-guide-en/1798185458992_72310f48_a704_4612_94e5_1cf3f33fa787.png)
 
 Single-ended 50 Ω impedance traces need at least 2.5 W clearance to avoid crosstalk.
 

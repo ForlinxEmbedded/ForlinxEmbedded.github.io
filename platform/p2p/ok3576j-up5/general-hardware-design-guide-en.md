@@ -30,7 +30,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 1. nRESET is active low. **Do not add a pull-up resistor on the carrier board (an unpowered 3.3 V rail has relatively low impedance and may hold the reset line low, trapping the board in a boot loop); the high level is provided internally by the SoM.**
 2. Add a reset button on the carrier board that pulls nRESET to ground when pressed. Add a TVS diode in parallel and reserve space for a filter capacitor:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46226940/1795505381760-66e4bc24-fc94-4ed3-9a60-fb995ea5ed94.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/general-hardware-design-guide-en/1795505381760_66e4bc24_fc94_4ed3_9a60_fb995ea5ed94.png)
 
 3. Route the reset trace away from switching regulator inductors and high-speed clock signals to avoid false resets caused by interference.
 
@@ -110,7 +110,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 1. Some UARTs are in a 1.8 V power domain; match voltage levels with external devices.
 2. Add reverse-leakage protection to TTL serial peripherals using the circuit shown below: a powered external device can feed current backward through TX/RX into the SoM, causing the PMIC leakage detection to block power-on.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46226940/1791595149450-fd4e9720-fd0c-4eeb-947e-f972eeb0104b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/general-hardware-design-guide-en/1791595149450_fd4e9720_fd0c_4eeb_947e_f972eeb0104b.png)
 
 3. RS485 is half-duplex and requires DE/RE transmit/receive control pins. Reserve a 120 Ω termination resistor on the bus (compatible with a 0 Ω pad plus jumper cap). Add pull-up/pull-down resistors on the A/B lines to keep the idle differential voltage > 200 mV. Common ground between nodes is recommended to reduce common-mode interference.
 4. UARTs can be 3-wire, 4-wire, 5-wire, or 8-wire. Follow the pin definition table when designing hardware, and bring out flow-control pins CTS/RTS as needed.
@@ -208,11 +208,11 @@ Single-ended signal impedance: 50 Ω ± 10%. Differential impedance requirements
 7. When a high-speed trace changes layers across a plane split, place a bridging capacitor (in the nF range) close to the via.
 8. Left and right turns of a differential pair must be consistent, and transitions into and out of pads and vias must be symmetric, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46226940/1791595149794-db162091-e724-4759-aa4c-88fcdca4e106.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/general-hardware-design-guide-en/1791595149794_db162091_e724_4759_aa4c_88fcdca4e106.png)
 
 9. When serpentine tuning is needed, keep the width of the corner segment at least equal to the trace width. If this is unavoidable, make sure the trace width and clearance at the corners still meet the design rules, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/46226940/1791595150176-8a40e8c6-4dd7-40b0-87f5-0ef0ec2509f4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/general-hardware-design-guide-en/1791595150176_8a40e8c6_4dd7_40b0_87f5_0ef0ec2509f4.png)
 
 10. Run a DRC check after routing is complete.
 
