@@ -53,6 +53,8 @@ HARDWARE
    :maxdepth: 2
 
    OK3576-UP5_User_Hardware_Manual
+   ok3576-up5-hardware-design-guide-en
+   general-hardware-design-guide-en
 
 
 Demo Manuals
