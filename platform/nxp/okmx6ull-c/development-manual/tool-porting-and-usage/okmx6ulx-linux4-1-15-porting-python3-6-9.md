@@ -128,4 +128,4 @@ Set the environment variables:
 
 Run a test:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718865137725-b7185f31-25c4-4290-b7e6-b1a35c0ed23f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-porting-python3-6-9/1718865137725_b7185f31_25c4_4290_b7e6_b1a35c0ed23f.png)

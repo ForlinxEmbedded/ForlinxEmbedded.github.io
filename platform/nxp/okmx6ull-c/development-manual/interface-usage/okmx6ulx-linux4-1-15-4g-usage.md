@@ -255,7 +255,7 @@ The following is a local AT command log; note the APN and user in the log:
 
 The network adapter UI properties are configured as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042174991-4b73c9b0-291a-417b-a648-fb080d796dd2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1722042174991_4b73c9b0_291a_417b_a648_fb080d796dd2.png)
 
 Note: If no SIM card is inserted, or the module fails to register on the network after inserting a SIM card, this properties UI may not be visible in the system.
 
@@ -263,13 +263,13 @@ Note: If no SIM card is inserted, or the module fails to register on the network
 
 > Confirm that the module driver is installed. After successful installation, the following COM ports are shown in Device Manager on the PC:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042175177-89da90a6-b8d7-4973-8418-e53d2b6ec320.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1722042175177_89da90a6_b8d7_4973_8418_e53d2b6ec320.png)
 
 `Quectel USB AT Port` is the port used to send the AT commands above.
 
 Qcom is a portable tool; double-click `QCOM_V1.6.exe` to open it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042175595-bf36f042-9ad1-47cc-a051-61391fd08289.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1722042175595_bf36f042_9ad1_47cc_a051_61391fd08289.png)
 
 1. Select the port corresponding to `Quectel USB AT Port`;
 2. Open the serial port;
@@ -288,7 +288,7 @@ Run `udevadm info -a -p /sys/bus/usb-serial/devices/ttyUSB0` to view the attribu
 
 As shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042495587-63a35f8d-3514-49ef-96f1-fade2bf3e044.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1722042495587_63a35f8d_3514_49ef_96f1_fade2bf3e044.png)
 
 Take the two identifiers in the highlighted boxes above as the flags for recognizing the virtual serial ports.
 
@@ -296,7 +296,7 @@ Create a new rule file: `touch /etc/udev/rules.d/r-imx6ul-usb.rules`
 
 Write the rule into the rule file
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042495835-2daf948e-4dd5-42f6-9d46-2ab62ba61c01.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1722042495835_2daf948e_4dd5_42f6_9d46_2ab62ba61c01.png)
 
 Save and exit
 
@@ -304,7 +304,7 @@ Run `reboot` to restart
 
 You can see the new link points
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042496039-4f7f5b5f-7568-4f8f-8509-3a797b133f27.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1722042496039_4f7f5b5f_7568_4f8f_8509_3a797b133f27.png)
 
 ## 4. Sharing 4G Data with a WiFi AP
 
@@ -467,13 +467,13 @@ echo AT+CGDCONT=,,\"cmnet\",,> /dev/ttyUSB2
 
 First obtain the VID and PID of the module: after inserting the module and powering on the board, run `lsusb` to query the USB device VID and PID, for example as shown below (if nothing is shown, check the hardware power supply or reset pin):
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43555360/1773797820775-e6fea75b-1579-484a-9072-450d8acb6c3e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1773797820775_e6fea75b_1579_484a_9072_450d8acb6c3e.png)
 
 The queried VID is `2c7c` and the PID is `0900`.
 
 Open `drivers/usb/serial/option.c` in the kernel source and add the entry at the following location:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43555360/1773797987944-afebe57a-61f2-448c-aa2f-ec2068b0d8c0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-4g-usage/1773797987944_afebe57a_61f2_448c_aa2f_ec2068b0d8c0.png)
 
 After adding it, recompile and flash the kernel; the corresponding `ttyUSB` nodes appear under `/dev`.
 

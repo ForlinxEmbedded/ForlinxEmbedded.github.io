@@ -28,7 +28,7 @@ This document describes how to add a partition to NAND on the OKMX6ULL-S develop
 
 1. Taking a 256 MB NAND module as an example, modify the device tree file `arch/arm/boot/dts/okmx6ull-s-nand.dts`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722074175943-6470ead9-587a-40a6-abc7-b102cf5392c8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/development-environment-and-source-compilation/okmx6ulx-linux4-1-15-nand-partition-resize/1722074175943_6470ead9_587a_40a6_abc7_b102cf5392c8.png)
 
 Note that the first value of `reg` is the start address of the partition, and the second value is the partition length.
 
@@ -42,10 +42,10 @@ In the modified partition layout, `nand2` (2 MB) and `nand3` (3 MB) are added, l
 
 First check the device nodes to verify that seven partition device nodes have been created.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722074196197-8ef7d906-1875-4261-98dd-34e2a4254e61.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/development-environment-and-source-compilation/okmx6ulx-linux4-1-15-nand-partition-resize/1722074196197_8ef7d906_1875_4261_98dd_34e2a4254e61.png)
 
 Create two folders, `nand2` and `nand3`, under `/mnt`:
 
 Then mount the partitions to the `nand2` and `nand3` folders in the root file system.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722074187692-f7841de9-c020-4eab-85b2-3801e0425f78.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/development-environment-and-source-compilation/okmx6ulx-linux4-1-15-nand-partition-resize/1722074187692_f7841de9_c020_4eab_85b2_3801e0425f78.png)

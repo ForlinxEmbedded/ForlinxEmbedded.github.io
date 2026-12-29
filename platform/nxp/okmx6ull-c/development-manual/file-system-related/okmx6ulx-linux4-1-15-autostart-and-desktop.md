@@ -85,7 +85,7 @@ echo "nameserver 8.8.8.8" > /etc/resolv.conf
 
 as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718855755814-4f81d081-8476-4bd7-9037-56fad6dfe3ce.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-autostart-and-desktop/1718855755814_4f81d081_8476_4bd7_9037_56fad6dfe3ce.png)
 
 Restart the board and check `/etc/resolv.conf`; you can see that the `8.8.8.8` DNS server has been written to the file.
 
@@ -125,7 +125,7 @@ sudo apt-get install libgtk2.0-dev
 
 4. Open `psplash.c`, comment out the original header file, and add a reference to the header file you generated.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718862508286-ddc90571-cc5d-44d6-84f2-16267fd6170e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-autostart-and-desktop/1718862508286_ddc90571_cc5d_44d6_84f2_16267fd6170e.png)
 
 5. Configure the cross-compilation environment
 
@@ -145,11 +145,11 @@ Modify the relevant source files to adjust the boot animation accordingly.
 
 Set the progress bar position, height, and width in the `psplash_draw_progress()` function in `psplash.c`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718862508491-28879f14-6d03-4742-8db9-7e62c47fe8da.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-autostart-and-desktop/1718862508491_28879f14_6d03_4742_8db9_7e62c47fe8da.png)
 
 Set the progress bar image position, height, and width in the `psplash_fb_draw_image()` function in `psplash.c`; comment out this part if no progress bar image is needed.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718862508724-44f6fd22-ff82-4681-809b-7513355c65d7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-autostart-and-desktop/1718862508724_44f6fd22_ff82_4681_809b_7513355c65d7.png)
 
 ## 4. Hiding the Mouse Cursor
 
@@ -161,7 +161,7 @@ Change the original `yes` to `no` as shown in the highlighted box to hide the mo
 
 To display the mouse cursor, change `no` back to `yes`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718862586697-47fc563d-34a0-4b0c-83d8-cd6325ce6fa0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-autostart-and-desktop/1718862586697_47fc563d_34a0_4b0c_83d8_cd6325ce6fa0.png)
 
 ## 5. Adding Desktop Applications
 
@@ -421,6 +421,6 @@ Add the following to the auto-start file (`/etc/rc.local`):
 /sbin/getty -n -l /home/root/login.sh 115200 ttymxc0
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722044668897-6278802b-63a9-41ec-a879-f801af136d26.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-autostart-and-desktop/1722044668897_6278802b_63a9_41ec_a879_f801af136d26.png)
 
 Save and exit, run `sync`, and reboot.

@@ -28,7 +28,7 @@ This document involves pin multiplexing and requires device tree modification. R
 
 ## 1. Using SDIO WiFi
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1722042537493-e4db52a0-d401-46ba-b403-d2f5ece236e7.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-wifi-usage/1722042537493_e4db52a0_d401_46ba_b403_d2f5ece236e7.jpeg)
 
 Before use, modify and replace the device tree. The default file is `arch/arm/boot/dts/imx6ull-14x14-evk.dts`, which is changed from:
 
@@ -152,7 +152,7 @@ Enter the plaintext password and press Enter; it is automatically saved to `wpa.
 #wpa_supplicant -Dwext -cwpa.conf -iwlan0  &
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042537742-64b4e5c7-45ca-48d8-94e2-b468fc82e6e0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-wifi-usage/1722042537742_64b4e5c7_45ca_48d8_94e2_b468fc82e6e0.png)
 
 If the WiFi module fails to connect, before reconnecting to the router, use `ps` to check whether a `wpa_supplicant -Dwext -cwpa.conf -iwlan0` process exists. If it does, kill the process and then connect to the router again.
 
@@ -163,7 +163,7 @@ If the WiFi module fails to connect, before reconnecting to the router, use `ps`
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042537954-4488a97e-69ac-4189-ad6f-b451ea30e9a5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-wifi-usage/1722042537954_4488a97e_69ac_4189_ad6f_b451ea30e9a5.png)
 
 **Step 11:** Ping an IP address or domain name with the following command:
 
@@ -171,7 +171,7 @@ If the WiFi module fails to connect, before reconnecting to the router, use `ps`
 #ping www.forlinx.com
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042538148-ebd6a69a-666a-4a5c-b216-b52dcd234091.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-wifi-usage/1722042538148_ebd6a69a_666a_4a5c_b216_b52dcd234091.png)
 
 **Step 12:** Unload the module from the kernel.
 

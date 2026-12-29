@@ -110,10 +110,10 @@ Test method:
 
 Locate the `GPIO1_IO04` pin on the SoM; its pin number is 66.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043024792-12d33ef8-62ef-488e-8f6a-812bb490a74b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-pwm-usage/1722043024792_12d33ef8_62ef_488e_8f6a_812bb490a74b.png)
 
 Find where pin 66 is routed on the baseboard and measure it with an oscilloscope to check the PWM frequency.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043054594-82428775-db94-41a6-aecd-1e9158d27362.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-pwm-usage/1722043054594_82428775_db94_41a6_aecd_1e9158d27362.png)
 
 On the Forlinx 6ULL-S baseboard, this pin is routed to pin 1 of `P16`.

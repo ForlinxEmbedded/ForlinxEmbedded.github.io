@@ -90,7 +90,7 @@ Hardware: OKMX6ULL-S development board, MicroUSB cable, Windows PC
 
 Connect the USB1 port of the development board to the PC with a MicroUSB cable.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982604372-a242b710-eecd-48d2-8a3a-0eb897d7977a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982604372_a242b710_eecd_48d2_8a3a_0eb897d7977a.png)
 
 #### 2.3.2 Software Setup
 
@@ -146,7 +146,7 @@ Hardware: OKMX6ULL-S development board, MicroUSB cable, Windows PC
 
 Connect the USB1 port of the development board to the PC with a MicroUSB cable.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982755089-3508a987-d500-4e3a-905c-a318c5319130.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982755089_3508a987_d500_4e3a_905c_a318c5319130.png)
 
 #### 3.3.2 Software Setup
 
@@ -168,7 +168,7 @@ root@fl-imx6ull:~# ls /dev/ttyGS0
 
 At this point, the corresponding COM port can be found on the PC.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982762104-c4b723fb-ff81-48a6-92f9-dd070f1b1786.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982762104_c4b723fb_ff81_48a6_92f9_dd070f1b1786.png)
 
 ## 4. FAQ
 
@@ -199,19 +199,19 @@ However, on a Windows 10 PC, a serial device is detected instead of a network ad
 
 3. Open the Driver tab and select "Update Driver".
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982012631-13ab18ae-d875-465a-9466-ac59851c8e5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982012631_13ab18ae_d875_465a_9466_ac59851c8e5b.png)
 
 4. Select "Browse my computer for drivers".
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982020209-b94eef86-e893-4334-af44-9a716ec03978.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982020209_b94eef86_e893_4334_af44_9a716ec03978.png)
 
 5. Click "Browse" and select the extracted driver path.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982029747-f7fbf64a-36ce-42a8-8c14-bacee2977c14.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982029747_f7fbf64a_36ce_42a8_8c14_bacee2977c14.png)
 
 6. The driver is then updated successfully.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1733982035639-b5b435bc-c47e-4c42-a3d5-6ba0eab88e5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-usb-usage/1733982035639_b5b435bc_c47e_4c42_a3d5_6ba0eab88e5b.png)
 
 ### Attachments
 

@@ -88,6 +88,6 @@ Connect the board and the PC with an Ethernet cable and make sure they can ping 
 
 Open VNC-Viewer on the PC and enter the board's IP address; the PC displays the board's screen, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/22794272/1742778305801-9e1d2631-1ae3-4add-b411-b887a8504afe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-vnc-remote-desktop/1742778305801_9e1d2631_1ae3_4add_b411_b887a8504afe.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/22794272/1742778027633-ec9286c2-327f-4202-9887-528df1356155.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-vnc-remote-desktop/1742778027633_ec9286c2_327f_4202_9887_528df1356155.png)

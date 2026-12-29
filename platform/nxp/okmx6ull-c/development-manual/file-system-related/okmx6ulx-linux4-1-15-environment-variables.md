@@ -122,7 +122,7 @@ TFT101AB-1280x800
 
 **Completed env.txt**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863396035-de1148c7-bcf2-4811-897b-6fb6e64e3604.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-environment-variables/1718863396035_de1148c7_bcf2_4811_897b_6fb6e64e3604.png)
 
 Note: To change several environment variables at once, write each one on a new line immediately below `panel`; one environment variable per line.
 

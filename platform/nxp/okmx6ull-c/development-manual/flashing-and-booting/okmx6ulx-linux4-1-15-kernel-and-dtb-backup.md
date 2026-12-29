@@ -32,7 +32,7 @@ The OKMX6UL-C platform's 1 GB NAND Flash and eMMC Flash both include backups of 
 
 1. For eMMC:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864020320-49e2b945-b61c-410d-bc9a-317d3d462006.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/flashing-and-booting/okmx6ulx-linux4-1-15-kernel-and-dtb-backup/1718864020320_49e2b945_b61c_410d_bc9a_317d3d462006.png)
 
 Here `zImagebak` and `imx6ul-14x14-evk-c-emmc-bak.dtb` are the backed-up kernel and DTB.
 
@@ -45,7 +45,7 @@ root@imx6ulevk:~# sync
 
 Reboot the system. The partial log below shows U-Boot loading the backed-up kernel into RAM to start the Linux OS:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864020531-b0c4253a-22fa-422d-b89a-8491454ce912.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/flashing-and-booting/okmx6ulx-linux4-1-15-kernel-and-dtb-backup/1718864020531_b0c4253a_22fa_422d_b89a_8491454ce912.png)
 
 Delete `imx6ul-14x14-evk-c-emmc.dtb`, which is loaded by default at boot:
 
@@ -58,7 +58,7 @@ Reboot the system, press Space during U-Boot to enter the U-Boot menu, select `1
 
 For 1 GB NAND Flash:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864020782-eb280653-1a80-4336-8a48-2cd1b28ee1ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/flashing-and-booting/okmx6ulx-linux4-1-15-kernel-and-dtb-backup/1718864020782_eb280653_1a80_4336_8a48_2cd1b28ee1ae.png)
 
 Partitions `mtd5` and `mtd6` contain the backed-up DTB and kernel.
 
@@ -72,7 +72,7 @@ rroot@imx6ulevk:~# sync
 
 Reboot the system. The partial log below shows U-Boot loading the backed-up kernel into RAM to start the Linux OS:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864021061-5d0291b2-784c-47c0-a63b-491d34d9444f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/flashing-and-booting/okmx6ulx-linux4-1-15-kernel-and-dtb-backup/1718864021061_5d0291b2_784c_47c0_a63b_491d34d9444f.png)
 
 Erase the first 512 KB of partition `mtd3`:
 

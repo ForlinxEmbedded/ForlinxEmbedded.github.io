@@ -36,28 +36,28 @@ This document involves pin multiplexing and requires device tree modification. R
 
 Find `display0`: you can see the 1024x600 resolution.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043209965-aee5090c-08ae-41b3-8dea-5a7ba621fec2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043209965_aee5090c_08ae_41b3_8dea_5a7ba621fec2.png)
 
 2. Refer to the parameters in the panel datasheet
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043210257-02c371f1-e4ec-4eb3-97e6-7c4a8c7e6e21.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043210257_02c371f1_e4ec_4eb3_97e6_7c4a8c7e6e21.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043210487-0536dec4-c58e-4025-8920-677cdb226236.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043210487_0536dec4_c58e_4025_8920_677cdb226236.png)
 
 3. Modify the display parameters in the device tree
 
    Here `clock-frequency = fframe * (hfront + hback + hsync + xres) * (vfront + vback + vsync + yres)`, where `fframe = 60`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043210692-6a4dfce5-4e58-40fb-8a9f-1eb34dbbdf20.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043210692_6a4dfce5_4e58_40fb_8a9f_1eb34dbbdf20.png)
 
 4. Compile the DTB file: refer to the Compilation Manual, compile the device tree to generate a new DTB, replace the device tree file of the same name in the flashing tool, and reflash. You will see an abnormal display during the U-Boot stage and a normal display during the kernel stage.
 5. If the screen flickers, adjust the clock or check the hardware.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043210898-c03be39d-6e1e-4f09-aaeb-a5335475ef1b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043210898_c03be39d_6e1e_4f09_aaeb_a5335475ef1b.png)
 
 Alternatively, if the display is not centered, adjust the following parameters:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043211167-c192cbc9-ff7e-4667-bf4a-f79bec57375d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043211167_c192cbc9_ff7e_4667_bf4a_f79bec57375d.png)
 
 1. Adjust LCD parameters in U-Boot
 
@@ -71,7 +71,7 @@ modify them as follows:
 
 where `pixclock = 1012 / clock_frequency`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043211384-d87eeb04-2bcb-4510-a5e9-9d949a437886.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043211384_d87eeb04_2bcb_4510_a5e9_9d949a437886.png)
 
 2. Modify the default display parameters
 
@@ -81,13 +81,13 @@ vim include/configs/mx6ullevk.h
 
 Modify the `panel` value as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722043211613-328ce45c-311e-4ba2-bf9a-8802042e7e03.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043211613_328ce45c_311e_4ba2_bf9a_8802042e7e03.png)
 
 3. Compile to generate `u-boot.imx` and replace the U-Boot for the corresponding SoM in the flashing tool (since U-Boot source code is not open source, contact Forlinx sales if modification is required).
 4. If the display is off-center, adjust the parameters. For flickering, check the clock or hardware.
 
 ## 2. LCD-to-LVDS Module
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1722043190883-545503d4-2be7-4c3e-a6e8-7416de518b62.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-display-usage/1722043190883_545503d4_2be7_4c3e_a6e8_7416de518b62.jpeg)
 
 Power on and the display works normally with touch support. Contact sales if needed.

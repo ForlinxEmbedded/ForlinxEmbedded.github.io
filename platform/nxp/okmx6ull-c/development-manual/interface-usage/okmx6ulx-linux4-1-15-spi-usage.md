@@ -26,15 +26,15 @@ This document describes how to use SPI on the OKMX6ULL-S development board. User
 
 ## 1. Using the SPI Interface
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042022664-471b9278-842d-4fc2-a5c3-3f16661aa504.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042022664_471b9278_842d_4fc2_a5c3_3f16661aa504.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042022984-a009b4fe-2ac3-4d3e-99bc-41b70a64e652.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042022984_a009b4fe_2ac3_4d3e_99bc_41b70a64e652.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042023239-622d6469-0a2d-482d-83b3-0cc3e7a1a555.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042023239_622d6469_0a2d_482d_83b3_0cc3e7a1a555.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042023428-d3c3f438-fafb-4ba3-a211-cd5dd0fb1e2c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042023428_d3c3f438_fafb_4ba3_a211_cd5dd0fb1e2c.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042023819-cd2f4ce3-84ac-451e-8121-343339da03a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042023819_cd2f4ce3_84ac_451e_8121_343339da03a4.png)
 
 The first column is the interface number, the second column is the function, the third column lists the pins that can be multiplexed to this function, and the fourth column is the pin mode.
 
@@ -82,9 +82,9 @@ pinctrl_ecspi1_cs: ecspi1_csgrp {
 
 4. Disable the previous CSI function to avoid pin multiplexing conflicts
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1725846868241-4f0331d4-4531-445c-93d0-e9b116e17882.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1725846868241_4f0331d4_4531_445c_93d0_e9b116e17882.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1725846914584-2ab9da9e-87ec-4e48-b7a7-8b131552d682.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1725846914584_2ab9da9e_87ec_4e48_b7a7_8b131552d682.png)
 
 5. Compile the device tree according to the User Compilation Manual, replace the previous `.dtb` file, and reflash.
 6. Restart the board and check whether `/dev/spidev0.0` is generated. If it exists, `ecspi1` was added successfully.
@@ -94,7 +94,7 @@ pinctrl_ecspi1_cs: ecspi1_csgrp {
 
 [spi.c](https://forlinx-book.yuque.com/attachments/yuque/0/2024/c/42702886/1735003463212-b6d796d0-4f0d-43cb-be51-f9f08512c233.c)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042024514-efa6c0e1-fde6-4bba-937b-68565e7cfbd6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042024514_efa6c0e1_fde6_4bba_937b_68565e7cfbd6.png)
 
 ## 2. SPI-to-CAN
 
@@ -106,33 +106,33 @@ Configure the `imx6ull_defconfig` file (`arch/arm/configs/imx6ull_defconfig`) as
 CONFIG_CAN_MCP251X=y
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042039078-5585331c-d950-439d-bac4-1e1acbefbdf4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042039078_5585331c_d950_439d_bac4_1e1acbefbdf4.png)
 
 2. Configure the device tree
 
 Add a `clocks` node under the root node of the device tree
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042039337-4754a093-3d65-449c-ad68-1a0c8e1f86d3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042039337_4754a093_3d65_449c_ad68_1a0c8e1f86d3.png)
 
 3. Refer to the "SPI Interface" section of the Application Note, add `ecspi2`, and change its `spidev` device to `can0: mcp2515`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042039573-3c00ef3e-f6db-41d0-8ced-6f7c7b4400ef.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042039573_3c00ef3e_f6db_41d0_8ced_6f7c7b4400ef.png)
 
 Add the `pinctrl_ecspi2`, `pinctrl_ecspi2_cs`, and `pinctrl_can` configurations
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042039791-07e5d4d7-7b19-4a34-992d-ccd16788e351.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042039791_07e5d4d7_7b19_4a34_992d_ccd16788e351.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042040073-8c6b8625-e3ee-4bd1-aa13-299e5a0a732c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042040073_8c6b8625_e3ee_4bd1_aa13_299e5a0a732c.png)
 
 4. Disable the previous CSI function to avoid pin multiplexing conflicts
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042040344-7533e650-f4db-4a68-b533-0f00147416cc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042040344_7533e650_f4db_4a68_b533_0f00147416cc.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042040542-0fb1f6c1-aa55-484f-91b6-0a9f33760395.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042040542_0fb1f6c1_aa55_484f_91b6_0a9f33760395.png)
 
 5. Disable the native `flexcan1` and `flexcan2`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042040797-ca4eb890-a4bb-4751-997c-127e5792df5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-spi-usage/1722042040797_ca4eb890_a4bb_4751_997c_127e5792df5b.png)
 
 6. Recompile the kernel and device tree, and reflash.
 7. After the `ecspi2` driver is loaded successfully, `cat /sys/bus/spi/devices/spi1.0/modalias` shows `spi:mcp2515`.

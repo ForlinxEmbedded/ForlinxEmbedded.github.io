@@ -54,7 +54,7 @@ Listening on port 2345
 3. Set an IP address in the same subnet for the virtual machine and ensure that it can ping the board IP
 4. Debugging
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1721963848822-c63ea660-a972-4789-9f1d-b46163f51793.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-gdb-usage/1721963848822_c63ea660_a972_4789_9f1d_b46163f51793.png)
 
 You can now debug as needed.
 
@@ -104,7 +104,7 @@ root@fl-imx6ull:~# ps
  1152 ttymxc0  00:00:00 ps
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1723427897632-05297eca-2fcf-428d-8a93-2ad1515c83e7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-gdb-usage/1723427897632_05297eca_2fcf_428d_8a93_2ad1515c83e7.png)
 
 3. Use `pstree -p <id>` to view the relationship between the main thread and child threads
 
@@ -114,7 +114,7 @@ test1(1149)-+-{test1}(1150)
             `-{test1}(1151)
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1723427957901-abd6f5cf-d050-42b4-a650-4bb5f6786788.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-gdb-usage/1723427957901_abd6f5cf_d050_42b4_a650_4bb5f6786788.png)
 
 4. Run `gdb test1 <id>` to enter debugging and use `bt` to view the stack
 

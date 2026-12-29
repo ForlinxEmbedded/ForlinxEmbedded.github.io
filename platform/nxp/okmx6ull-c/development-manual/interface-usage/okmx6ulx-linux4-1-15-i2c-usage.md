@@ -29,7 +29,7 @@ OKMX6ULL is configured with two I2C interfaces by default: `i2c1` and `i2c2`.
 
 You can check them under `/dev` in the system:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042072183-74175c8f-ee0d-4890-97c1-433f8da8672c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-i2c-usage/1722042072183_74175c8f_ee0d_4890_97c1_433f8da8672c.png)
 
 Here `i2c-0` corresponds to `i2c1` in the device tree, and `i2c-1` corresponds to `i2c2`.
 
@@ -120,8 +120,8 @@ int main(int argc, char* argv[])
 
 Compile it in the Linux kernel source tree (for example, `linux-4.1.15`):
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042072399-013ac44e-38c2-4605-b5b9-a255c7a7b704.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-i2c-usage/1722042072399_013ac44e_38c2_4605_b5b9_a255c7a7b704.png)
 
 Copy the compiled `i2c` executable to the board, grant execute permission, and run it. The value in the `seconds` register of the RX8010 is printed once per second.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042072623-2e6231dc-3c00-4c89-bd60-5ec4a32274ed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-i2c-usage/1722042072623_2e6231dc_3c00_4c89_bd60_5ec4a32274ed.png)

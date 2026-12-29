@@ -32,7 +32,7 @@ This document describes how to use UART on the OKMX6ULx series development board
 
 Open the pin multiplexing table in the hardware materials / user manual. From the table, `UART4_TXD` and `UART4_RXD` can be used as `uart4` pins.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724738141961-dfbfeb05-8f23-443b-adc0-ac357a3e9f7f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1724738141961_dfbfeb05_8f23_443b_adc0_ac357a3e9f7f.png)
 
 Other pins can also be multiplexed as `uart4`; all of them can be found in the pin multiplexing table.
 
@@ -48,7 +48,7 @@ Refer to [Kernel and Device Tree Modification](https://forlinx-book.yuque.com/ok
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1721977668343-866b08ae-8f2a-462c-b4b6-5ba35ad1f5d0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1721977668343_866b08ae_8f2a_462c_b4b6_5ba35ad1f5d0.png)
 
 3. Add the `pinctrl_uart4` pin multiplexing configuration
 
@@ -61,11 +61,11 @@ pinctrl_uart4: uart4grp {
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1721977668624-283f4806-4ae0-4e80-965e-5542ec1373b6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1721977668624_283f4806_4ae0_4e80_965e_5542ec1373b6.png)
 
 4. Remove or disable other places that use these two pins. Search the device tree file for `MX6UL_PAD_UART4_TX_DATA`; you can see that `i2c1` uses these two pins.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1721977669279-ffe7b659-79b5-4006-8e27-5e7fdd93519a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1721977669279_ffe7b659_79b5_4006_8e27_5e7fdd93519a.png)
 
 Therefore, disable `i2c1`.
 
@@ -84,7 +84,7 @@ Therefore, disable `i2c1`.
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1721977669561-df52ec71-49a8-4371-b230-2bb5ba8da5ca.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1721977669561_df52ec71_49a8_4371_b230_2bb5ba8da5ca.png)
 
 5. Compile and generate the DTB, then replace and flash it.
 6. Check that a `ttymxc3` node is generated under `/dev` on the development board, indicating that the driver is loaded successfully.
@@ -119,7 +119,7 @@ uart7: serial@02018000 {
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1721977669788-5737f580-1e1c-4e62-9fe1-a5948bc62021.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1721977669788_5737f580_1e1c_4e62_9fe1_a5948bc62021.png)
 
 ## 2. Using a USB-to-Serial Adapter
 
@@ -143,17 +143,17 @@ vi drivers/usb/serial/option.c
 
 Add the following two macro definitions:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1726215086364-aa2050b3-1d25-4a45-a8b3-0bd3ef98e794.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1726215086364_aa2050b3_1d25_4a45_a8b3_0bd3ef98e794.png)
 
 Add them to the USB-to-serial device:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1726215127304-a65ae051-fb78-4ce3-80d3-a366026743f7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1726215127304_a65ae051_fb78_4ce3_80d3_a366026743f7.png)
 
 3. Recompile the kernel and update it
 
 4. Test method
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1726215445833-d3ee8870-8f68-4c5f-9106-72a85a325493.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1726215445833_d3ee8870_8f68_4c5f_9106_72a85a325493.png)
 
 ## 3. Parity Check
 
@@ -205,7 +205,7 @@ Parity checking is then applied to transmitted and received data.
 
 ## 4. Mark/Space Parity
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722041280078-597648f2-284d-4232-80f4-5bb177fd16ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1722041280078_597648f2_284d_4232_80f4_5bb177fd16ae.png)
 
 The corresponding driver must be configured for 9 data bits. When the 9th bit is 0, data information is transmitted, which is space parity; when it is 1, address information is transmitted, which is mark parity.
 
@@ -235,7 +235,7 @@ newtio.c_oflag = 0;
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722041301317-00864374-8236-4c28-92c1-9c80dd201a16.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1722041301317_00864374_8236_4c28_92c1_9c80dd201a16.png)
 
 2. Add the CTS and RTS pins in the device tree
 
@@ -250,7 +250,7 @@ pinctrl_uart3: uart3grp {
         };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722041301537-440fe88b-952b-4fa9-95f4-b9a613a700b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1722041301537_440fe88b_952b_4fa9_95f4_b9a613a700b3.png)
 
 Also find other functions multiplexed on these two pins and disable them. The multiplexed function is `CAN1`; disable `can1`.
 
@@ -263,19 +263,19 @@ Also find other functions multiplexed on these two pins and disable them. The mu
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722041301745-259e71ff-ca5e-479b-a4c2-5e21b8128969.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1722041301745_259e71ff_ca5e_479b_a4c2_5e21b8128969.png)
 
 3. Recompile the device tree, replace and flash it; the resulting image supports hardware flow control.
 4. Test:
 
    a. Connection method (note: ground wires must also be connected):
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722041301965-37d286c4-5a15-4898-bbd0-687e1557b61c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1722041301965_37d286c4_5a15_4898_bbd0_687e1557b61c.png)
 
    b. Test program modification:
 
 Add `newtio.c_cflag |= CRTSCTS;` to the test program to enable flow control; in our simple test, add it here:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722041302164-5011b001-7f94-47d8-8965-ce3727d22e76.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-uart-usage/1722041302164_5011b001_7f94_47d8_8965_ce3727d22e76.png)
 
 Recompile the executable and copy it to the board for testing. During the test, you can measure the CTS pin on the transmitter: it is high when no data is being sent and low when data is being sent.

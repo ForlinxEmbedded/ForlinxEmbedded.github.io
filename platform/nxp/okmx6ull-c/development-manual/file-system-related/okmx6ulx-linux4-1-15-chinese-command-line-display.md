@@ -59,9 +59,9 @@ BusyboxSettings--->BuildOptions--->(/opt/fsl-imx-x11/4.1.15-2.0.0/sysroots/x86_6
 
 (Modify the cross-compiler path according to your own directory.)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1722045870474-841048ec-1b5c-4f5a-bd98-5e463b66124d.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-chinese-command-line-display/1722045870474_841048ec_1b5c_4f5a_bd98_5e463b66124d.jpeg)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1722045870755-89a0f2cf-c697-4282-823a-6a22d07a05b3.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-chinese-command-line-display/1722045870755_89a0f2cf_c697_4282_823a_6a22d07a05b3.jpeg)
 
 ② Add locale support in BusyBox: BusyBox Settings ---> General Configuration ---> [*] Enable locale support (system needs locale for this to work)
 
@@ -75,11 +75,11 @@ Change `(767) Range of supported Unicode characters` to `(195102) Range of suppo
 
 Why 195102? The highest Chinese character in Unicode is around U+2FA1D (195101), so a value slightly greater than that was chosen.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1722045871104-9a4af269-7e3d-4583-8441-a3a98def2809.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-chinese-command-line-display/1722045871104_9a4af269_7e3d_4583_8441_a3a98def2809.jpeg)
 
 ③ Leave other options at their defaults, keep pressing Exit, and finally save with Yes.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22794272/1722045871458-c9c580bd-668a-4884-a602-745abc783601.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-chinese-command-line-display/1722045871458_c9c580bd_668a_4884_a602_745abc783601.jpeg)
 
 4. Modify `./libbb/printable_string.c` in the BusyBox source directory. Find the following block:
 
@@ -197,10 +197,10 @@ Note: Refer to the manual for compilation and flashing steps.
 
 Chinese characters are displayed as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722045871688-1c7662a6-8650-4381-812c-788611b47396.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-chinese-command-line-display/1722045871688_1c7662a6_8650_4381_812c_788611b47396.png)
 
 Opening a file with `vi` also displays Chinese characters:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722045871897-420c7990-2fc3-455f-a39b-f3dbb15b5ffc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-chinese-command-line-display/1722045871897_420c7990_2fc3_455f_a39b_f3dbb15b5ffc.png)
 
 Note: Chinese characters entered in Windows are encoded in GB2312, while Linux terminals display UTF-8. Therefore, text in `.txt` files must be UTF-8 encoded. You can enter Chinese characters into a `.txt` file in Linux and view its content on the embedded development board.

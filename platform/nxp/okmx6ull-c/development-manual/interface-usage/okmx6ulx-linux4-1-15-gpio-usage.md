@@ -104,7 +104,7 @@ The six parameters above correspond to the offset addresses and values of three 
 
 The MUX register, named `SW_MUX_CTL_PAD_CSI_DATA01 SW MUX Control Register`, is the GPIO multiplexing register. A detailed description can be found in Chapter 32 of `IMX6ULLRM.pdf`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723624006993-878225c1-d0e0-41ec-8748-3455b31b5045.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1723624006993_878225c1_d0e0_41ec_8748_3455b31b5045.png)
 
 The register offset address is `80h`, corresponding to the first parameter of the macro definition. Bits 0–3 of this register set the pin multiplexing function; `0x5` corresponds to multiplexing the pin as GPIO.
 
@@ -112,9 +112,9 @@ The register offset address is `80h`, corresponding to the first parameter of th
 
 The PAD register, named `SW_PAD_CTL_PAD_GPIO1_IO09`, configures the electrical parameters of the GPIO pin. This register is the focus here: the MUX register mentioned earlier and the input selection register to be introduced below already have macro definitions in the kernel source that can be used directly, whereas the value of this PAD register must be set according to your requirements. A detailed description can be found in Chapter 32 of `IMX6ULLRM.pdf`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723624303269-840f612b-e3a7-4f41-9a55-d3223f80e97d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1723624303269_840f612b_e3a7_4f41_9a55_d3223f80e97d.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723624330776-15f1488f-6945-4d7e-a9d5-92865785b220.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1723624330776_15f1488f_6945_4d7e_a9d5_92865785b220.png)
 
 The meaning of each bit in this register is as follows:
 
@@ -167,13 +167,13 @@ This register is used when a peripheral requires selection of an input path, suc
 1. Check the pin multiplexing table to identify the GPIO.
 In the carrier board pin function allocation table in the hardware documentation/user manual, you can find that `CSI_DATA01` can be multiplexed as `GPIO4_IO22`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287376095-2ca505de-1c41-431f-a4d7-943292b9020a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287376095_2ca505de_1c41_431f_a4d7_943292b9020a.png)
 
 2. Find the macro definition
 
 Since `arch/arm/boot/dts/imx6ull-pinfunc.h` includes `arch/arm/boot/dts/imx6ul-pinfunc.h`, find the corresponding macro in `arch/arm/boot/dts/imx6ul-pinfunc.h` in the kernel source.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287376328-2a86c36d-c30a-4055-94ee-273d074c01f1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287376328_2a86c36d_c30a_4055_94ee_273d074c01f1.png)
 
 The specific parameters here are described in the GPIO parameter section above.
 
@@ -185,7 +185,7 @@ Add the multiplexed GPIO pin under `iomux` in the device tree as follows:
 MX6UL_PAD_CSI_DATA01__GPIO4_IO22        0x1f0b1
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287376571-3748148c-5205-47f3-8d40-8bf0454f8f40.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287376571_3748148c_5205_47f3_8d40_8bf0454f8f40.png)
 
 > Note: On the i.MX6ULL, the entire `MX6ULL_PAD_SNVS_TAMPER` pin group must be multiplexed under the `iomuxc_snvs` node.
 
@@ -193,15 +193,15 @@ MX6UL_PAD_CSI_DATA01__GPIO4_IO22        0x1f0b1
 
 Search the device tree for the pin name `MX6UL_PAD_CSI_DATA01` to check whether it is multiplexed for another function elsewhere.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287376798-b482a40a-f35f-4ab9-8a5d-5a654c8c46c9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287376798_b482a40a_f35f_4ab9_8a5d_5a654c8c46c9.png)
 
 The pin is also multiplexed as the CSI function, so the CSI function must be disabled.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287377032-f08e630e-ae31-47e8-a076-d26d1b13c412.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287377032_f08e630e_ae31_47e8_a076_d26d1b13c412.png)
 
 The `OV9650` node references the `csi` node; disable it as well.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287377284-34a1e29a-f94c-4a37-9f1f-3a2c28e2a1f4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287377284_34a1e29a_f94c_4a37_9f1f_3a2c28e2a1f4.png)
 
 5. Compile the device tree and replace it.
 
@@ -277,7 +277,7 @@ pinctrl_user: usergrp {
         };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287377500-e7b7b74d-af83-4a9f-961b-a0404f8f1c3c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287377500_e7b7b74d_af83_4a9f_961b_a0404f8f1c3c.png)
 
 2. Add a device node under the root node of the device tree; it is recommended to add it near the `leds` node
 
@@ -301,7 +301,7 @@ gpios {
     };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287377866-04dbd0cd-5a74-4349-aa36-b23b6bacf8e5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287377866_04dbd0cd_5a74_4349_aa36_b23b6bacf8e5.png)
 
 3. Resolve multiplexing conflicts
 
@@ -311,7 +311,7 @@ Refer to the previous section for resolving multiplexing conflicts; these steps 
 
 Add `gpio-user.c` from the attachment to the `drivers/gpio/` directory
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287378092-e0e3c31d-41ae-4386-b7d8-9a8d86b26f07.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287378092_e0e3c31d_41ae_4386_b7d8_9a8d86b26f07.png)
 
 Modify the `Makefile` in `drivers/gpio/`
 
@@ -321,7 +321,7 @@ obj-$(CONFIG_GPIO_USER_INTF)    += gpio-user.o
 
 Modify `Kconfig` in `drivers/gpio/`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287378350-5d52139b-4cb4-40d9-b91a-56c20c9d8705.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287378350_5d52139b_4cb4_40d9_b91a_56c20c9d8705.png)
 
 ```text
 config GPIO_USER_INTF
@@ -330,11 +330,11 @@ config GPIO_USER_INTF
         this driver for all gpio control
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287378552-03959a78-0d4b-4667-8992-3795ae3789b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287378552_03959a78_0d4b_4667_8992_3795ae3789b3.png)
 
 Run `make menuconfig` to open the graphical configuration interface and select to compile `gpio-user.c` into the kernel
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287378787-c643eb2b-a304-486a-b7bf-6e9df5ee4739.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287378787_c643eb2b_a304_486a_b7bf_6e9df5ee4739.png)
 
 4. Compile the kernel and device tree
 
@@ -401,7 +401,7 @@ Add the `gpio-input` node to the device tree
 
 Add the pin definition
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287379080-d942404f-389e-4b1c-9953-a32517cc9f93.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287379080_d942404f_389e_4b1c_9953_a32517cc9f93.png)
 
 ```text
  pinctrl_gpio_input: inputgrp {
@@ -412,13 +412,13 @@ Add the pin definition
         };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287379304-4baf5cf8-511e-4590-997f-583858972c0d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287379304_4baf5cf8_511e_4590_997f_583858972c0d.png)
 
 Remove the conflicting pin function configuration
 
 Change `okay` in `status` to `disabled` as shown in the red box below to disable the function that conflicts with `gpio-input`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287379492-b25c81df-bddc-4427-be4a-dca5d2afc0b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287379492_b25c81df_bddc_4427_be4a_dca5d2afc0b3.png)
 
 At this point, the device tree modification is complete.
 
@@ -428,7 +428,7 @@ At this point, the device tree modification is complete.
 obj-y                          += gpio-input.o
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287379707-877af9c6-711e-4376-87f5-1cd1e5d0632f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287379707_877af9c6_711e_4376_87f5_1cd1e5d0632f.png)
 
 Compile the driver into the kernel.
 
@@ -442,7 +442,7 @@ Flash the kernel and device tree to the development board.
 root@fl-imx6ull:~# ls /dev/gpio*
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287379885-7d2ab2ca-ddc1-48a9-b98d-324a4a6760a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287379885_7d2ab2ca_ddc1_48a9_b98d_324a4a6760a4.png)
 
 Check the interrupt number, the number of CPU interrupts, and the device name
 
@@ -517,6 +517,6 @@ root@fl-imx6ull:~# echo 1 > /sys/class/gpio/gpio504/value
 
 When a GPIO is configured as an output, reading its level is not supported by default. To read the current level of a GPIO used as an output, modify the following location:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1716287381209-2413f813-17ff-4cd7-9036-0baa9acb9a2c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-gpio-usage/1716287381209_2413f813_17ff_4cd7_9036_0baa9acb9a2c.png)
 
 > **Note:** This method applies only to pins in GPIO1–GPIO4, not to the entire GPIO5 (SNVS_TAMPER) pin group.

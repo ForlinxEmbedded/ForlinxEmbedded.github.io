@@ -97,4 +97,4 @@ advertise on
 Most phones support only classic Bluetooth, so an app with BLE support is required. Here NRF Connect is used; official link: [https://www.nordicsemi.com/Products/Wireless/Bluetooth-Low-Energy/Development-tools?lang=en#infotabs](https://www.nordicsemi.com/Products/Wireless/Bluetooth-Low-Energy/Development-tools?lang=en#infotabs)
 In the app, you can see a Bluetooth device named `ok-mx93` (the name is modified during Bluetooth configuration). Click CONNECT to establish the connection.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45411062/1738810047215-c77542ca-c2b3-4e5c-97ff-56e458b792ea.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux5-15-porting-ai-m62-cbs/1738810047215_c77542ca_c2b3_4e5c_97ff_56e458b792ea.png)

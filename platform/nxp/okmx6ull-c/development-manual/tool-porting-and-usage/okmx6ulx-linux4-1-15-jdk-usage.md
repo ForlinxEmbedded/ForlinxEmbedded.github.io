@@ -64,7 +64,7 @@ Enter the following command to check the Java version:
 $ java -version
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864955938-eb007f51-ea00-4fdd-b50a-b0e09ad24c87.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-jdk-usage/1718864955938_eb007f51_ea00_4fdd_b50a_b0e09ad24c87.png)
 
 ## 5. Your First Java Program
 
@@ -99,11 +99,11 @@ $ javac ArgsTest.java
 
 The following file is generated after compilation:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864956172-b2312186-f1e6-4b5c-be75-735f4974127f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-jdk-usage/1718864956172_b2312186_f1e6_4b5c_be75_735f4974127f.png)
 
 Run the test program:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864956363-cea632f4-8c7c-436c-9f2f-a08c1e8c6990.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-jdk-usage/1718864956363_cea632f4_8c7c_436c_9f2f_a08c1e8c6990.png)
 
 The result is correct.
 

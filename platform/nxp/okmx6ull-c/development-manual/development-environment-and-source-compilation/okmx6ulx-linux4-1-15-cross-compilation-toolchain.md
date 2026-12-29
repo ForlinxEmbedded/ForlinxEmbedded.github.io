@@ -41,7 +41,7 @@ The command to set the environment variables is:
 
 View the environment setup script `environment-setup-cortexa7hf-neon-poky-linux-gnueabi`; it contains the following definitions:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718865401662-423b0c8a-f478-46bb-ac4e-bee3f01b99e2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/development-environment-and-source-compilation/okmx6ulx-linux4-1-15-cross-compilation-toolchain/1718865401662_423b0c8a_f478_46bb_ac4e_bee3f01b99e2.png)
 
 This script sets environment variables such as `CC`, `CXX`, `CPP`, `AS`, and `LD`; when compiling a `.c` file, you can directly use the `$CC` command.
 

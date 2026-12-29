@@ -80,7 +80,7 @@ iface eth1 inet dhcp
 
 Remove the IP / gateway settings from it, for example, delete the following:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43558080/1723191326546-c610faac-8d15-4020-976a-c1c0ffac364f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1723191326546_c610faac_8d15_4020_976a_c1c0ffac364f.png)
 
 #### 1.2.3 Setting DNS
 
@@ -174,11 +174,11 @@ If you want a specific link to take priority for Internet access, modify the rou
 
 You can modify `/etc/sysctl.conf` and change `1` to `0` for these two fields to disable source address validation.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042157276-d52e0368-6c54-4897-bf11-1ab3c03a9469.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1722042157276_d52e0368_6c54_4897_bf11_1ab3c03a9469.png)
 
 This is the default routing table when multiple networks are connected to the board:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042157502-bb3b81c8-bf0b-4fa9-bd9c-3aa379daef2d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1722042157502_bb3b81c8_bf0b_4fa9_bd9c_3aa379daef2d.png)
 
 As shown, routes for Ethernet, 4G, and WiFi are generated automatically. When accessing the Internet, the system selects the faster gateway based on routing cache information and link speed. Linux supports setting priorities for default gateways using the `metric` parameter (hop count): when multiple default gateways exist, packets are transmitted through the interface with the lower metric.
 
@@ -200,7 +200,7 @@ route add default gw 172.16.0.1 dev eth0 metric 11
 
 Check the routing table again: `eth2` (the 4G node) has a metric of 0/10, lower than `eth0`, so packets go through 4G first.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042157818-2fa7e440-837a-42cb-ba23-d718c236f2b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1722042157818_2fa7e440_837a_42cb_ba23_d718c236f2b3.png)
 
 If you want packets to go through `wlan0` first, follow the same approach.
 
@@ -220,7 +220,7 @@ Check the routing table now: since `eth0` was adjusted earlier and `eth2` keeps 
 
 ** **
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1722042158030-9fc3ebe1-6027-4d1a-98f2-9e99ece2bf1f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1722042158030_9fc3ebe1_6027_4d1a_98f2_9e99ece2bf1f.png)
 
 ****
 
@@ -228,7 +228,7 @@ Check the routing table now: since `eth0` was adjusted earlier and `eth2` keeps 
 
 ### 4.1 Loading Bridge Support in the Kernel (Common to Linux 3.14.38 and 4.1.15; OKMX6ULL 4.1.15 Used Here)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823811529-970de761-408c-46b5-a084-47f83df4777d.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823811529_970de761_408c_46b5_a084_47f83df4777d.webp)
 
 ```text
 make menuconfig
@@ -246,13 +246,13 @@ The loading path is:
 
 Press Space to load, Enter to enter; `[*]` means built into the kernel, `[M]` means built as a module.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724828149195-9ca1478a-58d1-4f9e-8ee4-3fd4fbc5a7a7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724828149195_9ca1478a_58d1_4f9e_8ee4_3fd4fbc5a7a7.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823812337-3a60899f-2d2b-4578-8a91-b1f6b9c1b142.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823812337_3a60899f_2d2b_4578_8a91_b1f6b9c1b142.webp)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823812614-afd1b1ef-efbc-4e6d-8a4e-619ccc7188aa.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823812614_afd1b1ef_efbc_4e6d_8a4e_619ccc7188aa.webp)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823812869-3f8f18be-4179-459f-a737-f5552f608e9b.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823812869_3f8f18be_4179_459f_a737_f5552f608e9b.webp)
 
 Save and exit after modification.
 Set the environment variables and compile the kernel.
@@ -262,7 +262,7 @@ Set the environment variables and compile the kernel.
 make zImage
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823813062-65f08943-353e-4edc-bd01-874c437b7748.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823813062_65f08943_353e_4edc_bd01_874c437b7748.webp)
 
 Replace `linux-4.1.15/arch/arm/boot/zImage` on the development board. Refer to the "Flashing the System" chapter of the User Manual for updating the kernel alone.
 
@@ -274,7 +274,7 @@ Replace `linux-4.1.15/arch/arm/boot/zImage` on the development board. Refer to t
 root@fl-imx6ul:~# busybox
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823813269-178fe893-aa2a-4ef2-91b0-4fd5c7da4677.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823813269_178fe893_aa2a_4ef2_91b0_4fd5c7da4677.webp)
 
 The highlighted tools are already loaded.
 
@@ -309,14 +309,14 @@ b. Add the cross-compilation path
 () Additional LDFLAGS
 (-L/opt/fsl-imx-x11/4.1.15-2.0.0/sysroots/x86_64-pokysdk-linux/usr/lib/) Additional LDLIBS (modify the cross-compiler paths according to your installation directory)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823813521-82beb1ee-a168-49bc-9807-22f14bcf01e8.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823813521_82beb1ee_a168_49bc_9807_22f14bcf01e8.webp)
 
 c. Add the `brctl` option
 ---> Networking Utilities
 
         --->【*】brctl
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724827412084-6c3993b9-9a6b-43c6-89f3-38fcd41e6f05.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724827412084_6c3993b9_9a6b_43c6_89f3_38fcd41e6f05.png)
 
 Configure additional tools as needed.
 
@@ -331,7 +331,7 @@ make install
 
 Copy the generated `busybox` from `_install/bin` to `/bin/` on the development board. It is recommended to rename the original `busybox` first.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823813747-7576bc4d-e8db-4275-a28e-dcb33a532fe5.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823813747_7576bc4d_e8db_4275_a28e_dcb33a532fe5.webp)
 
 You can see that the `brctl` tool has been added.
 
@@ -344,7 +344,7 @@ busybox brctl addif br0 eth0
 busybox brctl addif br0 eth1
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823813956-26813215-f30b-4343-91c0-26adf4c7b2b7.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823813956_26813215_f30b_4343_91c0_26adf4c7b2b7.webp)
 
 ```text
 ifconfig eth1 down
@@ -354,7 +354,7 @@ ifconfig eth1 0.0.0.0 up
 ifconfig br0 192.168.0.1 up
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22794272/1724823814187-5047f81b-b445-4cc5-8a0f-9a0cbda58a47.png?x-oss-process=image%2Fformat%2Cwebp)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/okmx6ulx-linux4-1-15-ethernet-usage/1724823814187_5047f81b_b445_4cc5_8a0f_9a0cbda58a47.webp)
 
 Devices connected to the two network interfaces can now ping each other (they must be on the same subnet).
 

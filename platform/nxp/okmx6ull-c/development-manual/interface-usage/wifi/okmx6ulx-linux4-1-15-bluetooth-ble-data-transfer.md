@@ -63,7 +63,7 @@ The script mainly performs the following:
 
 Power on Bluetooth manually and set the alias (BlueZ 5 does not power on automatically; `Powered=True` must be set explicitly).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793086751000-08ef8520-4bb5-468c-a8a1-624e89593cc3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793086751000_08ef8520_4bb5_468c_a8a1_624e89593cc3.png)
 
 The **TX flags** are **`notify`**, with a CCC descriptor.
 
@@ -71,7 +71,7 @@ The **RX flags** are **`write`** / **`write-without-response`**, without notify 
 
 Registrations are asynchronous: avoid blocking the main loop.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793086855804-c6e69f85-03ad-437e-a790-6c13535b5d5f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793086855804_c6e69f85_03ad_437e_a790_6c13535b5d5f.png)
 
 **TX direction: FIFO + GLib I/O Watch**
 
@@ -81,11 +81,11 @@ When data is available, call `tx.send(d)`, which triggers `PropertiesChanged` an
 
 If the phone has not subscribed (`notifying=False`), `send()` prints "drop" and returns False — this is the packet-drop policy; no buffering is performed.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793087054476-8ed51872-1260-49dd-b391-12a87fc069be.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793087054476_8ed51872_1260_49dd_b391_12a87fc069be.png)
 
 **Phone writes RX → **`**WriteValue**`** → **`**log_rx**`** → appended to **`**/root/ble_rx.log**`**.**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793087279534-0f1dfed5-ed45-4e42-af52-74a2dab8f505.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793087279534_0f1dfed5_ed45_4e42_af52_74a2dab8f505.png)
 
 ## 3. Deployment Steps
 
@@ -123,19 +123,19 @@ After starting the BlueZ daemon, run `sh /root/ble/start_ble.sh` directly; the s
 
 This script also generates the data log file and the runtime log file.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793088009620-becb7fc1-2149-4383-89e6-f3e11434a570.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793088009620_becb7fc1_2149_4383_89e6_f3e11434a570.png)
 
 ## 4. Usage Demo
 
 ### 4.1 Finding Bluetooth and Connecting
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793088304740-db85088b-47a6-4e2d-8c52-6a9f074a1545.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793088304740_db85088b_47a6_4e2d_8c52_6a9f074a1545.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793088382983-be726ac4-e2cd-432c-aca9-56837ace3c95.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793088382983_be726ac4_e2cd_432c_aca9_56837ace3c95.png)
 
 ### 4.2 Subscribing to the Service in the Bluetooth App and Setting the Desired Send/Receive Format
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793088601396-7a68cebc-16f3-4d87-a3f0-3c5b04b26821.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793088601396_7a68cebc_16f3_4d87_a3f0_3c5b04b26821.png)
 
 ### 4.3 Command-Line Testing
 
@@ -145,11 +145,11 @@ This script also generates the data log file and the runtime log file.
  $ echo "hello from 6ull" > /root/ble_tx
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793089956774-e68d5f99-be4a-458d-8e9a-a521a0665373.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793089956774_e68d5f99_be4a_458d_8e9a_a521a0665373.png)
 
 #### 4.3.2 Sending Data from the Phone to the Board
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793088790705-65c51dd5-121e-405d-8179-9d90fd513c54.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793088790705_65c51dd5_121e_405d_8179_9d90fd513c54.png)
 
 Check with the following command:
 
@@ -165,7 +165,7 @@ The log records both sent and received data.
 $ cat /root/ble.log
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/67773916/1793089015415-7853ad26-8a96-409a-8b46-3bbddc0c4272.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/interface-usage/wifi/okmx6ulx-linux4-1-15-bluetooth-ble-data-transfer/1793089015415_7853ad26_8a96_409a_8b46_3bbddc0c4272.png)
 
 ## 5. File List
 

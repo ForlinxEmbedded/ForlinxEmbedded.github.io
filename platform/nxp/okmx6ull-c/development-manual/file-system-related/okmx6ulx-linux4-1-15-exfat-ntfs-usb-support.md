@@ -32,19 +32,19 @@ Note: The method below uses Linux 3.14.38 as an example; Linux 4.1.15 is similar
 The kernel needs exFAT source support. Extract `exfat.zip` from the Application Note into the kernel source `/fs` directory.
 Modify `fs/Kconfig` and add `source "fs/exfat/Kconfig"` under `source "fs/fat/Kconfig"`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864585375-73cf2080-c708-4d6f-acb2-c0d9bd65c619.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-exfat-ntfs-usb-support/1718864585375_73cf2080_c708_4d6f_acb2_c0d9bd65c619.png)
 
 Modify `fs/Makefile` and add `obj-$(CONFIG_EXFAT_FS) += exfat/` under `obj-$(CONFIG_FAT_FS) += fat/`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864585580-9e6786ab-a7d6-4ef7-b940-63ca998a8d25.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-exfat-ntfs-usb-support/1718864585580_9e6786ab_a7d6_4ef7_b940_63ca998a8d25.png)
 
 Then run `make menuconfig` in the root directory of the Linux kernel source to configure the exFAT options:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864587979-e702cdc7-b85b-4120-9608-1578f16c5bf1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-exfat-ntfs-usb-support/1718864587979_e702cdc7_b85b_4120_9608_1578f16c5bf1.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864588297-5f959348-03ea-46ab-a3d8-9c2848290f0a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-exfat-ntfs-usb-support/1718864588297_5f959348_03ea_46ab_a3d8_9c2848290f0a.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864588535-769e75b7-d548-4115-960a-39ee3a03c12b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-exfat-ntfs-usb-support/1718864588535_769e75b7_d548_4115_960a_39ee3a03c12b.png)
 
    Note: NTFS is also enabled here.
 
@@ -125,7 +125,7 @@ Insert an NTFS USB flash drive.
 
 Although it is mounted automatically, files cannot be written to it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718864591281-8567378a-4cf8-41f9-9839-4cfcbf2a1cd6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/file-system-related/okmx6ulx-linux4-1-15-exfat-ntfs-usb-support/1718864591281_8567378a_4cf8_41f9_9839_4cfcbf2a1cd6.png)
 
 Unmount it first:
 

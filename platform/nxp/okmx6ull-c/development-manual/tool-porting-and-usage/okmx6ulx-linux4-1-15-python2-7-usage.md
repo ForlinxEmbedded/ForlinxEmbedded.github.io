@@ -28,11 +28,11 @@ This document describes how to enable Python 2.7 support on the OKMX6ULL-S devel
 
 1. Enter the Linux OS and press Enter after typing `python` to start Python.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863021608-7446803d-a66c-43cf-9879-9eaf32c529e9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863021608_7446803d_a66c_43cf_9879_9eaf32c529e9.png)
 
 2. Enter the `python` command as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863021784-7f881d8b-dd68-41d0-acdf-252d66975936.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863021784_7f881d8b_dd68_41d0_acdf_252d66975936.png)
 
 Press Ctrl+D to exit Python.
 
@@ -40,7 +40,7 @@ Press Ctrl+D to exit Python.
 
 vi test.py
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863022053-2423b7a0-9829-4f37-b69b-d7602e254926.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863022053_2423b7a0_9829_4f37_b69b_d7602e254926.png)
 
 Save and exit `vi`, grant execute permission to `test.py`, and run it from the command line:
 
@@ -48,7 +48,7 @@ root@freescale ~$ python test.py
 
 The output is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863022274-a5de6f7c-cf69-4a62-ad77-8f582a990ad3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863022274_a5de6f7c_cf69_4a62_ad77_8f582a990ad3.png)
 
 ## 2. Adding Third-Party Libraries
 
@@ -56,7 +56,7 @@ One advantage of Python is that module components can be downloaded and installe
 
 [https://pypi.python.org/pypi/pip](https://pypi.python.org/pypi/pip)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863022448-5b0a3a3d-5fce-4c91-8f59-7624a136acf3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863022448_5b0a3a3d_5fce_4c91_8f59_7624a136acf3.png)
 
 Download `pip-18.1.tar.gz`, copy it to the board, and extract it:
 
@@ -71,7 +71,7 @@ $ python setup.py install
 
 The following error is caused by the missing `xmlrpclib` library, which is absent in Python 2.x. Upgrading to Python 3 resolves it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863022734-0fcdd39c-7744-4461-9b2b-647f8e2328cb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863022734_0fcdd39c_7744_4461_9b2b_647f8e2328cb.png)
 
 [http://effbot.org/downloads/#xmlrpclib](http://effbot.org/downloads/#xmlrpclib)
 
@@ -91,4 +91,4 @@ $ pip install cython -i http://pypi.douban.com/simple --trusted-host pypi.douban
 
 The following shows the installation of Cython, a C-language extension tool for Python that uses mixed types to compile Python into C modules for performance improvements. A successful installation is shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44591882/1718863022915-c84ce1dc-e3ce-4d00-91de-77800810254c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/okmx6ull-c/development-manual/tool-porting-and-usage/okmx6ulx-linux4-1-15-python2-7-usage/1718863022915_c84ce1dc_e3ce_4d00_91de_77800810254c.png)
