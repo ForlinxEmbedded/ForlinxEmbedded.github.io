@@ -39,15 +39,15 @@ The FCU1501 is an industrial embedded computer available in Standard and Expansi
 
 **DIN-rail mounting:** Use two M3×6 countersunk screws to secure the DIN-rail bracket.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716438397-bc7dabac-b056-452a-9600-71b3fdfa120f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716438397_bc7dabac_b056_452a_9600_71b3fdfa120f.png)
 
 **Side-ear mounting:** Use four M3×4 countersunk screws to secure the two mounting ears.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716438493-c3db0b5e-5802-4557-bc2f-96ab7edd5726.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716438493_c3db0b5e_5802_4557_bc2f_96ab7edd5726.png)
 
 **Top-ear (upright) mounting:** Use four M3×4 countersunk screws to secure the two mounting ears.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716438573-93315db4-8093-4309-b536-cd73f6401c1f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716438573_93315db4_8093_4309_b536_cd73f6401c1f.png)
 
 **Note:** Plugging in the terminal blocks may interfere with securing the mounting ears. Fix the mounting ears before connecting the terminal blocks.
 
@@ -82,7 +82,7 @@ The FCU1501 is an industrial embedded computer available in Standard and Expansi
 
 ### 3.1 Top Panel Interfaces
 
-![](https://cdn.nlark.com/yuque/0/2026/png/42914364/1795155650612-be532fae-2c41-468e-8f05-f94c488a6ebf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1795155650612_be532fae_2c41_468e_8f05_f94c488a6ebf.png)
 
 **Note:** The Standard version and the Expansion version have identical interfaces on this side.
 
@@ -132,11 +132,11 @@ Terminal block pinout:
 
 FCU1501 Standard version:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/42914364/1795155673903-a6de4a60-6e60-49fa-b7de-9566187746a2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1795155673903_a6de4a60_6e60_49fa_b7de_9566187746a2.png)
 
 FCU1501 Expansion version:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/42914364/1795155694659-e068ef10-3a31-4d5c-bc36-75d6cacf36e5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1795155694659_e068ef10_3a31_4d5c_bc36_75d6cacf36e5.png)
 
 **Note:** The Standard version does not have the upper row of interfaces found on the Expansion version, so the Expansion version is used as the example in this document.
 
@@ -243,7 +243,7 @@ Rated DC 12 V input; supports 9–36 V wide-range input with reverse-polarity pr
 
 | Top Terminal | Description | |
 | --- | --- | --- |
-| ![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787723690010-2147cb65-9da3-420b-a684-1b8ac7e74c2a.png) | Pin No. | Pin Description |
+| ![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787723690010_2147cb65_9da3_420b_a684_1b8ac7e74c2a.png) | Pin No. | Pin Description |
 | 1 | Power positive, DC+ | |
 | 2 | Power negative, DC- | |
 | 3 | Protective earth, PE | |
@@ -254,7 +254,7 @@ Wide-range 9–36 V power output; the output voltage equals the input voltage, a
 
 | Top Terminal | Description | |
 | --- | --- | --- |
-| ![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716440462-28a02078-cf6b-4727-a75c-8132008c7416.png) | Pin No. | Pin Description |
+| ![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716440462_28a02078_cf6b_4727_a75c_8132008c7416.png) | Pin No. | Pin Description |
 | 1 | Power positive, DC+ | |
 | 2 | Power negative, DC- | |
 
@@ -266,11 +266,11 @@ Wide-range 9–36 V power output; the output voltage equals the input voltage, a
 Overall dimensions
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716440565-52b47cca-20db-4de0-8f3a-e4d956a477e4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716440565_52b47cca_20db_4de0_8f3a_e4d956a477e4.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716440770-057688a7-3afe-4661-b3b9-aab037dae1f9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716440770_057688a7_3afe_4661_b3b9_aab037dae1f9.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716440961-cb363f71-0e6a-4c14-91d4-7c568a213bfb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716440961_cb363f71_0e6a_4c14_91d4_7c568a213bfb.png)
 
 ## 6. Complete-Unit Power Consumption
 
@@ -284,7 +284,7 @@ Overall dimensions
 
 ## 7. Precautions and Maintenance
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45205328/1787716441097-b8469cb0-206c-4019-a9b3-cd44e4e40b5f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/embedded-pc/fcu1501/fcu1501_installation_and_user_manual-en/1787716441097_b8469cb0_206c_4019_a9b3_cd44e4e40b5f.png)
 
 **1. Precautions**
 
