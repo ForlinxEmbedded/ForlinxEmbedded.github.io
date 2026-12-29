@@ -19,10 +19,8 @@ This document mainly applies to the Linux 4.1.15 operating system on the Forlinx
 | Date | Manual Version | Revision History |
 | :---: | :---: | --- |
 | 20/02/2022 | V1.0 | Initial Version |
-| 30/11/2022 | V1.1 | 1. Added the method of creating a /dev/gpio node;
-2. Improved the GPIO interrupt mode and added the gpio-input.c driver. |
-| 16/05/2024 | V2.0 | Restructured chapters, added C language examples,
-and added device tree modification instructions |
+| 30/11/2022 | V1.1 | 1. Added the method of creating a /dev/gpio node;<br />2. Improved the GPIO interrupt mode and added the gpio-input.c driver. |
+| 16/05/2024 | V2.0 | Restructured chapters, added C language examples, and added device tree modification instructions |
 
 ## Overview
 

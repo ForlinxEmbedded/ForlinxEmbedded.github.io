@@ -25,19 +25,19 @@ This document mainly applies to the Linux 4.1.15 operating system on the Forlinx
 
 This document describes how to operate the system time and RTC on OKMX6ULx series development boards. Users can follow this document to perform the operations.
 
-## 0. Introduction to RTC
+## 1. Introduction to RTC
 
-### 0.1 What Is RTC
+### 1.1 What Is RTC
 
 **RTC (Real Time Clock)** is an electronic device that outputs the actual time like a clock. In simple terms, an RTC is a 32-bit timer that increments once every second. Modifying the timer value changes the time and date. To prevent the RTC time from being lost when power is off, a coin-cell battery is normally used to power the RTC separately.
 
 However, the time shown in the lower-right corner of a PC or returned by `date` under Linux is not the RTC time. While the system is running, a high-precision register on the chip is used as the system time base. To avoid drift after long runtime and loss of system time after power-off, the system reads the time from the hardware RTC at every boot as the system time.
 
-### 0.2 Internal RTC vs. External RTC
+## 2. Internal RTC vs. External RTC
 
-## 1. Setting the Time
+### 2.1 Setting the Time
 
-### 1.1 Setting the System Time
+#### 2.1.1 Setting the System Time
 
 The `date` command can read/write the current system time and display the time zone. Common operations are as follows:
 
@@ -69,7 +69,7 @@ root@fl-imx6ull:~# date -u 053112002024
 Fri May 31 12:00:00 UTC 2024
 ```
 
-### 1.2 Setting the RTC Time
+#### 2.1.2 Setting the RTC Time
 
 The `hwclock` command writes the system time to the RTC or reads the RTC time as the system time. Common operations are as follows:
 
@@ -101,13 +101,13 @@ BusyBox v1.24.1 (2021-05-11 07:08:30 UTC) multi-call binary.
 Usage: hwclock [-r|--show] [-s|--hctosys] [-w|--systohc] [-t|--systz] [-l|--localtime] [-u|--utc] [-f|--rtc FILE]
 ```
 
-### 1.3 Network Time Synchronization
+#### 2.1.3 Network Time Synchronization
 
 ```text
 root@fl-imx6ull:~# ntpdate cn.pool.ntp.org
 ```
 
-### 1.4 Time Synchronization Procedure
+#### 2.1.4 Time Synchronization Procedure
 
 1. For devices with Internet access: NTP synchronization → write to RTC
 
@@ -125,7 +125,7 @@ Fri May 31 12:00:00 UTC 2024
 root@fl-imx6ull:~# hwclock -wu
 ```
 
-## 2. Setting the Time Zone
+### 2. 2 Setting the Time Zone
 
 ```text
 root@fl-imx6ull:~# rm /etc/localtime
@@ -225,7 +225,7 @@ The main purpose of this part is as follows:
     - If `$UTC` is `yes`, the time to be written is treated as UTC; otherwise it is treated as localtime.
     - With `--utc`, the system adjusts the time obtained from `date` before writing it to the hardware RTC; otherwise it writes the time directly. In UTC+8, adding `--utc` subtracts 8 hours before writing to the RTC. Without `--utc`, or with `--localtime`, the current system time is written directly to the hardware RTC.
 
-Note: **hctosys** stands for **hardware clock to system**; **systohc** stands for **system to hardware clock**.
+**Note: hctosys stands for hardware clock to system; systohc stands for system to hardware clock.**
 
 #### 3.3.3 timestamp
 

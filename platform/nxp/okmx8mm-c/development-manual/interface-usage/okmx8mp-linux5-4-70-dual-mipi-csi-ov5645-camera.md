@@ -1,4 +1,4 @@
-# OKMX8MP Linux 5.4.70 Supporting Dual MIPI-CSI OV5645 Cameras
+# OKMX8MP Linux 5.4.70 Dual MIPI-CSI OV5645 Camera Support
 
 Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
 

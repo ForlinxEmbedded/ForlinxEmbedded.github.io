@@ -25,17 +25,16 @@ This document mainly applies to the Linux 4.1.15 operating system on the Forlinx
 
 This document describes how to work with environment variables on OKMX6ULx series development boards. Users can follow this document to perform the operations.
 
-> **Note:**
+**Note:**
 
-**Materials for 6UL-C released after 22/04/2022 support writing environment variables via OTG and SD card;**
+- **Materials for 6UL-C released after 22/04/2022 support writing environment variables via OTG and SD card;**
+- **Materials for 6ULL-S released after 21/07/2023 support writing environment variables via OTG and SD card;**
 
-**Materials for 6ULL-S released after 21/07/2023 support writing environment variables via OTG and SD card;**
+- **Materials for 6ULL-C R2 and later support writing environment variables via SD card.**
 
-**Materials for 6ULL-C R2 and later support writing environment variables via SD card.**
+## 1. What Are Environment Variables
 
-## 0. What Are Environment Variables
-
-## 1. Working with Environment Variables in U-Boot
+### 1.1 Working with Environment Variables in U-Boot
 
 1. View environment variables
 
