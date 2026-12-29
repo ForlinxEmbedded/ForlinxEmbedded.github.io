@@ -1,4 +1,4 @@
-# General Hardware Design Guide
+# General Hardware Design Guide_V1.0
 
 ## Copyright
 
