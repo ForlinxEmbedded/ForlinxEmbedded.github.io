@@ -163,7 +163,7 @@ Change it to:
 ```text
 TFTP_USERNAME="tftp"
 TFTP_DIRECTORY="/tftpboot"
-TFTP_ADDRESS="0.0.0.0:69"
+TFTP_ADDRESS="0.0.0.0: 69"
 TFTP_OPTIONS="--secure -l -c -s"
 ```
 
@@ -278,7 +278,7 @@ Bytes transferred = 20206080 (1345200 hex)
 
 => setenv fdt_file OK6254-C.dtb
 
-=> setenv netargs "setenv bootargs console=ttyS2,115200 root=/dev/nfs rw ip=172.16.0.142:172.16.0.141:172.16.0.1:255.255.255.0::eth0:off nfsroot=172.16.0.141:/nfs_rootfs,v3,tcp"
+=> setenv netargs "setenv bootargs console=ttyS2,115200 root=/dev/nfs rw ip=172.16.0.142: 172.16.0.141: 172.16.0.1: 255.255.255.0::eth0: off nfsroot=172.16.0.141:/nfs_rootfs,v3,tcp"
 
 => setenv netboot "run netargs; tftpboot ${loadaddr} ${image}; tftpboot ${fdtaddr} ${fdt_file}; booti ${loadaddr} - ${fdtaddr}"
 

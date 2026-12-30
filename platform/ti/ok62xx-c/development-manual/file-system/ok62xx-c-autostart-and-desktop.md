@@ -28,7 +28,7 @@ This document describes how to configure auto-start and desktop settings on OK62
 
 Auto-starting a Qt application at boot using the `autorun.sh` version.
 
-autorun.sh：/etc/autorun.sh
+autorun.sh:/etc/autorun.sh
 
 First, disable the desktop application:
 
@@ -70,13 +70,13 @@ Boot auto-start generally uses the `autorun.sh` script and `autorun.service` ser
 
 File locations to modify:
 
-autorun.service：/lib/systemd/system/autorun.service
+autorun.service:/lib/systemd/system/autorun.service
 
-autorun.sh：/etc/autorun.sh
+autorun.sh:/etc/autorun.sh
 
 Create the files `autorun2.sh` and `autorun2.service` in the corresponding locations:
 
-autorun.service：
+autorun.service:
 
 ```text
 [Unit]
@@ -88,7 +88,7 @@ ExecStart=/etc/autorun.sh
 WantedBy=multi-user.target
 ```
 
-autorun2.service：
+autorun2.service:
 
 ```text
 [Unit]

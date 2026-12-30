@@ -30,7 +30,7 @@ This document briefly illustrates reusing `uart2` on T507, using only one group 
 
 UART multiplexing in Android differs from Linux; modifications are made in two layers.
 
-## I. Kernel Layer Modifications
+### I. Kernel Layer Modifications
 
 1. Determine the pins to use.
 
@@ -38,7 +38,7 @@ PG15 ---> UART2-TX
 
 PG16 --->UART2-RX
 
-1. Disable the default configuration of the pins to be used.
+2. Disable the default configuration of the pins to be used.
 
 PG15 and PG16 default to I2C4 (i.e. `twi4`) pins; disable their default function (verify the default pin functions against the board hardware schematic).
 
@@ -46,7 +46,7 @@ vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT50
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070037_2eb6f67e_061b_4532_b73d_7d1ada5899c6.png)
 
-1. Set the UART function.
+3. Set the UART function.
 
 Open/add the node configuration for the function to be multiplexed (here UART2) and change the UART2 node from `disabled` to `okay`.
 
@@ -54,7 +54,7 @@ vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070219_856eb356_ae18_442f_ae62_e7309d97c6be.png)
 
-1. Configure the UART pins.
+4. Configure the UART pins.
 
 In the figure above, `pinctrl-0 = <&uart2_pins_a>;` and `pinctrl-1 = <&uart2_pins_b>;` define the pins for UART2; configure the pins to be used in the corresponding device tree.
 
@@ -62,7 +62,7 @@ vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070434_57fb56c4_180a_4bb7_92e4_3c616fd33631.png)
 
-## II. Android Layer
+### II. Android Layer
 
 1. Modify the Android-layer configuration file.
 
@@ -72,11 +72,11 @@ Refer to the `/dev/ttyS5` configuration in the configuration file and add the `/
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070674_e861d7e7_d9bf_426a_b738_2bb3f1f99755.png)
 
-1. Rebuild.
+2. Rebuild.
 
 Refer to the Build Manual to rebuild the image; after flashing, `ttyS2` nodes are generated under `/dev`.
 
-1. Test.
+3. Test.
 
 Refer to the serial port test in the User Manual for the test method.
 

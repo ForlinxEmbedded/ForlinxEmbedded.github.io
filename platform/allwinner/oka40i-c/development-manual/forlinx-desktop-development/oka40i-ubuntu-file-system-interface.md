@@ -26,7 +26,7 @@ This document introduces the file system interface on the OKA40I-C development b
 
 ## I. Customizing Software into the File System
 
-## 1. Extracting the File System
+### 1. Extracting the File System
 
 First locate the directory containing the file system in the `OKA40I-ubuntu16-LXDE.tar.gz` source, then extract the file system archive at the following path:
 
@@ -38,7 +38,7 @@ After extraction, you will see the file system directory `OKA40I-ubuntu16-LXDE`;
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-file-system-interface/1749093068677_8c310b4b_55a2_4b66_b7b1_6855e9bfd787.png)
 
-## 2. Installing QEMU
+### 2. Installing QEMU
 
 QEMU is briefly introduced here: it is a compact emulator that can emulate many hardware architectures, including ARM, x86, and AMD64/Intel64. QEMU is widely used; for example, Xen and the Android emulator are based on QEMU. In embedded development, many people use QEMU to study Linux in depth, such as exploring file systems and optimization. Now install QEMU in the virtual machine as follows: 1) Update the download sources.
 
@@ -52,7 +52,7 @@ sudo apt-get update
 sudo apt-get install qemu-user-static
 ```
 
-## 3. Modifying the Configuration
+### 3. Modifying the Configuration
 
 1) Copy QEMU's `qemu-arm-static` to the file system directory `OKA40I-ubuntu16-LXDE`, as shown below:
 
@@ -83,7 +83,7 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ xenial main universe
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-file-system-interface/1728722676330_f7712601_036e_43be_93ab_1caf1a99ee02.png)
 
-## 4. Mounting the File System
+### 4. Mounting the File System
 
 Here the file system is mounted and unmounted through a script, so you need to write a script to mount and unmount it.
 
@@ -105,7 +105,7 @@ sudo ./ch-mount.sh -m ./
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-file-system-interface/1749093952075_4d525fef_b53c_43e1_a3b4_3efcc76668f5.png)
 
-## 5. Installing Software
+### 5. Installing Software
 
 The file system was mounted under the QEMU emulator above, so you can now install the software you need.
 
@@ -137,7 +137,7 @@ At this point you can install the required software with `apt-get` as needed. He
 
 **Note: Exiting with `exit` only leaves the QEMU emulator; it does not unmount the file system. Be sure to run the script to unmount it.**
 
-## **6. Packaging the File System**
+### 6. Packaging the File System
 
 1) After completing the steps above, compress all files in the current folder with `tar` and name the archive `OKA40I-ubuntu16-LXDE.tar.gz`, as shown below:
 
@@ -161,7 +161,7 @@ sudo chmod a+w OKA40I-ubuntu16-LXDE.tar.gz
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-file-system-interface/1749094649861_2cf70b2b_aa11_4b82_84a6_31183be66c31.png)
 
-## 7. Test Method
+### 7. Test Method
 
 After flashing to the board, start `minicom` in the terminal to verify that it was installed, as shown below:
 
@@ -173,7 +173,7 @@ As shown in the red box above, `minicom` was launched from the terminal, confirm
 
 Trimming the file system means uninstalling pre-installed software to free up storage space. Because the preparatory steps for trimming are the same as for adding software to the file system, refer to Sections 1–4 above if anything is unclear before trimming.
 
-## 1. Uninstalling Software
+### 1. Uninstalling Software
 
 1.1 Enter `dpkg --list` and press Enter; the terminal lists all software installed on your system.
 
@@ -191,7 +191,7 @@ Users may uninstall software according to their needs; the example only demonstr
 
 1.4 After uninstalling unneeded software and tools, exit QEMU and unmount the file system, then repackage and rebuild the system; the steps are the same as in Sections 5–6 above.
 
-## 2. Test Method
+### 2. Test Method
 
 After flashing the compiled image to the development board, run `df -h` to check file system disk usage; you will see that the trimmed file system has freed up storage space, as shown below:
 

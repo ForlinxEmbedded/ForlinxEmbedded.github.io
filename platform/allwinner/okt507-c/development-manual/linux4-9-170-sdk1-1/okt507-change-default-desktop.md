@@ -60,20 +60,20 @@ Taking the `sshd` service as an example, before using it you need to set the boa
 
 The `/etc/shadow` file is, as its name suggests, a shadow of the `passwd` file: each record line in `/etc/shadow` corresponds one-to-one with a line in `/etc/passwd`, and it is generated automatically by the `pwconv` command from the data in `/etc/passwd`. However, only the system administrator can modify and view `/etc/shadow`. The contents of these two files are analyzed below.
 
-## 1. Meaning of Fields in `/etc/passwd`
+### 1. Meaning of Fields in `/etc/passwd`
 
 In the Linux `/etc/passwd` file, each user has a corresponding record line that stores basic attributes of the user. The username is identified by UID and GID, and `/etc/passwd` defines the relationship between usernames and UID/GID. System administrators frequently modify this file to manage users. Let's look at the contents of `/etc/passwd`:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816785291_e8729ac6_25e4_4385_b69c_31749de08432.png)
 
-Each record line corresponds to one user and is divided by colons (`:`) into 7 fields, whose format and meanings are as follows:
+Each record line corresponds to one user and is divided by colons (`: `) into 7 fields, whose format and meanings are as follows:
 
 ```text
-root:x:0:0:root:/root:/bin/sh
+root: x: 0: 0: root:/root:/bin/sh
 Username : Password : UID : GID : Comment : Home Directory : Login Shell
 ```
 
-## 2. Meaning of Fields in `/etc/shadow`
+### 2. Meaning of Fields in `/etc/shadow`
 
 This file stores the password of each user.
 
@@ -82,17 +82,17 @@ This file stores the password of each user.
 Like `/etc/passwd`, each line in this file represents one user, with the first line configuring the root user's password. We use this line to explain the meaning of each field:
 
 ```text
-root:$1$mexlnQ30$aXri8wo4VGwRHcR7nVYX5.:19363:0:99999:7:::
+root:$1$mexlnQ30$aXri8wo4VGwRHcR7nVYX5.:19363: 0: 99999: 7:::
 ```
 
-It uses `:` as a delimiter, dividing user information into 9 fields. The meaning of each field is as follows:
+It uses `: ` as a delimiter, dividing user information into 9 fields. The meaning of each field is as follows:
 
 | Username : Encrypted Password : Last Password Change Date : Minimum Days Between Changes : Password Validity Period : Warning Days Before Expiration : Grace Days After Expiration : Account Expiration Date : Reserved Field |
 | --- |
 
 Some of these fields are explained below:
 
-### 2.1 Encrypted Password
+#### 2.1 Encrypted Password
 
 The Encrypted Password field is separated by `$`:
 
@@ -106,7 +106,7 @@ The second part is a random serial number, the salt value.
 
 The third part is the string obtained by encrypting the random salt together with the password. If empty, password login to the system is not allowed.
 
-### 2.2 Last Password Change Date
+#### 2.2 Last Password Change Date
 
 `19363` indicates the date when the password was last changed.
 
@@ -118,19 +118,19 @@ forlinx@ubuntu:~$ date -d "1970-01-01 19363 days"
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816785982_6de5f568_92a6_4ac5_9890_67606f6cdd85.png)
 
-### 2.3 Minimum Days Between Changes
+#### 2.3 Minimum Days Between Changes
 
 `0`: This field specifies how long after the date in field 3 (last password change) the password cannot be changed. If 0, the password can be changed at any time; if 10, the password cannot be changed again within 10 days after being changed. This field is designed to prevent users from changing account passwords too frequently.
 
-### 2.4 Password Validity Period
+#### 2.4 Password Validity Period
 
 `99999`: If users are required to change their passwords periodically, this field specifies the period from field 3 (last password change) within which the password must be changed again; otherwise the account password enters the expired phase.
 
 The default value is 99999, i.e. 273 years, which can be considered permanent. If changed to 90, the password must be changed again 90 days after modification or the user account will expire. When managing servers, this field can be used to force users to change passwords regularly.
 
-## 3. Password Login Configuration
+### 3. Password Login Configuration
 
-### 3.1 Changing the Password
+#### 3.1 Changing the Password
 
 You can use `passwd` to change a user's password.
 
@@ -140,7 +140,7 @@ Removing a user's password.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816786634_420640f9_5c89_450e_904a_baf88e4c1e79.png)
 
-### 3.2 Disabling Password-Free Login in Linux
+#### 3.2 Disabling Password-Free Login in Linux
 
 The Linux 4.9 + Qt 5.12 system allows password-free login for `root` by default; make the following modification in `/etc/inittab`:
 
@@ -150,7 +150,7 @@ After modification, a username and password are required to log in.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816788360_d252149c_4af0_4d0d_9f88_51aeaeb1ee0b.png)
 
-### 3.3 Changing the Username
+#### 3.3 Changing the Username
 
 You can directly modify the username information in the `passwd` and `shadow` files, for example changing the `root` user's name to `Forlinx`.
 

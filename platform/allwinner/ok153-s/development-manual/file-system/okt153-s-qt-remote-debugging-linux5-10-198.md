@@ -38,11 +38,11 @@ The virtual machine development environment and the board must be connected over
 
 First install and configure Qt Creator following sections 3.3 and 3.4 of the compilation manual to prepare for Qt development.
 
-## 2.1 Configuring the Network Environment
+### 2.1 Configuring the Network Environment
 
 Follow section 3.1.4 of the compilation manual to change or add a network adapter in bridged mode on the virtual machine and configure an IP address so that the board and the virtual machine can communicate.
 
-## 2.2 Configuring Qt
+### 2.2 Configuring Qt
 
 First build the application once following section 4.3 of the compilation manual, then configure remote debugging in Qt Creator.
 

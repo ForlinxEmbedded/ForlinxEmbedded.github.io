@@ -31,7 +31,7 @@ The mainstream audio architecture in Linux is ALSA (Advanced Linux Sound Archite
 
 Common low-level debugging tools in tinyalsa include `tinymix`, `tinypcminfo`, `tinyplay`, and `tinycap`.
 
-## 1、tinymix
+### 1. tinymix
 
 We mainly use `tinymix`; its usage is introduced in detail below.
 
@@ -53,7 +53,7 @@ to modify the configuration.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-audio-interface/1719796061947_f37763c7_80fc_47f0_9d75_6dd8fc49a68a.png)
 
-`Tinymix` has five member variables:
+tinymix has five member variables:
 
 1. The ID of the `ctl` member
 
@@ -61,16 +61,16 @@ to modify the configuration.
 
 3. `num`: `num_value` (the number of values in the fifth member `value`)
 
-4、name
+4. name
 
-5、value
+5. value
 
 As shown in the figure below, entering `tinymix` directly displays the various configuration parameters related to the audio path. You can also add parameters to modify the configuration:
 
 Enabling speaker playback
 
 ```text
-# tinymix –D 0 47 1  //enable the function of ID 47 on card 0
+# tinymix -D 0 47 1  //enable the function of ID 47 on card 0
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-audio-interface/1719796080331_d45b55c3_d346_4d9c_8a78_b82d5e83cb50.png)
@@ -78,7 +78,7 @@ Enabling speaker playback
 Setting the volume
 
 ```text
-# tinymix –D 0 1 44  //change the value of ID 1 on card 0 to 44
+# tinymix -D 0 1 44  //change the value of ID 1 on card 0 to 44
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-audio-interface/1719796104013_3da3614b_f7c0_4612_9bb9_9531c83bd760.png)
@@ -91,9 +91,7 @@ To synchronize the change into the source code, modify `out/sun8iw11p1/linux/com
 
 Other low-level tinyalsa debugging tools include `tinypcminfo`, `tinyplay`, and `tinycap`; their usage is briefly introduced below.
 
-usage methods.
-
-## 2、tiypcminfo
+### 2. tinypcminfo
 
 `tinypcminfo` is used to view information about PCM channels.
 
@@ -117,13 +115,13 @@ The parameter following `-D` is the sound card file, normally located at `/proc/
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-audio-interface/1719796179218_488b6544_c4b1_440e_9296_1843a4f4a349.png)
 
-## 3、tinyplay
+### 3. tinyplay
 
 `tinyplay` is a simple music player, generally used for playback testing.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-audio-interface/1719796194048_384ca20d_50e6_4ebb_a43f_f72fad03f814.png)
 
-## 4、tinycap
+### 4. tinycap
 
 `tinycap` is a simple recording program, generally used for recording tests.
 

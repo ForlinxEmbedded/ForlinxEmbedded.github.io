@@ -29,7 +29,7 @@ This document introduces the file system interface on the OKT507-C development b
 
 The Forlinx Desktop (Ubuntu) system runs Lubuntu, the official Ubuntu operating system built for embedded devices. It includes common commands such as `apt-get` and `ldd`, so software can be installed online directly with `apt-get` without tedious cross-compilation and porting. However, every time the image is reflashed, previously installed software is lost and must be reinstalled. Furthermore, with many boards, each board needs `apt-get` installation individually, increasing workload and hindering mass production. Therefore, it is desirable to package the software into the image so no online `apt-get` installation is needed after flashing; this involves customizing the file system.
 
-## 1. Extracting the File System
+### 1. Extracting the File System
 
 First locate the directory containing the file system in the `OKT507-desktop-release` source code, then extract the file system archive at the following path:
 
@@ -41,7 +41,7 @@ After extraction, you can see the file system directory `OKT507-linux-ubuntu`; e
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722675642_5b213b94_fc42_41d9_bd2a_8f46d4e64d9f.png)
 
-## 2. Installing QEMU
+### 2. Installing QEMU
 
 QEMU is briefly introduced here: it is a compact emulator that can emulate many hardware architectures, including ARM, x86, and AMD64/Intel64. QEMU is widely used; for example, Xen and the Android emulator are based on QEMU. In embedded development, many people use QEMU to study Linux in depth, such as exploring file systems and optimization.
 
@@ -59,7 +59,7 @@ sudo apt-get update
 sudo apt-get install qemu-user-static
 ```
 
-## 3. Modifying the Configuration
+### 3. Modifying the Configuration
 
 1) Copy QEMU's `qemu-arm-static` to the file system directory `OKT507-linux-ubuntu`, as shown below:
 
@@ -92,7 +92,7 @@ deb-src http://ports.ubuntu.com/ubuntu-ports/ xenial main universe
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722676330_f7712601_036e_43be_93ab_1caf1a99ee02.png)
 
-## 4. Mounting the File System
+### 4. Mounting the File System
 
 Here the file system is mounted and unmounted through a script, so you need to write a script to mount and unmount it.
 
@@ -114,7 +114,7 @@ sudo ./ch-mount.sh -m ./
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722676614_8c449f8a_75a2_4546_a6d0_97db572936f9.png)
 
-## 5. Installing Software
+### 5. Installing Software
 
 The file system was mounted under the QEMU emulator above, so you can now install the software you need.
 
@@ -146,7 +146,7 @@ At this point you can install the required software with `apt-get` as needed. He
 
 **Note: Exiting with `exit` only leaves the QEMU emulator; it does not unmount the file system. Be sure to run the script to unmount it.**
 
-## 6. Packaging the File System
+### 6. Packaging the File System
 
 1) After completing the steps above, compress all files in the current folder with `tar` and name the archive `OKT507-linux-ubuntu.tar.gz`, as shown below:
 
@@ -174,7 +174,7 @@ sudo chmod a+w OKT507-linux-ubuntu.tar.gz
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722678574_030b15d6_41c1_4473_9592_1a3e2d7cc5bf.png)
 
-## 7. Test Method
+### 7. Test Method
 
 After flashing to the board, start `minicom` in the terminal to verify that it was installed, as shown below:
 
@@ -186,7 +186,7 @@ As shown in the red box above, `minicom` was launched from the terminal, confirm
 
 Trimming the file system means uninstalling pre-installed software to free up storage space. Because the preparatory steps for trimming are the same as for adding software to the file system, refer to Sections 1–4 above if anything is unclear before trimming.
 
-## 1. Uninstalling Software
+### 1. Uninstalling Software
 
 1.1 Enter `dpkg --list` and press Enter; the terminal outputs the list of all software installed on your system.
 
@@ -208,7 +208,7 @@ Users may uninstall software according to their needs; the example only demonstr
 
 1.4 After uninstalling unneeded software and tools, exit QEMU and unmount the file system, then repackage and rebuild the system; the steps are the same as in Sections 5–6 above.
 
-## 2. Test Method
+### 2. Test Method
 
 After flashing the compiled image to the development board, run `df -h` to check file system disk usage; you will see that the trimmed file system has freed up storage space, as shown below:
 

@@ -27,7 +27,7 @@ This document introduces the Ethernet interface on the OKT507-C development boar
 
 ## I. Introduction
 
-## Brief Description
+### Brief Description
 
 The purpose of this document is to help customers accelerate product development. Due to limited capacity, any materials and information provided during service are for reference only; customers may choose not to use them or modify them on their own. The company makes no warranty of completeness or reliability and assumes no liability for any special, incidental, or indirect losses arising from customer use for any reason.
 

@@ -112,7 +112,7 @@ Flash the image, and the screen rotates 90 degrees.
 
 ## III. HDMI Panel Parameter Selection and Origin
 
-## 1. Supported Panel Parameters
+### 1. Supported Panel Parameters
 
 The A40i HDMI display does not currently support custom resolutions, but multiple usable resolutions are configured in the source code.
 
@@ -141,7 +141,7 @@ Open the `sys_config1080p.fex` configuration file; it lists 11 panel parameters.
 | 42 | 720p25 | 1280x720 |
 | 43 | 720p30 | 1280x720 |
 
-## 2. Selecting Panel Parameters
+### 2. Selecting Panel Parameters
 
 Modify the following location in the source code to select the resolution:
 
@@ -151,7 +151,7 @@ Compared with the first four lines of code in other resolution configuration fil
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795629990_2e1e5cdb_c8c1_47a7_a033_1da8dc2905fd.png)
 
-## 3. Origin of Panel Parameters
+### 3. Origin of Panel Parameters
 
 Where do the panel parameters above come from? In `linux-3.10/include/video/sunxi_display2.h`, all configured resolutions are enumerated; 1080p60 is used as an example:
 

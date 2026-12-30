@@ -39,7 +39,7 @@ After the board starts, connect the board's OTG port to a PC USB port with a dat
 ```text
 C:\Users\Administrator>adb kill-server
 C:\Users\Administrator>adb start-server
-* daemon not running; starting now at tcp:5037
+* daemon not running; starting now at tcp: 5037
 * daemon started successfully
 ```
 
@@ -57,7 +57,7 @@ List of devices attached
 
 ```text
 C:\Users\Administrator>adb shell
-a40-OKA40i_C:/ # cd /data			# after login, you can operate the development board，create a text file in the /data directory
+a40-OKA40i_C:/ # cd /data			# after login, you can operate the development board, create a text file in the /data directory
 a40-OKA40i_C:/data # touch hello.txt
 a40-OKA40i_C:/data # echo hello > hello.txt
 a40-OKA40i_C:/data # exit			# log out

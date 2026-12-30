@@ -45,12 +45,12 @@ Test:
 GPIO pin value = (n - 1) * 32 + x (n is the letter index: A = 1, B = 2, and so on, I = 9; x is the index within the bank). So PI18 corresponds to (9 - 1) x 32 + 18 = 274.
 
 ```text
-PI18set as output：
+PI18set as output:
 # echo 274 > /sys/class/gpio/export
 # echo out > /sys/class/gpio/gpio274/direction //set to output mode
 # echo 1 > /sys/class/gpio/gpio274/value //measure the voltage of PI18 with a multimeter; it should be high
 # echo 0 > /sys/class/gpio/gpio274/value //measure the voltage of PI18 with a multimeter; it should be low
-PI18set as input：
+PI18set as input:
 # echo 274 > /sys/class/gpio/export
 # echo in > /sys/class/gpio/gpio274/direction //set to input mode
 unexport from the system

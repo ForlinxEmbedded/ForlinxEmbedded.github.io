@@ -28,7 +28,7 @@ This document describes common auto-start modifications in the file system of th
 
 T153 has two default users: `root` (password `root`) and the regular user `forlinx` (password `forlinx`). The `forlinx` user is created by the boot auto-start service `/etc/init.d/S98user`. This service is not visible on the development board and must be inspected in the source tree.
 
-## Adding a Regular User
+### Adding a Regular User
 
 Enter the source directory `OK153-linux-sdk` and open `buildroot/buildroot-202205/board/forlinx/fs-overlay/etc/init.d/S98user`, whose content is as follows:
 
@@ -73,7 +73,7 @@ As you can see, when this boot service runs:
 
 Using this method, you can create any regular user you want by replacing the user name and password in the code above.
 
-## Changing the root User Password
+### Changing the root User Password
 
 Similarly, you can change the `root` user password by adding the following line just before `rm /etc/init.d/S98user`:
 
@@ -89,7 +89,7 @@ After modifying, perform a full build or build only the file system, then flash 
 
 ## II. Changing the Hostname
 
-## Method 1:
+### Method 1:
 
 The hostname is configured in Buildroot. Let's trace it:
 
@@ -113,17 +113,17 @@ BR2_TARGET_GENERIC_HOSTNAME="OKT153"
 
 Therefore, simply open `buildroot/buildroot-202205/configs/OKT153-S-Linux_defconfig` or `OKT153-S-Linux-nand_defconfig` and change the value after `BR2_TARGET_GENERIC_HOSTNAME` to the desired hostname.
 
-## Method 2:
+### Method 2:
 
 A simpler method is to add a new `hostname` file in `buildroot/buildroot-202205/board/forlinx/fs-overlay/etc/` containing the desired hostname. (Because the hostname is read early, before boot services, adding `echo "hostname" > /etc/hostname` inside `/etc/init.d/S98user` requires an extra reboot to take effect.)
 
-## Verification
+### Verification
 
 After modifying, build and flash the image; the default hostname shown on the debug serial console changes.
 
 ## III. Adding a Boot Auto-Start Script
 
-## Boot Auto-Start Flow
+### Boot Auto-Start Flow
 
 Sometimes we need a boot auto-start script to run certain processes. Let's first review the auto-start flow.
 
@@ -169,7 +169,7 @@ fi
 
 As you can see, `rcS` uses a `for` loop to run services starting with `S` in sequence; the user/password service modified earlier is one of them. Run `ls /etc/init.d/` on the board to view them. These services run in ascending numerical order after `S`. You can add a new service, or directly add new commands or scripts for auto-start.
 
-## Adding an Auto-Start Script
+### Adding an Auto-Start Script
 
 First let's add an auto-start script, which can be placed before or after services depending on the required execution time. Modify `buildroot/buildroot-202205/package/initscripts/init.d/rcS` directly, for example by adding the line `/autorun.sh &` after the `for` loop:
 
@@ -188,7 +188,7 @@ Grant execute permission to the script:
 chmod +x buildroot/buildroot-202205/board/forlinx/fs-overlay/autorun.sh
 ```
 
-## Adding a Service
+### Adding a Service
 
 You can also write a new service without modifying `rcS` by directly adding a new service `S45autorun`.
 
@@ -224,7 +224,7 @@ Modify permissions:
 chmod 775 buildroot/buildroot-202205/board/forlinx/fs-overlay/etc/init.d/S45autorun
 ```
 
-## Verification
+### Verification
 
 Build the image. If you modified `rcS`, delete and rebuild `initscripts`; if `rcS` was not modified, you can skip the delete command.
 
@@ -244,11 +244,11 @@ We mainly discuss replacing the desktop with an auto-start Qt program. UI progra
 
 You can modify `S42matrix-browser` directly, with the drawback that the `matrix-browser` program remains built and simply does not run. Alternatively, you can completely trim `matrix-browser` and write a new service, with the drawback of a longer build time.
 
-## Direct Modification Method:
+### Direct Modification Method:
 
 How is the `S42matrix-browser` service implemented? From `buildroot/buildroot-202205/package/forlinx/matrix-browser/matrix-browser.mk`, we see that when `matrix-browser` is built, `./platform/thirdparty/forlinx/matrix-browser/S42matrix-browser` is copied into the file system. Inspecting the contents of `S42matrix-browser`, it declares some variables and loads environment variables before launching the desktop process. You can modify the contents of `S42matrix-browser` directly.
 
-## Trimming Method:
+### Trimming Method:
 
 Run `./build.sh buildroot_menuconfig` to open the graphical configuration interface, search for and disable `BR2_PACKAGE_MATRIX_BROWSER`, then run `./build.sh buildroot_saveconfig` to save the change. Next, follow the method in Chapter III to add a new service in `buildroot/buildroot-202205/board/forlinx/fs-overlay/etc/init.d/`.
 
@@ -285,7 +285,7 @@ exit 1
 esac
 ```
 
-## Building the Image
+### Building the Image
 
 If you trim the `matrix-browser` program, clean previously generated build files; this takes longer.
 

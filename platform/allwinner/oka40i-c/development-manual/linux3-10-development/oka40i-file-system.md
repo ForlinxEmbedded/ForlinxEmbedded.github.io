@@ -27,7 +27,7 @@ This document introduces the file system on the OKA40i-C development board; user
 
 ## I. Using Buildroot
 
-## 1.1 Related Paths
+### 1.1 Related Paths
 
 Buildroot source path:
 
@@ -45,13 +45,13 @@ Target output path:
 
 A40i/lichee/out/sun8iw11p1/linux/common/buildroot/target
 
-## 1.2 Building an Individual Buildroot Package
+### 1.2 Building an Individual Buildroot Package
 
 1. Configure the configuration file accordingly and compile normally. The final output path for newly added configurations is
 
 A40i/lichee/out/sun8iw11p1/linux/common/buildroot/target
 
-1. Rename `target` to `targetbak` and create a new empty `target` directory.
+2. Rename `target` to `targetbak` and create a new empty `target` directory.
 
 2. Enter the Buildroot source path and run `sudo make <package>-rebuild O=<path of .config>`.
 

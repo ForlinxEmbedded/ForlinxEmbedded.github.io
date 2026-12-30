@@ -30,7 +30,7 @@ This document introduces how to use network services on the OKA40i-C development
 
 Boa is a very compact Web server whose executable is only about 60 KB. As a single-task Web server, Boa handles user requests sequentially and does not fork new processes for concurrent connections. However, Boa supports CGI and can fork a process to execute CGI programs; its design goals are speed and security. Official website: [http://www.boa.org/](http://www.boa.org/)
 
-## 1.1 Boa Configuration File
+### 1.1 Boa Configuration File
 
 The Boa configuration file is `/etc/boa/boa.conf`, which contains some common parameters.
 
@@ -54,7 +54,7 @@ Alias /doc /usr/doc												# add an alias for the path
 
 Other parameters are not listed one by one; refer to the comments in the file.
 
-## 1.2 CGI Application Test Demo
+### 1.2 CGI Application Test Demo
 
 CGI is a specification for external programs run by a Web server; programs written to CGI can extend server functionality. CGI applications interact with browsers and can also communicate with external data sources such as database servers through database APIs, retrieving data from the database, formatting it as HTML, and sending it to the browser, or storing data received from the browser into the database.
 
@@ -87,8 +87,8 @@ The parameters have already been modified, e.g. owner and group changed to `root
 Modify file attributes and permissions:
 
 ```text
-chown root:root /var/www/ajax/*
-chown root:root /usr/lib/cgi-bin/app.cgi
+chown root: root /var/www/ajax/*
+chown root: root /usr/lib/cgi-bin/app.cgi
 chmod  o+x /usr/lib/cgi-bin/app.cgi
 chmod  o+r /usr/lib/cgi-bin/app.cgi
 ```
@@ -187,7 +187,7 @@ Through this demo, customers can configure various hardware resources of the dev
 
 This section describes the mechanism and solution for two Linux NICs on the same network.
 
-## 2.1 Linux Dual-NIC Handling Mechanism
+### 2.1 Linux Dual-NIC Handling Mechanism
 
 If the system has two independent NICs, `eth0` and `eth1`, with IPs in the same subnet, and you bring them up in order, traffic for the later `eth1` is automatically routed out through `eth0`; in other words, `eth0` effectively has two IP addresses. At this point, if a host PC connects to `eth0` via Ethernet cable, it can ping `eth1`'s IP even when no cable is connected to `eth1`.
 
@@ -219,7 +219,7 @@ After the bitwise AND operation:
 
 The bitwise AND shows that they are actually on the same network, all with network number 192.168.0.0.
 
-## 2.2 Setting Up a Firewall
+### 2.2 Setting Up a Firewall
 
 The best solution to this problem is to configure a firewall. Two ways to add firewall rules are described below:
 
@@ -315,20 +315,20 @@ At this point, dual-network Internet access is configured and traffic goes out p
 
 ## IV. TFTP and NFS in the U-Boot Stage
 
-## 4.1 Environment Configuration
+### 4.1 Environment Configuration
 
 Install and configure TFTP and NFS services on the provided development environment.
 
 Installation command:
 
 ```text
-tftp：sudo apt-get install tftp-hpa tftpd-hpa xinetd
-ntp：sudo apt-get install nfs-kernel-server nfs-common portmap
+tftp: sudo apt-get install tftp-hpa tftpd-hpa xinetd
+ntp: sudo apt-get install nfs-kernel-server nfs-common portmap
 ```
 
 After installation, configure as follows:
 
-### 4.1.1 TFTP Configuration
+#### 4.1.1 TFTP Configuration
 
 ```text
 # create the path
@@ -338,7 +338,7 @@ chmod 777 tftpboot
 # as root, modify /etc/default/tftpd-hpa as follows (mainly keep the paths consistent)
 TFTP_USERNAME="tftp"
 TFTP_DIRECTORY="/home/forlinx/tftpboot"
-TFTP_ADDRESS="0.0.0.0:69"
+TFTP_ADDRESS="0.0.0.0: 69"
 TFTP_OPTIONS="--secure -l -c -s"
 # restart the service after modification
 sudo /etc/init.d/xinetd reload
@@ -359,7 +359,7 @@ tftp> get abc
 
 A successful download confirms the configuration is correct.
 
-### 4.1.2 NFS Configuration
+#### 4.1.2 NFS Configuration
 
 ```text
 # create the path
@@ -390,7 +390,7 @@ mount -t nfs -o nolock,nfsvers=3,vers=3 192.168.100.130:/home/forlinx/nfs_rootfs
 
 You can see the previously copied file system under `/mnt`, indicating NFS mounting works normally.
 
-## 4.2 Using TFTP and NFS
+### 4.2 Using TFTP and NFS
 
 **1. After the board boots, press Space during U-Boot to enter the U-Boot command line.**
 
@@ -398,7 +398,7 @@ You can see the previously copied file system under `/mnt`, indicating NFS mount
 
 ```text
 # set the MAC address
-setenv ethaddr 36:c9:e3:f1:b8:05
+setenv ethaddr 36: c9: e3: f1: b8: 05
 # set the development board IP
 setenv ipaddr 192.168.100.101
 # set the server IP
@@ -410,7 +410,7 @@ setenv gateway 192.168.100.1
 **3. Set boot parameters and boot**
 
 ```text
-setenv mmc_root /dev/nfs rw ip=${ipaddr}:${serverip}:${gateway}:255.255.255.0::eth0:off nfsroot=${serverip}:/home/forlinx/nfs_rootfs,nolock,nfsvers=3
+setenv mmc_root /dev/nfs rw ip=${ipaddr}:${serverip}:${gateway}:255.255.255.0::eth0: off nfsroot=${serverip}:/home/forlinx/nfs_rootfs,nolock,nfsvers=3
 run setargs_mmc
 # download the kernel and boot (copy boot.fex from tools/pack/out in the SDK to the tftpboot directory created when configuring TFTP; if boot.fex is absent, rebuild and package the image to generate it)
 tftp 0x40007800 boot.fex;boota 0x40007800

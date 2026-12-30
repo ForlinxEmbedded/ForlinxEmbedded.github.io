@@ -30,7 +30,7 @@ This document describes how to use the Ethernet interface on the OKT507-C develo
 
 The MAC addresses of the two Ethernet ports change every time the Android system is reflashed. They can be calculated from the CPU serial number so that the MAC addresses remain fixed and unique.
 
-## 1. Modifying `sunxi-gmac.c`
+### 1. Modifying `sunxi-gmac.c`
 
 Path: `/OKT507-android-source/longan/kernel/linux-4.9/drivers/net/ethernet/allwinner/sunxi-gmac.c`
 
@@ -46,7 +46,7 @@ Path: `/OKT507-android-source/longan/kernel/linux-4.9/drivers/net/ethernet/allwi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553943752_f2538f35_6975_4e46_b4f9_2cff35d1e21f.png)
 
-## 2. Modifying `etherdevice.h`
+### 2. Modifying `etherdevice.h`
 
 Path: `/OKT507-android-source/longan/kernel/linux-4.9/include/linux/etherdevice.h`
 
@@ -106,7 +106,7 @@ return 0;
 
 The Android UI on the T507 development board does not include APN settings. To configure APN through the UI, modify the Android source code as follows.
 
-## 1. Modifying `CarrierConfigManager.java`
+### 1. Modifying `CarrierConfigManager.java`
 
 Path: `OKT507-android-source/android/frameworks/base/telephony/java/android/telephony/CarrierConfigManager.java`
 
@@ -116,7 +116,7 @@ Path: `OKT507-android-source/android/frameworks/base/telephony/java/android/tele
 
 Save, then compile according to the Build Manual and flash the development board.
 
-## 2. How to View
+### 2. How to View
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553944758_f7134e09_67c7_4c8d_b0ec_6faca7eaa572.png)
 

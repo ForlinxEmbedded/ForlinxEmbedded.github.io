@@ -27,17 +27,17 @@ This document introduces how to configure eMMC on the OKT507-C development board
 
 ## I. Method for Adjusting Partition Sizes
 
-## 1. First Locate the Partition Configuration File `sys_partition.fex` at the Following Path:
+### 1. First Locate the Partition Configuration File `sys_partition.fex` at the Following Path:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319050_2963c74c_9ef2_4f94_a935_045304f46611.png)
 
-## 2. Partition Correspondence
+### 2. Partition Correspondence
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319301_05460a06_cde9_4cf1_9e91_1651a5282cab.png)
 
 Each `partition` in the `.fex` file corresponds to a system partition, and `UDISK` is the remaining user partition. Adjusting partitions means adjusting the `size` of a partition.
 
-## 3. Modifying the Root Partition Size
+### 3. Modifying the Root Partition Size
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319587_be7904eb_515c_4e57_b857_ceb3200f19e6.png)
 
@@ -61,11 +61,11 @@ size : 6656 * 1024 * 1024 / 512 = 13631488
 
 The calculation formula is: Y = X * 1024 * 1024 / 512, where X is the desired partition size in MB and Y is the sector count.
 
-## 4. Compiling and Packaging
+### 4. Compiling and Packaging
 
 After modification, compile the source code, package it to generate the image, and flash it to the board using the tool ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825320024_d1398878_fe5e_46e8_9366_9848420ac590.png).
 
-## 5. Final Result
+### 5. Final Result
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825320309_083b67ac_50d8_40af_8777_0326d121dbea.png)
 

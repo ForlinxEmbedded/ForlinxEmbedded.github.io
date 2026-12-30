@@ -24,11 +24,11 @@ Date: 15/10/2024
 
 ## Adding a New Partition on FET527
 
-## Introduction
+### Introduction
 
 This document describes a method for adding a partition that you can customize for your own scenario.
 
-## Modification Method
+### Modification Method
 
 The changes for adding a partition on FET527 are as follows:
 
@@ -57,7 +57,7 @@ Modify the contents of the configuration file.
 ```text
 vi device/config/chips/t527/usr-resource/usr-resource.ini
 fsname=.\usr-resource.fex		//rename
-size=1048576								//set the size to 1 GB（1x1024x1024=1048576）
+size=1048576								//set the size to 1 GB(1x1024x1024=1048576)
 root0=.\usr-resource				//rename
 ```
 
@@ -102,17 +102,17 @@ fsbuild      boot-resource.ini  split_xxxx.fex > /dev/null
 fsbuild      usr-resource.ini split_xxxx.fex > /dev/null
 ```
 
-## Test Method
+### Test Method
 
 Build and package the image, flash it, and check the partitions with `df -h`; a new 1 GB partition has been added to the development board.
 
 ## Expanding a Partition
 
-## Introduction
+### Introduction
 
 If the root partition runs out of space, expand it as follows to meet your development needs.
 
-## Modification Method
+### Modification Method
 
 First check the current space on the board using `df -h` or `fdisk -l`, for example:
 
@@ -142,7 +142,7 @@ To expand the root partition to 10 GB: 10 x 1024 x 1024 x 2 = 20971520 sectors.
     user_type    = 0x8000
 ```
 
-## Test Method
+### Test Method
 
 After modifying, build and flash the image and check partition sizes; the root partition grows to 10 GB and `mmcblk0p5` shrinks accordingly.
 

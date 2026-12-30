@@ -26,7 +26,7 @@ This document describes the 2038 RTC time overflow issue in Android on the OKT50
 
 ## 1. Symptom
 
-In a 32-bit environment, the `time_t` type used to represent time is a 32-bit signed integer, whose upper time limit stops at 19/01/2038 03:14:07 UTC. Dates beyond this range cannot be represented correctly by the system, and the `date` command rejects them during internal validation.
+In a 32-bit environment, the `time_t` type used to represent time is a 32-bit signed integer, whose upper time limit stops at 19/01/2038 03: 14: 07 UTC. Dates beyond this range cannot be represented correctly by the system, and the `date` command rejects them during internal validation.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-android-32bit-rtc-overflow/1794360464808_4caf2bb6_d71f_499c_8d12_4be9f4340dbc.png)
 

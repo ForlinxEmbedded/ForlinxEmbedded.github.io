@@ -28,13 +28,13 @@ During development we often need to add tools to the file system. Most tools can
 
 This section uses porting MQTT (`mosquitto`) in Buildroot as an example.
 
-## **1. Configuration File Overview**
+### **1. Configuration File Overview**
 
 First, understand the configuration files involved when porting a feature in Buildroot. Look at existing configuration files in the source tree under `buildroot/buildroot-202205/package/mosquitto`, which contains several files:
 
 Config.in mosquitto.hash mosquitto.mk S50mosquitto
 
-**Config.in****：**
+**Config.in**:
 
 This file uses `BR2_PACKAGE_**` as a switch to tell Buildroot whether the package should be compiled, and the graphical configuration interface modifies the compile state through this file. Similar to `Kconfig` in the kernel, the modified content is stored in `out/t527/okt527/buildroot/buildroot/.config`, while the source file is `buildroot/buildroot-202205/configs/OKT527-C-Linux_defconfig`.
 
@@ -42,7 +42,7 @@ For example, `package/Config.in` contains `source "package/mosquitto/Config.in"`
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/file-system/ok527-buildroot-modification/1758530474935_b45f1f6d_744a_492d_a4e4_f9f0960906c3.png)
 
-**demo.m****k****：**
+**demo.mk**:
 
 This file declares package information such as the package version, source download URL, storage path, build rules, and toolchain. Information about some sub-features can also be in the `.mk` file of the parent directory. During compilation, Buildroot downloads the source archive from the URL and version specified here to the target path, builds it, and copies the resulting files. It is equivalent to a Makefile.
 
@@ -50,11 +50,11 @@ For example, `mosquitto.mk` starts with the package version and download URL. Vi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/file-system/ok527-buildroot-modification/1758530785716_6d7f9d1f_7818_4ec7_bc7a_1f5622b5b952.png)
 
-**demo.hash****：**
+**demo.hash**:
 
 This file records the hash checksum of the downloaded source archive, verified during compilation to prevent download errors.
 
-**S50demo****：**
+**S50demo**:
 
 This file is similar to `demo.service` and represents the boot auto-start service currently used on T527; it is copied into the file system automatically during compilation.
 
@@ -68,11 +68,11 @@ When adding a feature, check that the above files are ready, then enable the com
 
 When trimming an existing feature, in addition to disabling its compile configuration, delete the compiled file system and rebuild the image.
 
-## **2. Example: Adding MQTT**
+### **2. Example: Adding MQTT**
 
 The previous section briefly introduced the configuration files. Now let's look at the specific steps for porting MQTT (`mosquitto`).
 
-### 2.1 Adding MQTT in Buildroot
+#### 2.1 Adding MQTT in Buildroot
 
 First check that all the files above are ready. Then, in the `OKT527-linux-sdk1.3` directory, run the following commands.
 
@@ -95,7 +95,7 @@ After configuration, the information is saved in `.config`; save it to the defau
 
 **Note:** without network access, the source archive cannot be downloaded automatically. Download it manually from the URL and place it in the source archive path.
 
-### 2.2 Simple Verification of MQTT
+#### 2.2 Simple Verification of MQTT
 
 After flashing the image, edit `/etc/mosquitto/mosquitto.conf` on the board, add the line `user root` after `#user mosquitto`, and restart the service or the board. Alternatively, kill the process and rerun `/usr/sbin/mosquitto -c /etc/mosquitto/mosquitto.conf`. Then test:
 

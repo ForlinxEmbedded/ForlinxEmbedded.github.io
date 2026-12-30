@@ -27,17 +27,17 @@ This document introduces how to configure eMMC on the OKT507-C development board
 
 ## I. Method for Adjusting Partition Sizes
 
-## 1. First Locate the Partition Configuration File `sys_partition.fex` at the Following Path:
+### 1. First Locate the Partition Configuration File `sys_partition.fex` at the Following Path:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-emmc/1719812700346_51b91fad_b395_419b_88ef_ec259dd62e0a.png)
 
-## 2. Partition Correspondence
+### 2. Partition Correspondence
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-emmc/1719812700599_814005d0_ee32_4236_acdb_758a3dd78483.png)
 
 Each `partition` in the `.fex` file corresponds to a system partition, and `UDISK` is the remaining user partition. Adjusting partitions means adjusting the `size` of a partition.
 
-## 3. Modifying the Root Partition Size
+### 3. Modifying the Root Partition Size
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-emmc/1719812701026_67783629_2f91_440d_b7cb_3654ca5d4eb8.png)
 
@@ -61,11 +61,11 @@ size : 2560 * 1024 * 1024 / 512 = 5242880
 
 The calculation formula is: Y = X * 1024 * 1024 / 512, where X is the desired partition size in MB and Y is the sector count.
 
-## 4. Compiling and Packaging
+### 4. Compiling and Packaging
 
 After modification, compile the source code, package it to generate the image, and flash it to the board using the tool ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-emmc/1719812701474_37a48607_cbfd_4ff0_baed_bab5f395fb66.png).
 
-## 5. Final Result
+### 5. Final Result
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-emmc/1719812701683_caa3e4e9_db63_467a_9af8_9af9c90bb2a2.png)
 

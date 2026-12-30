@@ -101,7 +101,7 @@ Add the following around line 290:
 ```text
 err = pcf8563_read_block_data(client, PCF8563_REG_TMRC, 1, buf);
 if (err<0){
-	dev_err(&client->dev,"%s:read error
+	dev_err(&client->dev,"%s: read error
 ",__func__);
 	return err;
 }

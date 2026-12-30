@@ -26,11 +26,11 @@ This document introduces touch functionality on the OKA40i-C development board; 
 
 ## UBUNTU Touch
 
-## LCD 1024x600 7-inch Capacitive Touchscreen
+### LCD 1024x600 7-inch Capacitive Touchscreen
 
 No changes needed; works normally.
 
-## LVDS 1280x800 10.1-inch Capacitive Touchscreen
+### LVDS 1280x800 10.1-inch Capacitive Touchscreen
 
 Boot the board and press Space during U-Boot to enter the U-Boot menu.
 
@@ -67,7 +67,7 @@ After boot and user login, check `/etc/init.d/ts_module.conf`; the string `gt9` 
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473770791_b4642fe3_d9eb_4fa9_a630_da2431aab418.png)
 
-## MIPI 1024x600 7-inch Capacitive Panel
+### MIPI 1024x600 7-inch Capacitive Panel
 
 Boot the board and press Space during U-Boot to enter the U-Boot menu.
 
@@ -102,7 +102,7 @@ After boot and user login, check `/etc/init.d/ts_module.conf`; the string `ft5` 
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473772220_08a46ffe_f2b9_4599_942d_a5e7e09028be.png)
 
-## LCD 800x480 7-inch Resistive Panel
+### LCD 800x480 7-inch Resistive Panel
 
 In the U-Boot menu, select the display panel and touch.
 

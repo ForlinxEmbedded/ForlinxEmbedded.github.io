@@ -100,7 +100,7 @@ Number  Start (sector)    End (sector)  Size Name
 
 ## Adding a New Partition
 
-## Modifying System Configuration Files
+### Modifying System Configuration Files
 
 Here we describe how to add a new partition to the system for more complex requirements.
 
@@ -162,11 +162,11 @@ wrapper_run_logd fsbuild      usr-resource.ini split_xxxx.fex > /dev/null
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-resize-partition/1748400280621_2878387a_c279_4a88_af9c_d7a5f321c13b.png)
 
-## Adding Preinstalled Files
+### Adding Preinstalled Files
 
 After completing the above changes, you can add files you want to preinstall under `device/config/chips/t536/usr-resource/usr-resource`.
 
-## Verification
+### Verification
 
 After completing the above changes, rebuild and flash. Using `fdisk -l`, you can see that the `usr` partition has been successfully created in the system.
 

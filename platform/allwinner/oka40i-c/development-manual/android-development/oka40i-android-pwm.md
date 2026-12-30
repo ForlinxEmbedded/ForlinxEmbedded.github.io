@@ -255,7 +255,7 @@ After modification, compile the source code, package the image, and flash it acc
 
 Run the following commands on the development board, then use an oscilloscope to check whether the output waveform is correct.
 
-pwm2：
+pwm2:
 
 ```text
 echo 2 >/sys/class/pwm/pwmchip0/export
@@ -264,7 +264,7 @@ echo 500000 > /sys/class/pwm/pwmchip0/pwm2/duty_cycle
 echo 1 > /sys/class/pwm/pwmchip0/pwm2/enable
 ```
 
-pwm3：
+pwm3:
 
 ```text
 echo 3 > /sys/class/pwm/pwmchip0/export

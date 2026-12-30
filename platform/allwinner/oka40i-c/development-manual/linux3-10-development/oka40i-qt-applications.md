@@ -42,11 +42,11 @@ You can also extract `User Materials\Linux\Test Programs\user_rootfs_apps.tar.gz
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715220877_88756917_7710_4511_ba8e_d4ea65c35ebf.png)
 
-1. If a window asks whether to keep the original environment settings, select No, as shown below:
+2. If a window asks whether to keep the original environment settings, select No, as shown below:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715221182_e5feca6e_40f3_4fdd_811d_1ad24a050251.png)
 
-1. The Configure Project window appears; check the configured kit and click Configure Project to enter the Edit interface automatically, as shown below:
+3. The Configure Project window appears; check the configured kit and click Configure Project to enter the Edit interface automatically, as shown below:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715221417_d00781f2_eb36_48f1_9607_37138535b251.png)
 

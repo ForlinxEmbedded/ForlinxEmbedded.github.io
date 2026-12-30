@@ -28,7 +28,7 @@ This document applies to LVDS panel debugging on T536; other MIPI or LCD panels 
 
 Normally you can modify the display interface and timing parameters directly in the device tree. The following uses adapting the Forlinx 10.1-inch LVDS display as an example.
 
-## Pin Definitions
+### Pin Definitions
 
 Normally we do not need to modify the pin definitions, but to explain how the display interface works, we briefly introduce them here.
 
@@ -60,7 +60,7 @@ function = "gpio_in";
 
 Since the Forlinx LVDS panel uses only the `lvds0` interface, we only need to focus on the two nodes `lvds0_pins_a` and `lvds0_pins_b`.
 
-## Timings
+### Timings
 
 Open the device tree `okt536-c/linux-5.10-origin/OKT536-C-Common.dtsi` and search for the `lvds_panel` node; it contains a `display-timings` node.
 
@@ -94,7 +94,7 @@ display-timings {
 
 The `display-timings` node defines parameters such as the panel clock frequency, resolution, and front/back porch. The parameters required for the Forlinx 10.1-inch LVDS panel are already written here, so no adjustment is needed. If you use your own panel, modify this section according to the panel datasheet.
 
-## Interface Selection
+### Interface Selection
 
 Because display output uses the RGB interface by default, switch the display interface to LVDS.
 
@@ -121,7 +121,7 @@ logo,uboot = "bootlogo.bmp";
 
 Here, set `route_lvds0` to `okay` and `route_rgb0` to `disabled`.
 
-## Verification
+### Verification
 
 Flash the modified image to the core board, connect the Forlinx 10.1-inch LVDS display, and power on. The Forlinx logo appears and the desktop loads, indicating the modification was successful.
 

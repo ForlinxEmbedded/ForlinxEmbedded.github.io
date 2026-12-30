@@ -24,11 +24,11 @@ Date: 15/10/2024
 
 ## OK527 Fast Boot Method
 
-## Introduction
+### Introduction
 
 OK527 fast boot generally involves modifying U-Boot environment variables, the kernel, and other parts to reduce boot time and achieve fast startup.
 
-## Modification Method
+### Modification Method
 
 **(1) U-Boot Fast Boot Optimization**
 
@@ -38,7 +38,7 @@ Find `bootdelay=1` and change it to `bootdelay=0`.
 
 ```text
 #uboot system env config
-bootdelay=0					//default delay is 1 s，change to 0
+bootdelay=0					//default delay is 1 s, change to 0
 ```
 
 Disable boot0 debug message output by modifying the following file:
@@ -108,6 +108,6 @@ add_preinit_to_inittab(){
 
 You can also delete other services, such as the Bluetooth service: delete `platform/forlinx/overlay_rootfs/etc/init.d/S40nxp` (for SDK 1.3, `buildroot/buildroot-202205/board/forlinx/okt527/fs-overlay/etc/init.d/S50nxp`) or rename it to `40nxp` (removing the leading `S`) so the service does not start.
 
-## Test Method
+### Test Method
 
 After completing the modifications, save and exit, perform a full build, package the image, and flash it to the board. With the above changes, boot time is approximately 7–8 seconds.

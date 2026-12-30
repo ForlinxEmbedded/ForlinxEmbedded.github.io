@@ -26,7 +26,7 @@ This document introduces the USB interface on the OKT507-C development board; us
 
 ## I. Sharing a Phone's Network over USB on OKT507 Linux
 
-## 1. Adding Kernel Configuration
+### 1. Adding Kernel Configuration
 
 Enter the kernel path and run the following command to open the graphical configuration interface:
 
@@ -36,7 +36,7 @@ Enter the kernel path and run the following command to open the graphical config
 
 After configuration, select Save and exit.
 
-## 2. Compiling the Source Code
+### 2. Compiling the Source Code
 
 Perform a full build directly; running `./build.sh config` will overwrite the changes just made.
 
@@ -44,7 +44,7 @@ Perform a full build directly; running `./build.sh config` will overwrite the ch
 
 To preserve these changes, refer to the Kernel Configuration application note and replace the generated `.config` file in the corresponding path.
 
-## 3. Function Test
+### 3. Function Test
 
 After the board boots, connect a phone over USB and run `ifconfig -a`; the `usb0` interface appears.
 

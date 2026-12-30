@@ -26,11 +26,11 @@ This document introduces Chinese character display on the OKT507-C development b
 
 ## I. Chinese Character Display in the Command Line
 
-## Open the Kernel Configuration File `.config` in the Source Tree
+### Open the Kernel Configuration File `.config` in the Source Tree
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439183240_a372c2c2_c4b5_492a_b36e_41dabe723824.png)
 
-## Add the Options Highlighted in the Red Box Below
+### Add the Options Highlighted in the Red Box Below
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439183591_a835f1ca_e6e1_4675_9751_18cd004adce9.png)
 
@@ -44,7 +44,7 @@ After saving the configuration, run `saveconfig` as follows:
 
 The `saveconfig` parameter saves the modified configuration into the environment so it is not overwritten during compilation.
 
-## Copy the Tool Packages Provided in the User Documentation to Their Respective Paths
+### Copy the Tool Packages Provided in the User Documentation to Their Respective Paths
 
 1) Copy the `i18n` folder to:
 
@@ -62,7 +62,7 @@ After copying, grant permissions with `chmod 777`.
 
 Note: create the `locale` folder manually.
 
-## Add Language Support to the Environment Variables
+### Add Language Support to the Environment Variables
 
 Path as follows:
 
@@ -78,7 +78,7 @@ export LANG=zh_CN.utf8
 
 Then rebuild following the compilation manual and flash the image to the board for testing.
 
-## Testing on the Board
+### Testing on the Board
 
 Create a Chinese-named `.txt` file on the board and open it with `vi` to enter some Chinese text for testing.
 

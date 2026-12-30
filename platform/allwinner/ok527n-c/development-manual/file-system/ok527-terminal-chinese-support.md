@@ -24,15 +24,15 @@ Date: 17/10/2024
 
 ## **Chinese Support in the Terminal**
 
-## Introduction
+### Introduction
 
 The FET527 serial terminal currently does not support Chinese and cannot input or display Chinese characters. A Chinese font must be ported and configuration modified to use Chinese. Follow the method below to add Chinese support.
 
-## Modification Method
+### Modification Method
 
 An attachment is provided here to enable Chinese display. Extract it to find the `0004-forlinx.patch` file and the `overlay_rootfs` folder.
 
-### Modifying the BusyBox Configuration
+#### Modifying the BusyBox Configuration
 
 `0004-forlinx.patch` is a patch for the BusyBox source; place it in `buildroot/buildroot-202205/package/busybox/` so it is applied automatically during compilation. It prevents characters greater than `0x7F` from being discarded and displayed as `?`. (V1.3 SDK uses `busybox-1.35.0`; manually update the version in the patch path.)
 
@@ -50,13 +50,13 @@ CONFIG_LAST_SUPPORTED_WCHAR=195102	//change the configuration to 195102
 # CONFIG_UNICODE_COMBINING_WCHARS is not set
 ```
 
-### Adding Font Files
+#### Adding Font Files
 
 Place the `overlay_rootfs` folder in `platform/forlinx/`, replacing the existing folder, to add font files and environment variables. (If using SDK 1.3, place the three folders inside `overlay_rootfs` into `buildroot/buildroot-202205/board/forlinx/okt527/fs-overlay/`.)
 
 Here `etc/profile.d/bash.sh` sets environment variables, `root/.inputrc` configures terminal meta-character handling, and `usr` contains font-related files.
 
-### Modifying the Kernel Configuration
+#### Modifying the Kernel Configuration
 
 Run `./build.sh menuconfig` to open the graphical configuration interface and enable `CONFIG_FAT_DEFAULT_UTF8` as shown below:
 
@@ -69,7 +69,7 @@ enable the FAT_DEFAULT_UTF8 configuration:
 
 Run `./build.sh saveconfig` to save the configuration.
 
-## Testing
+### Testing
 
 After modifying, build the file system and image, and flash to the board.
 

@@ -29,7 +29,7 @@ This document introduces auto-start on boot on the OKA40i-C development board; u
 
 This section introduces the A40I boot auto-start process, using the watchdog process as an example.
 
-## 1. Boot Startup Overview
+### 1. Boot Startup Overview
 
 The first user process executed after the file system starts is `init`.
 
@@ -74,7 +74,7 @@ Open `/etc/autorun.sh` mentioned above to view it.
 /etc/launch_qt.sh &		# run calibration programs, the desktop program, etc.
 ```
 
-## 2. Adding a Boot Auto-Start Program
+### 2. Adding a Boot Auto-Start Program
 
 Normally we add our own auto-start programs or commands to `/autorun.sh`.
 
@@ -94,7 +94,7 @@ Reboot the development board and check the process.
 
 This confirms that auto-start succeeded.
 
-## 3. Automatic Login at Boot
+### 3. Automatic Login at Boot
 
 The file system currently provided in the user materials requires user login before operation on the board. Some customers want automatic login without manual input. We tested the following method to achieve automatic login.
 
@@ -116,7 +116,7 @@ As shown in the figure, comment out the original code and replace it with the co
 
 After modification, repackage the file system, generate the image, and reflash it.
 
-## 4. Disabling the Boot Auto-Start Program
+### 4. Disabling the Boot Auto-Start Program
 
 The A40i Linux system automatically launches the desktop at boot. To disable this, modify `/etc/init.d/runqt` as follows:
 

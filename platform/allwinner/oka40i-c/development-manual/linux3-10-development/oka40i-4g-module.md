@@ -37,7 +37,7 @@ Compile and package, then extract the provided `quectel-CM.zip` onto the board t
 
 During development, you can debug the 4G module with AT commands. An AT command is a string starting with `AT` and ending with a carriage return; each command returns a corresponding result indicating success or failure. Follow the steps below for AT debugging.
 
-## 1. Disabling Serial Echo and Setting the Baud Rate
+### 1. Disabling Serial Echo and Setting the Baud Rate
 
 You can configure the serial port with the following command, where `/dev/ttyUSB0` is the actual serial device and 9600 is the configured baud rate.
 
@@ -45,13 +45,13 @@ You can configure the serial port with the following command, where `/dev/ttyUSB
 # stty -echo -F /dev/ttyUSB0 9600
 ```
 
-## 2. Monitoring the Serial Port with `cat`
+### 2. Monitoring the Serial Port with `cat`
 
 ```text
 # cat /dev/ttyUSB0 &
 ```
 
-## 3. Sending AT Commands with `echo`
+### 3. Sending AT Commands with `echo`
 
 You can send AT commands to the serial port via `echo`, for example:
 

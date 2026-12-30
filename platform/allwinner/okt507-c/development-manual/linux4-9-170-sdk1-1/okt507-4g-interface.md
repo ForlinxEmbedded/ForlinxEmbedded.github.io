@@ -26,9 +26,9 @@ This document introduces the 4G interface on the OKT507-C development board; use
 
 ## I. Adapting the EC200A Module on OKT507
 
-## 1. Modifying the Driver
+### 1. Modifying the Driver
 
-### 1) Adding the VID and PID of EC200A
+#### 1) Adding the VID and PID of EC200A
 
 ```text
 vi OKT507-linux-sdk/kernel/linux-4.9/drivers/usb/serial/option.c
@@ -36,7 +36,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/drivers/usb/serial/option.c
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-4g-interface/1725419408883_dd182550_b201_45ed_b7f6_8d4113e1b055.png)
 
-### 2) Adding RNDIS Support
+#### 2) Adding RNDIS Support
 
 ```text
 vi OKT507-linux-sdk/kernel/linux-4.9/drivers/usb/serial/option.c
@@ -50,7 +50,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/sun50iw9p1smp_longan_def
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-4g-interface/1725419409487_809d4788_d2fe_4de4_bce6_a48cd7512fbd.png)
 
-## 2. Modifying the Dial-Up Program
+### 2. Modifying the Dial-Up Program
 
 Place Quectel's dial-up program `quectel-CM` in `OKT507-linux-sdk/platform/framework/auto/rootfs/usr/bin`.
 

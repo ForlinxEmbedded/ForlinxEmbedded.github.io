@@ -26,7 +26,7 @@ This document introduces the file system interface on the OKT507-C development b
 
 ## I. Modifying the Source Code
 
-## 1. Modifying the Device Tree
+### 1. Modifying the Device Tree
 
 ```text
 diff --git a/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi b/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
@@ -51,7 +51,7 @@ index 58050f38d..61834292c 100644
  				compatible = "ti,tca6424";
  				reg = <0x22>;
 @@ -548,7 +554,7 @@
- 		ahub_daudio3:ahub_daudio3@0x05097000{
+ 		ahub_daudio3: ahub_daudio3@0x05097000{
  			pinconfig 		= <0x01>;
  			frametype 		= <0x00>;
 -			pcm_lrck_period 	= <0>;
@@ -62,7 +62,7 @@ index 58050f38d..61834292c 100644
 @@ -574,8 +580,8 @@
  		};
 
-snddaudio3:sound@3{
+snddaudio3: sound@3{
 -			sunxi,snddaudio-codec = "wm8960.3-001a";
 -			sunxi,snddaudio-codec-dai = "wm8960-hifi";
 +			sunxi,snddaudio-codec = "nau8822.3-001a";
@@ -71,7 +71,7 @@ status = "okay";
 };
 ```
 
-## 2. Modifying the Audio Configuration File
+### 2. Modifying the Audio Configuration File
 
 ```text
 diff --git a/linux-4.9/arch/arm64/configs/sun50iw9p1smp_longan_defconfig b/linux-4.9/arch/arm64/configs/sun50iw9p1smp_longan_defconfig
@@ -131,7 +131,7 @@ obj-$(CONFIG_SND_SOC_HDMI_CODEC)	+= snd-soc-hdmi-codec.o
 obj-$(CONFIG_SND_SOC_PCM1681)	+= snd-soc-pcm1681.o
 ```
 
-## 3. Modifying Audio-Related Drivers
+### 3. Modifying Audio-Related Drivers
 
 ```text
 diff --git a/linux-4.9/sound/soc/sunxi/sunxi-snddaudio.c b/linux-4.9/sound/soc/sunxi/sunxi-snddaudio.c

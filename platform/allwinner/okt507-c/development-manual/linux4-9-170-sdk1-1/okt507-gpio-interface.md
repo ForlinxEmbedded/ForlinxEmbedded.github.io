@@ -44,7 +44,7 @@ The PH2 pin used for UART5_TX is taken as an example to introduce GPIO configura
 
 Note: The voltage domain of GPIO bank PE (corresponding to the OV5640-DVP camera pins) and GPIO bank PI (corresponding to the Gigabit Ethernet GMAC0 pins) defaults to 2.8 V. To change the voltage domain to 3.3 V, refer to the method in Section V.
 
-## 1. Disabling the Default Function of the Selected Pin:
+### 1. Disabling the Default Function of the Selected Pin:
 
 Modify the device tree to disable the original function of PH2; the pin can then be used as a general-purpose GPIO.
 
@@ -56,7 +56,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623745000_10e692c6_97a9_4842_bdf5_5cb49c3507cf.png)
 
-## 2. Test Method
+### 2. Test Method
 
 GPIO number = `(n - 1) * 32 + x`
 
@@ -71,8 +71,8 @@ For pins on an expander chip, the formula is: pin number = pin index on the chip
 ```text
 echo 226 > /sys/class/gpio/export
 echo out > /sys/class/gpio/gpio226/direction 
-echo 1 > /sys/class/gpio/gpio226/value    # measure the voltage of PH2 with a multimeter，should be high
-echo 0 > /sys/class/gpio/gpio226/value    # measure the voltage of PH2 with a multimeter，should be low
+echo 1 > /sys/class/gpio/gpio226/value    # measure the voltage of PH2 with a multimeter, should be high
+echo 0 > /sys/class/gpio/gpio226/value    # measure the voltage of PH2 with a multimeter, should be low
 ```
 
 - **Setting PH2 as Input**:
@@ -96,7 +96,7 @@ The IO pins on the expander chip are referenced by Wi-Fi, Bluetooth, the MIPI ca
 
 This document uses the LCD pins on the development board as an example; users may choose according to their actual situation. Disable the original function of the selected pins and configure them in the device tree of the desired function. The method is as follows:
 
-## 1. Selecting Pins
+### 1. Selecting Pins
 
 | Function | Pin Function | Pin on IO Expander | Pin on Core Board |
 | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ This document uses the LCD pins on the development board as an example; users ma
 | Bluetooth | BT_REG_ON | Pin 1 (P00) | PD18 |
 | Codec | CODEC_PWREN | Pin 10 (P11) | PD13 |
 
-## 2. Disabling `gpio_ext` and the Original Functions of Multiplexed Pins
+### 2. Disabling `gpio_ext` and the Original Functions of Multiplexed Pins
 
 Modify the device tree; after disabling the LCD function, this group of pins can be used as general-purpose GPIOs.
 
@@ -116,13 +116,13 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C
 
 Common.dtsi
 
-### 2.1 Disabling the IO Expander Chip Function
+#### 2.1 Disabling the IO Expander Chip Function
 
 Because the expander chip has been removed, disable its device tree node.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623745550_107205ae_10de_46c4_aa4e_74384a02158b.png)
 
-### 2.2 Disabling the Functions of Pins to Be Multiplexed
+#### 2.2 Disabling the Functions of Pins to Be Multiplexed
 
 Disable the LCD function. This document selects LCD pins for function multiplexing; users should disable the function of the pins they actually use.
 
@@ -134,15 +134,15 @@ Add `status = "disabled";` to the `lcd0` node.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623745970_10f89398_2c45_42c1_b5a0_56244493471b.png)
 
-## 3. Changing the GPIOs Referenced in Device Nodes
+### 3. Changing the GPIOs Referenced in Device Nodes
 
-### 3.1 MIPI-5640 Pin Configuration
+#### 3.1 MIPI-5640 Pin Configuration
 
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623746284_b57d2105_1ff1_4164_8f4b_19272fba3b0e.png)
 
-### 3.2 TP2854 Pin Configuration
+#### 3.2 TP2854 Pin Configuration
 
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common-TP2854M.dtsi
 
@@ -150,23 +150,23 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common-T
 
 **Note: MIPI5640 and TP2854 share one MIPI interface, and both functions use the MIPI_PWRDN pin. Only one function can be used at a time, so this document selects the same pin when testing both functions.**
 
-### 3.3 DVP-5640 Pin Configuration
+#### 3.3 DVP-5640 Pin Configuration
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623746787_d6876e35_6ec9_43ec_af99_591f1b3724e5.png)
 
-### 3.4 Wi-Fi Pin Configuration
+#### 3.4 Wi-Fi Pin Configuration
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623747014_1578578d_a91c_45e1_bac5_c14173affcfb.png)
 
-### 3.5 Bluetooth Pin Configuration
+#### 3.5 Bluetooth Pin Configuration
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623747190_2a5716a6_1530_430c_8fd3_0b8cc10637d1.png)
 
-### 3.6 Audio Pins
+#### 3.6 Audio Pins
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623747417_e4c9b45e_6d63_4e87_b4be_1d8182cec11b.png)
 
-## 4. Test Method
+### 4. Test Method
 
 Refer to the `OKT507-C_Linux User Manual` for the test method.
 
@@ -174,9 +174,9 @@ Refer to the `OKT507-C_Linux User Manual` for the test method.
 
 This document adds two GPIO keys, using PE5 and PE6 as examples. For pin selection, refer to `FETT507-C Pin Multiplexing Reference.xlsx` in the user materials.
 
-## 1. How to Add GPIO Keys
+### 1. How to Add GPIO Keys
 
-### 1.1 Adding Kernel Configuration
+#### 1.1 Adding Kernel Configuration
 
 - Note:
 
@@ -186,7 +186,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/.config
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623747648_d14f4e37_8903_4fd7_a209_5e1652965b8f.png)
 
-### 1.2 Adding the `key` Node
+#### 1.2 Adding the `key` Node
 
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
@@ -204,13 +204,13 @@ vi OKT507-linux-sdk/kernel/linux-4.9/include/uapi/linux/input-event-codes.h
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623748579_90f0be06_78a5_497c_89c8_8b828690c554.png)
 
-### 1.3 Adding Pin Definitions
+#### 1.3 Adding Pin Definitions
 
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623748816_9b7cb043_0329_413e_b004_99e500256266.png)
 
-### 1.4 Disabling Conflicting Functions
+#### 1.4 Disabling Conflicting Functions
 
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
@@ -222,7 +222,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctr
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623749471_809ba20c_f306_495f_b060_30fbe1bad6ac.png)
 
-### 1.5 Driver Modifications
+#### 1.5 Driver Modifications
 
 vi OKT507-linux-sdk/kernel/linux-4.9/drivers/input/keyboard/gpio_keys.c
 
@@ -236,7 +236,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/drivers/input/keyboard/gpio_keys.c
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623750487_54a13ec3_7f72_41ca_b411_90549d4290a1.png)
 
-## 2. Test Method
+### 2. Test Method
 
 Enter `evtest` in the terminal window and select 7.
 
@@ -246,7 +246,7 @@ Enter `evtest` in the terminal window and select 7.
 
 The voltage domain of GPIO bank PE (corresponding to the OV5640-DVP camera pins) and GPIO bank PI (corresponding to the Gigabit Ethernet GMAC0 pins) defaults to 2.8 V. The voltage domain is controlled by the power management chip; to change it to 3.3 V, modify the related configuration.
 
-## 1. Modifying the Device Tree File
+### 1. Modifying the Device Tree File
 
 After disabling the original functions of banks PE and PI, these two banks can be used as general-purpose GPIOs; then change their voltage-domain nodes to 3.3 V.
 
@@ -268,7 +268,7 @@ Modify `OKT507-linux-sdk/device/config/chips/t507/configs/okt507/sys_config.fex`
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-gpio-interface/1719623752261_f6be30c1_81fa_4872_b292_219f098a721b.png)
 
-## 2. Test Method
+### 2. Test Method
 
 The test method is the same as in Section 2.2 above.
 
@@ -276,7 +276,7 @@ The test method is the same as in Section 2.2 above.
 
 In the device tree, you can configure the pull-up/pull-down resistors and drive strength of a pin, as described below:
 
-## 1. Pin Function Configuration
+### 1. Pin Function Configuration
 
 In the T507 device tree, the `allwinner,muxsel` property determines the pin function; see the header of the T507 pin multiplexing table for the mapping between specific values and functions.
 
@@ -284,10 +284,10 @@ There is also an `allwinner,function` property in the T507 pin device tree. This
 
 Likewise, it is recommended to retain the `allwinner,pname` property.
 
-## 2. Pin Pull-Up/Pull-Down Configuration
+### 2. Pin Pull-Up/Pull-Down Configuration
 
 In the T507 device tree, the `allwinner,pull` property determines the pull-up/pull-down configuration: 0 means floating (no pull resistor configured), 1 means pull-up, and 2 means pull-down. Select according to actual requirements.
 
-## 3. Pin Drive Strength Configuration
+### 3. Pin Drive Strength Configuration
 
 In the T507 device tree, the `allwinner,drive` property determines pin drive strength. This value determines the maximum drive current in milliamps, calculated as `(val + 1) * 10`.

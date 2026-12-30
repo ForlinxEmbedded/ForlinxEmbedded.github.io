@@ -26,7 +26,7 @@ This document introduces network troubleshooting on the OKA40i-C development boa
 
 ## I. Software Issues and Troubleshooting Approach
 
-## 1. Issue 1
+### 1. Issue 1
 
 `No such device` occurs when operating the Ethernet port.
 
@@ -42,7 +42,7 @@ A common cause is a pin configuration conflict; inspect the pin configuration an
 
 It may also be a hardware circuit issue; inspect the Ethernet port circuit design and soldering.
 
-## 2. Issue 2
+### 2. Issue 2
 
 The Ethernet port cannot be brought up normally, but an IP address can be set.
 
@@ -60,7 +60,7 @@ This is generally because the PHY does not output a clock to the MAC controller,
 
 Possible causes of clock abnormality: incorrect Ethernet mode configuration (e.g. an RGMII chip configured as MII); or a special PHY mechanism requiring the driver to handle the timing of clock supply to ensure the clock is provided properly.
 
-## 3. Issue 3
+### 3. Issue 3
 
 `ifconfig: SIOCSIFFLAGS: Invalid argument` appears when bringing up the port.
 
@@ -82,7 +82,7 @@ Use an oscilloscope to check the PHY chip reset and inspect the reset circuit.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456840654_bd00ba62_edae_4056_8f74_576eb321f26f.png)
 
-## 4. Issue 4
+### 4. Issue 4
 
 Severe packet loss when communicating between the virtual machine and the development board.
 
@@ -92,7 +92,7 @@ Analysis:
 
 The virtual machine IP duplicates the host IP; change the IP to avoid conflict.
 
-## 5. Approach 1: Troubleshooting Network Issues with `phytool`
+### 5. Approach 1: Troubleshooting Network Issues with `phytool`
 
 `phytool` is a general-purpose tool for debugging registers of most NIC chips (changes are lost on reboot). You need to compile an executable for your platform; the source can be downloaded online at [https://github.com/wkz/phytool](https://github.com/wkz/phytool).
 
@@ -120,7 +120,7 @@ First write the target register address `0x40c0` to `0x1e`, then perform the des
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456841425_cca3aba4_5dfd_4c69_9f88_26caff5d88fa.png)
 
-## 6. Approach 2: Troubleshooting with the ARP Table
+### 6. Approach 2: Troubleshooting with the ARP Table
 
 In complex network environments, the ARP table can be used to confirm the mapping between IP and MAC addresses of devices on the LAN. ARP is a TCP/IP protocol that obtains a physical address from an IP address. It helps determine whether there is a MAC address conflict or abnormal MAC recognition.
 
@@ -128,7 +128,7 @@ For example, if a PC communicates abnormally with the board's three Ethernet por
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456841679_8cff654f_24a4_4b18_bab6_0ea195c95aed.png)
 
-## 7. Approach 3: Troubleshooting with Packet Capture
+### 7. Approach 3: Troubleshooting with Packet Capture
 
 When Ethernet communication data is faulty, capture packets with a packet capture tool and analyze them to determine the cause. (Installation packages and usage instructions are available online.)
 
@@ -146,7 +146,7 @@ Analysis requires some understanding of protocols and packet structures; refer t
 
 ## II. Hardware Troubleshooting Approach
 
-## 1. Ethernet Port Circuit Principles
+### 1. Ethernet Port Circuit Principles
 
 The Ethernet port circuit mainly revolves around the Ethernet physical layer transceiver — the PHY chip.
 
@@ -176,17 +176,17 @@ The MDIO bus is synchronous, serial, and half-duplex, consisting of two signal l
 
 When designing the network transformer circuit, note the PHY UTP port drive type: for current-driven types, connect the transformer center tap to power; for voltage-driven types, connect a capacitor from each center tap to ground.
 
-## 2. Level Conversion Issues
+### 2. Level Conversion Issues
 
 When designing an Ethernet port circuit, signal level mismatches may occur, usually on the MDIO management bus, requiring a level conversion circuit to match signal levels between the CPU and PHY for normal communication.
 
 When designing the level conversion circuit, note that MDIO is bidirectional, so a bidirectional level shifter is required to ensure normal communication both when the MAC reads and writes PHY registers. If using an open-drain (OD) level-shifting chip, pay attention to the pull-up resistor values and adjust them according to measured MDIO and MDC waveforms: too large a pull-up causes a very slow rising edge, while too small a pull-up prevents the falling edge from reaching 0 V; both easily cause MDIO communication failure.
 
-## 3. Soldering Issues
+### 3. Soldering Issues
 
 Most PHY chips use QFN packages, which demand high soldering quality; make sure the solder joints are reliable, otherwise the chip may malfunction. For batch soldering, ensure enough solder paste on each pad for good contact, and use a proper reflow temperature profile.
 
-## 4. Troubleshooting Approach
+### 4. Troubleshooting Approach
 
 When encountering Ethernet problems, first identify the symptom. If the Ethernet port is down, check whether the PHY is successfully attached by seeing whether the interface can be brought up. If no device node appears or bringing up the interface reports that the PHY cannot be found, the PHY is not attached. If the interface starts normally, the PHY is attached.
 
@@ -210,7 +210,7 @@ First get the chip attached successfully, then check whether the Ethernet port l
 
 8. Check that the network transformer center taps are connected according to the PHY UTP port drive type.
 
-## 5. PCB Layout and Routing
+### 5. PCB Layout and Routing
 
 1. For the power supply section, consider the current magnitude and make traces as wide as needed with sufficient current-carrying capacity. Place filter capacitors as close to the chip as possible, and minimize the power loop of the power inductor connected to the PHY's LX pin to reduce radiation.
 

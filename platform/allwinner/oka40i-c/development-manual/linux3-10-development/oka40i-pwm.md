@@ -29,7 +29,7 @@ Date: 12/12/2023
 
 ## Adding and Testing PWM
 
-## 1. Adding PWM2 & PWM3
+### 1. Adding PWM2 & PWM3
 
 The modifications below are for the v1.2 core board and are based on the source code released on 30/07/2021.
 
@@ -203,7 +203,7 @@ Disable the conflicting pin `uart7`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371075288_6891196e_e513_46e0_a029_a1be30ffe4b5.png)
 
-## 2. Adding Other PWMs
+### 2. Adding Other PWMs
 
 Adding one PWM channel is illustrated using PWM4 as an example; other channels are similar and this is for reference only.
 
@@ -310,7 +310,7 @@ And add PWM4:
 
 After modification, compile the image and flash it.
 
-## 3. Other PWM Register Configurations
+### 3. Other PWM Register Configurations
 
 Some PWM registers are already configured in the device tree.
 
@@ -590,7 +590,7 @@ reg_active_width = <0x10>;
 };
 ```
 
-## 4. PWM Test
+### 4. PWM Test
 
 Taking the added PWM4 as an example, export the PWM node in `/sys/class/pwm/pwmchip0`. PWM device numbers are automatically filled in sequence: by default `pwm0` and `pwm1` are registered, so the newly added device is `pwm2` and you export `pwm2`.
 

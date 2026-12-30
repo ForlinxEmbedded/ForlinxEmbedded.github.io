@@ -26,11 +26,11 @@ Date: 26/05/2025
 
 ## Disabling the RISC-V Core Debug Serial Port
 
-## Composition of the RISC-V Serial Port
+### Composition of the RISC-V Serial Port
 
 The RISC-V core serial output consists of three parts: debug messages, the FreeRTOS CLI, and `Multi_console`. They are essentially independent, so to disable debug output you must disable all three parts separately.
 
-## Disabling Debug Messages
+### Disabling Debug Messages
 
 All RISC-V debug messages are output through `printf`, so it is sufficient to modify the `stdio` output so that characters from `printf` are no longer printed on the serial port.
 
@@ -44,7 +44,7 @@ void _putchar(char character)
 }
 ```
 
-## Disabling the CLI
+### Disabling the CLI
 
 The CLI is implemented by the `vCommandConsoleStart` task, so simply disable its startup call.
 
@@ -85,13 +85,13 @@ vTaskDelete(NULL);
 }
 ```
 
-## Disabling Multi_console
+### Disabling Multi_console
 
 This can be disabled directly in `menuconfig`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744862081086_05b24cb3_7189_411f_ab51_95f909db95b9.png)
 
-## Verification
+### Verification
 
 After completing the above changes, start the RISC-V core again; no output appears on the corresponding debug port.
 
@@ -99,7 +99,7 @@ After completing the above changes, start the RISC-V core again; no output appea
 
 **The RISC-V debug serial port must be disabled first.**
 
-## Expected Result
+### Expected Result
 
 The serial port driven by the RISC-V core can reach a maximum baud rate of 3,000,000 bps.
 
@@ -107,11 +107,11 @@ Test environment: the RISC-V core drives `S_UART1`, connected to a PC through th
 
 **Current limitation: the A-core must initialize `S_UART0`, otherwise the clock cannot be initialized.**
 
-## Modification Steps
+### Modification Steps
 
 For the complete set of changes, refer to the patch at the end of this section.
 
-### Matching the Clock Source Frequency
+#### Matching the Clock Source Frequency
 
 From the driver, 3 Mbaud requires a 50 MHz clock source. According to the chip manual, `s_uart` and `uart` use different clock sources: `s_uart` uses the `apbs1` clock. Checking the source tree shows that `APBS1` has a 200 MHz source, which can be divided by 4 to obtain exactly 50 MHz, so this configuration is selected.
 
@@ -127,27 +127,27 @@ File to modify: `bsp/configs/linux-5.10-origin/sun55iw6p1.dtsi`
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875203249_94b8a3ed_06d5_4440_8533_582322be9642.png)
 
-### Modifying the RTOS Test Application
+#### Modifying the RTOS Test Application
 
 File to modify: `rtos/lichee/rtos-hal/hal/source/uart/hal_uart.c`
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875743357_bbad42e2_ef18_40fb_a87f_50dee4b8dfb6.png)
 
-## Testing
+### Testing
 
 After modifying, flash to the board and start the RISC-V core; the device sends data outward at fixed intervals. When the PC sends data to the device, the device echoes it back (not hardware loopback mode).
 
-## Attachments
+### Attachments
 
 ## 6 Mbaud Support on Regular UARTs
 
 **This test does not require the modifications described earlier.**
 
-## Expected Result
+### Expected Result
 
 6 Mbaud is currently achievable on regular UARTs (`UART0` to `UART14`); both the A-core and M-core can control these serial ports.
 
-## Current Limitations
+### Current Limitations
 
 1. Only TTL interface communication has been tested so far; the 485 interface on the base board has not been tested.
 
@@ -159,15 +159,15 @@ After modifying, flash to the board and start the RISC-V core; the device sends 
 
 5. Support for other baud rates under this solution has not yet been tested.
 
-## Implementation
+### Implementation
 
-### Hardware Design
+#### Hardware Design
 
 UART3 (`ttyAS3`) is used for this test, with PH4 and PH5 selected as pins. Connect through the P6 header during testing.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1748065546657_601c3779_761d_4109_91fd_18079b5a1d95.png)
 
-### Software Design
+#### Software Design
 
 The software changes are divided into the following steps:
 
@@ -181,11 +181,11 @@ The software changes are divided into the following steps:
 
 5. Modify the corresponding test application, build the image, and run the test.
 
-### Modification Method
+#### Modification Method
 
 Because there is a large amount of code, only the key code is shown below. For complete changes, refer to the patch file in the attachment.
 
-#### Main Kernel Changes
+##### Main Kernel Changes
 
 Serial communication in the kernel is implemented through the `tty` driver and `termios` mechanism with complex design, making it difficult to add a new baud rate. Instead, replace an unused baud rate with 6 Mbaud; here we replace the 4 Mbaud entry.
 
@@ -204,7 +204,7 @@ index 9d0093d84..43c29bdcf 100644
  };
 ```
 
-#### Main Device Tree Changes
+##### Main Device Tree Changes
 
 The UART uses a 24 MHz clock source by default, which cannot be multiplied to 96 MHz, so a new clock source must be configured in the device tree.
 
@@ -229,7 +229,7 @@ index fa03aab3..38e992e3 100644
  			status = "disabled";
 ```
 
-#### Main UART Driver Changes
+##### Main UART Driver Changes
 
 The UART driver does not provide a 6 Mbaud frequency option by default, so it must be added manually.
 
@@ -248,7 +248,7 @@ index d948a959..045383c2 100644
  	int i;
 ```
 
-#### Main RTOS Changes (only needed when the M-core controls the UART)
+##### Main RTOS Changes (only needed when the M-core controls the UART)
 
 The test application in the source tree does not fully meet the test plan, so a new test application must be added.
 
@@ -256,7 +256,7 @@ This test application outputs 20 `'0x55'` characters every 1 second on UART3 and
 
 There is a large amount of code here, so it is not shown.
 
-#### Main Buildroot Changes (optional when the A-core controls the UART)
+##### Main Buildroot Changes (optional when the A-core controls the UART)
 
 Because our UART test application sends random strings, it is difficult to measure the output waveform with an oscilloscope. After software testing, you can apply this change to set the output character to `'0x55'` so the output frequency can be determined more accurately.
 
@@ -290,9 +290,9 @@ index 1fb1d135..3278bd0b 100644
 
 Note that the change replaces the 4 Mbaud case in the `switch` statement with 6 Mbaud, while the `speed` assignment remains unchanged. This is because earlier we remapped the `B4000000` definition to 6 Mbaud, so no further change is needed here.
 
-## Test Method
+### Test Method
 
-### Checking the Clock Frequency
+#### Checking the Clock Frequency
 
 Use the following commands to check whether the clock frequency has been updated:
 
@@ -325,7 +325,7 @@ root@OK536:~# cat /sys/kernel/debug/clk/clk_summary
 
 If all UART-related clock frequencies are 96 MHz, the modification succeeded.
 
-### UART Transmit/Receive Test
+#### UART Transmit/Receive Test
 
 The A-core UART transmit/receive test is as follows:
 
@@ -336,6 +336,6 @@ root@OK536:/# fltest_uarttest -d /dev/ttyAS3 -b 6000000 -w		# transmission test
 
 For the M-core test, start the M-core as described in the manual. After startup, UART3 outputs 20 `'0x55'` characters every 1 second and echoes back data once 10 characters have been received.
 
-## Attachments
+### Attachments
 
 The complete modification patch is provided below.

@@ -32,10 +32,10 @@ Enter `packages/apps/Launcher3` in the Android source code and open `AndroidMani
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-autostart-on-boot/1719475208977_3b6b08d8_ff94_4c87_8edd_c0c6a2527567.png)
 
-Delete the line `<category android:name="android.intent.category.HOME" />` to disable Launcher3 as the home screen.
+Delete the line `<category android: name="android.intent.category.HOME" />` to disable Launcher3 as the home screen.
 
 Open the `AndroidManifest.xml` of the auto-start application and add
 
-`<category android:name="android.intent.category.HOME" />` at the corresponding position above.
+`<category android: name="android.intent.category.HOME" />` at the corresponding position above.
 
 After rebuilding and flashing, the home screen is not shown at boot and the application launches directly. If multiple apps contain the code above, the system asks which app to use as the home screen at boot.

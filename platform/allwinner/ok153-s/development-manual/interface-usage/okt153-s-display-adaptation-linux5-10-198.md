@@ -46,7 +46,7 @@ Only after making these changes can you debug panel timings normally in the kern
 
 This section uses an adapted 1024*600 LCD panel as an example.
 
-## 2.1 Enabling the Display Path in the Device Tree
+### 2.1 Enabling the Display Path in the Device Tree
 
 Enable `route_rgb0`:
 
@@ -66,7 +66,7 @@ Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785223285418_167ac24b_515c_4198_b35e_f7baca409b4d.png)
 
-## 2.2 Tuning Panel Timings
+### 2.2 Tuning Panel Timings
 
 Check the panel vendor's datasheet for the timing section; a screenshot is shown below:
 
@@ -96,7 +96,7 @@ Calculation formula: Pixel clock = Horizontal total period × Vertical total per
 
 ## 3. LVDS Panel Adaptation
 
-## 3.1 Enabling the Display Path in the Device Tree
+### 3.1 Enabling the Display Path in the Device Tree
 
 Enable `route_lvds0`:
 
@@ -116,7 +116,7 @@ Path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785226416270_7dcffc9a_b2fe_4fd2_99e5_51f54e1f92e2.png)
 
-## 3.2 LVDS Interface Mode Description
+### 3.2 LVDS Interface Mode Description
 
 The **`dual-channel`** parameter under the **`lvds0`** node has the following values:
 
@@ -138,7 +138,7 @@ The **`bus-format`** parameter under the **`lvds_panel`** node has the following
 
 Search for these parameters in the panel datasheet; selecting the wrong one will cause abnormal colors.
 
-## 3.3 Tuning Panel Timings
+### 3.3 Tuning Panel Timings
 
 Check the panel vendor's datasheet for the timing section; a screenshot is shown below:
 
@@ -164,7 +164,7 @@ Calculation formula: Pixel clock = Horizontal total period × Vertical total per
 
 ## 4. MIPI Panel Adaptation
 
-## 4.1 Enabling the Display Path in the Device Tree
+### 4.1 Enabling the Display Path in the Device Tree
 
 Enable the **`route_dsi0`** node:
 
@@ -184,7 +184,7 @@ Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785232373914_20685fb9_a7d3_418d_9c53_6d42afa5e174.png)
 
-## 4.2 Tuning Panel Timings
+### 4.2 Tuning Panel Timings
 
 Check the panel vendor's datasheet for the timing section; a screenshot is shown below:
 
@@ -206,7 +206,7 @@ Refer to the panel datasheet and write the following parameters in **`timing0`**
 
 This datasheet does not provide **`hback-porch`** or **`vback-porch`**. There are two options: try some values yourself, or consult the panel manufacturer about the timing configuration.
 
-## 4.3 Initialization Sequence
+### 4.3 Initialization Sequence
 
 Our panel does not require an initialization sequence, so none is written above. However, some panels do require one, so the following describes how to fill in the initialization sequence.
 
@@ -302,17 +302,17 @@ panel-init-sequence = [
 
 - **Sum far smaller than the typical value in the datasheet**: although the total period is within the allowed range, the **front and back porch distribution is uneven**. Symptom: **the image is shifted left or right as a whole**. If Front Porch is too small, the right edge of the image may be clipped with a black bar on the left; if Back Porch is too small, the left edge is clipped with a black bar on the right.
 
-#### 3. hsync-len (HSYNC Pulse Width) — **The Most Critical Risk at Present**
+##### 3. hsync-len (HSYNC Pulse Width) — **The Most Critical Risk at Present**
 
 - **An overly wide HSYNC pulse** prevents the panel's internal horizontal phase-locked loop (H-PLL) from locking properly or causes loss of lock. Symptom: **severe horizontal jitter, tearing, or a completely black screen** (some panels enter protection mode). Even if an image appears, jagged distortion may occur at the edges.
 
-#### 4. vfront-porch & vback-porch & vsync-len (Vertical Timing)
+##### 4. vfront-porch & vback-porch & vsync-len (Vertical Timing)
 
 - **If any of the three is set too extremely**: the image will **scroll vertically, flicker**, or show repeated halves of the image.
 
 - **If the total number of lines is too high**: the screen goes black or the image is vertically compressed with large black bars.
 
-#### 5. Polarity Configuration (hsync/vsync/de)
+##### 5. Polarity Configuration (hsync/vsync/de)
 
 - **HSYNC/VSYNC polarity reversed**: the screen shows severe noise, garbled content, or vertical/horizontal desynchronization (diagonal tearing). This is the most common mistake and usually must be adjusted when replacing a panel.
 

@@ -38,14 +38,14 @@ Enter `OKT507-android-source/android/packages/apps/Launcher3` and open `AndroidM
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-app-autostart-android-application-note/1719553953093_c299b8ce_d56d_4e14_91e2_5a9dc7c60d5d.png)
 
-Delete the line `<category android:name="android.intent.category.HOME" />` to disable Launcher3 as the home screen.
+Delete the line `<category android: name="android.intent.category.HOME" />` to disable Launcher3 as the home screen.
 
-1. Application source modification
+2. Application source modification
 
 Open the `AndroidManifest.xml` of the auto-start application and add
 
-`<category android:name="android.intent.category.HOME" />` at the corresponding position above.
+`<category android: name="android.intent.category.HOME" />` at the corresponding position above.
 
 The application needs the platform signature and system permissions (see the Build Manual for how to add them).
 
-1. After rebuilding and flashing, the home screen is not shown at boot and the application launches directly. If multiple apps contain the code above, the system asks which app to use as the home screen at boot.
+3. After rebuilding and flashing, the home screen is not shown at boot and the application launches directly. If multiple apps contain the code above, the system asks which app to use as the home screen at boot.

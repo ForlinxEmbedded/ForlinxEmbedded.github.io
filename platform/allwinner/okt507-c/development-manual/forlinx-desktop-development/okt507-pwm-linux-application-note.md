@@ -26,7 +26,7 @@ This document introduces how to use PWM on the OKT507-C development board; users
 
 ## I. Adding PWM
 
-## 1.1 Adding PWM
+### 1.1 Adding PWM
 
 This manual modifies the source code from the user materials released on 19/01/2022 for the v1.0 core board. It takes adding one PWM channel, using the PH3 pin of PWM1 as an example; other channels are similar. This method is for reference only.
 
@@ -56,7 +56,7 @@ Add the PWM1 configuration and comment out the previous function of the pin, or 
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970128331_b457ce1d_e319_41ed_999d_2f261f13e07c.png)
 
-1. Enter the source path and open the device tree file.
+2. Enter the source path and open the device tree file.
 
 OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
@@ -64,7 +64,7 @@ Add `pwm1 = &pwm1;` under `aliases`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970128667_5c11424d_ca26_466b_9954_586f8f652bc9.png)
 
-1. After modifying the device tree file, compile and package it to generate the image. (If you have previously performed a full build, you can compile only the kernel after modifying the device tree file; otherwise, a full build is required.)
+3. After modifying the device tree file, compile and package it to generate the image. (If you have previously performed a full build, you can compile only the kernel after modifying the device tree file; otherwise, a full build is required.)
 
 - A full build compiles all source code uniformly, including the kernel source, libraries, applications, and file system packaging.
 
@@ -110,7 +110,7 @@ forlinx@ubuntu:~/work/OKT507-linux-sdk$ ./build.sh kernel			# run the kernel bui
 
 ## II. PWM Test
 
-## 2.1 PWM Test
+### 2.1 PWM Test
 
 Export the PWM node in `/sys/class/pwm/pwmchip0`. Since the newly added device is PWM1, export `pwm1`.
 

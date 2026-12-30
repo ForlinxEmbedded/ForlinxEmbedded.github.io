@@ -31,15 +31,15 @@ This document introduces the camera interface on the OKT507-C development board;
 
 - This method is not compatible with the 720p configuration.
 
-## 1. Modifying the Driver
+### 1. Modifying the Driver
 
-### 1) Replacing the Driver File
+#### 1) Replacing the Driver File
 
 Replace `tp2854_mipi.c` in this path.
 
 OKT507-linux-sdk/kernel/linux-4.9/drivers/media/platform/sunxi-vin/modules/sensor/
 
-### 2) Modifying the Device Tree File
+#### 2) Modifying the Device Tree File
 
 Open the device tree file `OKT507-C-Linux.dts` under `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi`:
 
@@ -47,7 +47,7 @@ Open the device tree file `OKT507-C-Linux.dts` under `OKT507-linux-sdk/kernel/li
 
 Uncomment this line.
 
-### 3) Modifying the Makefile
+#### 3) Modifying the Makefile
 
 Open the `Makefile` in this path:
 
@@ -55,7 +55,7 @@ OKT507-linux-sdk/kernel/linux-4.9/drivers/media/platform/sunxi-vin/modules/senso
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-camera/1728436598277_1c9d3c0a_0ab0_4ecf_9089_4c8829d11214.png) Uncomment this line.
 
-## 2. Replacing the Test Application
+### 2. Replacing the Test Application
 
 Replace `mult_video_display.cpp` in this path.
 

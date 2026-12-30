@@ -36,7 +36,7 @@ To use menuconfig for graphical configuration, follow these steps:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969318239_e0f53737_3dfd_439e_95e2_7e6397b0902e.png)
 
-1. After the full build succeeds, a hidden `.config` file is generated in `OKT507-linux-sdk/kernel/linux-4.9`; view it with `# ls -a`. (At this point `.config` is generated during compilation by loading the factory kernel configuration file `sun50iw9p1smp_longan_defconfig` from `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/`.)
+2. After the full build succeeds, a hidden `.config` file is generated in `OKT507-linux-sdk/kernel/linux-4.9`; view it with `# ls -a`. (At this point `.config` is generated during compilation by loading the factory kernel configuration file `sun50iw9p1smp_longan_defconfig` from `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/`.)
 
 2. Next, use menuconfig for graphical configuration.
 
@@ -58,8 +58,8 @@ Press the spacebar to change the icon in the brackets. Select USB support and pr
 
 Find USB Modem (CDC ACM) support and set the icon in its brackets to `[*]`.
 
-1. Select save to save the file as `.config`.
+2. Select save to save the file as `.config`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969319820_1aceccbf_7ccb_4e4e_bde1_83a7b948d084.png)
 
-1. Back up `.config` as `sun50iw9p1smp_longan_defconfig`, copy it to `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/` to replace the original file of the same name. The `sun50iw9p1smp_longan_defconfig` is now your custom configuration file.
+3. Back up `.config` as `sun50iw9p1smp_longan_defconfig`, copy it to `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/` to replace the original file of the same name. The `sun50iw9p1smp_longan_defconfig` is now your custom configuration file.

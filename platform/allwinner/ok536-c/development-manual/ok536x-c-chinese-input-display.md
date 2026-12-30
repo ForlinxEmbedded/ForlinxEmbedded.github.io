@@ -30,7 +30,7 @@ T536 Linux 5.10.198 does not support Chinese input or display by default. When u
 
 ## 2. Adaptation Method
 
-## 2.1 Kernel Modifications
+### 2.1 Kernel Modifications
 
 Enable the following features in the kernel configuration.
 
@@ -44,15 +44,15 @@ CONFIG_NLS_UTF8=y
 CONFIG_NLS_UTF8
 ```
 
-## 2.2 Buildroot Modifications
+### 2.2 Buildroot Modifications
 
-## 2.2. Enabling Buildroot Configuration
+#### Enabling Buildroot Configuration
 
 ```text
 BR2_PACKAGE_VIM=y
 ```
 
-### 2.2.1 Adding the inputrc File
+#### 2.2.1 Adding the inputrc File
 
 Path: `okt536-linux-sdk/buildroot/package/auto/forlinx/root/etc/inputrc`. File content:
 
@@ -106,7 +106,7 @@ set convert-meta off   # add this line
 "\eOH": beginning-of-line
 ```
 
-### 2.2.2 Adding the .vimrc File
+#### 2.2.2 Adding the .vimrc File
 
 Path: `okt536-linux-sdk/buildroot/package/auto/forlinx/root/`. Create the `root` folder and grant permission 755.
 
@@ -123,7 +123,7 @@ set termencoding=utf-8                                          #add this line
 set encoding=utf8                                                   #add this line
 ```
 
-### 2.2.3 Adding the ls Symbolic Link
+#### 2.2.3 Adding the ls Symbolic Link
 
 Path: `okt536-linux-sdk/buildroot/package/auto/forlinx/root/bin`
 
@@ -131,11 +131,11 @@ Path: `okt536-linux-sdk/buildroot/package/auto/forlinx/root/bin`
 $ ln -s busybox ls
 ```
 
-### 2.2.4 BusyBox 1.35.0 Modification
+#### 2.2.4 BusyBox 1.35.0 Modification
 
 Path: `okt536-linux-sdk/out/t536/OKT536-C/buildroot/buildroot/build/busybox-1.35.0/`. This step appears only after the source tree has actually been built.
 
-#### 2.2.4.1 menuconfig Modification
+##### 2.2.4.1 menuconfig Modification
 
 Run `make menuconfig ARCH=arm` to enter the BusyBox graphical configuration interface.
 
@@ -146,7 +146,7 @@ CONFIG_SUBST_WCHAR=65533
 CONFIG_LAST_SUPPORTED_WCHAR=195102
 ```
 
-#### 2.2.4.2 Source Code Modification
+##### 2.2.4.2 Source Code Modification
 
 Source path: `okt536-linux-sdk/out/t536/OKT536-C/buildroot/buildroot/build/busybox-1.35.0/libbb/printable_string.c`
 
@@ -177,6 +177,6 @@ Finally delete the `.stamp_built` and `.stamp_target_installed` files.
 
 Refer to the compilation manual for the build method.
 
-## 3. Test Result
+### 3. Test Result
 
 Finally rebuild the source tree and test: ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-chinese-input-display/1756891278682_f5e53c16_7050_4a09_ae21_2c9efc03bda7.png) Viewing Chinese files, displaying file contents, and entering Chinese all work without issues.

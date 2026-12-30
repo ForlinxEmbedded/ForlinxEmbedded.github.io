@@ -24,7 +24,7 @@ This document applies to Forlinx ok153 platforms.
 
 This document describes replacing the Ethernet PHY on OKT153-S with the 100 Mbps YT8512. The porting steps can also be used as a reference for Gigabit PHYs.
 
-## 1. Hardware Environment
+### 1. Hardware Environment
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-yt8512-ethernet-adaptation-linux5-10-198/1778549618474_2b4b06ac_4f0d_4a34_ae8e_860d3c91c921.png)
 
@@ -32,7 +32,7 @@ This document describes replacing the Ethernet PHY on OKT153-S with the 100 Mbps
 
 ## 2. Modification Procedure
 
-## 2.1 Adding the Driver
+### 2.1 Adding the Driver
 
 Attachment:
 
@@ -53,7 +53,7 @@ config MOTORCOMM_PHY
 	  Supports the YT8010, YT8510, YT8511, YT8512 PHYs.
 ```
 
-## 2.2 Modifying the Device Tree
+### 2.2 Modifying the Device Tree
 
 Path: `device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
@@ -91,11 +91,11 @@ status = "okay";
 
 Parameter explanation:
 
-/*delete-node*/gmac0_phy0：
+/*delete-node*/gmac0_phy0:
 
 Remove the influence of the configuration in `bsp/configs/linux-5.10-origin/sun8iw22p1.dtsi`.
 
-compatible = "ethernet-phy-ieee802.3-c22", "ethernet-phy-id0000.0128"：
+compatible = "ethernet-phy-ieee802.3-c22", "ethernet-phy-id0000.0128":
 
 `ethernet-phy-ieee802.3-c22`: the PHY complies with the standard IEEE 802.3 Clause 22 management interface.
 
@@ -160,7 +160,7 @@ iperf3: interrupt - the client has terminated
 
 ## 4. Common Issues
 
-## 4.1 PHY Not Found
+### 4.1 PHY Not Found
 
 Symptom:
 
@@ -186,7 +186,7 @@ ADDR[0x00]:REG[0x03] = 0x0128
 
 The test shows the PHY address is 0; modify the device tree accordingly.
 
-## 4.2 DMA Issue
+### 4.2 DMA Issue
 
 Symptom:
 

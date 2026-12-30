@@ -27,7 +27,7 @@ This document introduces the Ethernet interface on the OKA40i-C development boar
 
 ## Dual Ethernet Port Modification
 
-## Modifying the Driver File
+### Modifying the Driver File
 
 Open the driver file with `vi OKA40i-linux-sdk/bsp/drivers/gmac/sunxi-gmac.c` and **add recognition of MII mode**.
 
@@ -40,7 +40,7 @@ chip->phy_interface != PHY_INTERFACE_MODE_MII) {
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472571056_e2595cd0_72e2_4a18_9920_59c4a2eb18a6.png)
 
-## Adding the Driver
+### Adding the Driver
 
 Run `./build.sh menuconfig` in `OKA40i-linux-sdk/`.
 
@@ -48,7 +48,7 @@ Allwinner BSP->Device Drivers->Gmac Drivers
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472571276_38eb384c_64ea_4aab_b70f_926a4f9beca9.png)
 
-## Pin Configuration
+### Pin Configuration
 
 We have placed the modified Gigabit + 100M configuration files in `OKA40i-linux-sdk/device/config/chips/a40i_h/configs/OKA40i-C/linux-5.10`, named `board-1000M-100M.dts` and `board.dts`; use the following command to point the device tree link file to the desired one:
 
@@ -93,8 +93,8 @@ GMAC directly reuses the original EMAC pins; enable the GMAC function, with `phy
 ```text
 &gmac0 {
     phy-mode = "mii";  // mii is 100M mode, rgmii is Gigabit mode
-    tx-delay = <0>;    // 3 for Gigabit mode，100M mode is 0
-    rx-delay = <0>;    // 2 for Gigabit mode，100M mode is 0
+    tx-delay = <0>;    // 3 for Gigabit mode, 100M mode is 0
+    rx-delay = <0>;    // 2 for Gigabit mode, 100M mode is 0
     status = "okay";
 }
 ```
@@ -117,7 +117,7 @@ gmac_pins_a: gmac@0 {
 
 **Note: Some functions differ between MII and RGMII; RGMII does not have** PA9, PA14, or PA17, so they can be left unconfigured. **For other functions that differ, the driver handles the difference and no modification is needed.**
 
-## Modifying the Device Tree File
+### Modifying the Device Tree File
 
 Open the device tree file with `vi OKA40i-linux-sdk/bsp/configs/linux-5.10/sun8iw11p1.dtsi`.
 
@@ -137,7 +137,7 @@ Compile and package:
 ./build.sh pack
 ```
 
-## Common Issues
+### Common Issues
 
 1. No `eth1` node appears with `ifconfig -a`.
 
@@ -153,7 +153,7 @@ Check with `ls -al board.dts`.
 
 If it does not point to the modified device tree, run `ln -snf linux-5.10/board-lcd1024x600.dts board.dts` to change the link.
 
-1. The node exists, but `No such device` is reported when bringing it up.
+2. The node exists, but `No such device` is reported when bringing it up.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472572355_9a937d25_6b6f_40a1_a476_17bcbe8e783e.png)
 

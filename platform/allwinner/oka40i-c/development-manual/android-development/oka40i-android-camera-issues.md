@@ -30,7 +30,7 @@ There are currently some issues with camera testing on the Android platform: rec
 
 Investigation shows this is an application issue requiring adjustment of the data format and resolution. We have prepared a separate camera app source package that allows selecting the relevant parameters.
 
-## 1. Building the App
+### 1. Building the App
 
 The application source is in the attachment and can be built with Android Studio.
 
@@ -42,7 +42,7 @@ Then create and add the signature file according to the Build Manual.
 
 Select Build -- Make Project to compile. The `app-debug.apk` installer is generated in `Camera2-master\app\build\outputs\apk\debug`.
 
-## 2. Testing the App
+### 2. Testing the App
 
 Copy the APK to a USB drive and install it on the development board: go to Settings -- Storage -- USB Drive and select the installer. You may need to allow installation of apps from unknown sources; follow the prompts. Open the app after installation and grant permissions to use it.
 

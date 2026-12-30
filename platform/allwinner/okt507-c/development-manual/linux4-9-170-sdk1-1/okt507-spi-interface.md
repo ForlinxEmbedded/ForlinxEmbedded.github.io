@@ -32,9 +32,9 @@ This document introduces how to use the SPI interface on the OKT507-C developmen
 
 - Note: this method applies to SPI-to-CAN conversion using the MCP2515 module.
 
-## I. Software Modification
+### I. Software Modification
 
-### Selecting Pins
+#### Selecting Pins
 
 The pins on the OKT507 development board are not configured for SPI by default. First identify the pins needed for SPI-to-CAN: the SPI function pins and an interrupt pin for the CAN module.
 
@@ -59,7 +59,7 @@ PH9 is selected as the interrupt pin of the CAN module (users can choose any pin
 | --- | --- | --- |
 | **PH9** | **I2S3-DIN0** | **PH_EINT9** |
 
-### Related Device Trees
+#### Related Device Trees
 
 The device trees used in this task are as follows:
 
@@ -71,7 +71,7 @@ kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 
 kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-clk.dtsi
 
-### Removing the Original Configuration of Selected Pins
+#### Removing the Original Configuration of Selected Pins
 
 According to the FETT507-C Pin Multiplexing Table (in the hardware documentation), the default functions of the selected pin group are as follows:
 
@@ -89,9 +89,9 @@ Since this device tree sets `disabled`, continue to its parent device tree `OKT5
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042285_8f1c8e28_f382_4699_ab8c_37309c02523e.png)
 
-### Configuring `spi1`
+#### Configuring `spi1`
 
-#### 4.1 Adding the `spi1` Configuration
+##### 4.1 Adding the `spi1` Configuration
 
 Open `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` and add the `spi1` device after `spi0`.
 
@@ -101,7 +101,7 @@ spi1: spi@05011000 {
         #pinctrl-1 = <&spi1_pins_c>;
         spi_slave_mode = <0>;
         status = "okay";
-        spidev1_cs0:spi1_cs0@0{
+        spidev1_cs0: spi1_cs0@0{
                 #address-cells=<1>;
                 #size-cells=<1>;
                 compatible = "spidev";
@@ -113,13 +113,13 @@ spi1: spi@05011000 {
 };
 ```
 
-#### 4.2 Enabling the `spi1` Configuration
+##### 4.2 Enabling the `spi1` Configuration
 
 Open the `sun50iw9p1.dtsi` device tree file and change `status` to `okay`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042510_4a21d000_8e3c_4093_8506_48fd1eea3676.png)
 
-#### 4.3 Clock and Pin Configuration for `spi1`
+##### 4.3 Clock and Pin Configuration for `spi1`
 
 **Clock**: By inspecting `sun50iw9p1-clk.dtsi` you can see the contents of `clk_pll_periph0` and `clk_spi1`; the default configuration is sufficient. Images are not repeated here; you may check them yourself.
 
@@ -127,11 +127,11 @@ Open the `sun50iw9p1.dtsi` device tree file and change `status` to `okay`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042722_96d754ef_c8d7_48b0_b8c1_a41451436ab6.png)
 
-### SPI Test
+#### SPI Test
 
 Flash the built image to the development board (see the OKT507 User Manual) and copy `fltest_spi` from the SPI test tool in the materials to the board. You can copy it directly to `/usr/bin` so that its path does not need to be specified when running it.
 
-- **The SPI test tool can be found in the attachment:****SPI Test Tool**
+- The SPI test tool can be found in the attachment: **SPI Test Tool**
 
 Log in to the development board and check whether a `spidev1.0` device node exists under `/dev`.
 
@@ -151,7 +151,7 @@ Refer to the following test commands:
 root@forlinx:/# fltest_spi -D /dev/spidev1.0
 spi mode: 0
 bits per word: 8
-max speed:  500000 Hz （500KHz）
+max speed:  500000 Hz (500KHz)
 
 FF FF FF FF FF FF
 40 00 00 00 00 95
@@ -162,9 +162,9 @@ DE AD BE EF BA AD
 F0 0D
 ```
 
-### Configuring the SPI-to-CAN Device
+#### Configuring the SPI-to-CAN Device
 
-#### 6.1 Adding the Device
+##### 6.1 Adding the Device
 
 In `OKT507-C-Common.dtsi`, add the SPI-to-CAN nodes after the `spi0` node, as shown below:
 
@@ -189,7 +189,7 @@ status = "okay";
 };
 ```
 
-#### 6.2 Clock Configuration
+##### 6.2 Clock Configuration
 
 Registering CAN uses a clock and an interrupt pin. PH9 became available earlier when audio was disabled, but the 8 MHz clock `clk_osc8m` used here has not yet been registered.
 
@@ -206,7 +206,7 @@ clk_osc8m: osc8m {
 
 If a 24 MHz crystal is used, you can also register `clk_osc24m` and change `clock-frequency` to `24000000`.
 
-#### 6.3 Interrupt Pin Configuration
+##### 6.3 Interrupt Pin Configuration
 
 Add to `OKT507-C-Common.dtsi`. Search this device tree for `pio: pinctrl@0300b000` and add the following configuration to that node.
 
@@ -221,7 +221,7 @@ mcp2515_int: can0@0 {
 };
 ```
 
-#### 6.4 MCP2515 Driver Configuration
+##### 6.4 MCP2515 Driver Configuration
 
 At this point, the device tree modifications are complete. Next, add the MCP2515 driver configuration. The driver is located at **kernel/linux-4.9/drivers/net/can/spi/**; you can see `mcp251x.c`. Open the `Makefile` in that directory; `CONFIG_CAN_MCP251X` is already configured there.
 
@@ -254,11 +254,11 @@ Once the modification is complete, compile the source code according to the manu
 
 - **If you run `./build.sh` for a full build, `sun50iw9p1smp_longan_defconfig` will be loaded again as `.config`, and your previous configuration will be lost. Therefore, back up the saved `.config` after modifying it with menuconfig; before a full build, rename it to `sun50iw9p1smp_longan_defconfig` and replace the file of the same name under `kernel/linux-4.9/arch/arm64/configs`**
 
-### CAN Test
+#### CAN Test
 
 Flash the built image to the development board (see the OKT507 User Manual) and extract the relevant CAN test tools from the materials to the board.
 
-- **The CAN test tool can be found in the attachment:****CAN Test Tool**
+- The CAN test tool can be found in the attachment: **CAN Test Tool**
 
 Connect the SPI-to-CAN module to the development board and communicate with another CAN device. Refer to the following test commands:
 
@@ -270,14 +270,14 @@ cansend can0 123#12345678     //can0send data
 candump can0                  //can0receive data
 ```
 
-## II. Hardware Modifications
+### II. Hardware Modifications
 
 To use an SPI-to-CAN module on the T507 development board, first remove components C132 and U18 from the board, then connect the SPI-to-CAN module to the board with jumper wires as follows:
 
 | Core Board Signal Name | SPI-to-CAN Signal | Jumper Location in Figure 1 | Jumper Location in Figure 2 |
 | --- | --- | --- | --- |
-| B14 PH-I2S3-MCLK | SPI1_CS0 | 11:NetC133_2 | 3 SPICS_3V3 |
-| A13 PH-I2S3-BCLK | SPI1_CLK | 12:NetC132_2 | 1 SPICLK_3V3 |
+| B14 PH-I2S3-MCLK | SPI1_CS0 | 11: NetC133_2 | 3 SPICS_3V3 |
+| A13 PH-I2S3-BCLK | SPI1_CLK | 12: NetC132_2 | 1 SPICLK_3V3 |
 | E12 PH-I2S3-LRCK | SPI1_MOSI | 13: E12 PH-I2S3-LRCK | 8 SPIMOSI_3V3 |
 | B11 PH-I2S3-DOUT0 | SPI1_MISO | 14: B11 PH-I2S3-DOUT0 | 10 SPIMISO_3V3 |
 | C11 PH-I2S3-DIN0 | PH_EINT9 | 16: C11 PH-I2S3-DIN0 | 2 INT_3V3 |
@@ -294,4 +294,4 @@ The 5 V main power supply for the SPI-to-CAN module can be obtained from R194 an
 
 ### SPI Test Tool
 
-### CAN Test Tool
+#### CAN Test Tool

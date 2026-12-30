@@ -26,13 +26,13 @@ Date: 30/08/2025
 
 This test is based on the OK527-C Android 13 user documentation and changes the default display through environment variables.
 
-## Introduction
+### Introduction
 
 The default display selection on OK527 is implemented by modifying U-Boot environment variables. The location of the U-Boot environment variables in Android is as follows:
 
 device/softwinner/saturn/common/system/env.cfg
 
-## Modification Method
+### Modification Method
 
 Open the file above; the following parameters can be seen at the end:
 

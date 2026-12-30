@@ -27,7 +27,7 @@ This document introduces permission issues on the OKT507-C development board; us
 
 ## I. Permanently Disabling the Security Policy on OKT507 Android
 
-## 1. Modifying the Source Code
+### 1. Modifying the Source Code
 
 vi OKT507-android-source/android/system/core/init/selinux.cpp
 
@@ -35,13 +35,13 @@ vi OKT507-android-source/android/system/core/init/selinux.cpp
 
 After modification, compile and package the image.
 
-## 2. Actual Effect
+### 2. Actual Effect
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-permissions-android-application-note/1719900675112_17b1c0c1_ad8f_4563_bfc2_c8d3e3f76a9b.png)
 
 Enter `su` for root mode and use `getenforce` to check the SELinux status. `permissive` is permissive mode, which only logs app behavior without restricting it.
 
-## 3. Precautions
+### 3. Precautions
 
 SELinux is a Mandatory Access Control (MAC) system that provides fine-grained access control over processes and files. By limiting process privileges and access scope, SELinux helps prevent the spread of malicious code and misuse of system resources.
 

@@ -26,7 +26,7 @@ This document introduces how to use GPIO on the OKA40i-C development board; user
 
 ## I. Changing the Root Partition Size to 4 GB
 
-## 1. Modifying the Partition Table
+### 1. Modifying the Partition Table
 
 ```text
 diff --git a/device/config/chips/a40i_h/configs/OKA40i-C/buildroot/sys_partition.fex b/device/config/chips/a40i_h/configs/OKA40i-C/buildroot/sys_partition.fex
@@ -58,11 +58,11 @@ index e1fc8de8..6c696d3b 100755
 name         = private
 ```
 
-## 2. Adding the resizefs Tool
+### 2. Adding the resizefs Tool
 
 1. Select `BR2_PACKAGE_E2FSPROGS_RESIZE2FS=y` in Buildroot to build this tool into the file system; after a full build, run the following two commands.
 
-OKA40i-linux-sdk/buildroot/buildroot-202205$ make e2fsprogs-dirclean，
+OKA40i-linux-sdk/buildroot/buildroot-202205$ make e2fsprogs-dirclean, 
 
 OKA40i-linux-sdk/buildroot/buildroot-202205$ make e2fsprogs
 
@@ -70,7 +70,7 @@ OKA40i-linux-sdk/buildroot/buildroot-202205$ make e2fsprogs
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-file-system-interface/1774919271510_49671f1a_c3a8_4bb7_96c6_306906de0cd3.png)
 
-## 3. Adding the Space Expansion Script
+### 3. Adding the Space Expansion Script
 
 Place `S99rootfs_resize` in `OKA40i-linux-sdk/buildroot/config/buildroot/custom/etc/init.d` and grant execute permission.
 
@@ -93,6 +93,6 @@ exit 0
 esac
 ```
 
-## 4. Testing
+### 4. Testing
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-file-system-interface/1774921001945_33dab489_b247_4ce7_b81e_b0d34ac7aeb8.png)

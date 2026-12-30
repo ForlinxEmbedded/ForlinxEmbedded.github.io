@@ -76,7 +76,7 @@ index cfe0e9293..0c8dc9537 100644
 
 Rebuild the kernel to generate the device tree, place it in the board's `/boot` directory, and reboot to update the device tree. Check whether the node `spidev3.0` is created under `/dev`.
 
-### 1.2 Testing the Spidev Device
+#### 1.2 Testing the Spidev Device
 
 Short `SPI_D0` and `SPI_D1`, as shown below:
 

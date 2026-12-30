@@ -44,13 +44,13 @@ Note: The voltage domain of GPIO bank PE (corresponding to the OV5640-DVP camera
 
 The method is as follows:
 
-## 1. Selecting Pins
+### 1. Selecting Pins
 
 Taking the multiplexing of PH2 and PH3 in UART5 as an example:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729561238872_b1565c36_b1a5_42dc_b278_83808b6f93de.png)
 
-## 2. Modifying the Device Tree
+### 2. Modifying the Device Tree
 
 **Disabling the Default Function of the Selected Pins**:
 
@@ -68,7 +68,7 @@ vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560835207_28b757ac_3638_4c15_ae72_7b7010b8572c.png)
 
-## 3. Modifying the Configuration
+### 3. Modifying the Configuration
 
 **Adding the GPIO Driver**
 
@@ -104,7 +104,7 @@ The node can be viewed under `/sys/class/`:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560836988_e920cfb9_c5b4_4a15_9e47_b9b8d0c1e96f.png)
 
-## 4. Test Method
+### 4. Test Method
 
 **Enter `su` mode for testing**
 
@@ -123,8 +123,8 @@ The value corresponding to PH3 is: (8 - 1) x 32 + 3 = 227.
 ```text
 echo 226 > /sys/class/gpio/export 
 echo out > /sys/class/gpio/gpio226/direction 
-echo 1 > /sys/class/gpio/gpio226/value //measure the voltage of PH2 with a multimeter，should be high（3.3V）
-echo 0 > /sys/class/gpio/gpio226/value //measure the voltage of PH2 with a multimeter，should be low（0V）
+echo 1 > /sys/class/gpio/gpio226/value //measure the voltage of PH2 with a multimeter, should be high(3.3V)
+echo 0 > /sys/class/gpio/gpio226/value //measure the voltage of PH2 with a multimeter, should be low(0V)
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560837524_d6a85ed1_3ac5_4af2_b40f_8c19d110b5d8.png)
@@ -156,7 +156,7 @@ echo 227 > /sys/class/gpio/unexport
 
 This document adds two GPIO pins, using PH2 and PH3 as examples. For pin selection, refer to `FETT507-C Pin Multiplexing Reference.xlsx` in the user materials.
 
-## 1. Adding the GPIO Driver
+### 1. Adding the GPIO Driver
 
 ```text
 vi kernel/linux-4.9/arch/arm64/configs/sun50iw9p1smp_t507_android_defconfig
@@ -166,7 +166,7 @@ Back up the `sun50iw9p1smp_t507_android_defconfig` file before modification.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560838561_9304ea9c_aa4c_4e01_ad09_42c490b4e509.png)
 
-## 2. Modifying the Device Tree
+### 2. Modifying the Device Tree
 
 After disabling the functions of PH2 and PH3, they can be used as general-purpose GPIOs.
 
@@ -182,7 +182,7 @@ vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560838977_d82c20f0_8102_478b_a360_14822a9c6929.png)
 
-## 3. Adding GPIO Permissions
+### 3. Adding GPIO Permissions
 
 ```text
 vi OKT507-android-source/android/device/softwinner/okt507-c/init.device.rc
@@ -190,11 +190,11 @@ vi OKT507-android-source/android/device/softwinner/okt507-c/init.device.rc
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560839161_2669e28a_a080_4480_a19a_c2845281621f.png)​
 
-## 4. Adding Application Access Permissions
+### 4. Adding Application Access Permissions
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560839364_33d7aa8f_1632_4844_aa4e_3eccd286a9d4.png)
 
-## 5. Setting the Application as a System-Level App
+### 5. Setting the Application as a System-Level App
 
 To set the app as `system_app`, a signature file and UID are required; see [Android System Build Manual, Section 5.2](https://forlinx-book.yuque.com/pxh4d1/ngtapw/zpkukxzl6p510upd#Qs9df) for details.
 
@@ -202,7 +202,7 @@ To set the app as `system_app`, a signature file and UID are required; see [Andr
 
 The voltage domain of GPIO bank PE (corresponding to the OV5640-DVP camera pins) and GPIO bank PI (corresponding to the Gigabit Ethernet GMAC0 pins) defaults to 2.8 V. The voltage domain is controlled by the power management chip; to change it to 3.3 V, modify the related configuration.
 
-## 1. Modifying the Device Tree File
+### 1. Modifying the Device Tree File
 
 After disabling the original functions of banks PE and PI, these two banks can be used as general-purpose GPIOs; then change their voltage-domain nodes to 3.3 V.
 
@@ -228,6 +228,6 @@ vi longan/device/config/chips/t507/configs/okt507/sys_config.fex
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-gpio-android-application-note/1729560840883_0ed5efc3_b75e_448a_9df5_ec34f94cae0e.png)
 
-## 2. Test Method
+### 2. Test Method
 
 The test method is the same as in Section 2.4 above.

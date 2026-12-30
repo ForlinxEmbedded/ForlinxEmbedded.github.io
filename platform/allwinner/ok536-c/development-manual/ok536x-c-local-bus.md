@@ -28,26 +28,26 @@ Date: 27/05/2025
 
 | | |
 | --- | --- |
-| LBUS-CS [3:0] : | Local Bus chip-select pins |
-| LBUS-DP [3:0] : | Local Bus data parity pins |
+| LBUS-CS [3: 0] : | Local Bus chip-select pins |
+| LBUS-DP [3: 0] : | Local Bus data parity pins |
 | LBUS-WR : | Local Bus write-ready pin |
 | LBUS-READY : | Local Bus read-ready pin |
 | LBUS-ALE : | Local Bus address latch enable pin |
-| LBUS-BURST [2:0] : | Local Bus burst mode pins |
+| LBUS-BURST [2: 0] : | Local Bus burst mode pins |
 | LBUS-LCLK : | Local Bus clock output pin |
 | LBUS-INTR : | Local Bus asynchronous interrupt |
 | LBUS-DRO : | Local Bus asynchronous data request |
 | LBUS-LBE : | Local Bus byte enable pin |
-| LBUS-LD [31:0] : | Local Bus data pins |
+| LBUS-LD [31: 0] : | Local Bus data pins |
 | | |
 
-Among these pins, `LBUS-DP [3:0]`, `LBUS-INTR`, `LBUS-DRO`, `LBUS-BURST [2:0]`, and `LBUS-READY` are not used in this test and can be left unconnected. To test 8-bit transfer width, only connect data pins `LBUS-LD [7:0]`.
+Among these pins, `LBUS-DP [3: 0]`, `LBUS-INTR`, `LBUS-DRO`, `LBUS-BURST [2: 0]`, and `LBUS-READY` are not used in this test and can be left unconnected. To test 8-bit transfer width, only connect data pins `LBUS-LD [7: 0]`.
 
 ## Test Devices
 
 ### ARM Side: OK536x-C Development Board
 
-### FPGA Side: Davinci Pro FPGA Development Board
+#### FPGA Side: Davinci Pro FPGA Development Board
 
 ## Pin Connections
 
@@ -73,35 +73,35 @@ Among these pins, `LBUS-DP [3:0]`, `LBUS-INTR`, `LBUS-DRO`, `LBUS-BURST [2:0]`, 
 
 ### 1. Apply the Local Bus patch to the kernel and replace the flashed kernel image.
 
-### 2. Connect the host Local Bus pins and `gpioa_4` pin to the FPGA device. Refer to the pin connection section above.
+#### 2. Connect the host Local Bus pins and `gpioa_4` pin to the FPGA device. Refer to the pin connection section above.
 
-### 3. Power on the FPGA board; when the red LED turns off and the green LED turns on, the FPGA has finished booting.
+#### 3. Power on the FPGA board; when the red LED turns off and the green LED turns on, the FPGA has finished booting.
 
-### 4. After both devices are powered on and working normally, if one side reboots, the other side does not need to be rebooted; normal use can resume once the rebooting device finishes starting.
+#### 4. After both devices are powered on and working normally, if one side reboots, the other side does not need to be rebooted; normal use can resume once the rebooting device finishes starting.
 
 ## Test Procedure
 
-## Test Directory
+### Test Directory
 
 ```text
 /sys/class/lbc/lbc
 ```
 
-## Test File Functions
+### Test File Functions
 
 ```text
 lbc_init
-Function:initialize the local bus interface
+Function: initialize the local bus interface
 ```
 
 ```text
 lbc_write
-Function:write data to the local bus
+Function: write data to the local bus
 ```
 
 ```text
 lbc_read
-Function:local bus receive data
+Function: local bus receive data
 ```
 
 ```text
@@ -138,12 +138,12 @@ Function: view the local bus configuration
 
 ```text
 clk_freq
-Function:view and set the local bus clock
+Function: view and set the local bus clock
 ```
 
 ```text
 transfer_width
-Function:view and set the local bus transfer width
+Function: view and set the local bus transfer width
 
 List of modes:
 0: 8-bit transfer width
@@ -161,7 +161,7 @@ List of modes:
 2: DMA transfer
 ```
 
-## Test Example: 8-Bit Width Transfer
+### Test Example: 8-Bit Width Transfer
 
 The test script to execute is as follows:
 
@@ -185,7 +185,7 @@ echo 3c > lbc_write               // write data; the data content is the string 
 echo 1 > lbc_read                 // receive data, which is the last data sent; if received normally, the ASCII code for 3c is printed; any input does not affect the read result.
 ```
 
-## Executing the Test Script Step by Step
+### Executing the Test Script Step by Step
 
 ```text
 root@OK536:~# cd /sys/class/lbc/lbc
@@ -237,18 +237,18 @@ root@OK536:/sys/class/lbc/lbc# echo 1 > lbc_read				// receive data; "dma tx ok"
 
 ## FPGA Side
 
-## FPGA Transfer Mode
+### FPGA Transfer Mode
 
 1. The FPGA currently supports an 8-bit transfer width.
 
-1. The FPGA can store only one host transfer at a time. When the host sends data again, the FPGA overwrites the old data with the new data; when the host reads data, the FPGA sends the stored data back to the host.
+2. The FPGA can store only one host transfer at a time. When the host sends data again, the FPGA overwrites the old data with the new data; when the host reads data, the FPGA sends the stored data back to the host.
 
-1. The host's `gpioa_4` pin determines the FPGA read/write direction. When GPIO is high, the host writes data and the FPGA reads it; when GPIO is low, the host reads data and the FPGA writes it.
+3. The host's `gpioa_4` pin determines the FPGA read/write direction. When GPIO is high, the host writes data and the FPGA reads it; when GPIO is low, the host reads data and the FPGA writes it.
 
 ## Known Issues:
 
 1. In direct transfer mode, only SINGLE mode is supported. Setting other modes gives the same result as SINGLE mode.
 
-1. In direct transfer mode, reading data blocks and only displays the previously read data.
+2. In direct transfer mode, reading data blocks and only displays the previously read data.
 
 ## Attachments

@@ -30,7 +30,7 @@ This document introduces how to use the SPI interface on the OKA40i-C developmen
 
 The method for multiplexing UART2 as SPI1 and then using SPI1-to-CAN is described below.
 
-## 1. Multiplexing UART2 as SPI1
+### 1. Multiplexing UART2 as SPI1
 
 We need to use the UART2 pins for SPI1, so we must ensure the pins are only used by SPI1; we disable UART2 to achieve this.
 
@@ -43,16 +43,16 @@ Disable and comment out the UART2 content as shown below, at the location shown 
 uart2_used       = 0
 ;uart2_port       = 2
 ;uart2_type       = 4
-;uart2_tx         = port:PI18<3><1><default><default>
-;uart2_rx         = port:PI19<3><1><default><default>
-;uart2_rts        = port:PI16<3><1><default><default>
-;uart2_cts        = port:PI17<3><1><default><default>
+;uart2_tx         = port: PI18<3><1><default><default>
+;uart2_rx         = port: PI19<3><1><default><default>
+;uart2_rts        = port: PI16<3><1><default><default>
+;uart2_cts        = port: PI17<3><1><default><default>
 
 [uart2_suspend]
-;uart2_tx         = port:PI18<7><1><default><default>
-;uart2_rx         = port:PI19<7><1><default><default>
-;uart2_rts        = port:PI16<7><1><default><default>
-;uart2_cts        = port:PI17<7><1><default><default>
+;uart2_tx         = port: PI18<7><1><default><default>
+;uart2_rx         = port: PI19<7><1><default><default>
+;uart2_rts        = port: PI16<7><1><default><default>
+;uart2_cts        = port: PI17<7><1><default><default>
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456878117_c9c0552e_a928_41ab_9abf_0c5a9969c881.png)
@@ -64,11 +64,11 @@ Enable the SPI1 configuration and modify the content as shown below, at the loca
 spi1_used       = 1
 spi1_cs_number  = 1
 spi1_cs_bitmap  = 1
-spi1_cs0        = port:PI16<2><1><default><default>
-;spi1_cs1        = port:PA4<3><1><default><default>
-spi1_sclk       = port:PI17<2><default><default><default>
-spi1_mosi       = port:PI18<2><default><default><default>
-spi1_miso       = port:PI19<2><default><default><default>
+spi1_cs0        = port: PI16<2><1><default><default>
+;spi1_cs1        = port: PA4<3><1><default><default>
+spi1_sclk       = port: PI17<2><default><default><default>
+spi1_mosi       = port: PI18<2><default><default><default>
+spi1_miso       = port: PI19<2><default><default><default>
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456878462_193ee75d_bd8b_435f_a77a_59076a01f04d.png)
@@ -79,7 +79,7 @@ Modify the device tree `lichee/linux-3.10/arch/arm/boot/dts/sun8iw11p1-OKA40i_C.
 &spi1 {
       status = "okay";
 
-spidev1_cs0:spi1_cs0@0{
+spidev1_cs0: spi1_cs0@0{
 #address-cells=<1>;
 #size-cells=<1>;
 compatible = "spidev";
@@ -94,7 +94,7 @@ mode=<0>;
 
 This completes the addition of SPI1.
 
-## 2. Converting SPI1 to CAN
+### 2. Converting SPI1 to CAN
 
 Based on multiplexing UART2 as SPI1 above, perform the SPI-to-CAN modification.
 
@@ -104,7 +104,7 @@ Add a `clocks` registration to define a clock for the MCP2515, as shown in the c
 
 ```text
 	clocks {
-		mcp251x_clock:mcp251x_clock{
+		mcp251x_clock: mcp251x_clock{
 			compatible = "fixed-clock";
 			#clock-cells = <0>;
 			clock-frequency = <8000000>;
@@ -120,7 +120,7 @@ Modify the SPI1 registration to replace the SPI1 CS device registration with a C
 &spi1 {
 	status = "okay";
 
-mcp2515:mcp2515@0 {
+mcp2515: mcp2515@0 {
 #address-cells=<1>;
 #size-cells=<1>;
 compatible = "microchip,mcp2515";
@@ -141,7 +141,7 @@ The MCP2515 chip needs an interrupt pin; here PH08 is registered as the interrup
 In `lichee/tools/pack/chips/sun8iw11p1/configs/OKA40i_C/sys_config1024x600.fex`, comment out the interrupt pin used in the device tree, as shown in the figure.
 
 ```text
-;gpio_pin_3      = port:PH08<1><3><default><1>
+;gpio_pin_3      = port: PH08<1><3><default><1>
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456879523_e23ed070_f337_4f7e_ae86_df9f1edeae35.png)
@@ -230,7 +230,7 @@ cansend can0 123#12345678
 candump can0
 ```
 
-## 3. Modifying the SPI Frequency
+### 3. Modifying the SPI Frequency
 
 Because of clock division limits, different SPI frequencies require specific input frequencies. This document takes a 30 MHz output frequency as an example to describe SPI frequency adaptation.
 
@@ -242,7 +242,7 @@ linux-3.10\arch\arm\boot\dts\sun8iw11p1-OKA40i_C.dts
 &spi2 {
       status = "okay";
       clock-frequency = <60000000>;  // adjust the SPI controller clock input to 60 MHz
-      spidev_cs0:spi2_cs0@0{
+      spidev_cs0: spi2_cs0@0{
                  #address-cells=<1>;
                  #size-cells=<1>;
                  compatible = "spidev";
@@ -251,7 +251,7 @@ linux-3.10\arch\arm\boot\dts\sun8iw11p1-OKA40i_C.dts
                  mode=<0>;
       };
 
-spidev_cs1:spi2_cs1@1{
+spidev_cs1: spi2_cs1@1{
 #address-cells=<1>;
 #size-cells=<1>;
 compatible = "spidev";

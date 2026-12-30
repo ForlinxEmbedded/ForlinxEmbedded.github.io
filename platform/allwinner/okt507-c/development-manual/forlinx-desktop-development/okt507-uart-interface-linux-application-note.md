@@ -30,13 +30,13 @@ This document introduces the UART interface on the OKT507-C development board; u
 
 This document briefly illustrates reusing `uart2` on T507, using one group of pins that can be multiplexed to UART2 as an example. Modify the specific pins according to your actual hardware.
 
-## 1. Determining the Pins to Use
+### 1. Determining the Pins to Use
 
 PG15 ---> UART2-TX
 
 PG16 ---> UART2-RX
 
-## 2. Disabling the Default Configuration of the Selected Pins
+### 2. Disabling the Default Configuration of the Selected Pins
 
 PG15 and PG16 default to I2C4 (`twi4`) pins; disable their default function (confirm the default pin function from the board hardware schematic).
 
@@ -46,7 +46,7 @@ vi /kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084012_2a547a51_1ae4_4928_95ca_f49bec56526e.png)
 
-## 3. Enabling the UART Function
+### 3. Enabling the UART Function
 
 Open/add the configuration for the function to be multiplexed (here UART2), and change the UART2 node from `disabled` to `okay`.
 
@@ -56,7 +56,7 @@ vi /kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084322_7624e086_681e_42de_ae47_47cb8e70c81c.png)
 
-## 4. UART Pin Settings
+### 4. UART Pin Settings
 
 In the figure above, `pinctrl-0 = <&uart2_pins_a>;` and `pinctrl-1 = <&uart2_pins_b>;` define the UART2 pins; configure the pins to be used in the corresponding device tree.
 
@@ -66,11 +66,11 @@ vi /kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084595_2087ff4d_ec40_48e4_abc3_1a0d45bbb5aa.png)
 
-## 5. Rebuilding
+### 5. Rebuilding
 
 Refer to the compilation manual to rebuild the image. After flashing, `ttyS2`-related nodes are created under `/dev`.
 
-## 6. Testing
+### 6. Testing
 
 Refer to the serial test section of the User Manual for the test method.
 
@@ -78,9 +78,9 @@ Refer to the serial test section of the User Manual for the test method.
 
 The Bluetooth & Wi-Fi combo module on the OKT507-C development board uses the 4-wire mode of UART1 (PG6, PG7, PG8, PG9). If the customer does not use Bluetooth and uses the 2-wire mode of UART1 (PG6, PG7), make the following modifications in the device tree.
 
-## 1. Modifying the Device Tree
+### 1. Modifying the Device Tree
 
-### 1) Modifying `OKT507-C-Common.dtsi`
+#### 1) Modifying `OKT507-C-Common.dtsi`
 
 ```text
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
@@ -90,7 +90,7 @@ Change `okay` to `disabled`.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084826_87a059d3_fbca_4b7c_a984_11ea6d15abb9.png)
 
-### 2) Modifying `sun50iw9p1.dtsi`
+#### 2) Modifying `sun50iw9p1.dtsi`
 
 ```text
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
@@ -100,7 +100,7 @@ Change 4 to 2.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968085062_9817169a_f174_4032_ac20_511153150b88.png)
 
-### 3) Modifying `sun50iw9p1-pinctrl.dtsi`
+#### 3) Modifying `sun50iw9p1-pinctrl.dtsi`
 
 ```text
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi

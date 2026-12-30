@@ -26,7 +26,7 @@ Date: 28/08/2025
 
 This test is based on the OK527-C Android 13 user documentation. At boot, the screen display consists of a static logo and a boot animation; the static logo is shared by U-Boot and the kernel.
 
-## Replacing the Static Logo
+### Replacing the Static Logo
 
 For the logo image, T527 defaults to 720x480 resolution; on displays with higher resolution, black bars fill the surrounding area. You can choose a larger image, for example 1280x800 for an LVDS panel. Note that the image must be named `bootlogo.bmp` and have a color depth of 24 bits.
 
@@ -34,7 +34,7 @@ Replace `longan/device/config/chips/t527/boot-resource/boot-resource/bootlogo.bm
 
 If your image displays abnormally, try recreating it with another tool.
 
-## Replacing the Boot Animation
+### Replacing the Boot Animation
 
 The Android boot animation is a ZIP archive. Create frame-by-frame `.png` images using a tool and package them into a ZIP file, then locate the ZIP in the source tree. Extract `device/softwinner/saturn/okt527/media/bootanimation/bootanimation.zip` on Windows to obtain `part0`, `part1`, and `desc.txt`. Animation images are stored in `part0` in named order as `1_000xx.png`, with a default resolution of 720x480, as shown below:
 

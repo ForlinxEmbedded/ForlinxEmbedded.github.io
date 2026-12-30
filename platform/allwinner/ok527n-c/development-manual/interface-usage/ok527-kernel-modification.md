@@ -24,13 +24,13 @@ Date: 27/02/2025
 
 ## **Kernel Driver Configuration**
 
-## Introduction
+### Introduction
 
 Kernel configuration changes for OK527 generally involve adding or trimming drivers.
 
-## Modification Method
+### Modification Method
 
-### **Understanding Common Kernel Files**
+#### **Understanding Common Kernel Files**
 
 The compilation manual already provides several common file paths; several other files and paths are introduced below.
 
@@ -38,7 +38,7 @@ The compilation manual states that the kernel configuration file is `OK527-C-Lin
 
 Most driver files are located in `OK527-linux-sdk/kernel/linux-5.15/drivers` and `OKT527-linux-sdk/bsp/`, with a few in other folders; for example, the network bridge driver is in `kernel/linux-5.15/net/bridge`.
 
-### Adding Driver Source Code
+#### Adding Driver Source Code
 
 To add a new driver, modify the `Kconfig` and `Makefile` files.
 
@@ -50,7 +50,7 @@ Add `obj-$(CONFIG_RTL8733) += rtl8733/` to `Makefile`.
 
 Now the new driver path can be recognized.
 
-### **Modifying Kernel Driver Configuration**
+#### **Modifying Kernel Driver Configuration**
 
 The compilation manual describes how to use the graphical configuration interface when building the kernel standalone: run `./build.sh menuconfig` to modify the configuration, and `./build.sh saveconfig` to save the changes to the configuration file used for compilation.
 
@@ -76,6 +76,6 @@ Press **Space** to change the option state. As described above, `<*>` means buil
 
 Run `./build.sh saveconfig` to save the changes. This completes the driver configuration change; then build the kernel.
 
-## Common Issues
+### Common Issues
 
 If a driver was built as a module before being trimmed, run `make clean` in `out/kernel/build` to clean the kernel build output before rebuilding; otherwise the driver module remains in the file system.

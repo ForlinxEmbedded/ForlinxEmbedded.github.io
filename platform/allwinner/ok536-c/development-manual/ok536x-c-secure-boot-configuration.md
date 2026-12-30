@@ -28,7 +28,7 @@ This document describes how to configure the OK536x-C security solution, includi
 
 ## II. Building Secure Firmware
 
-## 1. Full Source Tree Build
+### 1. Full Source Tree Build
 
 Following the compilation manual, run
 
@@ -63,9 +63,9 @@ The build completes as shown below:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-secure-boot-configuration/1747200830418_74e3b1a9_fb93_42ef_a810_384028f258f0.jpg)
 
-## 2. Generating Secure Keys
+### 2. Generating Secure Keys
 
-### (1) Generating Keys through the Build
+#### 2.1 Generating Keys through the Build
 
 After the full source tree build completes, enter the SDK directory and run:
 
@@ -85,7 +85,7 @@ To regenerate the secure keys, run:
 
 **The generated secure keys must be stored safely; make a backup yourself.**
 
-### (2) Secure Key Storage Location
+#### 2.2 Secure Key Storage Location
 
 The generated secure keys are stored in `out\t536\common\keys`.
 
@@ -95,7 +95,7 @@ Among them, `rotpk.bin` must be programmed into the eFuse area of the chip; the 
 
 The eFuse integrated in the SoC is OTP memory: `rotpk.bin` can be programmed only once. A board programmed with a `rotpk.bin` is bound to that key; if `rotpk.bin` is lost, the board can no longer be flashed or used.
 
-## 3. Packaging Secure Firmware
+### 3. Packaging Secure Firmware
 
 After the secure keys are generated, run the secure firmware packaging command in the SDK directory:
 
@@ -119,7 +119,7 @@ The following errors, if encountered during compilation, can be ignored:
 
 ## III. Flashing Secure Firmware
 
-## 1. Flashing the Secure Firmware
+### 1. Flashing the Secure Firmware
 
 Open the firmware flashing tool ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-secure-boot-configuration/1747200830932_cf88d689_7421_46f7_9360_1615772b2620.jpg) and select the image to flash.
 
@@ -129,7 +129,7 @@ First select the image:
 
 Hold the `fel` button on the board while powering it on to enter flashing mode automatically, then wait for completion.
 
-## 2. Flashing the Secure Key
+### 2. Flashing the Secure Key
 
 Open the key flashing tool ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-secure-boot-configuration/1747200831089_cbb8a794_9898_42d6_aac5_a02a443decc1.jpg) to flash the secure key. **(Close PhoenixSuit first.)**
 

@@ -36,8 +36,8 @@ Find the touch parameter section `[ctp]`; besides the driver, I2C configuration,
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-touch/1719456892382_595be67a_997b_448f_ae16_53a207e8845c.png)
 
 ```text
-ctp_revert_x_flag   = 1			# xwhether the axis is rotated，1no rotation，0rotate
-ctp_revert_y_flag   = 1			# ywhether the axis is rotated，1no rotation，0rotate
+ctp_revert_x_flag   = 1			# xwhether the axis is rotated, 1no rotation, 0rotate
+ctp_revert_y_flag   = 1			# ywhether the axis is rotated, 1no rotation, 0rotate
 ctp_exchange_x_y_flag = 0		# whether to swap the x and y axes: 0 no swap, 1 swap
 ```
 

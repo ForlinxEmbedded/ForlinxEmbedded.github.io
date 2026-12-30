@@ -26,7 +26,7 @@ This document introduces auto-start on boot on the OKA40i-C development board; u
 
 ## Boot Auto-Start
 
-## 1. Boot Startup Overview
+### 1. Boot Startup Overview
 
 The first user process executed after the file system starts is `init`.
 
@@ -44,7 +44,7 @@ After reboot, the IP has been changed.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-autostart-on-boot/1719472566121_4a4ffefd_d10d_42a8_8ad3_3e245b42ec03.png)
 
-## 2. Automatic Login at Boot
+### 2. Automatic Login at Boot
 
 The file system currently provided in the user materials requires user login before operation on the board. Some customers want automatic login without manual input. We tested the following method to achieve automatic login.
 

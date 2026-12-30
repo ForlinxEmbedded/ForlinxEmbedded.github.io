@@ -83,7 +83,7 @@ The specific steps are as follows:
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458627184_0688ce21_c3e8_4c09_a94a_3f0abd6082db.png)
 
-1. Simply replace `device/softwinner/mercury-common/bootanimation.zip` with this file, then rebuild the kernel and flash it.
+2. Simply replace `device/softwinner/mercury-common/bootanimation.zip` with this file, then rebuild the kernel and flash it.
 
 ## II. Setting a Forlinx LVDS Panel as the Default Boot Display
 
@@ -123,7 +123,7 @@ Add the code shown in the red box below.
         property_get("persist.sys.panel.flip", buffer_orientation, "180");
         int cmpRet = atoi(buffer_orientation);
         ALOGE("persist.sys.hwrotation~~~~~~~~~~~~~~~~~~~~~~~~~ = %d",cmpRet);
-        ALOGE("fy-1:mViewport.orientation----------------------- = %d",mViewport.orientation);
+        ALOGE("fy-1: mViewport.orientation----------------------- = %d",mViewport.orientation);
         if (cmpRet == 0)
         {
                 mViewport.orientation = mViewport.orientation + DISPLAY_ORIENTATION_0;
@@ -140,7 +140,7 @@ Add the code shown in the red box below.
         {
             mViewport.orientation = mViewport.orientation + DISPLAY_ORIENTATION_270;
         }
-        ALOGE("fy-2:mViewport.orientation----------------------- = %d",mViewport.orientation);
+        ALOGE("fy-2: mViewport.orientation----------------------- = %d",mViewport.orientation);
 ```
 
 Save, then build the system to complete 180° touch rotation.

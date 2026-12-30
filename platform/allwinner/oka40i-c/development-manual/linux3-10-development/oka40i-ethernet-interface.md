@@ -28,7 +28,7 @@ This document introduces the Ethernet interface on the OKA40i-C development boar
 
 ## I. Dual Ethernet Port Modification
 
-## Pin Configuration
+### Pin Configuration
 
 Pin configuration is introduced first; it is common to all dual-port solutions, whether dual 100M, 100M + Gigabit, or replacing the PHY chip.
 
@@ -44,8 +44,8 @@ emac_rxd3 	PH08		gpio					disable
 emac_rxd2 	PH09
 emac_rxd1		PH10
 emac_rxd0		PH11
-emac_txd3		PH14		touch ctp				use PI16 and disable uart2，or disable ctp
-emac_txd2		PH15		touch ctp				use PI17 and disable uart2，or disable ctp
+emac_txd3		PH14		touch ctp				use PI16 and disable uart2, or disable ctp
+emac_txd2		PH15		touch ctp				use PI17 and disable uart2, or disable ctp
 emac_txd1		PH16		SIMSMC card			disable
 emac_txd0		PH17		OTGusbc0 port		disable it or substitute another pin
 emac_rxclk 	PH18		SIMSMC card			disable
@@ -59,7 +59,7 @@ emac_crs 		PH25		gpio					disable
 emac_col 		PH26
 emac_txerr 	PH27		gpio					disable
 phy-rst 		PB09		display lcd0			use PB04 or disable lcd0 (the hardware schematic does not use this pin; only relevant for custom base boards using it)
-emac_power1     = "vcc-pa:3300000"	this is 3.3 V
+emac_power1     = "vcc-pa: 3300000"	this is 3.3 V
 emac_power2     = ""
 emac_power3     = ""
 ```
@@ -79,7 +79,7 @@ phy-mode		= "mii"		//mii is 100M mode, rgmii is Gigabit mode
 Configuration at the end of the pin configuration:
 
 ```text
-gmac_power1	= "vcc-pa:3300000"	//change the voltage level to 3.3 V
+gmac_power1	= "vcc-pa: 3300000"	//change the voltage level to 3.3 V
 gmac_power2	= ""
 gmac_power3	= ""
 tx-delay		= 0
@@ -117,7 +117,7 @@ gmac_txerr		this pin does not exist	PA17
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456848941_833d3cbe_67e3_483e_a3bb_09d1ed08f372.png)
 
-## Driver Modification
+### Driver Modification
 
 After modifying the pins above, modify the driver to adapt to the PHY chip.
 
@@ -248,7 +248,7 @@ Solution 2 cannot be used together with Solution 4. In addition, the driver modi
 
 ## II. Generating Different MAC Addresses
 
-## (I) Source Code Modification Method
+### (I) Source Code Modification Method
 
 1. EMAC calls a function to generate the MAC address; add the code at the red-box location below.
 
@@ -334,7 +334,7 @@ return 0;
 }
 ```
 
-## (II) Boot Auto-Run Modification Method
+### (II) Boot Auto-Run Modification Method
 
 The principle is to obtain the chip ID via `cat /sys/class/sunxi_info/sys_info`, compute its MD5 checksum, and take bitwise values as the MAC address.
 
@@ -344,11 +344,11 @@ Run the script `mac.sh` in `/autorun.sh` (Linux system) or `/etc/rc.local` (Desk
 #!/bin/bash
 serialnum=`cat /sys/class/sunxi_info/sys_info|grep "sunxi_chipid"|awk  '{print $3}'`
 md5num=`echo -n $serialnum |md5sum |awk '{print $1}'`
-eth0_mac=00:14:${md5num:8:2}:${md5num:6:2}:${md5num:4:2}:${md5num:2:2}
+eth0_mac=00: 14:${md5num: 8: 2}:${md5num: 6: 2}:${md5num: 4: 2}:${md5num: 2: 2}
 ifconfig eth0 down
 ifconfig eth0 hw ether $eth0_mac
 ifconfig eth0 up
-eth1_mac=00:14:${md5num:16:2}:${md5num:14:2}:${md5num:12:2}:${md5num:10:2}
+eth1_mac=00: 14:${md5num: 16: 2}:${md5num: 14: 2}:${md5num: 12: 2}:${md5num: 10: 2}
 ifconfig eth1 down
 ifconfig eth1 hw ether $eth1_mac
 ifconfig eth1 up

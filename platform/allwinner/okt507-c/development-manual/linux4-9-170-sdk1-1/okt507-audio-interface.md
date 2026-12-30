@@ -38,25 +38,25 @@ To change the I2S used by an external codec, change the I2S pins and configure t
 
 The following takes changing I2S3 to I2S0 as an example:
 
-## (I) Changing I2S3 to I2S0
+### (I) Changing I2S3 to I2S0
 
-### 1. Enabling `ahub_daudio0` and Configuring Its Pins
+#### 1. Enabling `ahub_daudio0` and Configuring Its Pins
 
-#### 1.1 Selecting Pins
+##### 1.1 Selecting Pins
 
 Follow the actual hardware connections; pin selection can refer to *FETT507-C Pin Multiplexing Reference Table.xlsx* in the user documentation. One pin group is used here as an example.
 
-PI0：H_I2S0_MCLK
+PI0: H_I2S0_MCLK
 
-PI1：H_I2S0_BCLK
+PI1: H_I2S0_BCLK
 
-PI2：H_I2S0_LRCK
+PI2: H_I2S0_LRCK
 
-PI3：H_I2S0_DOUT0
+PI3: H_I2S0_DOUT0
 
-PI4：H_I2S0_DIN0
+PI4: H_I2S0_DIN0
 
-#### 1.2 Disabling the Default Function of the Selected Pins
+##### 1.2 Disabling the Default Function of the Selected Pins
 
 The selected pins are used for `gmac` by default on the board (see *FETT507-C Pin Multiplexing Reference Table.xlsx* or the schematic); disable this default function.
 
@@ -64,7 +64,7 @@ Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` and cha
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437649787_5a0019f7_1bda_48a9_94d3_1ad779f7f805.png)
 
-#### 1.3 Enabling `ahub_daudio0` and Disabling `ahub_daudio3`
+##### 1.3 Enabling `ahub_daudio0` and Disabling `ahub_daudio3`
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` to enable the `ahub_daudio0` node and disable `ahub_daudio3`.
 
@@ -72,7 +72,7 @@ Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` to enab
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437650302_29d378a1_417f_4012_9684_8ad841f8ec3c.png)
 
-#### 1.4 Configuring Pins
+##### 1.4 Configuring Pins
 
 Open `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi` and check the pinctrl references of `ahub_daudio0`: `ahub_daudio0_pins_c` and `ahub_daudio0_pins_d`.
 
@@ -84,7 +84,7 @@ Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi` to a
 
 Build following the user compilation manual to generate the image, then test audio.
 
-### 2. Audio Channel Configuration
+#### 2. Audio Channel Configuration
 
 After flashing the new image to the board, log in and check the current audio device nodes:
 
@@ -116,25 +116,25 @@ tinymix -D 1 19 NONE
 
 After configuring the audio channels, run `alsactl store` to sync the configuration to `/var/lib/alsa/asound.state`. Replace `OKT507-linux-sdk/platform/framework/auto/rootfs/var/lib/alsa/asound.state` in the SDK with this file, then run `./build.sh` for a full build to package the configuration into the image.
 
-## (II) Changing I2S3 to I2S2
+### (II) Changing I2S3 to I2S2
 
-### 1. Enabling `ahub_daudio2` and Configuring Its Pins
+#### 1. Enabling `ahub_daudio2` and Configuring Its Pins
 
-#### 1.1 Selecting Pins
+##### 1.1 Selecting Pins
 
 Follow the actual hardware connections; pin selection can refer to *FETT507-C Pin Multiplexing Reference Table.xlsx* in the user documentation. One pin group is used here as an example.
 
-PG10：AP-CK32KO
+PG10: AP-CK32KO
 
-PG11：BT-PCM-CLK
+PG11: BT-PCM-CLK
 
-PG12：BT_HOST_WAKE_B
+PG12: BT_HOST_WAKE_B
 
-PG13：BT_WAKE_B
+PG13: BT_WAKE_B
 
-PG14：WIFI_HOST_WAKE_B
+PG14: WIFI_HOST_WAKE_B
 
-#### 1.2 Disabling the Default Function of the Selected Pins
+##### 1.2 Disabling the Default Function of the Selected Pins
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` and change `okay` to `disabled`.
 
@@ -144,7 +144,7 @@ Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` and cha
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437651653_d07f2ef1_7250_46ac_a551_a365eb6fb81d.png)
 
-#### 1.3 Enabling `ahub_daudio2` and Disabling `ahub_daudio3`
+##### 1.3 Enabling `ahub_daudio2` and Disabling `ahub_daudio3`
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` to enable `ahub_daudio2` and disable `ahub_daudio3`, and modify `snddaudio2` and `snddaudio3`.
 
@@ -154,7 +154,7 @@ Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` to enab
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437652300_e81e4212_0a82_4b81_96e9_2da3fb79b218.png)
 
-#### 1.4 Configuring Pins
+##### 1.4 Configuring Pins
 
 Open `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi` and check the pinctrl references of `ahub_daudio2`: `ahub_daudio2_pins_a` and `ahub_daudio2_pins_b`.
 
@@ -164,7 +164,7 @@ Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi` to a
 
 Build following the user compilation manual to generate the image, then test audio.
 
-### 2. Audio Channel Configuration
+#### 2. Audio Channel Configuration
 
 After flashing the new image to the board, log in and check the current audio device nodes:
 
@@ -186,9 +186,9 @@ tinymix -D 1 19 NONE
 
 After configuring the audio channels, run `alsactl store` to sync the configuration to `/var/lib/alsa/asound.state`. Replace `OKT507-linux-sdk/platform/framework/auto/rootfs/var/lib/alsa/asound.state` in the SDK with this file, then run `./build.sh` for a full build to package the configuration into the image.
 
-## (III) Common Issues When Changing I2S
+### (III) Common Issues When Changing I2S
 
-### 1. Changing the Power Control GPIO Pin
+#### 1. Changing the Power Control GPIO Pin
 
 The audio interface on the Forlinx OKT507-C board has a power enable pin, which is on the IO expander chip, as shown below:
 
@@ -210,7 +210,7 @@ b. Modify the device tree `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-C
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437653830_683f076e_42cc_4638_b41e_9708b53f40b3.png)
 
-### 2. MCLK Has a Waveform but BCLK Does Not
+#### 2. MCLK Has a Waveform but BCLK Does Not
 
 T507 features a dedicated AudioHub chip. After changing the I2S interface, the corresponding audio channel must be configured; otherwise MCLK will have a waveform while BCLK does not.
 
@@ -220,9 +220,9 @@ When playing video with `xplayerdemo` on OKT507, audio is output from LINEOUT by
 
 The modified and replacement test files are stored in the archive *Specifying a Sound Card for xplayerdemo Video Playback*.
 
-## 1. Direct File Replacement
+### 1. Direct File Replacement
 
-### Replacing Files on the Board
+#### Replacing Files on the Board
 
 Flash the factory Linux image to the board, copy the replaceable test files from the archive via USB flash drive or TF card, and replace the corresponding library and executable files in the board's file system. The replacement paths are as follows:
 
@@ -233,7 +233,7 @@ Flash the factory Linux image to the board, copy the replaceable test files from
 
 After replacement, run `xplayerdemo` directly for testing.
 
-#### Replacing Files in the Source Tree
+##### Replacing Files in the Source Tree
 
 Replace the source files from the replaceable files directory into the source tree; the paths under `OKT507-linux-sdk/` are as follows:
 
@@ -245,7 +245,7 @@ platform/framework/auto/sdk_lib/lib64/libsdk_player.so
 
 After replacement, run `./build.sh` to build and package the file system, then package the image and flash it for testing.
 
-## 2. Manually Modifying the Source Code
+### 2. Manually Modifying the Source Code
 
 You can also refer to the relevant patch files in the archive *Specifying a Sound Card for xplayerdemo Video Playback*.
 
@@ -296,9 +296,9 @@ Methods for both Linux and Android are provided, based on the following user doc
 
 - `OKT507-C_Linux4.9+QT5.12` User Documentation 20220729 (updated 20221219)
 
-## 1. Modification Method
+### 1. Modification Method
 
-### Modifying the Device Tree
+#### Modifying the Device Tree
 
 All modifications below are performed under `OKT507-linux-sdk/kernel`.
 
@@ -312,7 +312,7 @@ codec-gpio = <&pio PE 15 1 2 2 0>;
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437655186_0424541f_22e9_4220_917e_716220d9d3fb.png)
 
-#### Modifying the Driver
+##### Modifying the Driver
 
 You can directly replace the relevant driver file with the prepared one in the archive *Pop Noise Avoidance Method - Linux*, replacing the file of the same name at `linux-4.9/sound/soc/sunxi/sun50iw9-codec.c`.
 
@@ -360,7 +360,7 @@ gpio_direction_output(io_config->gpio, io_config->data);
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437655882_6b6a69b0_fb19_47ba_8020_610be0500f0f.png)
 
-## 2. Test Method
+### 2. Test Method
 
 After a successful build and flashing the image to the board,
 
@@ -375,7 +375,7 @@ root@forlinx:/# fltest_audioplayer /forlinx/media/test.mp3 -d codec //play the a
 |Right key | seek forward |
 |Up key | audio sink |
 ======================================
-/forlinx/media/test.mp3 total ms:300016
+/forlinx/media/test.mp3 total ms: 300016
 [mp3 @ 0x294e9690] Could not update timestamps for skipped samples
 ```
 

@@ -36,7 +36,7 @@ After download, you will see the image file `library_ubuntu_20.04_arm32v7.tar`.
 
 To run Docker, corresponding dependencies must be enabled in both the kernel and Buildroot.
 
-## Adding Kernel Dependencies
+### Adding Kernel Dependencies
 
 Enable the set of kernel dependencies required by Docker.
 
@@ -108,7 +108,7 @@ index e6802da5..c4198c6f 100644
  CONFIG_TMPFS=y
 ```
 
-## Adding Docker-Related Packages
+### Adding Docker-Related Packages
 
 ```text
 diff --git a/buildroot-202205/configs/sun8iw11p1_hf_defconfig b/buildroot-202205/configs/sun8iw11p1_hf_defconfig
@@ -143,11 +143,11 @@ index 9b348062..6501081c 100644
  SWUPDATE_CONFIG_UBIVOL=y
 ```
 
-## III. Expanding the rootfs Partition
+### III. Expanding the rootfs Partition
 
 Loading a Docker image requires a relatively large user space, so allocate a larger storage area for rootfs here.
 
-### 1. Modifying the Partition Table
+#### 1. Modifying the Partition Table
 
 ```text
 diff --git a/device/config/chips/a40i_h/configs/OKA40i-C/buildroot/sys_partition.fex b/device/config/chips/a40i_h/configs/OKA40i-C/buildroot/sys_partition.fex
@@ -188,13 +188,13 @@ index f1d0820e..7cae95ea 120000
 \ No newline at end of file
 ```
 
-### 2. Adding the resizefs Tool
+#### 2. Adding the resizefs Tool
 
 Select `BR2_PACKAGE_E2FSPROGS_RESIZE2FS=y` in Buildroot to build this tool into the file system.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-deploy-docker-container/1774919271510_49671f1a_c3a8_4bb7_96c6_306906de0cd3.png)
 
-### 3. Adding the Space Expansion Script
+#### 3. Adding the Space Expansion Script
 
 Place `S99rootfs_resize` in `OKA40i-linux-sdk/buildroot/config/buildroot/custom/etc/init.d` and grant execute permission.
 
@@ -221,13 +221,13 @@ esac
 
 ## Testing
 
-## Deploying the Docker Environment
+### Deploying the Docker Environment
 
 First adjust the current system time with the `date` command.
 
 ```text
-[root@Tina5 /run/media/sda1]# date -s "2025-12-15 09:30:00"
-Mon Dec 15 09:30:00 UTC 2025
+[root@Tina5 /run/media/sda1]# date -s "2025-12-15 09: 30: 00"
+Mon Dec 15 09: 30: 00 UTC 2025
 ```
 
 Configure the network environment.
@@ -252,7 +252,7 @@ Load the image.
 ```text
 [root@Tina5 /run/media/sda1]# docker load -i library_ubuntu_20.04_arm32v7.tar 
 a4d89bc79ac4: Loading layer [==================================================>]  53.38MB/53.38MB
-Loaded image: ubuntu:20.04
+Loaded image: ubuntu: 20.04
 [root@Tina5 /run/media/sda1]# docker images 
 REPOSITORY   TAG       IMAGE ID       CREATED                  SIZE
 ubuntu       20.04     c81ecbbfc239   Less than a second ago   51MB
@@ -286,24 +286,24 @@ Verify that Ubuntu is running properly with `apt-get`.
 
 ```text
 root@23952c9d2ccf:/# apt-get update
-Get:1 http://ports.ubuntu.com/ubuntu-ports focal InRelease [265 kB]
-Get:2 http://ports.ubuntu.com/ubuntu-ports focal-updates InRelease [128 kB]
-Get:3 http://ports.ubuntu.com/ubuntu-ports focal-backports InRelease [128 kB]
-Get:4 http://ports.ubuntu.com/ubuntu-ports focal-security InRelease [128 kB]
-Get:5 http://ports.ubuntu.com/ubuntu-ports focal/multiverse armhf Packages [141 kB]
-Get:6 http://ports.ubuntu.com/ubuntu-ports focal/restricted armhf Packages [10.8 kB]
-Get:7 http://ports.ubuntu.com/ubuntu-ports focal/main armhf Packages [1227 kB]
-Get:8 http://ports.ubuntu.com/ubuntu-ports focal/universe armhf Packages [10.9 MB]
-Get:9 http://ports.ubuntu.com/ubuntu-ports focal-updates/multiverse armhf Packages [10.7 kB]                                                       
-Get:10 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf Packages [2224 kB]                                                            
-Get:11 http://ports.ubuntu.com/ubuntu-ports focal-updates/restricted armhf Packages [26.6 kB]                                                      
-Get:12 http://ports.ubuntu.com/ubuntu-ports focal-updates/universe armhf Packages [1275 kB]                                                        
-Get:13 http://ports.ubuntu.com/ubuntu-ports focal-backports/universe armhf Packages [27.8 kB]                                                      
-Get:14 http://ports.ubuntu.com/ubuntu-ports focal-backports/main armhf Packages [54.7 kB]                                                          
-Get:15 http://ports.ubuntu.com/ubuntu-ports focal-security/multiverse armhf Packages [6243 B]                                                      
-Get:16 http://ports.ubuntu.com/ubuntu-ports focal-security/restricted armhf Packages [26.1 kB]                                                     
-Get:17 http://ports.ubuntu.com/ubuntu-ports focal-security/main armhf Packages [1858 kB]                                                           
-Get:18 http://ports.ubuntu.com/ubuntu-ports focal-security/universe armhf Packages [995 kB]                                                        
+Get: 1 http://ports.ubuntu.com/ubuntu-ports focal InRelease [265 kB]
+Get: 2 http://ports.ubuntu.com/ubuntu-ports focal-updates InRelease [128 kB]
+Get: 3 http://ports.ubuntu.com/ubuntu-ports focal-backports InRelease [128 kB]
+Get: 4 http://ports.ubuntu.com/ubuntu-ports focal-security InRelease [128 kB]
+Get: 5 http://ports.ubuntu.com/ubuntu-ports focal/multiverse armhf Packages [141 kB]
+Get: 6 http://ports.ubuntu.com/ubuntu-ports focal/restricted armhf Packages [10.8 kB]
+Get: 7 http://ports.ubuntu.com/ubuntu-ports focal/main armhf Packages [1227 kB]
+Get: 8 http://ports.ubuntu.com/ubuntu-ports focal/universe armhf Packages [10.9 MB]
+Get: 9 http://ports.ubuntu.com/ubuntu-ports focal-updates/multiverse armhf Packages [10.7 kB]                                                       
+Get: 10 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf Packages [2224 kB]                                                            
+Get: 11 http://ports.ubuntu.com/ubuntu-ports focal-updates/restricted armhf Packages [26.6 kB]                                                      
+Get: 12 http://ports.ubuntu.com/ubuntu-ports focal-updates/universe armhf Packages [1275 kB]                                                        
+Get: 13 http://ports.ubuntu.com/ubuntu-ports focal-backports/universe armhf Packages [27.8 kB]                                                      
+Get: 14 http://ports.ubuntu.com/ubuntu-ports focal-backports/main armhf Packages [54.7 kB]                                                          
+Get: 15 http://ports.ubuntu.com/ubuntu-ports focal-security/multiverse armhf Packages [6243 B]                                                      
+Get: 16 http://ports.ubuntu.com/ubuntu-ports focal-security/restricted armhf Packages [26.1 kB]                                                     
+Get: 17 http://ports.ubuntu.com/ubuntu-ports focal-security/main armhf Packages [1858 kB]                                                           
+Get: 18 http://ports.ubuntu.com/ubuntu-ports focal-security/universe armhf Packages [995 kB]                                                        
 Fetched 19.5 MB in 14s (1420 kB/s)                                                                                                                 
 Reading package lists... Done
 root@23952c9d2ccf:/# apt install -y iputils-ping net-tools
@@ -317,40 +317,40 @@ The following NEW packages will be installed:
 0 upgraded, 5 newly installed, 0 to remove and 5 not upgraded.
 Need to get 264 kB of archives.
 After this operation, 887 kB of additional disk space will be used.
-Get:1 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf libcap2 armhf 1:2.32-1ubuntu0.2 [13.9 kB]
-Get:2 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf libcap2-bin armhf 1:2.32-1ubuntu0.2 [25.2 kB]
-Get:3 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf iputils-ping armhf 3:20190709-3ubuntu1 [39.3 kB]
-Get:4 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf libpam-cap armhf 1:2.32-1ubuntu0.2 [7576 B]
-Get:5 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf net-tools armhf 1.60+git20180626.aebd88e-1ubuntu1.3 [178 kB]
+Get: 1 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf libcap2 armhf 1: 2.32-1ubuntu0.2 [13.9 kB]
+Get: 2 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf libcap2-bin armhf 1: 2.32-1ubuntu0.2 [25.2 kB]
+Get: 3 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf iputils-ping armhf 3: 20190709-3ubuntu1 [39.3 kB]
+Get: 4 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf libpam-cap armhf 1: 2.32-1ubuntu0.2 [7576 B]
+Get: 5 http://ports.ubuntu.com/ubuntu-ports focal-updates/main armhf net-tools armhf 1.60+git20180626.aebd88e-1ubuntu1.3 [178 kB]
 Fetched 264 kB in 2s (122 kB/s)   
 debconf: delaying package configuration, since apt-utils is not installed
-Selecting previously unselected package libcap2:armhf.
+Selecting previously unselected package libcap2: armhf.
 (Reading database ... 4118 files and directories currently installed.)
 Preparing to unpack .../libcap2_1%3a2.32-1ubuntu0.2_armhf.deb ...
-Unpacking libcap2:armhf (1:2.32-1ubuntu0.2) ...
+Unpacking libcap2: armhf (1: 2.32-1ubuntu0.2) ...
 Selecting previously unselected package libcap2-bin.
 Preparing to unpack .../libcap2-bin_1%3a2.32-1ubuntu0.2_armhf.deb ...
-Unpacking libcap2-bin (1:2.32-1ubuntu0.2) ...
+Unpacking libcap2-bin (1: 2.32-1ubuntu0.2) ...
 Selecting previously unselected package iputils-ping.
 Preparing to unpack .../iputils-ping_3%3a20190709-3ubuntu1_armhf.deb ...
-Unpacking iputils-ping (3:20190709-3ubuntu1) ...
-Selecting previously unselected package libpam-cap:armhf.
+Unpacking iputils-ping (3: 20190709-3ubuntu1) ...
+Selecting previously unselected package libpam-cap: armhf.
 Preparing to unpack .../libpam-cap_1%3a2.32-1ubuntu0.2_armhf.deb ...
-Unpacking libpam-cap:armhf (1:2.32-1ubuntu0.2) ...
+Unpacking libpam-cap: armhf (1: 2.32-1ubuntu0.2) ...
 Selecting previously unselected package net-tools.
 Preparing to unpack .../net-tools_1.60+git20180626.aebd88e-1ubuntu1.3_armhf.deb ...
 Unpacking net-tools (1.60+git20180626.aebd88e-1ubuntu1.3) ...
 Setting up net-tools (1.60+git20180626.aebd88e-1ubuntu1.3) ...
-Setting up libcap2:armhf (1:2.32-1ubuntu0.2) ...
-Setting up libcap2-bin (1:2.32-1ubuntu0.2) ...
-Setting up libpam-cap:armhf (1:2.32-1ubuntu0.2) ...
+Setting up libcap2: armhf (1: 2.32-1ubuntu0.2) ...
+Setting up libcap2-bin (1: 2.32-1ubuntu0.2) ...
+Setting up libpam-cap: armhf (1: 2.32-1ubuntu0.2) ...
 debconf: unable to initialize frontend: Dialog
 debconf: (No usable dialog-like program is installed, so the dialog based frontend cannot be used. at /usr/share/perl5/Debconf/FrontEnd/Dialog.pm line 76.)
 debconf: falling back to frontend: Readline
 debconf: unable to initialize frontend: Readline
 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC contains: /etc/perl /usr/local/lib/arm-linux-gnueabihf/perl/5.30.0 /usr/local/share/perl/5.30.0 /usr/lib/arm-linux-gnueabihf/perl5/5.30 /usr/share/perl5 /usr/lib/arm-linux-gnueabihf/perl/5.30 /usr/share/perl/5.30 /usr/local/lib/site_perl /usr/lib/arm-linux-gnueabihf/perl-base) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 7.)
 debconf: falling back to frontend: Teletype
-Setting up iputils-ping (3:20190709-3ubuntu1) ...
+Setting up iputils-ping (3: 20190709-3ubuntu1) ...
 Failed to set capabilities on file `/bin/ping' (Operation not supported)
 The value of the capability argument is not permitted for a file. Or the file is not a regular (non-symlink) file
 Setcap failed on /bin/ping, falling back to setuid
@@ -367,7 +367,7 @@ rtt min/avg/max/mdev = 8.008/8.643/9.101/0.463 ms
 root@23952c9d2ccf:/# ifconfig
 eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
         inet 172.17.0.2  netmask 255.255.0.0  broadcast 172.17.255.255
-        ether 02:42:ac:11:00:02  txqueuelen 0  (Ethernet)
+        ether 02: 42: ac: 11: 00: 02  txqueuelen 0  (Ethernet)
         RX packets 13721  bytes 20652634 (20.6 MB)
         RX errors 0  dropped 0  overruns 0  frame 0
         TX packets 5204  bytes 399092 (399.0 KB)

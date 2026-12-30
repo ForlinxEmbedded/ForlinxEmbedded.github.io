@@ -29,7 +29,7 @@ This document introduces the audio interface on the OKA40i-C development board; 
 
 The A40i_Android system compiles the tinyalsa library by default but does not include tools such as `tinymix`, so we need to compile them manually and add them.
 
-## I. Full TinyALSA Build
+### I. Full TinyALSA Build
 
 First configure the build environment and enter the Android source path (`bluesky@b31e1aa16b2a:/home/forlinx/android/android$`).
 
@@ -49,7 +49,7 @@ Compilation succeeds as shown in the figure.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882450648_8026baf9_4270_40ca_a08f_29cb898b2a70.png)
 
-## II. Placing the Build Outputs in the File System
+### II. Placing the Build Outputs in the File System
 
 The generated files and libraries are in the following path:
 
@@ -59,14 +59,14 @@ The generated files and libraries are in the following path:
 
 Among them, `libtinyalsa.so` is already in the file system and needs no further action.
 
-### 1. Pushing to the Device via ADB
+#### 1. Pushing to the Device via ADB
 
 You can push the executables from the virtual machine directly to the board: first install and start ADB.
 
 ```text
 forlinx@forlinx:~$ sudo apt install adb     # install ADB
 forlinx@forlinx:~$ adb start-server        	# start the ADB service
-* daemon not running; starting now at tcp:5037
+* daemon not running; starting now at tcp: 5037
 * daemon started successfully
 forlinx@forlinx:~$ adb devices            	# list connected devices
 List of devices attached
@@ -105,6 +105,6 @@ As shown in the figure, these tools now work normally on the development board.
 
 For specific usage of these commands, refer to existing application notes or online summaries.
 
-### 2. Building Directly into the Image
+#### 2. Building Directly into the Image
 
 Refer to Chapter 5.3.2 Android Full Build in the Build Manual; the compiled image includes these tools in the file system.

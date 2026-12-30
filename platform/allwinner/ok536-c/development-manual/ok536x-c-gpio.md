@@ -36,7 +36,7 @@ vi okt536-c/linux-5.10-origin/OKT536-C-Common.dtsi
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpio/1755590920989_626c2e3e_04f9_44c6_893c_53c725348125.png)
 
-### 2. Modifying the Driver
+#### 2. Modifying the Driver
 
 Run `./build.sh menuconfig` in `okt536-linux-sdk` to open the graphical configuration interface, set `CONFIG_DRM` to `N`, then rebuild and package.
 
@@ -63,8 +63,8 @@ For pins on an expander chip, the formula is: pin number = pin index on the chip
 ```text
 echo 97 > /sys/class/gpio/export
 echo out > /sys/class/gpio/gpio97/direction 
-echo 1 > /sys/class/gpio/gpio97/value    # measure the voltage of PD1 with a multimeter，should be high
-echo 0 > /sys/class/gpio/gpio97/value    # measure the voltage of PD1 with a multimeter，should be low
+echo 1 > /sys/class/gpio/gpio97/value    # measure the voltage of PD1 with a multimeter, should be high
+echo 0 > /sys/class/gpio/gpio97/value    # measure the voltage of PD1 with a multimeter, should be low
 ```
 
 - **Setting PD1 as input**:

@@ -36,9 +36,9 @@ Methods for both Linux and Android are provided, based on the following user doc
 
 · OKT507-C_Android10_User_Materials_20220822 (Updated 31/10/2022)
 
-## Modification Method
+### Modification Method
 
-### 1.1 Modifying the Device Tree
+#### 1.1 Modifying the Device Tree
 
 All the following modifications are performed under `OKT507-android-source/longan/kernel`.
 
@@ -50,7 +50,7 @@ codec-gpio = <&pio PE 15 1 2 2 0>;
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457078244_78775acc_3cc6_4936_a592_d3fe098ebb62.png)
 
-#### 1.2 Modifying the Driver
+##### 1.2 Modifying the Driver
 
 You can directly replace the relevant driver file with the provided modified version, located in the `Pop Noise Avoidance Modification Method - Android` archive; replace the file of the same name at `linux-4.9/sound/soc/sunxi/sun50iw9-codec.c`.
 
@@ -98,7 +98,7 @@ gpio_direction_output(io_config->gpio, io_config->data);
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457078992_09317fbe_69b7_4aa0_b261_2ad72e4efffb.png)
 
-## 2. Test Method
+### 2. Test Method
 
 After a successful build and flashing the image to the board,
 

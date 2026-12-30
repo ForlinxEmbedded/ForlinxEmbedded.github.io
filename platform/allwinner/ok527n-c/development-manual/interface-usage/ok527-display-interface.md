@@ -26,7 +26,7 @@ Date: 10/07/2025
 
 This test is based on the OK527-C&OK527N-C Linux 5.15.147 + Qt 5.15.8 user documentation; older BSPs do not support this modification.
 
-## Introduction
+### Introduction
 
 Display debugging on OK527 involves modifying both the U-Boot device tree and the kernel device tree. U-Boot is currently not open source, so debug the kernel first; once the kernel works, contact Forlinx to debug U-Boot.
 
@@ -36,7 +36,7 @@ kernel/linux-5.15/arch/arm64/boot/dts/allwinner/OKT527-C-Common.dtsi
 
 Adjusting MIPI panel timings is not very different from other panels: configure pins, backlight, and timings. Some MIPI panels additionally require an initialization sequence.
 
-## Modification Method
+### Modification Method
 
 The kernel device tree is used here as an example; the U-Boot device tree follows the same principle.
 

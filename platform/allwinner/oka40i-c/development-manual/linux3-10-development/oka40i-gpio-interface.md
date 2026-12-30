@@ -36,7 +36,7 @@ Both methods require modifying the `.fex` configuration file: select the appropr
 
 Under `lichee/tools/pack/chips/sun8iw11p1/configs/OKA40i-c` there are many `.fex` configuration files. Select one according to the image and board model, for example `sys_config1024x600.fex`.
 
-## Method 1:
+### Method 1:
 
 First, operating GPIO through sysfs: with this method no pin configuration is applied, and the system uses unconfigured pins as GPIOs by default.
 
@@ -53,19 +53,19 @@ Test:
 GPIO pin value = (n - 1) * 32 + x (n is the letter index: A = 1, B = 2, and so on, I = 9; x is the index within the bank). So PI21 corresponds to (9 - 1) x 32 + 21 = 277.
 
 ```text
-PI21set as output：
+PI21set as output:
 # echo 277 > /sys/class/gpio/export
 # echo out > /sys/class/gpio/gpio277/direction //set to output mode
 # echo 1 > /sys/class/gpio/gpio277/value 			 //measure the voltage of PI21 with a multimeter; it should be high
 # echo 0 > /sys/class/gpio/gpio277/value 			 //measure the voltage of PI21 with a multimeter; it should be low
-PI21set as input：
+PI21set as input:
 # echo 277 > /sys/class/gpio/export
 # echo in > /sys/class/gpio/gpio277/direction  //set to input mode
 unexport from the system
 # echo 277 > /sys/class/gpio/unexport
 ```
 
-## Method 2:
+### Method 2:
 
 Using the GPIO driver to control PI21: still taking PI21 as an example, remove its original configuration and configure it as a GPIO. As above, remove the `uart7` configuration and add `gpioPI21` under `gpio_para`.
 
@@ -89,11 +89,11 @@ Test
 PB10  PB5  PB8  PH24  PH25  PH27  PH8  PI14  PI21
 # cd PI21
 # echo 1 > cfg      control the state of cfg: 1 means output, 0 means input
-# echo 1 >data     measure the voltage of PI21 with a multimeter; it should be high。
+# echo 1 >data     measure the voltage of PI21 with a multimeter; it should be high.
 # echo 0 >data      measure the voltage of PI21 with a multimeter; it should be low
 ```
 
-## Method 3:
+### Method 3:
 
 The Allwinner platform provides dynamic GPIO debugging under the `debug` directory, as follows:
 
@@ -138,9 +138,9 @@ Around line 614, find `gpio = of_get_gpio_flags(pp, 0, &flags);` and replace it 
 Open `linux-3.10/arch/arm/boot/dts/sun8iw11p1-OKA40i_C.dts` and add the following at line 11. Here a key `key1` is registered using interrupt pin PI15 (LED6 on the baseboard, which is a GPIO with no multiplexed function; pay attention to pin multiplexing when choosing your own GPIO), with key code 1 corresponding to `KEY_ESC` (defined in `linux-3.10/include/uapi/linux/input.h`; see that file for other key codes).
 
 ```text
-key_gpio:keygpio {
+key_gpio: keygpio {
   compatible = "gpio-keys";
-  key1:key1{
+  key1: key1{
     status = "okay";
     label = "GPIO Key Power";
     gpios = <&pio PI 15 6 1 default 1>;

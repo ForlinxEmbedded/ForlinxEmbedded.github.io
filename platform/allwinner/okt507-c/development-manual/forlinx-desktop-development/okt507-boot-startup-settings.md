@@ -35,7 +35,7 @@ Ubuntu 18.04 and later removed the `rc.local` auto-start feature, so boot script
 sudo vim /etc/systemd/system/rc-local.service
 ```
 
-1. Enter the following content in `rc-local.service`:
+2. Enter the following content in `rc-local.service`:
 
 ```text
 [Unit]
@@ -54,7 +54,7 @@ SysVStartPriority=99
 WantedBy=multi-user.target
 ```
 
-1. Modify the `rc.local` file and add the following content:
+3. Modify the `rc.local` file and add the following content:
 
 ```text
 sudo vim /etc/rc.local
@@ -62,25 +62,25 @@ sudo vim /etc/rc.local
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968494995_f98aa960_3fff_4b65_81ac_0945861147ec.png)
 
-1. Add execute permission to `rc.local`:
+4. Add execute permission to `rc.local`:
 
 ```text
 sudo chmod +x /etc/rc.local
 ```
 
-1. Enable the service:
+5. Enable the service:
 
 ```text
 sudo systemctl enable rc-local
 ```
 
-1. Check the test result; the auto-start script successfully writes a log.
+6. Check the test result; the auto-start script successfully writes a log.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968495249_3ce38976_ccd2_4e28_a2f5_34b92f2c1219.png)
 
 ## II. Display and Touch Rotation
 
-## 1. Display Rotation
+### 1. Display Rotation
 
 (1) Add the `xorg.conf` file at the following path:
 
@@ -112,7 +112,7 @@ CW (rotate right 90 degrees)
 
 UD (rotate 180 degrees)
 
-## 2. Touch Rotation
+### 2. Touch Rotation
 
 (1) Modify the libinput configuration file.
 

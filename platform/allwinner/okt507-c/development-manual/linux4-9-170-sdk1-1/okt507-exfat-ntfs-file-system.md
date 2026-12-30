@@ -26,9 +26,9 @@ This document introduces the file system on the OKT507-C development board; user
 
 ## I. OKT507 Support for exFAT and NTFS File Systems
 
-## 1. Supporting exFAT
+### 1. Supporting exFAT
 
-### 1) Adding the exFAT Source Code
+#### 1) Adding the exFAT Source Code
 
 1. Extract `exfat.zip` to `OKT507-linux-sdk/kernel/linux-4.9/fs`.
 
@@ -48,9 +48,9 @@ This document introduces the file system on the OKT507-C development board; user
 
 After modification, rebuild the source code, package the image, and flash it to the board; exFAT USB drives will be mounted automatically.
 
-## 2. Supporting NTFS
+### 2. Supporting NTFS
 
-### 1) Compiling the NTFS Source Code
+#### 1) Compiling the NTFS Source Code
 
 1. Extract `ntfs-3g_ntfsprogs-2021.8.22.tgz` to the development environment.
 

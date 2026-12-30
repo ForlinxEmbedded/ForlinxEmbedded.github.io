@@ -38,7 +38,7 @@ kernel enable_irq_wake(RTC IRQ 200)
   → SMC SET_WAKEUP_SRC
   → OP-TEE
   → hwmsgbox
-  → E907 PM client（record super_standby_wakeup_mask）
+  → E907 PM client(record super_standby_wakeup_mask)
 PSCI SYSTEM_SUSPEND
   → OP-TEE send ARISC_CPU_OP_REQ
   → E907 pm_e907_enter()
@@ -97,15 +97,15 @@ root@OKT153:/# echo start > /sys/class/remoteproc/remoteproc0/state
 root@OKT153:/# 
 root@OKT153:/# echo +30 > /sys/class/rtc/rtc0/wakealarm
 root@OKT153:/# echo mem > /sys/power/state
-[   85.104233] sunxi:ohci_sunxi:[ERR]: ERR: hcd is null
-[   85.104251] sunxi:ehci_sunxi:[ERR]: ERR: hcd is null
+[   85.104233] sunxi: ohci_sunxi:[ERR]: ERR: hcd is null
+[   85.104251] sunxi: ehci_sunxi:[ERR]: ERR: hcd is null
 [   85.481501] PM: dpm_run_callback(): pm_generic_resume+0x0/0x30 returns -1
-[   85.481509] PM: Device mmc1:0001:1 failed to resume async: error -1
+[   85.481509] PM: Device mmc1: 0001: 1 failed to resume async: error -1
 [   86.609313] dwmac-sunxi 4500000.ethernet: Failed to reset the dma
 [   86.609320] dwmac-sunxi 4500000.ethernet eth0: stmmac_hw_setup: DMA engine initialization failed
 [   86.609364] dwmac-sunxi 4500000.ethernet eth0: Timeout accessing MAC_VLAN_Tag_Filter
-[   86.734298] sunxi:ehci_sunxi:[ERR]: ERR: hcd is null
-[   86.734305] sunxi:ohci_sunxi:[ERR]: ERR: hcd is null
+[   86.734298] sunxi: ehci_sunxi:[ERR]: ERR: hcd is null
+[   86.734305] sunxi: ohci_sunxi:[ERR]: ERR: hcd is null
 root@OKT153:/#
 ```
 

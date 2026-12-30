@@ -50,12 +50,12 @@ Open Settings again and select System → Advanced → Developer options.
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901819440_9e556893_599e_4d94_93d8_0cbb40fe4938.png)
 
-1. Network ADB debugging test
+2. Network ADB debugging test
 
 Unplug the Micro USB cable first. In the Windows Command Prompt, enter:
 
 ```text
-adb connect 192.168.1.101:5555
+adb connect 192.168.1.101: 5555
 ```
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901819684_119cc209_2679_44b8_b5aa_6e919e690a23.png)

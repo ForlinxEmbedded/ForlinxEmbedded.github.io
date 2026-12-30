@@ -54,7 +54,7 @@ Here the driver explicitly writes `ADC_CH0_SELECT | ADC_CH1_SELECT | ADC_CH2_SEL
 
 ## **Solution**
 
-## Option 1
+### Option 1
 
 okt536-linux-sdk$ ./build.sh menuconfig
 
@@ -62,7 +62,7 @@ Then select the `RTP_USED_AS_NORMAL_ADC` driver option.
 
 Build.
 
-## Option 2
+### Option 2
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpadc/1789022725795_c0a045f7_283e_4faa_b6c0_4bdabffe31fe.png)
 

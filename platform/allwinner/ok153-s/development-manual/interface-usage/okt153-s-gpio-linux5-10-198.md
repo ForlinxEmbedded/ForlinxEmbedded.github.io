@@ -40,7 +40,7 @@ PB0 is occupied by `spi3`; disable `spi`.
 
 After making the change, perform a full build and package the image.
 
-## 2. Testing
+### 2. Testing
 
 The GPIO number is calculated as `(n - 1) * 32 + x`, where `n` is the letter index (A = 1, B = 2, etc.; B corresponds to 2) and `x` is the pin number within the group. Therefore, PB0 corresponds to `(2 - 1) x 32 + 0 = 32`.
 

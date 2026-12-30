@@ -38,7 +38,7 @@ As shown above, `twi3` is used, corresponding to pins PE7 and PE6. The GT928 add
 
 ## 2. Modification Procedure
 
-## TWI Driver Configuration
+### TWI Driver Configuration
 
 The default kernel drivers are all enabled. Here we demonstrate how to enable the TWI driver.
 
@@ -50,7 +50,7 @@ $ ./build.sh menuconfig
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-i2c-adaptation-linux5-10-198/1786672590212_10ff2627_c486_4bef_a86c_7062cef28845.png)
 
-## TWI Device Tree Configuration
+### TWI Device Tree Configuration
 
 Path: `device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
@@ -79,7 +79,7 @@ Here `clock-frequency` is set to 400 kHz (Fast Mode). If the chip is not recogni
 
 Also make sure `status` is set to `okay`.
 
-## Adding the GT928 Chip Driver
+### Adding the GT928 Chip Driver
 
 Command:
 
@@ -91,7 +91,7 @@ Command:
 
 Also select `*` (built-in), then save and exit.
 
-## Configuring the GT928 Device Tree
+### Configuring the GT928 Device Tree
 
 Path: `device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
@@ -108,7 +108,7 @@ Path: `device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-L
 
 pcf8563: rtc@51 {...
 
-rx8010:rx8010@32 {...
+rx8010: rx8010@32 {...
 };
 
 gt911: gt911@14 {...

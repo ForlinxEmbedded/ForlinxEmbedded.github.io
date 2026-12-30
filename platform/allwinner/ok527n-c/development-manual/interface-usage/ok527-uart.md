@@ -26,11 +26,11 @@ Date: 25/09/2025
 
 This test is based on the OK527-C&OK527N-C Linux 5.15.147 + Qt 5.15.8 user documentation.
 
-## Introduction
+### Introduction
 
 In the serial test chapter of the user manual, only two UARTs are enabled by default. This document briefly describes how to reconfigure SPI pins as UARTs.
 
-## Modification Method
+### Modification Method
 
 As mentioned in the manual, check the pin multiplexing table in the hardware documentation. The pins used by the two UARTs, PJ20, PJ21, PJ22, and PJ23, are already used by `spi0`.
 

@@ -29,7 +29,7 @@ This document introduces the display interface on the OKT507-C development board
 
 ## I. OKT507 Display Debugging Method
 
-## 1. Display Parameter Description
+### 1. Display Parameter Description
 
 Generally, display parameters can be modified directly in the device tree. Open the device tree file.
 
@@ -60,10 +60,10 @@ Our default setting is 3 (dual-screen different display), with LCD 1024x600 and 
 You can configure screen0 and screen1 according to your actual requirements.
 
 ```text
-screen0_output_type		screen0panel type，default1：lcd
-screen0_output_mode		screen0display mode，default4：720p50
+screen0_output_type		screen0 panel type, default 1: lcd
+screen0_output_mode		screen0 display mode, default 4: 720p50
 screen1_output_type		screen1 panel type; default 3: HDMI
-screen1_output_mode		screen1display mode，default5：720p60
+screen1_output_mode		screen1 display mode, default 5: 720p60
 ```
 
 (Note: dual 8-lane LVDS and HDMI dual-screen same display currently has issues: the logo jitters on dual LVDS panels. This will be resolved in a future release.)
@@ -117,7 +117,7 @@ Controlled by screen0 or screen1 to determine which display they apply to; by de
 
 `fb0_format` sets how many RGB bits screen0 uses, for example:
 
-0：ARGB8888 8：RGB888 10：RGB565 12：ARGB4444 14：RGBA4444 16：ARGB1555 18：RGBA5551
+0: ARGB8888 8: RGB888 10: RGB565 12: ARGB4444 14: RGBA4444 16: ARGB1555 18: RGBA5551
 
 Its enumeration is defined in `kernel/linux-4.9/include/video/sunxi_display2.h`.
 
@@ -126,7 +126,7 @@ Its enumeration is defined in `kernel/linux-4.9/include/video/sunxi_display2.h`.
 ```text
 fb0_width		width of the screen0 resolution
 fb0_height	height of the screen0 resolution
-fb1_format	same as above，corresponds to screen1
+fb1_format	same as above, corresponds to screen1
 fb1_width
 fb1_height
 ```
@@ -177,18 +177,18 @@ Similarly, these are timing parameters.
 
 ```text
 lcd_vbp					vertical back porch height
-lcd_vt					total height，
+lcd_vt					total height, 
 lcd_vspw				vertical sync pulse width
 ```
 
 Followed by the LVDS panel mode parameters.
 
 ```text
-lcd_lvds_if						dual-link or single-link mode，0:single link; 1:dual link
-lcd_lvds_colordepth		8-bit or 6-bit data  0:8bit; 1:6bit
-lcd_lvds_mode					data mode0:NS mode; 1:JEIDA mode
+lcd_lvds_if						dual-link or single-link mode, 0: single link; 1: dual link
+lcd_lvds_colordepth		8-bit or 6-bit data  0: 8bit; 1: 6bit
+lcd_lvds_mode					data mode0: NS mode; 1: JEIDA mode
 lcd_frm								noise reduction: 0 disabled; 1 enable RGB666 dithering; 2 enable RGB656 dithering
-lcd_hv_clk_phase			screen rotation parameter， 0:0 degree;1:90 degree;2:180 degree;3:270 degree
+lcd_hv_clk_phase			screen rotation parameter, 0: 0 degree;1: 90 degree;2: 180 degree;3: 270 degree
 ```
 
 - **Less Frequently Used Configurations:**
@@ -208,7 +208,7 @@ smart_color							softness: 90 for a standard LCD, 65 for a Retina LCD (9.7-inch
 lcd_pin_power
 lcd_power
 lcd_bl_en								backlight control pin
-pinctrl-0								panel pin configuration，select pins according to the panel; four predefined configurations exist (rgb24, lvds1, lvds0, and dual-link LVDS), or configure your own
+pinctrl-0								panel pin configuration, select pins according to the panel; four predefined configurations exist (rgb24, lvds1, lvds0, and dual-link LVDS), or configure your own
 pinctrl-1								same as above
 ```
 
@@ -216,29 +216,29 @@ The parameters above cover display tuning; select parameters according to the pa
 
 In addition, there is a `forlinx_control` definition in the device tree; obtaining this parameter currently has issues, so its use is not recommended.
 
-## 2. Display Tuning Method
+### 2. Display Tuning Method
 
-### 2.1 Dual 8-Lane LVDS Panel Debugging
+#### 2.1 Dual 8-Lane LVDS Panel Debugging
 
 Find `disp: disp@01000000` in the device tree.
 
 Set `disp_mode` according to whether you use a single display or dual displays; the following takes single-display mode as an example:
 
 ```text
-disp_mode						=<0>;			screen0 standalone mode is selected here，all subsequent parameters modify those of screen0
-screen0_output_type	=<1>;			LCD and LVDS use the same panel type and pin configuration，select 1：lcd
-def_output_dev			=<0>;  		ubootparameters need to be obtained，used to set the single-display mode
-fb0_format					=<0>;			rgbbit width，the default here is 0
-fb0_width						=<1920>;	resolution length 1920，set the actual parameters according to your panel
+disp_mode						=<0>;			screen0 standalone mode is selected here, all subsequent parameters modify those of screen0
+screen0_output_type	=<1>;			LCD and LVDS use the same panel type and pin configuration, select 1: lcd
+def_output_dev			=<0>;  		U-Boot parameters need to be obtained, used to set the single-display mode
+fb0_format					=<0>;			RGB bit width, the default here is 0
+fb0_width						=<1920>;	resolution length 1920, set the actual parameters according to your panel
 fb0_height					=<1080>;	resolution width 1080
 ```
 
 Then modify `lcd0: lcd0@01c0c000` (the user must set parameters according to the actual panel).
 
 ```text
-lcd_if	=<3>;							panel type，select 3：lvds
-lcd_x	=<1920>;						resolution along the x-axis，1920
-lcd_y	=<1080>;						resolution along the y-axis，1080
+lcd_if	=<3>;							panel type, select 3: lvds
+lcd_x	=<1920>;						resolution along the x-axis, 1920
+lcd_y	=<1080>;						resolution along the y-axis, 1080
 lcd_dclk_freq	= <149>;		the panel I use is 149 MHz
 ```
 
@@ -256,7 +256,7 @@ lcd_vspw            = <5>;
 Adjust the LVDS panel mode.
 
 ```text
-lcd_lvds_if         = <1>;				dual 8-lane LVDS，select 1:dual link（single 8-lane select 0：single link）
+lcd_lvds_if         = <1>;				dual 8-lane LVDS, select 1: dual link(single 8-lane select 0: single link)
 lcd_lvds_colordepth = <0>;				bit depth and data mode use the defaults: 8-bit and NS mode
 lcd_lvds_mode       = <0>;
 pinctrl-0 = <&lvds2link_pins_a>;	pin configurationis the pin configuration for dual-link LVDS
@@ -265,7 +265,7 @@ pinctrl-1 = <&lvds2link_pins_b>;
 
 Following the modifications above, you can build an image with the default dual 8-lane LVDS standalone display.
 
-### 2.2 HDMI Standalone Display Debugging
+#### 2.2 HDMI Standalone Display Debugging
 
 Simply modify the parameters in `disp: disp@01000000`.
 
@@ -303,7 +303,7 @@ fb0_height               = <1080>;
 
 If the desired resolution is not in the list above, configure it yourself in the HDMI driver: `kernel/linux-4.9/drivers/video/fbdev/sunxi/disp2/hdmi2/`.
 
-### 2.3 Default Display on Forlinx 10.1-inch Panel at Boot
+#### 2.3 Default Display on Forlinx 10.1-inch Panel at Boot
 
 Enter the following file path:
 
@@ -320,7 +320,7 @@ uboot_disp_mode=0
 
 Note: This method applies only to the Forlinx 10.1-inch single 8-lane LVDS panel.
 
-### 2.4 Dual-Screen Different Display Settings
+#### 2.4 Dual-Screen Different Display Settings
 
 1. First configure the display mode in the U-Boot menu as different display.
 

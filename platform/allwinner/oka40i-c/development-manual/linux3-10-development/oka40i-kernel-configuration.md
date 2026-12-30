@@ -36,7 +36,7 @@ For example, the MCP2515 SPI-to-CAN driver is a single `mcp251x.c` file, whereas
 
 Most Linux drivers are generic and can be used directly. After placing the driver in the source path, it must be configured before it can be compiled. For a single-file driver such as `mcp251x.c`, edit `Kconfig` and `Makefile` in that directory directly. For drivers such as GT9xx, the manufacturer provides `Kconfig` and `Makefile` inside the folder, which usually work as-is; we mainly modify `Kconfig` and `Makefile` in the parent directory.
 
-## 1. First, Let's Look at the Kconfig File.
+### 1. First, Let's Look at the Kconfig File.
 
 Kconfig is used to configure the kernel: it is the source of the various configuration interfaces. The kernel configuration tool reads each Kconfig file, generates the configuration interface for developers to configure the kernel, and finally produces the `.config` file.
 
@@ -70,7 +70,7 @@ This shows how to write Kconfig content. How does the kernel configuration tool 
 
 From this, we basically know what content to add to Kconfig when adding a driver.
 
-## 2. Next, Let's Look at the Makefile File.
+### 2. Next, Let's Look at the Makefile File.
 
 The Makefile defines a set of rules specifying the compilation process.
 
@@ -86,7 +86,7 @@ Sometimes it is also written as `obj-y += mcp251x.o` or `obj-m += mcp251x.o`, wh
 
 Like Kconfig, Makefiles must also be linked together: in the parent Makefile you can find `obj-$(CONFIG_CAN) += can/`, and in the GT9xx parent Makefile `obj-$(CONFIG_INPUT_TOUCHSCREEN) += gt9xxnew/`. In this way, Makefile builds drivers in subdirectories after handling the current directory.
 
-## 3. Configuring with the Kernel Configuration Tool
+### 3. Configuring with the Kernel Configuration Tool
 
 Based on the above, configure and add the driver in Kconfig and Makefile. Then run `make sun8iw11p1smp_oka40i_c_defconfig` and `make menuconfig ARCH=arm` in `linux-3.10` to open the graphical configuration interface. Help text at the top explains selection, exit, and search operations.
 
@@ -120,7 +120,7 @@ Once you understand adding and porting drivers, trimming drivers becomes easy.
 
 The relevant files are `linux-3.10/.config`, Makefile, Kconfig, and the kernel driver configuration file `linux-3.10/arch/arm/configs/sun8iw11p1smp_oka40i_c_defconfig`.
 
-## Method 1: Directly Modifying the Configuration File
+### Method 1: Directly Modifying the Configuration File
 
 1. First locate the network driver files; check the Software Manual to find the driver location in the kernel.
 
@@ -150,7 +150,7 @@ Check whether an `eth0` node exists under `/sys/class/net` on the board; if not,
 
 ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372234807_8b3749a6_ed9a_4e14_b452_be128e10a3af.png)
 
-## Method 2: Modifying with the Kernel Configuration Tool
+### Method 2: Modifying with the Kernel Configuration Tool
 
 1. Open the kernel configuration tool and find the driver configuration.
 
@@ -190,16 +190,16 @@ Of course, after trimming a driver it is best to also remove the NIC configurati
 
 In the factory A40i image, the print log level defaults to the lowest value 0, which affects obtaining key debug information during development. You can change the log level using either of the following two methods.
 
-## Method 1: Configuring in U-Boot
+### Method 1: Configuring in U-Boot
 
 Enter the U-Boot command line at device startup. After entering the display selection menu, press `0` to enter the command line, then configure as follows.
 
 ```text
 ---------------------------------------------
-0:Exit to console
-1:Reboot
-2:Display type
-3:select touchscreen
+0: Exit to console
+1: Reboot
+2: Display type
+3: select touchscreen
 ---------------------------------------------
 ##
 0
@@ -216,7 +216,7 @@ saveenv storage_type = 2
 
 After modification, reboot the device; debug messages are now printed to the debug terminal.
 
-## Method 2: Configuring in the Source Code
+### Method 2: Configuring in the Source Code
 
 Modify the default environment variables in `tools/pack/chips/sun8iw11p1/configs/default/env.cfg` and change `loglevel` to `8`.
 
