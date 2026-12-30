@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 This article describes how to split 1 PCIe3.0x2 into 2 PCIe3.0x1 on the OK3568 platform.
 
-# Description of support related to resource allocation
+## Description of support related to resource allocation
 Setuju
 	$SDK/docs/Common/PCIe/Rockchip_RK356X_Developer_Guide_PCIe_CN.pdf
 
@@ -27,7 +27,7 @@ File Description The 3568 PCIe Gen3 x2 lane can be split into two PCIe Gen3 x1 l
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722319317056_a2b045f4_2902_4903_801b_e685bd04a34c.png)
 
-# Device Tree Modification:
+## Device Tree Modification
 ```diff
 diff --git a/arch/arm64/boot/dts/rockchip/OK3568-C-common.dtsi b/arch/arm64/boot/dts/rockchip/OK3568-C-common.dtsi
 index 31ffd6024..58dd7368c 100644
@@ -64,7 +64,7 @@ index 31ffd6024..58dd7368c 100644
 2.17.1
 ```
 
-# Hardware Wiring Reference:
+## Hardware Wiring Reference
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722320909546_b584dbdd_bd12_47de_9739_e54325f7c115.png)
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-4-19-206-splitting-one-pcie-3-0-x2-lane-into-two-pcie-3-0-x1-lanes-en/1722320604010_36a8d93b_9879_482c_aa22_f76a23e23f3d.png)
 
