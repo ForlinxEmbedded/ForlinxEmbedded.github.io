@@ -52,3 +52,4 @@
    ok3588-5-10-209-forlinx-desktop-22-04-upgrading-the-xm458-wi-fi-driver-v2-en
    ok3588-ubuntu-export-filesystem-and-rebuild-update-img-v2-en
    ok3588-ubuntu-export-filesystem-and-rebuild-update-img-v3-en
+   ok3588-using-fw-setenv-and-fw-printenv-en

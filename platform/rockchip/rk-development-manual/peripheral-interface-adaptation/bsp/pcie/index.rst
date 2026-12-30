@@ -12,4 +12,5 @@ Pcie
    ok3588-5-10-66-buildroot-changing-1-pcie-3-0-x4-into-2-pcie-3-0-x2-en
    ok3588-5-10-66-buildroot-pcie-slave-device-ep-mode-en
    ok3588-6-1-118-implementing-pcie-hot-plug-en
+   ok3588-splitting-pcie-3x4-into-1-pcie-3x2-and-2-pcie-3x1-en
    pcie-to-sata-adaptation-for-3576-series-platforms-en

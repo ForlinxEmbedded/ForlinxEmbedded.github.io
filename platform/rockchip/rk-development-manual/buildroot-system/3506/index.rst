@@ -31,10 +31,10 @@
    ok3506-6-1-99-buildroot-using-gpio4-en
    ok3506-6-1-99-buildroot-vnc-remote-display-and-local-screen-simultaneous-display-en
    ok3506-linux-6-1-99-buildroot-ota-upgrade-support-en
+   ok3506-linux-6-1-99-configuring-pps-pin-and-verifying-time-synchronization-en
    ok3506-linux-6-1-99-displaying-serial-console-output-on-the-screen-en
    ok3506-linux-6-1-99-installing-the-numpy-and-scipy-libraries-en
    ok3506-linux-6-1-99-multiplexing-spi-en
    ok3506-linux-6-1-99-porting-igh-ethercat-en
    ok3506-linux-6-1-99-pwm-capture-test-en
    ok3506-linux-6-1-99-using-gpio4-en
-
