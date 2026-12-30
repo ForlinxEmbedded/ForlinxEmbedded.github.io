@@ -19,10 +19,11 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 💡 Tip 1. The test uses RK-RC connected to RK-EP, i.e., two 3588 boards connected. 2. Test Data: OK3588-C&OK3588-C21_Linux5.10.209_User Data_R2 3. The 3588EP card **does not support the SRNS scheme, i.e., ****<font style="color:#DF2A3F;"> does not support the non-homologous clock scheme </font>** ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741082098_f5fccbfb_a81a_432c_9a26_773ecb0974bc.png) 4. Information Package: [Rockchip_PCIE_EP_Stardard_Card_20250916.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742111453-e1b14d9a-659e-48a2-913f-f88f110fee86.zip) 5. U-Boot image: The U-Boot for EP needs to enable a defconfig configuration: [uboot.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742165719-0637da7e-9b11-4da1-be62-3f130d0d7fdc.zip)
 
-# I. EP Support
+## 1. EP Support
 In the latest 3588 5.10.209 source code, the PCIe-EP function is already supported by default, and the software only needs to be simply adapted.
 
-## Software Modifications
+**Software Modifications**
+
 Device Tree and defconfig File Configuration
 
 ```diff
@@ -139,7 +140,8 @@ index 512b97d12..ede92bbab 100644
      cspmu: cspmu@fd10c000 {
 ```
 
-## Hardware Modifications
+**Hardware Modifications**
+
 Regarding the use of clocks, 3588**<font style="color:#DF2A3F;"> does not support non-homologous clock schemes </font>**. Therefore, **the EP card uses a homologous reference clock, i.e., the EP uses the 100M reference clock provided by the RC side.**
 
 Therefore, the original clock of the EP card needs to be disconnected to avoid interference between the RC clock and the original clock of the EP card.
@@ -148,8 +150,9 @@ Therefore, the original clock of the EP card needs to be disconnected to avoid i
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741275354_ebff8158_7c96_4e0a_b2d3_e11b0afb091a.jpeg)
 
-# II. RC Support
-## Software Modifications
+## 2. RC Support
+**Software Modifications**
+
 defconfig file modification
 
 ```diff
@@ -201,15 +204,17 @@ The above are all the configurations that need to be done for the RC and EP boar
 
 ---
 
-# III. Testing
-## Hardware Connection Method:
+## 3. Testing
+**Hardware Connection Method**
+
 **<font style="color:#DF2A3F;">PCIE-EP does not support hot-swapping. You must connect the RC end first before powering on the RC!</font>**
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741429506_56b508c4_fb94_4877_81b8_1751f6d340c9.png)
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741413992_4d4f7ea0_f7f1_4d3c_8892_f6cc4bea24dd.jpeg)
 
-## Normal phenomena at the RC terminal after power-up:
+**Normal phenomena at the RC terminal after power-up:**
+
 If the hardware and software configurations are correct, you will see the following:
 
 1. dmesg | grep rkep
@@ -240,7 +245,8 @@ root@ok3588-buildroot:/#
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741814148_a6ffac50_98c7_4b9d_8690_e977944902aa.png)
 
-## Normal phenomena at the EP terminal after power-on:
+**Normal phenomena at the EP terminal after power-on:**
+
 `ls /dev/pcie_ep`
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741832804_0640f3d7_d61d_4e32_bd93_124982a5d2d6.png)
@@ -249,7 +255,8 @@ Ensure that both boards are functioning normally, and then perform read and writ
 
 ---
 
-## Speed Test Demo
+**Speed Test Demo**
+
 As described in the RK original factory documentation, in the provided resource package (the package needs to be copied to the development environment and unzipped for use)
 
 There is a build.sh script in the `Rockchip_PCIE_EP_Stardard_Card_20250916\build\linux` directory. Since we are using a Linux environment, we only need to execute the script when compiling the test demo. The path of the cross-compilation tool used needs to be modified in the script.
@@ -271,7 +278,8 @@ For specific instructions on how to use the demo, refer to the README.md file lo
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741904207_1fd73a04_b3ee_4dbd_961d_0c0ef13bd226.png)
 
-### Actual Speed Test
+**Actual Speed Test**
+
 1. Only use EP-DMA. EP-DMA is used by default and does not require any modifications.
 
 RC
