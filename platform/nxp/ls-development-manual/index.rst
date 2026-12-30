@@ -22,6 +22,47 @@ OK104XA Ubuntu18.04
 
    OK104XA_Ubuntu18_04/index
 
+
+OK1012A-C
+---------
+
+.. toctree::
+   :caption: OK1012A-C
+   :maxdepth: 3
+   :titlesonly:
+
+   OK1012A_C/index
+
+OK1028A-C
+---------
+
+.. toctree::
+   :caption: OK1028A-C
+   :maxdepth: 3
+   :titlesonly:
+
+   OK1028A_C/index
+
+OK104xA Ubuntu 18.04
+--------------------
+
+.. toctree::
+   :caption: OK104xA Ubuntu 18.04
+   :maxdepth: 3
+   :titlesonly:
+
+   OK104XA_Ubuntu18_04/index
+
+FAQ
+---
+
+.. toctree::
+   :caption: FAQ
+   :maxdepth: 3
+   :titlesonly:
+
+   FAQ/index
+
 ===========
 Contact Us
 ===========
@@ -32,8 +73,5 @@ If you have any questions, please contact us at:
 - **Technical Support**: `support@forlinx.com <mailto:support@forlinx.com>`_
 - **Website**: `www.forlinx.net <https://www.forlinx.net>`_
 
-----
 
 *Thank you for choosing Forlinx Embedded. We're committed to supporting your development journey.*
-
-----

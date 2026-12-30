@@ -51,6 +51,16 @@ APPLICATION NOTE
 
 
 
+DEVELOPMENT MANUAL
+------------------
+
+.. toctree::
+   :caption: Development Manual
+   :maxdepth: 3
+
+   Shared OKMX6ULL-C Development Manual <https://docs.forlinx.net/nxp/okmx6ull-c/development-manual/index.html>
+
+
 ===========
 Contact Us
 ===========
@@ -64,5 +74,3 @@ If you have any questions, please contact us at:
 ----
 
 *Thank you for choosing Forlinx Embedded. We're committed to supporting your development journey.*
-
-----
