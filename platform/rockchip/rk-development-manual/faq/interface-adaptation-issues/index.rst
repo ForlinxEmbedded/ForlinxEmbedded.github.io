@@ -6,6 +6,7 @@ Interface Adaptation Issues
 
    display/index
    ethernet/index
+   rt/index
    uart/index
    common-issues-with-peripheral-modules-en
    common-ai-issues-on-the-rk-platform-en
