@@ -17,7 +17,16 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 ## Overview
 
-💡 Tip 1. The test uses RK-RC connected to RK-EP, i.e., two 3588 boards connected. 2. Test Data: OK3588-C&OK3588-C21_Linux5.10.209_User Data_R2 3. The 3588EP card **does not support the SRNS scheme, i.e., ****<font style="color:#DF2A3F;"> does not support the non-homologous clock scheme </font>** ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741082098_f5fccbfb_a81a_432c_9a26_773ecb0974bc.png) 4. Information Package: [Rockchip_PCIE_EP_Stardard_Card_20250916.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742111453-e1b14d9a-659e-48a2-913f-f88f110fee86.zip) 5. U-Boot image: The U-Boot for EP needs to enable a defconfig configuration: [uboot.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742165719-0637da7e-9b11-4da1-be62-3f130d0d7fdc.zip)
+**Note:** 
+
+- **The test uses RK-RC connected to RK-EP, i.e., two 3588 boards connected;**
+- **Test Data: OK3588-C&OK3588-C21_Linux5.10.209_User Data_R2;**
+- **The 3588EP card does not support the SRNS scheme, i.e., does not support the non-homologous clock scheme;**
+
+![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3588-5-10-209-buildroot-pcie-ep-function-configuration-and-testing-en/1776741082098_f5fccbfb_a81a_432c_9a26_773ecb0974bc.png) 
+
+- **Information Package: [Rockchip_PCIE_EP_Stardard_Card_20250916.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742111453-e1b14d9a-659e-48a2-913f-f88f110fee86.zip) ;**
+- **U-Boot image: The U-Boot for EP needs to enable a defconfig configuration: [uboot.zip](https://forlinx-book.yuque.com/attachments/yuque/0/2026/zip/45444988/1776742165719-0637da7e-9b11-4da1-be62-3f130d0d7fdc.zip).**
 
 ## 1. EP Support
 In the latest 3588 5.10.209 source code, the PCIe-EP function is already supported by default, and the software only needs to be simply adapted.
