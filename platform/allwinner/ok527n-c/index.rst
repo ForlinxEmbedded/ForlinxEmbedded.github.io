@@ -42,6 +42,17 @@ APPLICATION NOTE
    OK527_Quick_Boot
    OK527_Display_Interface
 
+DEVELOPMENT MANUAL
+------------------
+
+.. toctree::
+   :caption: DEVELOPMENT MANUAL
+   :maxdepth: 2
+   :titlesonly:
+
+   development-manual/index
+
+
 ===========
 Contact Us
 ===========

@@ -46,6 +46,17 @@ APPLICATION NOTE
 
 
 
+DEVELOPMENT MANUAL
+------------------
+
+.. toctree::
+   :caption: DEVELOPMENT MANUAL
+   :maxdepth: 2
+   :titlesonly:
+
+   development-manual/index
+
+
 ===========
 Contact Us
 ===========

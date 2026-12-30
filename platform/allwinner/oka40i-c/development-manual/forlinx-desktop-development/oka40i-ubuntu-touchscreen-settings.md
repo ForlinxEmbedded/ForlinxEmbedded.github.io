@@ -1,0 +1,128 @@
+# OKA40i Ubuntu Touchscreen Settings Application Note
+
+Document Classification: □ Top Secret □ Secret □ Internal Use ■ Public
+
+## Copyright
+
+Copyright © Baoding Forlinx Embedded Technology Co., Ltd. No part of this manual may be copied, distributed, or reproduced in any form without the prior written permission of the company. Violators will be held legally responsible.
+
+Forlinx respects the copyrights of all graphics and text used in its publications, whether original or license-free.
+
+Drivers and utilities are subject to the copyrights and license terms of their respective manufacturers. Any applicable license fees for operating systems and applications must be calculated or declared separately by the responsible party or its representatives.
+
+## Application Scope
+
+This document mainly applies to Forlinx OKA40i-C platforms running Forlinx Desktop 16.04. Other platforms may also refer to it, but differences exist between platforms; customers should make their own modifications to suit their use.
+
+## Revision History
+
+| Date | Manual Version | Revision History |
+| :---: | :---: | --- |
+| 21/08/2023 | V1.0 | Initial Version |
+
+## Overview
+
+This document introduces touch functionality on the OKA40i-C development board; users can refer to it for operation.
+
+## UBUNTU Touch
+
+## LCD 1024x600 7-inch Capacitive Touchscreen
+
+No changes needed; works normally.
+
+## LVDS 1280x800 10.1-inch Capacitive Touchscreen
+
+Boot the board and press Space during U-Boot to enter the U-Boot menu.
+
+Enter the menu, type 2, and select the display panel.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473769525-ecce6400-d8d7-4072-b049-64021a14c1d0.png)
+
+Type 0 to return to the top-level menu, then type 3 to select touch.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473769791-6443d94e-2cf4-478e-bccf-4655c690b141.png)
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770009-666c900d-e162-46cf-8ae7-8cd00b8b0734.png)
+
+Select 0 to enter the command line terminal.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770292-bc9087f9-f9b4-4d34-a2c7-63c49a3259e1.png)
+
+Modify the capacitive touch configuration parameters in the device tree.
+
+```text
+# fdt set /soc/ctp ctp_touch_panel_max_x <0x00000500>
+# fdt set /soc/ctp ctp_touch_panel_max_y <0x00000320>
+# fdt set /soc/ctp ctp_revert_x_flag  <0>
+# fdt set /soc/ctp ctp_revert_y_flag  <0>
+# fdt set /soc/ctp ctp_exchange_x_y_flag <1>
+# fdt save
+```
+
+View the capacitive touch configuration with `fdt list /soc/ctp`, then reboot with `reset`.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770519-dd3203de-caa2-41a2-905d-3c84564c3945.png)
+
+After boot and user login, check `/etc/init.d/ts_module.conf`; the string `gt9` indicates the driver module is correct. If absent, modify according to the figure below, save, and reboot.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770791-b4642fe3-d9eb-4fa9-a630-da2431aab418.png)
+
+## MIPI 1024x600 7-inch Capacitive Panel
+
+Boot the board and press Space during U-Boot to enter the U-Boot menu.
+
+Enter the menu, type 2, and select the display panel.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770981-823efb3e-7766-487d-86a7-6cbaba8bdf21.png)
+
+Type 0 to return to the top-level menu, then type 3 to select touch.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771268-ed4aeaf2-0c5a-40d6-be3c-682d5a9b001e.png)
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771467-f00dbf46-0451-4f24-95db-2165f978587d.png)
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771767-c7346766-ebac-4f7f-89b4-b803640dc96a.png)
+
+Select 0 to enter the command line terminal.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771992-7ddd8d6e-a0aa-456b-93c4-d2831325dc64.png)
+
+Modify the capacitive touch configuration parameters in the device tree.
+
+```text
+# fdt set /soc/ctp ctp_touch_panel_max_x <0x00000400>
+# fdt set /soc/ctp ctp_touch_panel_max_y <0x00000258>
+# fdt set /soc/ctp ctp_revert_x_flag  <0>
+# fdt set /soc/ctp ctp_revert_y_flag  <0>
+# fdt set /soc/ctp ctp_exchange_x_y_flag <0>
+# fdt save
+```
+
+After boot and user login, check `/etc/init.d/ts_module.conf`; the string `ft5` indicates the driver module is correct. If absent, modify according to the figure below, save, and reboot.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772220-08a46ffe-f2b9-4599-942d-a5e7e09028be.png)
+
+## LCD 800x480 7-inch Resistive Panel
+
+In the U-Boot menu, select the display panel and touch.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772440-4b862af5-3870-42b1-b982-c184e20c6ccc.png)
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772653-0e337027-463b-4229-ad73-4bcd45d794b3.png)
+
+Determine the device node with `cat /proc/bus/input/devices`.
+
+![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772885-2b8df89b-dd57-4bb2-b7f3-6d81871f2b02.png)
+
+Set environment variables after boot.
+
+```text
+# export TSLIB_FBDEVICE=/dev/fb0
+# export TSLIB_CONSOLEDEVICE=none
+# export TSLIB_TSDEVICE=/dev/input/event3     # select according to the actual device node
+# export TSLIB_CONFFILE=/etc/ts.conf
+# export TSLIB_CALIBFILE=/etc/pointercal
+# export TSLIB_PLUGINDIR=/usr/lib/ts
+```
+
+Enter `ts_calibrate` to calibrate, run `sync` to save, and reboot the development board.
