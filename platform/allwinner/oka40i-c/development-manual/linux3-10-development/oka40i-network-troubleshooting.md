@@ -30,11 +30,11 @@ This document introduces network troubleshooting on the OKA40i-C development boa
 
 `No such device` occurs when operating the Ethernet port.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456838838-55688c2b-3634-484b-a969-6a148991fee5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456838838_55688c2b_3634_484b_a969_6a148991fee5.png)
 
 Check the messages with `dmesg`; `could not find the PHY` and `cannot probe MDIO bus` appear.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456839040-486a6573-dd6a-4d40-9e5c-758f1d39c679.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456839040_486a6573_dd6a_4d40_9e5c_758f1d39c679.png)
 
 Analysis:
 
@@ -46,17 +46,17 @@ It may also be a hardware circuit issue; inspect the Ethernet port circuit desig
 
 The Ethernet port cannot be brought up normally, but an IP address can be set.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456839265-cb1587aa-fcd7-4f09-9ea5-5f92397bfc8e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456839265_cb1587aa_fcd7_4f09_9ea5_5f92397bfc8e.png)
 
 Check `dmesg`; `Initialize hardware error` appears on every operation.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456839534-570d977c-2e7d-4904-96d2-42cb578f133f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456839534_570d977c_2e7d_4904_96d2_42cb578f133f.png)
 
 Analysis:
 
 This is generally because the PHY does not output a clock to the MAC controller, causing the MAC internal soft reset to fail. Measure the Ethernet port clock pin to confirm whether the clock is abnormal.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456839852-75fe55a8-278b-44ce-8db4-de07c0a6036a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456839852_75fe55a8_278b_44ce_8db4_de07c0a6036a.png)
 
 Possible causes of clock abnormality: incorrect Ethernet mode configuration (e.g. an RGMII chip configured as MII); or a special PHY mechanism requiring the driver to handle the timing of clock supply to ensure the clock is provided properly.
 
@@ -64,11 +64,11 @@ Possible causes of clock abnormality: incorrect Ethernet mode configuration (e.g
 
 `ifconfig: SIOCSIFFLAGS: Invalid argument` appears when bringing up the port.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456840123-4441f31b-1c25-404d-a502-0f62775dc0a9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456840123_4441f31b_1c25_404d_a502_0f62775dc0a9.png)
 
 Check `dmesg`; `No PHY found!` appears.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456840363-1ae2fb0b-8b19-4c77-a7e4-5c463721741c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456840363_1ae2fb0b_8b19_4c77_a7e4_5c463721741c.png)
 
 Analysis:
 
@@ -80,13 +80,13 @@ Check whether the PHY address is correct and whether the power supply is abnorma
 
 Use an oscilloscope to check the PHY chip reset and inspect the reset circuit.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456840654-bd00ba62-edae-4056-8f74-576eb321f26f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456840654_bd00ba62_edae_4056_8f74_576eb321f26f.png)
 
 ## 4. Issue 4
 
 Severe packet loss when communicating between the virtual machine and the development board.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456840948-5dd678e9-5c83-4715-9f1e-2c0e88126fa4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456840948_5dd678e9_5c83_4715_9f1e_2c0e88126fa4.png)
 
 Analysis:
 
@@ -108,7 +108,7 @@ phytool write NIC name/PHY address/register address register value		# write the 
 phytool print NIC name/PHY address											# print NIC information
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456841173-9468e61c-34c5-4926-9b83-e7f32305872b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456841173_9468e61c_34c5_4926_9b83_e7f32305872b.png)
 
 **EXTENDED REGISTER View/Modify**
 
@@ -118,7 +118,7 @@ For example, read/write the Ethernet LED register `0x40c0`.
 
 First write the target register address `0x40c0` to `0x1e`, then perform the desired operation on `0x1f`, such as reading the register or changing its value from `0xc30` to `0x330`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456841425-cca3aba4-5dfd-4c69-9f88-26caff5d88fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456841425_cca3aba4_5dfd_4c69_9f88_26caff5d88fa.png)
 
 ## 6. Approach 2: Troubleshooting with the ARP Table
 
@@ -126,7 +126,7 @@ In complex network environments, the ARP table can be used to confirm the mappin
 
 For example, if a PC communicates abnormally with the board's three Ethernet ports, each configured with a different IP and MAC, but `arp -a` on the PC shows the same MAC for all, then ARP resolution has a problem with the IP-to-MAC mapping.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456841679-8cff654f-24a4-4b18-bab6-0ea195c95aed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456841679_8cff654f_24a4_4b18_bab6_0ea195c95aed.png)
 
 ## 7. Approach 3: Troubleshooting with Packet Capture
 
@@ -136,7 +136,7 @@ We usually install Wireshark and xcap-gr on Windows for packet analysis and inje
 
 On the board, `tcpdump -i eth0 -w ./emac.pcap` specifies which interface to capture and stores the data in a `.pcap` file. Copy the file to the PC and use Wireshark to inspect the packet contents and analyze whether the data is correct.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456841959-940c4dce-b139-438e-bcd6-68ca0185e30f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-troubleshooting/1719456841959_940c4dce_b139_438e_bcd6_68ca0185e30f.png)
 
 On the PC, xcap-gr can send specified packets to the board to facilitate analysis.
 

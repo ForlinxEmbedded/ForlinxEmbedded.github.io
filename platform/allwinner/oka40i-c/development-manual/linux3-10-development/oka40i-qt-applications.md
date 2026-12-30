@@ -40,15 +40,15 @@ You can also extract `User Materials\Linux\Test Programs\user_rootfs_apps.tar.gz
 
 1. Click File -> Open File or Project in Qt Creator; in the pop-up window select `home/forlinx/user_rootfs_misc/OKA40i_C/qt_demo/CameraUI/CameraUI.pro` and click Open, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728715220877-88756917-7710-4511-ba8e-d4ea65c35ebf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715220877_88756917_7710_4511_ba8e_d4ea65c35ebf.png)
 
 1. If a window asks whether to keep the original environment settings, select No, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728715221182-e5feca6e-40f3-4fdd-811d-1ad24a050251.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715221182_e5feca6e_40f3_4fdd_811d_1ad24a050251.png)
 
 1. The Configure Project window appears; check the configured kit and click Configure Project to enter the Edit interface automatically, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728715221417-d00781f2-eb36-48f1-9607-37138535b251.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715221417_d00781f2_eb36_48f1_9607_37138535b251.png)
 
 You can view the project content; at this point specify the current path of the library files in `CameraUI.pro`:
 
@@ -59,7 +59,7 @@ LIBS+=-L/home/forlinx/user_rootfs_misc/OKA40i_C/sdk_lib/cedarx/lib/
 
 As shown in the figure:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728715221764-5a3e0302-7743-4259-97e3-984a0d83e373.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715221764_5a3e0302_7743_4259_97e3_984a0d83e373.png)
 
 If the two errors shown above occur, copy the `libsdk.so` library file (see attachment) to the following directory:
 
@@ -67,4 +67,4 @@ If the two errors shown above occur, copy the `libsdk.so` library file (see atta
 
 After compilation, the newly generated `CameraUI` binary appears in the output path:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728715222048-6471aa5d-db94-4fae-be58-9470bdfbf258.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-qt-applications/1728715222048_6471aa5d_db94_4fae_be58_9470bdfbf258.png)

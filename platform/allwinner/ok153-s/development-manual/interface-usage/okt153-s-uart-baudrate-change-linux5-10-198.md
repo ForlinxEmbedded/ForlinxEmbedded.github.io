@@ -69,19 +69,19 @@ usb2p0-sys-ahb-sw-cfg-bus         1        1        0    24000000          0    
 
 From the log above, the clock source is 24M.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1760146984377-4a1f671d-4ff6-4955-8b29-bd80d9350e87.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-uart-baudrate-change-linux5-10-198/1760146984377_4a1f671d_4ff6_4955_8b29_bd80d9350e87.png)
 
 The clock source of UART is `APB_UART`, whose parent clock source is:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1760149026241-27905b19-9cf0-47d7-b692-a30a2a0cc570.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-uart-baudrate-change-linux5-10-198/1760149026241_27905b19_9cf0_47d7_b692_a30a2a0cc570.png)
 
 Baud rate support table path (for reference only; the figure above is authoritative): `bsp/drivers/uart/sunxi-uart-ng-core.c`
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1760171335867-4de83ec1-02e3-4cda-af97-253fe41dde84.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-uart-baudrate-change-linux5-10-198/1760171335867_4de83ec1_02e3_4cda_af97_253fe41dde84.png)
 
 Precautions:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1764136964402-428454c5-3e7f-499a-af26-4f3081f2428d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-uart-baudrate-change-linux5-10-198/1764136964402_428454c5_3e7f_499a_af26_4f3081f2428d.png)
 
 ## Clock Modification
 
@@ -161,7 +161,7 @@ root@OKT153:/# mount -t debugfs none /sys/kernel/debug
 root@OKT153:/# cat /sys/kernel/debug/clk/clk_summary
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1764140135249-2f25d6e3-974d-48f7-9199-3c9ad24e8bdc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-uart-baudrate-change-linux5-10-198/1764140135249_2f25d6e3_974d_48f7_9199_3c9ad24e8bdc.png)
 
 Connect a PC USB-to-serial converter to the RS485 port routed from UART7 on the board.
 
@@ -172,4 +172,4 @@ root@OKT153:/# fltest_uarttest -d /dev/ttyAS7 -b 230400 -D 8 -s 1 -c N -w  # tra
 root@OKT153:/# fltest_uarttest -d /dev/ttyAS7 -b 230400 -D 8 -s 1 -c N -r  # receive
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1764141219707-b1e347a9-ee1d-414c-a303-b0174554e249.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-uart-baudrate-change-linux5-10-198/1764141219707_b1e347a9_ee1d_414c_a303_b0174554e249.png)

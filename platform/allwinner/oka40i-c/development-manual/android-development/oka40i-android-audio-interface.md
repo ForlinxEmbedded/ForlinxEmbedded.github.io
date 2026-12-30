@@ -47,15 +47,15 @@ $ mmm external/tinyalsa
 
 Compilation succeeds as shown in the figure.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882450648-8026baf9-4270-40ca-a08f-29cb898b2a70.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882450648_8026baf9_4270_40ca_a08f_29cb898b2a70.png)
 
 ## II. Placing the Build Outputs in the File System
 
 The generated files and libraries are in the following path:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882450994-bf2132c0-467f-45d7-ad11-43d220564ba1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882450994_bf2132c0_467f_45d7_ad11_43d220564ba1.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882451264-a3b22f07-c5cf-4be9-b084-fe0b461e83e3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882451264_a3b22f07_c5cf_4be9_b084_fe0b461e83e3.png)
 
 Among them, `libtinyalsa.so` is already in the file system and needs no further action.
 
@@ -75,11 +75,11 @@ List of devices attached
 
 Note that before using ADB, click the icon in the lower-right corner of the virtual machine to connect the Android device to the VM.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882451508-c012bf2d-8b5b-417a-8a42-2ab9934a2bd0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882451508_c012bf2d_8b5b_417a_8a42_2ab9934a2bd0.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882451816-0694f90e-8723-482e-886f-d2e438b6ae91.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882451816_0694f90e_8723_482e_886f_d2e438b6ae91.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882452094-b9e665d1-7fba-45fc-a97d-59ac2928e5b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882452094_b9e665d1_7fba_45fc_a97d_59ac2928e5b4.png)
 
 Then enter the output path of the executables.
 
@@ -95,13 +95,13 @@ $ adb push tinycap /system/bin/
 $ adb push tinymix /system/bin/
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882452384-a491669b-c576-416d-81f1-2e60049ca511.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882452384_a491669b_c576_416d_81f1_2e60049ca511.png)
 
 As shown in the figure, these tools now work normally on the development board.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882452581-81452dab-a512-492a-83bd-de029b5a303d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882452581_81452dab_a512_492a_83bd_de029b5a303d.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719882452911-13313fc5-1acb-41be-a5ef-6fbaa22a6582.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-audio-interface/1719882452911_13313fc5_1acb_41be_a5ef_6fbaa22a6582.png)
 
 For specific usage of these commands, refer to existing application notes or online summaries.
 

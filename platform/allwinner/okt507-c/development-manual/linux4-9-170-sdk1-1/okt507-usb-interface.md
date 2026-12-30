@@ -30,9 +30,9 @@ This document introduces the USB interface on the OKT507-C development board; us
 
 Enter the kernel path and run the following command to open the graphical configuration interface:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719884553188-c66b92ca-e24a-4e76-812d-c2c2a03f77fe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-usb-interface/1719884553188_c66b92ca_e24a_4e76_812d_c2c2a03f77fe.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719884553729-164b4e93-af66-4eb5-b6c5-85367307598c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-usb-interface/1719884553729_164b4e93_af66_4eb5_b6c5_85367307598c.png)
 
 After configuration, select Save and exit.
 
@@ -40,7 +40,7 @@ After configuration, select Save and exit.
 
 Perform a full build directly; running `./build.sh config` will overwrite the changes just made.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719884554058-39c7a1e2-3f97-4b19-bb7d-794130bdbf0d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-usb-interface/1719884554058_39c7a1e2_3f97_4b19_bb7d_794130bdbf0d.png)
 
 To preserve these changes, refer to the Kernel Configuration application note and replace the generated `.config` file in the corresponding path.
 
@@ -48,10 +48,10 @@ To preserve these changes, refer to the Kernel Configuration application note an
 
 After the board boots, connect a phone over USB and run `ifconfig -a`; the `usb0` interface appears.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719884554360-3c868ed7-1018-485c-afb4-c36064199e2e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-usb-interface/1719884554360_3c868ed7_1018_485c_afb4_c36064199e2e.png)
 
 Run `ifconfig usb0 up` to bring up the network interface.
 
 Use `udhcpc` to obtain an IP address; when pinging an external network, add the `-I` option to specify the interface.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719884554579-bd5acc2d-fc47-438f-9395-3211d910b4a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-usb-interface/1719884554579_bd5acc2d_fc47_438f_9395_3211d910b4a4.png)

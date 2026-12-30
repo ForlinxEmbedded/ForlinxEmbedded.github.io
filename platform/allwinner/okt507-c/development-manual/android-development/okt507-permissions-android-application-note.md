@@ -31,13 +31,13 @@ This document introduces permission issues on the OKT507-C development board; us
 
 vi OKT507-android-source/android/system/core/init/selinux.cpp
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719900674859-28cd1d2b-92be-47f0-8ec6-c7b0894f4f5f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-permissions-android-application-note/1719900674859_28cd1d2b_92be_47f0_8ec6_c7b0894f4f5f.png)
 
 After modification, compile and package the image.
 
 ## 2. Actual Effect
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719900675112-17b1c0c1-ad8f-4563-bfc2-c8d3e3f76a9b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-permissions-android-application-note/1719900675112_17b1c0c1_ad8f_4563_bfc2_c8d3e3f76a9b.png)
 
 Enter `su` for root mode and use `getenforce` to check the SELinux status. `permissive` is permissive mode, which only logs app behavior without restricting it.
 

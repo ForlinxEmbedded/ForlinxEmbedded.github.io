@@ -40,7 +40,7 @@ This file uses `BR2_PACKAGE_**` as a switch to tell Buildroot whether the packag
 
 For example, `package/Config.in` contains `source "package/ethtool/Config.in"`, and `package/ethtool/Config.in` defines the `BR2_PACKAGE_ETHTOOL` symbol.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786001731113-dfe2b400-dbbb-42c1-a0d2-253c4063117b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-tool-porting-linux5-10-198/1786001731113_dfe2b400_dbbb_42c1_a0d2_253c4063117b.png)
 
 **demo.m****k****：**
 
@@ -48,11 +48,11 @@ This file declares package information such as the package version, source downl
 
 For example, `ethtool.mk` starts with the package version, name, and download URL, followed by build rules.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786002150109-46c0cf21-fa52-41a0-8b62-0bf556da8883.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-tool-porting-linux5-10-198/1786002150109_46c0cf21_fa52_41a0_8b62_0bf556da8883.png)
 
 It uses the variable `BR2_KERNEL_MIRROR`, whose value in `buildroot/buildroot-202205/Config.in` is `https://cdn.kernel.org/pub`. Visiting the full URL in a browser lets you find the source archive for the corresponding version. If the file is missing from the source tree during compilation, it is downloaded automatically.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786002035441-61f1ed7d-bb8e-419c-ac2a-f6ccbb88e489.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-tool-porting-linux5-10-198/1786002035441_61f1ed7d_bb8e_419c_ac2a_f6ccbb88e489.png)
 
 **demo.hash****：**
 
@@ -86,9 +86,9 @@ First, enter the extracted `OK153-linux-sdk` source directory:
 
 Enter the graphical configuration interface (make sure the shell window is full screen; if it is too small the interface may fail to open. If an error occurs, first install the required command: **`sudo apt-get update` and `sudo apt-get install ncurses`**). In the graphical interface, press `/` to search for the feature to configure; as shown, `ethtool` is in state `n`. Press `1` as prompted to enter the target option, press **Space** to set the state to `*`, then save and exit the graphical interface (see the descriptions at the top of the interface for operation tips).
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786002746362-c125dd4c-d8e7-48ee-b733-f823784860ff.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-tool-porting-linux5-10-198/1786002746362_c125dd4c_d8e7_48ee_b733_f823784860ff.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786002776973-30bcf179-3cc9-47f9-9b82-5f7cd1d1e137.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-tool-porting-linux5-10-198/1786002776973_30bcf179_3cc9_47f9_9b82_5f7cd1d1e137.png)
 
 After configuration, the information is saved in `out/t153/okt153_emmc/buildroot/buildroot/.config`.
 

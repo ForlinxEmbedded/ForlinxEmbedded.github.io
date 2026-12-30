@@ -32,19 +32,19 @@ This document introduces the file system on the OKT507-C development board; user
 
 1. Extract `exfat.zip` to `OKT507-linux-sdk/kernel/linux-4.9/fs`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421756390-061583e5-ae4b-4280-9040-a0989ff6ca83.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421756390_061583e5_ae4b_4280_9040_a0989ff6ca83.png)
 
 2. Modify `fs/Makefile` by adding `obj-$(CONFIG_EXFAT_FS) += exfat/` under `obj-$(CONFIG_FAT_FS) += fat/`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421756716-32d353f8-a717-4283-85d7-866000903950.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421756716_32d353f8_a717_4283_85d7_866000903950.png)
 
 3. Modify `fs/Kconfig` by adding `source "fs/exfat/Kconfig"` under `source "fs/fat/Kconfig"`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421756962-dcd75a7f-726a-47b1-ac3c-c1c161590609.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421756962_dcd75a7f_726a_47b1_ac3c_c1c161590609.png)
 
 4. Enter the graphical configuration interface to configure the exFAT option.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421757193-4dfa75ff-e858-4ad6-9d48-1b919cacc940.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421757193_4dfa75ff_e858_4ad6_9d48_1b919cacc940.png)
 
 After modification, rebuild the source code, package the image, and flash it to the board; exFAT USB drives will be mounted automatically.
 
@@ -54,7 +54,7 @@ After modification, rebuild the source code, package the image, and flash it to 
 
 1. Extract `ntfs-3g_ntfsprogs-2021.8.22.tgz` to the development environment.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421757477-406710e7-7aeb-4229-800c-0ab885f7bbd4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421757477_406710e7_7aeb_4229_800c_0ab885f7bbd4.png)
 
 2. Generate the Makefile.
 
@@ -73,9 +73,9 @@ make install
 
 The `bin` and `lib` folders are generated under `/home/ntfs-3g_ntfsprogs-2021.8.22/usr/`; copy `bin/ntfs-3g` and the `/lib` folder to the board.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421757730-7792a77d-77c0-4f76-8391-512fb815b3f1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421757730_7792a77d_77c0_4f76_8391_512fb815b3f1.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725421757972-f0e32e54-1876-4b9f-8401-f67715b9faa2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-exfat-ntfs-file-system/1725421757972_f0e32e54_1876_4b9f_8401_f67715b9faa2.png)
 
 Extract `lib.tar.bz2` to `/lib` on the board:
 

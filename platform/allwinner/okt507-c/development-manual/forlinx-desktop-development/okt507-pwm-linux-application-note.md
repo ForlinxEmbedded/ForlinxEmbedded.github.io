@@ -34,7 +34,7 @@ This manual modifies the source code from the user materials released on 19/01/2
 
 The RX (PH3) pin of UART5 is used here as PWM1; add the PWM1 pin configuration.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970128016-d37955d5-b543-40da-9996-2ddcd1f47773.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970128016_d37955d5_b543_40da_9996_2ddcd1f47773.png)
 
 *Note: Refer to the table below for the `muxsel` function configuration.
 
@@ -54,7 +54,7 @@ The RX (PH3) pin of UART5 is used here as PWM1; add the PWM1 pin configuration.
 
 Add the PWM1 configuration and comment out the previous function of the pin, or change its status to `disabled`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970128331-b457ce1d-e319-41ed-999d-2f261f13e07c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970128331_b457ce1d_e319_41ed_999d_2f261f13e07c.png)
 
 1. Enter the source path and open the device tree file.
 
@@ -62,7 +62,7 @@ OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
 Add `pwm1 = &pwm1;` under `aliases`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970128667-5c11424d-ca26-466b-9954-586f8f652bc9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970128667_5c11424d_ca26_466b_9954_586f8f652bc9.png)
 
 1. After modifying the device tree file, compile and package it to generate the image. (If you have previously performed a full build, you can compile only the kernel after modifying the device tree file; otherwise, a full build is required.)
 
@@ -77,7 +77,7 @@ forlinx@ubuntu:~/work/OKT507-linux-sdk$ ./build.sh config			# run the configurat
 
 Select 1 linux
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970129017-c76fa969-391b-41c8-8a47-9de2c6002e18.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970129017_c76fa969_391b_41c8_8a47_9de2c6002e18.png)
 
 Run the build script for a full build:
 
@@ -93,7 +93,7 @@ Run the packaging command to generate the image file:
 forlinx@ubuntu:~/work/OKT507-linux-sdk$ ./build.sh pack
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970129215-6d5667f1-425a-4dbe-90e5-595aa996e3c2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970129215_6d5667f1_425a_4dbe_90e5_595aa996e3c2.png)
 
 - Compiling the kernel separately
 
@@ -106,7 +106,7 @@ forlinx@ubuntu:~$ cd /home/forlinx/work/OKT507-linux-sdk
 forlinx@ubuntu:~/work/OKT507-linux-sdk$ ./build.sh kernel			# run the kernel build command
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970129487-22f64617-70e4-4790-8b94-33ed66ebe3a1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-pwm-linux-application-note/1719970129487_22f64617_70e4_4790_8b94_33ed66ebe3a1.png)
 
 ## II. PWM Test
 

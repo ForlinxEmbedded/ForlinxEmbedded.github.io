@@ -32,17 +32,17 @@ The first user process executed after the file system starts is `init`.
 
 The `init` process parses `etc/inittab` and executes the child processes listed in it. Open the `inittab` file in the file system:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472565705-5aa503bc-e314-48ff-8d8e-8972376a0764.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-autostart-on-boot/1719472565705_5aa503bc_e314_48ff_8d8e_8972376a0764.png)
 
 On line 29, the `sysinit` process runs first, followed by the `/etc/init.d/rcS` script.
 
 Open `/etc/init.d/rcS` and add the IP modification command.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472565856-0431417f-bb74-41df-b371-5c793e22dd1d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-autostart-on-boot/1719472565856_0431417f_bb74_41df_b371_5c793e22dd1d.png)
 
 After reboot, the IP has been changed.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472566121-4a4ffefd-d10d-42a8-8ad3-3e245b42ec03.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-autostart-on-boot/1719472566121_4a4ffefd_d10d_42a8_8ad3_3e245b42ec03.png)
 
 ## 2. Automatic Login at Boot
 
@@ -58,6 +58,6 @@ ttyS0::respawn:/sbin/getty -n -l /bin/autologin.sh ttyS0 115200 vt100
 
 Create `/bin/autologin.sh`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472566356-3350a667-a829-429b-afbd-cc074de35e79.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-autostart-on-boot/1719472566356_3350a667_a829_429b_afbd_cc074de35e79.png)
 
 Run `sync` to save, then reboot to achieve login without an account.

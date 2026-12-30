@@ -46,13 +46,13 @@ Qt program icon path: `OK153-linux-sdk/out/t153/okt153_emmc/buildroot/buildroot/
 
 OK153-linux-sdk/platform/thirdparty/forlinx/forlinx_qt_demo/out/usr/bin
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1779437870192-0b68c953-2aef-401a-8b0a-1f2b8de6dc18.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-app-icon-linux5-10-198/1779437870192_0b68c953_2aef_401a_8b0a_1f2b8de6dc18.png)
 
 - Copy the application icon file to the target path above:
 
 OK153-linux-sdk/buildroot/buildroot-202205/board/forlinx/fs-overlay/usr/share/matrix-gui-2.0/apps/images/forlinx
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1779437846646-dba2da09-2184-4e17-8ebf-b3bf86ee3443.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-app-icon-linux5-10-198/1779437846646_dba2da09_2184_4e17_8ebf_b3bf86ee3443.png)
 
 Note: the icon size is 96*96 pixels.
 
@@ -99,4 +99,4 @@ forlinx@forlinx:~/OK153-linux-sdk$ ./build.sh
 forlinx@forlinx:~/OK153-linux-sdk$ ./build.sh pack
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/44394892/1729654134159-3f046aeb-958c-4e37-abd7-bf0f8aef8739.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-app-icon-linux5-10-198/1729654134159_3f046aeb_958c_4e37_abd7_bf0f8aef8739.png)

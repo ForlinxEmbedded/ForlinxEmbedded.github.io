@@ -32,11 +32,11 @@ Taking PI18 as an example, first determine where PI18 is configured: searching t
 
 Path: `device/config/chips/a40i_h/configs/OKA40i-C/linux-5.10/board-lvds.dts` (LVDS configuration used as an example here)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472560654-9a1b80aa-8e71-4497-900a-9a32b698e494.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-gpio-interface/1719472560654_9a1b80aa_8e71_4497_900a_9a32b698e494.png)
 
 As shown above, disable the original configuration occupying PI18 so it can be used as a GPIO.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472561097-6e41d78d-0a2f-4b3f-8c8c-03b315169777.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-gpio-interface/1719472561097_6e41d78d_0a2f_4b3f_8c8c_03b315169777.png)
 
 As shown above, disable `uart2`; PI18 now has no configuration, so you can package the image directly from the compiled source to test, exporting and controlling this GPIO in the system.
 

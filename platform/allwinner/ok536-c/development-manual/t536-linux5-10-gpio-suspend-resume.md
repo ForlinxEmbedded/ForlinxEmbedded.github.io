@@ -20,13 +20,13 @@ This document applies to Forlinx ok536 platforms.
 | :---: | :---: | --- |
 | — | V1.0 | Initial Version |
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1776909779989-b8febb17-31aa-481d-9819-cde4599b6c3f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/t536-linux5-10-gpio-suspend-resume/1776909779989_b8febb17_31aa_481d_9819_cde4599b6c3f.png)
 
 ## 1. Selecting the Wake-Up Source I/O
 
 According to the vendor documentation, only GPIOs in the `cpus` domain can be used as wake-up sources, i.e., I/Os in the PL group. Find a suitable I/O on the T536 base board; PL8 is selected here as the wake-up source.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1776910342729-0a714ed1-4660-4fa3-bc69-fd6d5e6244da.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/t536-linux5-10-gpio-suspend-resume/1776910342729_0a714ed1_4660_4fa3_bc69_fd6d5e6244da.png)
 
 ## 2. Modifying the Device Tree
 
@@ -89,4 +89,4 @@ function = "gpio_in";
 
 echo mem > /sys/power/state
 
-Then ground PL8 to wake up the system ![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1776913303031-8ca8cd83-708e-4af1-927f-2e8e90ff3abc.png)
+Then ground PL8 to wake up the system ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/t536-linux5-10-gpio-suspend-resume/1776913303031_8ca8cd83_708e_4af1_927f_2e8e90ff3abc.png)

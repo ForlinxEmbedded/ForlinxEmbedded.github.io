@@ -28,7 +28,7 @@ This document describes using the T536 Linux 5.10 Touch Screen pins as a general
 
 Measuring a 0.98 V DC voltage on core-board pin 63 (`TP-X2`, configured in software as `GPADC1-1`) returns 0 V.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1789022700853-aaffad7a-1d3d-43bb-8fc2-bc0202b9c0ac.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpadc/1789022700853_aaffad7a_1d3d_43bb_8fc2_bc0202b9c0ac.png)
 
 ## **Cause:**
 
@@ -64,8 +64,8 @@ Build.
 
 ## Option 2
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1789022725795-c0a045f7-283e-4faa-b6c0-4bdabffe31fe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpadc/1789022725795_c0a045f7_283e_4faa_b6c0_4bdabffe31fe.png)
 
 ## **Test Result**
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1789022715824-d6505616-88b7-465a-a100-731f9fa0118d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpadc/1789022715824_d6505616_88b7_465a_a100_731f9fa0118d.png)

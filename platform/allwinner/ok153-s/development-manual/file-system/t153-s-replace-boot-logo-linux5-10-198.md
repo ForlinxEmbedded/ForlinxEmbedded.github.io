@@ -32,17 +32,17 @@ OK153-linux-sdk/device/config/chips/t153/boot-resource/boot-resource
 
 this folder and replace `bootlogo.bmp` with your own file.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1786431339852-263096fd-25c7-4d4f-9dae-bb6ea8a67550.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/t153-s-replace-boot-logo-linux5-10-198/1786431339852_263096fd_25c7_4d4f_9dae_bb6ea8a67550.png)
 
 Important!: the file must be in BMP format.
 
 Before replacement:
 
-![](https://cdn.nlark.com/yuque/0/2026/jpeg/59458788/1786431606529-390584ea-f3dd-4f5a-924c-41071b3cd397.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/t153-s-replace-boot-logo-linux5-10-198/1786431606529_390584ea_f3dd_4f5a_924c_41071b3cd397.jpeg)
 
 After replacement:
 
-![](https://cdn.nlark.com/yuque/0/2026/jpeg/59458788/1786431629444-24396752-0d94-42eb-9e0b-7b2764512d6b.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/t153-s-replace-boot-logo-linux5-10-198/1786431629444_24396752_0d94_42eb_9e0b_7b2764512d6b.jpeg)
 
 ## **2. Replacing the Logo Online**
 

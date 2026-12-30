@@ -260,7 +260,7 @@ iptables -A INPUT -s 192.168.8.1 -d 192.168.10.1 -j ACCEPT
 ifconfig eth0 up
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456827797-31712243-2ba4-452a-baf4-7bfdb93fecc0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456827797_31712243_2ba4_452a_baf4_7bfdb93fecc0.png)
 
 2. Connect 4G; the generated network interface is `usb0`.
 
@@ -268,7 +268,7 @@ ifconfig eth0 up
 quectel-CM &
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456828034-3c53acb6-dc78-4963-a945-06fe6139c26e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456828034_3c53acb6_dc78_4963_a945_06fe6139c26e.png)
 
 3. Disable reverse path filtering.
 
@@ -280,15 +280,15 @@ Check reverse path filtering:
 sysctl -a | grep rp_filter
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456828254-01c4b348-4d25-4b7f-a4fb-c3e29ab84318.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456828254_01c4b348_4d25_4b7f_a4fb_c3e29ab84318.png)
 
 A value of 1 indicates strict reverse path filtering is enabled. Change `all.rp_filter` and `default.rp_filter` to 0 to disable it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456828559-e9c4749b-ce04-434a-8aa9-aac432f55e5d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456828559_e9c4749b_ce04_434a_8aa9_aac432f55e5d.png)
 
 4. Routing table with multiple network links connected to the board:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456828740-98e065e8-dcbe-4808-a837-05af3e542d50.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456828740_98e065e8_dcbe_4808_a837_05af3e542d50.png)
 
 You can see that routes for Ethernet and 4G are generated automatically. For external access, the system chooses the faster gateway based on routing cache and speed. Linux supports setting default gateway priority using the `metric` parameter (hop count): when multiple default gateways exist, packets go through the interface with the lower metric.
 
@@ -305,13 +305,13 @@ route add default gw 10.59.170.242 dev usb0 metric 5
 route add default gw 172.16.0.1 dev eth0 metric 3
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456829021-1e4eeb72-b314-4e0a-ae9a-3bb63ae110fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456829021_1e4eeb72_b314_4e0a_ae9a_3bb63ae110fa.png)
 
 At this point, dual-network Internet access is configured and traffic goes out preferentially over Ethernet.
 
 5. To use Wi-Fi and Ethernet simultaneously, modify the Wi-Fi script and comment out the following section:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456829293-8df4c308-4db7-49bb-b30b-57a59dca4834.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-network-services/1719456829293_8df4c308_4db7_49bb_b30b_57a59dca4834.png)
 
 ## IV. TFTP and NFS in the U-Boot Stage
 

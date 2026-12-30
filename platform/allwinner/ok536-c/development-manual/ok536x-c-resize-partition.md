@@ -138,7 +138,7 @@ ${LICHEE_CHIP_CONFIG_DIR}/usr-resource/usr-resource.ini:${LICHEE_PACK_OUT_DIR}
 )
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1748400153891-39917f5b-bc4a-4677-9500-6bb0b898f27e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-resize-partition/1748400153891_39917f5b_bc4a_4677_9500_6bb0b898f27e.png)
 
 ```text
 LOGD "copying usr resource
@@ -148,19 +148,19 @@ for file in ${usr_resource_list[@]} ; do
 done
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1748400195943-f6481577-058c-4c7f-bbae-1f7f106e48ef.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-resize-partition/1748400195943_f6481577_058c_4c7f_bbae_1f7f106e48ef.png)
 
 ```text
 sed -i 's/\\usr-resource/\/usr-resource/g' ${LICHEE_PACK_OUT_DIR}/usr-resource.ini
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1748400235893-309dcdd3-1b74-4edf-b9aa-2477bf324829.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-resize-partition/1748400235893_309dcdd3_1b74_4edf_b9aa_2477bf324829.png)
 
 ```text
 wrapper_run_logd fsbuild      usr-resource.ini split_xxxx.fex > /dev/null
 ```
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1748400280621-2878387a-c279-4a88-af9c-d7a5f321c13b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-resize-partition/1748400280621_2878387a_c279_4a88_af9c_d7a5f321c13b.png)
 
 ## Adding Preinstalled Files
 

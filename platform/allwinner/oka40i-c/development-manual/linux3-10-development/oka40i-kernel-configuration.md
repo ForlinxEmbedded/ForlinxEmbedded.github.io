@@ -32,7 +32,7 @@ First, obtain the driver source code and place it under the kernel driver source
 
 For example, the MCP2515 SPI-to-CAN driver is a single `mcp251x.c` file, whereas the GT9xx capacitive touch driver consists of multiple files in the `gt9xxnew` folder.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372231562-5b8c42e2-6b3b-4d3e-aa95-e7054004462d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372231562_5b8c42e2_6b3b_4d3e_aa95_e7054004462d.png)
 
 Most Linux drivers are generic and can be used directly. After placing the driver in the source path, it must be configured before it can be compiled. For a single-file driver such as `mcp251x.c`, edit `Kconfig` and `Makefile` in that directory directly. For drivers such as GT9xx, the manufacturer provides `Kconfig` and `Makefile` inside the folder, which usually work as-is; we mainly modify `Kconfig` and `Makefile` in the parent directory.
 
@@ -42,7 +42,7 @@ Kconfig is used to configure the kernel: it is the source of the various configu
 
 Take `linux-3.10/drivers/input/touchscreen/gt9xxnew/Kconfig` as an example to understand common Kconfig entries.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372231809-b3f4f194-7c25-4130-8cc8-f21d6f1b8347.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372231809_b3f4f194_7c25_4130_8cc8_f21d6f1b8347.png)
 
 ⚫ Add a configuration macro in Kconfig. `config`: keyword indicating the start of a configuration option, followed by the option name `TOUCHSCREEN_GT9XXNEW_TS` (the `CONFIG_` prefix is omitted).
 
@@ -66,7 +66,7 @@ The string `"gt9xxnew touchscreen driver"` is the prompt message.
 
 This shows how to write Kconfig content. How does the kernel configuration tool know this Kconfig file exists? Look at the parent directory's `linux-3.10/drivers/input/touchscreen/Kconfig`; at the end you can see it uses `source` to include lower-level Kconfig files. Kconfig files reference one another level by level through `source`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372232019-e0b00030-6c13-4f2c-bb33-b647bdc8cf2d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372232019_e0b00030_6c13_4f2c_bb33_b647bdc8cf2d.png)
 
 From this, we basically know what content to add to Kconfig when adding a driver.
 
@@ -78,7 +78,7 @@ For drivers like GT9xx, the manufacturer has already written the Makefile and we
 
 In `linux-3.10/drivers/net/can/Makefile` (the MCP2515 driver path), we added the line `obj-$(CONFIG_CAN_MCP251X) += mcp251x.o`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372232226-46e112c9-fe91-4f2c-88fe-b2f94873c9d8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372232226_46e112c9_fe91_4f2c_88fe_b2f94873c9d8.png)
 
 `obj-$(CONFIG_CAN_MCP251X)` refers to the macro `CONFIG_CAN_MCP251X`, formed by adding the `CONFIG_` prefix to the Kconfig config symbol. The kernel configuration tool adds that prefix to Kconfig symbols and generates `.config`; during compilation, the build method specified in `.config` is used.
 
@@ -92,21 +92,21 @@ Based on the above, configure and add the driver in Kconfig and Makefile. Then r
 
 Search for the driver you want to configure by pressing `/` and entering `can_mcp251x` (case-insensitive) to find the current `CAN_MCP251X` setting.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372232492-e1bd4be3-21c4-400f-88c2-008e85944c9c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372232492_e1bd4be3_21c4_400f_88c2_008e85944c9c.png)
 
 Press Esc to exit search, then follow the prompts to select Networking support > CAN bus subsystem support > CAN Device Drivers to see `<*> Microchip MCP251x SPI CAN controllers`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719373771744-2abb756a-da6e-47da-983f-5397ecdf3d0e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719373771744_2abb756a_da6e_47da_983f_5397ecdf3d0e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719373814172-181cf9b0-516e-4136-8308-2c3515bedce5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719373814172_181cf9b0_516e_4136_8308_2c3515bedce5.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719373955297-7944df4b-e5e6-4b38-8a84-73fce970107a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719373955297_7944df4b_e5e6_4b38_8a84_73fce970107a.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372233492-0c2e58ae-f5fa-48a1-9a7b-3875627534fe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372233492_0c2e58ae_f5fa_48a1_9a7b_3875627534fe.png)
 
 Alternatively, without exiting search, press 1 based on the search result to enter the CAN bus subsystem support screen, enable CAN bus subsystem support, and return to the search screen.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372233692-447c5557-97ae-4aaa-9358-b92a0e5b95b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372233692_447c5557_97ae_4aaa_9358_b92a0e5b95b3.png)
 
 Press 1 again to select the build mode for Microchip MCP251x SPI CAN controllers.
 
@@ -124,31 +124,31 @@ The relevant files are `linux-3.10/.config`, Makefile, Kconfig, and the kernel d
 
 1. First locate the network driver files; check the Software Manual to find the driver location in the kernel.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372233910-de41c84c-e259-44cc-9450-8fa1268cfdc1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372233910_de41c84c_e259_44cc_9450_8fa1268cfdc1.png)
 
 2. View the Makefile in the driver's folder to find the kernel configuration macros used by the driver.
 
 As shown in the figure, the two macros for the Ethernet port are `CONFIG_SUN4I_EMAC` and `CONFIG_SUNXI_GMAC`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372234155-480894e8-5f53-4d02-8510-941fa9c8abca.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372234155_480894e8_5f53_4d02_8510_941fa9c8abca.png)
 
 3. Generate the `.config` file.
 
 Copy `linux-3.10/arch/arm/configs/sun8iw11p1smp_oka40i_c_defconfig` to `linux-3.10` and rename it to `.config`, or run `make sun8iw11p1smp_oka40i_c_defconfig`. If the source has already been compiled, no action is needed.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372234362-3e2853fb-b11e-4f17-9243-6cdb9079f582.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372234362_3e2853fb_b11e_4f17_9243_6cdb9079f582.png)
 
 4. Directly edit `.config` to change the two macros required for building the network driver as follows:
 
 Open `.config`, find `CONFIG_SUN4I_EMAC` and `CONFIG_SUNXI_GMAC`, comment them out and leave them unset, as shown in the figure.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372234585-4a9bcd2d-a7e9-4e25-acee-315bca97eebc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372234585_4a9bcd2d_a7e9_4e25_acee_315bca97eebc.png)
 
 5. Save and exit, then compile the kernel, package the image, and flash it.
 
 Check whether an `eth0` node exists under `/sys/class/net` on the board; if not, the network driver was trimmed successfully.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372234807-8b3749a6-ed9a-4e14-b452-be128e10a3af.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372234807_8b3749a6_ed9a_4e14_b452_be128e10a3af.png)
 
 ## Method 2: Modifying with the Kernel Configuration Tool
 
@@ -158,31 +158,31 @@ In `linux-3.10/`, run `make sun8iw11p1smp_oka40i_c_defconfig` and `make menuconf
 
 Search for `SUNXI_EMAC`; location is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372235105-166a0936-ad1f-43b9-b72a-6adf10da73ee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372235105_166a0936_ad1f_43b9_b72a_6adf10da73ee.png)
 
 Search for `SUNXI_GMAC`; location is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372235351-c6d87578-931e-4fd4-a2a1-3f67602b9a6a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372235351_c6d87578_931e_4fd4_a2a1_3f67602b9a6a.png)
 
 2. Deselect the two build options below.
 
 These two options are the build switches for the EMAC and GMAC drivers. Use the spacebar to deselect them: `*` means built into kernel, `M` means built as module, and empty means not built.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372235561-d6dcdbaa-1d34-4039-a086-be20964c184c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372235561_d6dcdbaa_1d34_4039_a086_be20964c184c.png)
 
 3. Press ESC to save and exit the menu, which updates `.config`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372235837-04c36626-1297-42fc-b0b5-8f704560144f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372235837_04c36626_1297_42fc_b0b5_8f704560144f.png)
 
 Open `.config` to see that the two build options are now commented out.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372236096-7b2110e3-aebc-41da-9bdf-865395ff71cc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372236096_7b2110e3_aebc_41da_9bdf_865395ff71cc.png)
 
 4. Compile the kernel, package the image, and flash it.
 
 Check whether an `eth0` node exists under `/sys/class/net` on the board; if not, the network driver was trimmed successfully.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719372236399-3cb2d492-311a-4c9c-8d7e-2e55c59e7636.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-kernel-configuration/1719372236399_3cb2d492_311a_4c9c_8d7e_2e55c59e7636.png)
 
 Of course, after trimming a driver it is best to also remove the NIC configuration from the kernel device tree and configuration files to avoid error messages.
 

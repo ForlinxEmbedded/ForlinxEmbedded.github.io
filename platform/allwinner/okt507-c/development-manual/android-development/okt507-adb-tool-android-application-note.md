@@ -34,7 +34,7 @@ If `adb` is not installed on your system, you can use the tool from the archive 
 
 After installation, open a command line and enter `adb`; the following information is displayed:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719901819145-a4c13a36-e156-4ca2-af3b-1a981e743b73.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901819145_a4c13a36_e156_4ca2_af3b_1a981e743b73.png)
 
 ADB requires a connection to the OKT507-C board. There are two connection methods: a Micro USB cable from OKT507 to a PC USB port, or a Wi-Fi/Ethernet ETH0 network connection. The Micro USB method is familiar and will not be repeated here; the network ADB method is described below.
 
@@ -48,7 +48,7 @@ Open Settings again and select System → Advanced → Developer options.
 
 1. Enable the Network ADB debugging option.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719901819440-9e556893-599e-4d94-93d8-0cbb40fe4938.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901819440_9e556893_599e_4d94_93d8_0cbb40fe4938.png)
 
 1. Network ADB debugging test
 
@@ -58,11 +58,11 @@ Unplug the Micro USB cable first. In the Windows Command Prompt, enter:
 adb connect 192.168.1.101:5555
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719901819684-119cc209-2679-44b8-b5aa-6e919e690a23.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901819684_119cc209_2679_44b8_b5aa_6e919e690a23.png)
 
-Entering the shell: ![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719901819888-177b43be-58a1-4481-9934-e77acbe45642.png)
+Entering the shell: ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901819888_177b43be_58a1_4481_9934_e77acbe45642.png)
 
-By default the `system` directory is mounted read-only: ![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719901820139-10f4f64a-0495-4aa2-a743-85a757f9dcb9.png)
+By default the `system` directory is mounted read-only: ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901820139_10f4f64a_0495_4aa2_a743_85a757f9dcb9.png)
 
 To remount `system` with read-write (`rw`) permissions:
 
@@ -71,6 +71,6 @@ adb root
 adb remount
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719901820407-16e38dd8-6838-4011-bed8-a410c27ca672.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-adb-tool-android-application-note/1719901820407_16e38dd8_6838_4011_bed8_a410c27ca672.png)
 
 You can see that the `system` mount attribute has been successfully changed to `rw`.

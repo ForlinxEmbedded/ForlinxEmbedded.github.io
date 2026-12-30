@@ -179,4 +179,4 @@ Refer to the compilation manual for the build method.
 
 ## 3. Test Result
 
-Finally rebuild the source tree and test: ![](https://cdn.nlark.com/yuque/0/2025/png/45533488/1756891278682-f5e53c16-7050-4a09-ae21-2c9efc03bda7.png) Viewing Chinese files, displaying file contents, and entering Chinese all work without issues.
+Finally rebuild the source tree and test: ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-chinese-input-display/1756891278682_f5e53c16_7050_4a09_ae21_2c9efc03bda7.png) Viewing Chinese files, displaying file contents, and entering Chinese all work without issues.

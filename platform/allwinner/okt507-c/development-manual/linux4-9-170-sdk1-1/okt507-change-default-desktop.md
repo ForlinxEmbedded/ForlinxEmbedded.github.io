@@ -34,7 +34,7 @@ OKT507-linux-sdk/device/config/chips/t507/boot-resource/boot-resource/bootlogo.b
 
 If the logo is smaller than the screen, the remaining area is filled with a black background. To avoid image scaling distortion or black borders, choose a logo image with the same dimensions as the screen, or modify the device tree to set the background fill color.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816783970-f9abb2c7-66a1-40e0-8337-8e069722e37b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816783970_f9abb2c7_66a1_40e0_8337_8e069722e37b.png)
 
 After replacing the boot logo, rebuild the kernel and flash `t507_linux_okt507_uart0.img`.
 
@@ -44,11 +44,11 @@ Note: The logo dimensions must not exceed the `fbX_width` and `fbX_height` prope
 
 1. Create a folder named `boot-resource` under `/root`, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816784430-fef5578e-788e-4a20-9823-e89c8d6786fd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816784430_fef5578e_788e_4a20_9823_e89c8d6786fd.png)
 
 2. `mmcblk0p1` is the boot resource partition where the boot logo is stored, so mount this partition, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816784963-36488306-f3f2-4b44-93c2-69e9bf4e39e1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816784963_36488306_f3f2_4b44_93c2_69e9bf4e39e1.png)
 
 The figure above shows the location of the logo after mounting the partition. Replace this BMP image, run `sync`, and reboot the development board.
 
@@ -64,7 +64,7 @@ The `/etc/shadow` file is, as its name suggests, a shadow of the `passwd` file: 
 
 In the Linux `/etc/passwd` file, each user has a corresponding record line that stores basic attributes of the user. The username is identified by UID and GID, and `/etc/passwd` defines the relationship between usernames and UID/GID. System administrators frequently modify this file to manage users. Let's look at the contents of `/etc/passwd`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816785291-e8729ac6-25e4-4385-b69c-31749de08432.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816785291_e8729ac6_25e4_4385_b69c_31749de08432.png)
 
 Each record line corresponds to one user and is divided by colons (`:`) into 7 fields, whose format and meanings are as follows:
 
@@ -77,7 +77,7 @@ Username : Password : UID : GID : Comment : Home Directory : Login Shell
 
 This file stores the password of each user.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816785718-a5a89267-82b4-424a-a309-9395fb8671ca.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816785718_a5a89267_82b4_424a_a309_9395fb8671ca.png)
 
 Like `/etc/passwd`, each line in this file represents one user, with the first line configuring the root user's password. We use this line to explain the meaning of each field:
 
@@ -116,7 +116,7 @@ Linux counts dates starting from 01/01/1970, adding 1 day at a time; by 01/01/19
 forlinx@ubuntu:~$ date -d "1970-01-01 19363 days"
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816785982-6de5f568-92a6-4ac5-9890-67606f6cdd85.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816785982_6de5f568_92a6_4ac5_9890_67606f6cdd85.png)
 
 ### 2.3 Minimum Days Between Changes
 
@@ -134,30 +134,30 @@ The default value is 99999, i.e. 273 years, which can be considered permanent. I
 
 You can use `passwd` to change a user's password.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816786175-d8a735c5-18ea-4c5a-a1d7-0484b65dde32.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816786175_d8a735c5_18ea_4c5a_a1d7_0484b65dde32.png)
 
 Removing a user's password.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816786634-420640f9-5c89-450e-904a-baf88e4c1e79.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816786634_420640f9_5c89_450e_904a_baf88e4c1e79.png)
 
 ### 3.2 Disabling Password-Free Login in Linux
 
 The Linux 4.9 + Qt 5.12 system allows password-free login for `root` by default; make the following modification in `/etc/inittab`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816786837-b51a5395-0dc6-4463-b184-03355cabcea5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816786837_b51a5395_0dc6_4463_b184_03355cabcea5.png)
 
 After modification, a username and password are required to log in.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816788360-d252149c-4af0-4d0d-9f88-51aeaeb1ee0b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816788360_d252149c_4af0_4d0d_9f88_51aeaeb1ee0b.png)
 
 ### 3.3 Changing the Username
 
 You can directly modify the username information in the `passwd` and `shadow` files, for example changing the `root` user's name to `Forlinx`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816788609-55477015-5346-48a9-9123-8f8a7e6ccac5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816788609_55477015_5346_48a9_9123_8f8a7e6ccac5.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816790333-599363a1-bd30-4864-ba6d-b48d444d9fed.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816790333_599363a1_bd30_4864_ba6d_b48d444d9fed.png)
 
 Save and exit, then reboot after configuring password login; the modification is successful as shown in the figure.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719816790786-f99e2409-12a9-47bf-b212-255df88c53c1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-change-default-desktop/1719816790786_f99e2409_12a9_47bf_b212_255df88c53c1.png)

@@ -49,21 +49,21 @@ kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
 First disable the default UART5 function of the selected pins by opening the `OKT507-C-Common.dtsi` device tree.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970631133-31082601-3915-48ef-8182-e64071613abd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970631133_31082601_3915_48ef_8182_e64071613abd.png)
 
 Open the `sun50iw9p1.dtsi` device tree.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970631378-e95cd02c-9521-4fd3-bce7-9957efbba6aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970631378_e95cd02c_9521_4fd3_bce7_9957efbba6aa.png)
 
 In addition, the OV5640-DVP camera also uses I2C2. Although it uses a different pin group, the I2C2 bus name is already occupied.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970631644-3e8ff4ed-6278-4d43-802e-4706a3be8853.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970631644_3e8ff4ed_6278_4d43_802e_4706a3be8853.png)
 
 Therefore, you need to release this occupation in the device tree; open `OKT507-C-Common.dtsi`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970631969-d19c906d-86b5-41c1-988a-32b7b11d94d5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970631969_d19c906d_86b5_41c1_988a_32b7b11d94d5.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970632172-b150185d-7f56-4818-abea-335f624ad79b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970632172_b150185d_7f56_4818_abea_335f624ad79b.png)
 
 ### 4 Configuring I2C2
 
@@ -76,7 +76,7 @@ twi2: twi@0x05002800{
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970632514-f47405a2-d63e-4451-a31f-338a1f05bae3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970632514_f47405a2_d63e_4451_a31f_338a1f05bae3.png)
 
 Then compile the kernel, package the image, and flash it.
 
@@ -84,10 +84,10 @@ Then compile the kernel, package the image, and flash it.
 
 Note that on the Forlinx baseboard, PH2 and PH3 are used by the UART interface and have no pull-up resistors. After multiplexing them as I2C2, two 10 kΩ pull-up resistors must be added to the clock line and data line; otherwise the following error is reported when reading the bus:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970632740-16a23efe-4cf8-4952-9238-92bd1614f61e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970632740_16a23efe_4cf8_4952_9238_92bd1614f61e.png)
 
 ## III. Test Results
 
 You can use `i2ctools` to inspect I2C2 information. The figure shows the result after successful configuration; since no devices are attached to I2C2, the information at each address is `--`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719970633143-a0061902-39bc-4dff-bacc-779cf7fec291.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-i2c-interface/1719970633143_a0061902_39bc_4dff_bacc_779cf7fec291.png)

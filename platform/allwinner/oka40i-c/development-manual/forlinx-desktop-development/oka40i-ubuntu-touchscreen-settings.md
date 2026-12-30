@@ -36,17 +36,17 @@ Boot the board and press Space during U-Boot to enter the U-Boot menu.
 
 Enter the menu, type 2, and select the display panel.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473769525-ecce6400-d8d7-4072-b049-64021a14c1d0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473769525_ecce6400_d8d7_4072_b049_64021a14c1d0.png)
 
 Type 0 to return to the top-level menu, then type 3 to select touch.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473769791-6443d94e-2cf4-478e-bccf-4655c690b141.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473769791_6443d94e_2cf4_478e_bccf_4655c690b141.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770009-666c900d-e162-46cf-8ae7-8cd00b8b0734.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473770009_666c900d_e162_46cf_8ae7_8cd00b8b0734.png)
 
 Select 0 to enter the command line terminal.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770292-bc9087f9-f9b4-4d34-a2c7-63c49a3259e1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473770292_bc9087f9_f9b4_4d34_a2c7_63c49a3259e1.png)
 
 Modify the capacitive touch configuration parameters in the device tree.
 
@@ -61,11 +61,11 @@ Modify the capacitive touch configuration parameters in the device tree.
 
 View the capacitive touch configuration with `fdt list /soc/ctp`, then reboot with `reset`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770519-dd3203de-caa2-41a2-905d-3c84564c3945.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473770519_dd3203de_caa2_41a2_905d_3c84564c3945.png)
 
 After boot and user login, check `/etc/init.d/ts_module.conf`; the string `gt9` indicates the driver module is correct. If absent, modify according to the figure below, save, and reboot.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770791-b4642fe3-d9eb-4fa9-a630-da2431aab418.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473770791_b4642fe3_d9eb_4fa9_a630_da2431aab418.png)
 
 ## MIPI 1024x600 7-inch Capacitive Panel
 
@@ -73,19 +73,19 @@ Boot the board and press Space during U-Boot to enter the U-Boot menu.
 
 Enter the menu, type 2, and select the display panel.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473770981-823efb3e-7766-487d-86a7-6cbaba8bdf21.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473770981_823efb3e_7766_487d_86a7_6cbaba8bdf21.png)
 
 Type 0 to return to the top-level menu, then type 3 to select touch.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771268-ed4aeaf2-0c5a-40d6-be3c-682d5a9b001e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473771268_ed4aeaf2_0c5a_40d6_be3c_682d5a9b001e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771467-f00dbf46-0451-4f24-95db-2165f978587d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473771467_f00dbf46_0451_4f24_95db_2165f978587d.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771767-c7346766-ebac-4f7f-89b4-b803640dc96a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473771767_c7346766_ebac_4f7f_89b4_b803640dc96a.png)
 
 Select 0 to enter the command line terminal.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473771992-7ddd8d6e-a0aa-456b-93c4-d2831325dc64.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473771992_7ddd8d6e_a0aa_456b_93c4_d2831325dc64.png)
 
 Modify the capacitive touch configuration parameters in the device tree.
 
@@ -100,19 +100,19 @@ Modify the capacitive touch configuration parameters in the device tree.
 
 After boot and user login, check `/etc/init.d/ts_module.conf`; the string `ft5` indicates the driver module is correct. If absent, modify according to the figure below, save, and reboot.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772220-08a46ffe-f2b9-4599-942d-a5e7e09028be.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473772220_08a46ffe_f2b9_4599_942d_a5e7e09028be.png)
 
 ## LCD 800x480 7-inch Resistive Panel
 
 In the U-Boot menu, select the display panel and touch.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772440-4b862af5-3870-42b1-b982-c184e20c6ccc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473772440_4b862af5_3870_42b1_b982_c184e20c6ccc.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772653-0e337027-463b-4229-ad73-4bcd45d794b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473772653_0e337027_463b_4229_ad73_4bcd45d794b3.png)
 
 Determine the device node with `cat /proc/bus/input/devices`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473772885-2b8df89b-dd57-4bb2-b7f3-6d81871f2b02.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/forlinx-desktop-development/oka40i-ubuntu-touchscreen-settings/1719473772885_2b8df89b_dd57_4bb2_b7f3_6d81871f2b02.png)
 
 Set environment variables after boot.
 

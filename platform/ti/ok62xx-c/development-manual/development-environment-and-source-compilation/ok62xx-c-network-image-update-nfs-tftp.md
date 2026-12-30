@@ -80,7 +80,7 @@ root@imx6ulevk:~# ls /mnt/
 
 As shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323693481-c5805cb2-2b16-4add-b723-189b70738fb3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/development-environment-and-source-compilation/ok62xx-c-network-image-update-nfs-tftp/1718323693481_c5805cb2_2b16_4add_b723_189b70738fb3.png)
 
 **Testing NFS in the development board's U-Boot stage**
 

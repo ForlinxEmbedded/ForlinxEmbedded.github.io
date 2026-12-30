@@ -39,7 +39,7 @@ kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
 Display parameter adjustment mainly consists of two parts; one is `disp: disp@01000000`, as shown in the figure:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886284455-d466ef03-0af2-4dd4-8a14-9eed5b2d197d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886284455_d466ef03_0af2_4dd4_8a14_9eed5b2d197d.png)
 
 This part defines the display mode, screen type, and resolution.
 
@@ -53,7 +53,7 @@ Their definitions and comments are as follows:
 kernel/linux-4.9/include/video/sunxi_display2.h
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886285228-1add745c-c34b-46a9-8c28-5a7c23b88ef8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886285228_1add745c_c34b_46a9_8c28_5a7c23b88ef8.png)
 
 Our default setting is 3 (dual-screen different display), with LCD 1024x600 and HDMI 1920x1080p showing different content. Customers can choose according to their needs.
 
@@ -76,7 +76,7 @@ Different values correspond to different panels; LCD and LVDS use the same value
 kernel/linux-4.9/drivers/video/fbdev/sunxi/disp2/disp/dev_disp.c
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886285693-10b44eb6-04af-4b2d-a554-e17385d164a1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886285693_10b44eb6_04af_4b2d_a554_e17385d164a1.png)
 
 ```text
 kernel/linux-4.9/include/video/sunxi_display2.h
@@ -84,13 +84,13 @@ kernel/linux-4.9/include/video/sunxi_display2.h
 
 The enumeration is defined as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886285932-3000de2c-9af3-4e0a-afe4-5d26ab8f92cc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886285932_3000de2c_9af3_4e0a_afe4_5d26ab8f92cc.png)
 
 - **`output_mode`: Output Mode**
 
 For HDMI 1080p60, select 10, i.e. `0xa` below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886286152-4aa4d1d0-8821-46d0-9a24-86197b25acc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886286152_4aa4d1d0_8821_46d0_9a24_86197b25acc2.png)
 
 You can select the corresponding value based on your display panel.
 
@@ -109,7 +109,7 @@ screenx_output_aspect_ratio
 
 These parameters are specific to HDMI; their functions can be understood directly from the comments above `disp`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886286410-0b42424a-5592-4560-a792-87fbe53f689c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886286410_0b42424a_5592_4560_a792_87fbe53f689c.png)
 
 Controlled by screen0 or screen1 to determine which display they apply to; by default they apply to screen1.
 
@@ -121,7 +121,7 @@ Controlled by screen0 or screen1 to determine which display they apply to; by de
 
 Its enumeration is defined in `kernel/linux-4.9/include/video/sunxi_display2.h`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886286667-d5d7b40e-faaa-4f8d-a7a9-28c1f1e2dabd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886286667_d5d7b40e_faaa_4f8d_a7a9_28c1f1e2dabd.png)
 
 ```text
 fb0_width		width of the screen0 resolution
@@ -137,7 +137,7 @@ The above parameters are processed in the driver, for example:
 kernel/linux-4.9/drivers/video/fbdev/sunxi/disp2/disp/dev_fb.c
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719886287019-d009e917-38cf-4a81-9bb6-989d1d9bee00.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-display-interface-linux-application-note/1719886287019_d009e917_38cf_4a81_9bb6_989d1d9bee00.png)
 
 In addition to `disp: disp@01000000`, display parameters can be adjusted under `lcd0: lcd0@01c0c000`.
 

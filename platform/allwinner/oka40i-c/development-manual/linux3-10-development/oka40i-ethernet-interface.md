@@ -115,7 +115,7 @@ gmac_txerr		this pin does not exist	PA17
 
 3. Also modify the device tree file `linux-3.10/arch/arm/boot/dts/sun8iw11p1_pwm1.dtsi` and comment out the two lines shown in the figure to avoid affecting the SD card.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456848941-833d3cbe-67e3-483e-a3bb-09d1ed08f372.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456848941_833d3cbe_67e3_483e_a3bb_09d1ed08f372.png)
 
 ## Driver Modification
 
@@ -254,7 +254,7 @@ Solution 2 cannot be used together with Solution 4. In addition, the driver modi
 
 `lichee/linux-3.10/drivers/net/ethernet/allwinner/sun4i-emac.c`, around line 310.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456849186-26b244a1-4626-48af-9a9f-2f8614bd3854.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456849186_26b244a1_4626_48af_9a9f_2f8614bd3854.png)
 
 ```text
 emac_mac_from_cpu_serial(ndev->dev_addr);
@@ -264,13 +264,13 @@ emac_mac_from_cpu_serial(ndev->dev_addr);
 
 `lichee/linux-3.10/drivers/net/ethernet/allwinner/sunxi-gmac.c`, around lines 11 and 967.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456849426-f054143a-e598-4c70-985c-ec1eb4ecc34c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456849426_f054143a_e598_4c70_985c_ec1eb4ecc34c.png)
 
 ```text
 #include <linux/etherdevice.h>
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456849619-cd62e4a5-a6dd-4a61-9083-a5364435ae39.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456849619_cd62e4a5_a6dd_4a61_9083_a5364435ae39.png)
 
 ```text
 gmac_mac_from_cpu_serial(ndev->dev_addr);
@@ -280,7 +280,7 @@ gmac_mac_from_cpu_serial(ndev->dev_addr);
 
 `lichee/linux-3.10/include/linux/etherdevice.h`, around lines 27 and 164.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456849827-496d85b8-fea0-45a5-ae96-3288c241a00d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456849827_496d85b8_fea0_45a5_ae96_3288c241a00d.png)
 
 ```text
 #include <crypto/md5.h>
@@ -289,7 +289,7 @@ gmac_mac_from_cpu_serial(ndev->dev_addr);
 #include <linux/sunxi-sid.h>
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456850034-97f1a2ae-2314-4975-909d-38b3be265e52.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ethernet-interface/1719456850034_97f1a2ae_2314_4975_909d_38b3be265e52.png)
 
 ```text
 static inline int emac_mac_from_cpu_serial(u8 *eaddr)

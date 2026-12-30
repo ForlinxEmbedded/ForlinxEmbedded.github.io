@@ -28,7 +28,7 @@ This document introduces UI display on the OKA40i-C development board; users can
 
 Modify the `bootlogo.bmp` image in `lichee/tools/pack/chips/sun8iw11p1/configs/OKA40i_C`. The default is an 800x480 24-bit BMP logo.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456897295-32597be2-5465-4d86-9d1f-89e54544df75.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-ui-display/1719456897295_32597be2_5465_4d86_9d1f_89e54544df75.png)
 
 The steps are as follows:
 

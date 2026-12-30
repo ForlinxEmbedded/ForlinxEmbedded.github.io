@@ -57,10 +57,10 @@ AM62X_MCU_IOPAD(0x018, PIN_OUTPUT, 0) /* (A5) MCU_UART0_TXD */
 
 3. Test as follows:
 
-Short the two pins shown in the figure: ![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323659140-fbb40847-2106-4a01-890f-c74a0d71cb50.png)
+Short the two pins shown in the figure: ![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-uart-usage/1718323659140_fbb40847_2106_4a01_890f_c74a0d71cb50.png)
 
 Perform a loopback test on the development board using the commands shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323659337-1a8d95ff-30b9-4ef4-a259-293a7a01fdc1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-uart-usage/1718323659337_1a8d95ff_30b9_4ef4_a259_293a7a01fdc1.png)
 
 #

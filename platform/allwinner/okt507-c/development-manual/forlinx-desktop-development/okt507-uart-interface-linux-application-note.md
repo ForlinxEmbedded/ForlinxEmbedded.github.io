@@ -44,7 +44,7 @@ PG15 and PG16 default to I2C4 (`twi4`) pins; disable their default function (con
 vi /kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968084012-2a547a51-1ae4-4928-95ca-f49bec56526e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084012_2a547a51_1ae4_4928_95ca_f49bec56526e.png)
 
 ## 3. Enabling the UART Function
 
@@ -54,7 +54,7 @@ Open/add the configuration for the function to be multiplexed (here UART2), and 
 vi /kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968084322-7624e086-681e-42de-ae47-47cb8e70c81c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084322_7624e086_681e_42de_ae47_47cb8e70c81c.png)
 
 ## 4. UART Pin Settings
 
@@ -64,7 +64,7 @@ In the figure above, `pinctrl-0 = <&uart2_pins_a>;` and `pinctrl-1 = <&uart2_pin
 vi /kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968084595-2087ff4d-ec40-48e4-abc3-1a0d45bbb5aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084595_2087ff4d_ec40_48e4_abc3_1a0d45bbb5aa.png)
 
 ## 5. Rebuilding
 
@@ -88,7 +88,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.d
 
 Change `okay` to `disabled`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968084826-87a059d3-fbca-4b7c-a984-11ea6d15abb9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968084826_87a059d3_fbca_4b7c_a984_11ea6d15abb9.png)
 
 ### 2) Modifying `sun50iw9p1.dtsi`
 
@@ -98,7 +98,7 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
 Change 4 to 2.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968085062-9817169a-f174-4032-ac20-511153150b88.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968085062_9817169a_f174_4032_ac20_511153150b88.png)
 
 ### 3) Modifying `sun50iw9p1-pinctrl.dtsi`
 
@@ -108,4 +108,4 @@ vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctr
 
 Remove the pins related to flow control.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968085270-1a35e1d4-9ad1-48e8-a19c-6e3ffd12f5e9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-uart-interface-linux-application-note/1719968085270_1a35e1d4_9ad1_48e8_a19c_6e3ffd12f5e9.png)

@@ -68,7 +68,7 @@ OKA40i-linux-sdk/buildroot/buildroot-202205$ make e2fsprogs
 
 2. Change `BR2_TARGET_ROOTFS_EXT2_SIZE` to `4G`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1774919271510-49671f1a-c3a8-4bb7-96c6-306906de0cd3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-file-system-interface/1774919271510_49671f1a_c3a8_4bb7_96c6_306906de0cd3.png)
 
 ## 3. Adding the Space Expansion Script
 
@@ -95,4 +95,4 @@ esac
 
 ## 4. Testing
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1774921001945-33dab489-b247-4ce7-b81e-b0d34ac7aeb8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-file-system-interface/1774921001945_33dab489_b247_4ce7_b81e_b0d34ac7aeb8.png)

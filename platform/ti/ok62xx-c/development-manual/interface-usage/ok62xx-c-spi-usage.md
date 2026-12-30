@@ -80,7 +80,7 @@ Rebuild the kernel to generate the device tree, place it in the board's `/boot` 
 
 Short `SPI_D0` and `SPI_D1`, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323683398-d6c56abb-cf7c-47a7-af5e-185c4874ce1c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-spi-usage/1718323683398_d6c56abb_cf7c_47a7_af5e_185c4874ce1c.png)
 
 ```text
 root@ok62xx:~# fltest_spidev_test -D /dev/spidev2.0 -s 42000

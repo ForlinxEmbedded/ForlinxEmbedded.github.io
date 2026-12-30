@@ -31,9 +31,9 @@ This document introduces how to use GPIO on the OKT507-C development board; user
 
 If you need to set a GPIO output high or low during the U-Boot stage, you can configure it in the device tree; refer to the LVDS power pins from Forlinx.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625697629-96ff611a-4659-4320-93a1-39682440c8ea.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625697629_96ff611a_4659_4320_93a1_39682440c8ea.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625697813-22d863ca-9bcf-4a27-8f7c-3cfe566c55dd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625697813_22d863ca_9bcf_4a27_8f7c_3cfe566c55dd.png)
 
 Currently, GPIO0–GPIO31 (32 pins in total) can be configured. For the meaning of pinctrl, refer to `T507_pinctrl Interface Usage Guide.pdf` in the original manufacturer materials folder on the network drive.
 
@@ -49,11 +49,11 @@ Note: The voltage domain of GPIO bank PE (corresponding to the OV5640-DVP camera
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625698008-c9cc0944-6a67-4118-8ad8-cfe7d9b5fe28.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625698008_c9cc0944_6a67_4118_8ad8_cfe7d9b5fe28.png)
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625698209-f2ae044e-a105-4bfb-ada4-0a854ceb01cc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625698209_f2ae044e_a105_4bfb_ada4_0a854ceb01cc.png)
 
 ## 2. Test Method
 
@@ -87,7 +87,7 @@ echo 226 > /sys/class/gpio/unexport
 
 ## III. Removing the IO Expander Chip While Retaining Expanded Pin Functions
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625698423-83bc4e03-2439-4da4-8785-5d12fb518e0f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625698423_83bc4e03_2439_4da4_8785_5d12fb518e0f.png)
 
 The IO pins on the expander chip are referenced by Wi-Fi, Bluetooth, the MIPI camera TP2854, the DVP camera, and the lineout power enable pin. To retain these functions, these pins must be multiplexed onto core board pins.
 
@@ -115,7 +115,7 @@ vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
 Because the expander chip has been removed, disable its device tree node.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625698648-07c052d4-840a-45b8-996d-eb6cb99ef4b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625698648_07c052d4_840a_45b8_996d_eb6cb99ef4b4.png)
 
 ### 2.2 Disabling the Functions of Pins to Be Multiplexed
 
@@ -123,11 +123,11 @@ Disable the LCD function. This document selects LCD pins for function multiplexi
 
 Change `lcd_used` to `0`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625698801-0f01b620-38ca-4951-bd72-6ffbd6db846e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625698801_0f01b620_38ca_4951_bd72_6ffbd6db846e.png)
 
 Add `status = "disabled";` to the `lcd0` node.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625699134-c586ae55-f724-4e2d-a284-712e93c31d4d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625699134_c586ae55_f724_4e2d_a284_712e93c31d4d.png)
 
 ## 3. Changing the GPIOs Referenced in Device Nodes
 
@@ -135,31 +135,31 @@ Add `status = "disabled";` to the `lcd0` node.
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625699334-8494ab36-e254-49c4-a779-7f2e879be63e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625699334_8494ab36_e254_49c4_a779_7f2e879be63e.png)
 
 ### 3.2 TP2854 Pin Configuration
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common-TP2854M.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625699619-a5d7d149-f7e1-4b4c-84d2-62975d2f1ba9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625699619_a5d7d149_f7e1_4b4c_84d2_62975d2f1ba9.png)
 
 **Note: MIPI5640 and TP2854 share one MIPI interface, and both functions use the MIPI_PWRDN pin. Only one function can be used at a time, so this document selects the same pin when testing both functions.**
 
 ### 3.3 DVP-5640 Pin Configuration
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625699881-d2a1d350-5c65-4a25-bfc8-55df7fd292c2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625699881_d2a1d350_5c65_4a25_bfc8_55df7fd292c2.png)
 
 ### 3.4 Wi-Fi Pin Configuration
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625700126-dfd9c185-df49-4c9a-9526-7cbbec34da76.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625700126_dfd9c185_df49_4c9a_9526_7cbbec34da76.png)
 
 ### 3.5 Bluetooth Pin Configuration
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625700335-ff1ee667-1e13-42cc-8e12-09f7ff89964d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625700335_ff1ee667_1e13_42cc_8e12_09f7ff89964d.png)
 
 ### 3.6 Audio Pins
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625700501-95752485-532b-4ecc-8cbf-c2f1a925a8f8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625700501_95752485_532b_4ecc_8cbf_c2f1a925a8f8.png)
 
 ## 4. Test Method
 
@@ -179,63 +179,63 @@ Before configuring, back up the file `kernel/linux-4.9/arch/arm64/configs/sun50i
 
 vi kernel/linux-4.9/.config
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625700657-21bd5143-3b48-4641-b110-e92980d8bfd4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625700657_21bd5143_3b48_4641_b110_e92980d8bfd4.png)
 
 ### 1.2 Adding the `key` Node
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625700848-8d0f03b8-4fdc-429b-bb40-9e65bda36c14.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625700848_8d0f03b8_4fdc_429b_bb40_9e65bda36c14.png)
 
 The key codes are set as follows.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625701023-ca2694a0-706c-4730-bf42-946dced5c047.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625701023_ca2694a0_706c_4730_bf42_946dced5c047.png)
 
 The relevant key codes can be determined by inspecting `input-event-codes.h`.
 
 vi kernel/linux-4.9/include/uapi/linux/input-event-codes.h
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625701278-fde8086e-9a45-4ce5-950b-71bac905733f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625701278_fde8086e_9a45_4ce5_950b_71bac905733f.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625701435-cfc813bb-90db-473a-a130-6fbd19ad429c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625701435_cfc813bb_90db_473a_a130_6fbd19ad429c.png)
 
 ### 1.3 Adding Pin Definitions
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625701644-fa0dc1c6-70de-4e53-b197-6173962b52b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625701644_fa0dc1c6_70de_4e53_b197_6173962b52b4.png)
 
 ### 1.4 Disabling Conflicting Functions
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625701885-932c9896-1bca-4ed2-8c4c-35f108fa4ac2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625701885_932c9896_1bca_4ed2_8c4c_35f108fa4ac2.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625702072-efd078eb-cd13-453b-852f-c6dda89ec3ba.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625702072_efd078eb_cd13_453b_852f_c6dda89ec3ba.png)
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625702266-463dbc9c-3f6d-4502-991a-3d2c6a670c36.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625702266_463dbc9c_3f6d_4502_991a_3d2c6a670c36.png)
 
 ### 1.5 Driver Modifications
 
 vi kernel/linux-4.9/drivers/input/keyboard/gpio_keys.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625702467-5964c403-90a3-4ef3-a2c4-1fa6e6ebb3cc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625702467_5964c403_90a3_4ef3_a2c4_1fa6e6ebb3cc.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625702674-58ec9397-2bfa-4eaf-9956-12db7d27058c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625702674_58ec9397_2bfa_4eaf_9956_12db7d27058c.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625702876-e025a735-d3a5-4ecd-980e-68f59e899c9e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625702876_e025a735_d3a5_4ecd_980e_68f59e899c9e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625703050-552035d0-60c3-46bb-a5e1-e2a2df6e27d6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625703050_552035d0_60c3_46bb_a5e1_e2a2df6e27d6.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625703270-9b05fc2a-30d6-47f3-8cad-4a124d07672c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625703270_9b05fc2a_30d6_47f3_8cad_4a124d07672c.png)
 
 ## 2. Test Method
 
 Enter `evtest` in the terminal window and select 7.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625703564-3bd21084-a0f4-404c-a04e-dc76eca17894.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625703564_3bd21084_a0f4_404c_a04e_dc76eca17894.png)
 
 ## V. Modifying the Default GPIO Voltage Domain
 
@@ -247,19 +247,19 @@ After disabling the original functions of banks PE and PI, these two banks can b
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625703903-84324a87-3969-4c68-87a0-82c30bbd4988.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625703903_84324a87_3969_4c68_87a0_82c30bbd4988.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625704210-cc538622-c96b-479c-9401-2f037b405545.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625704210_cc538622_c96b_479c_9401_2f037b405545.png)
 
 vi kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625704425-35788606-9614-4bba-a1a1-a5ca38e8d41c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625704425_35788606_9614_4bba_a1a1_a5ca38e8d41c.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625704631-eb543ca2-dfd0-46bc-8e28-37ef79acbc58.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625704631_eb543ca2_dfd0_46bc_8e28_37ef79acbc58.png)
 
 Modify `OKT507-linux-sdk/device/config/chips/t507/configs/okt507/sys_config.fex`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719625704825-13522d0d-94e2-4693-b8e4-6e216f6d6d6a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-gpio-interface-linux-application-note/1719625704825_13522d0d_94e2_4693_b8e4_6e216f6d6d6a.png)
 
 ## 2. Test Method
 

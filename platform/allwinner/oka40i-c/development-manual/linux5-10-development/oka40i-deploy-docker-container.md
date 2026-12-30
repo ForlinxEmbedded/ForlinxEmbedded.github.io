@@ -28,7 +28,7 @@ To use Docker, the first step is to download a usable Docker image. Normally it 
 
 Here Ubuntu 20.04 is used as an example. Note that the architecture must match A40i, so select `arm32v7`.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1765761516423-b4c01b5a-dd2c-4ec8-ab07-52f1fb76f575.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-deploy-docker-container/1765761516423_b4c01b5a_dd2c_4ec8_ab07_52f1fb76f575.png)
 
 After download, you will see the image file `library_ubuntu_20.04_arm32v7.tar`.
 
@@ -192,7 +192,7 @@ index f1d0820e..7cae95ea 120000
 
 Select `BR2_PACKAGE_E2FSPROGS_RESIZE2FS=y` in Buildroot to build this tool into the file system.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1774919271510-49671f1a-c3a8-4bb7-96c6-306906de0cd3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-deploy-docker-container/1774919271510_49671f1a_c3a8_4bb7_96c6_306906de0cd3.png)
 
 ### 3. Adding the Space Expansion Script
 
@@ -217,7 +217,7 @@ exit 0
 esac
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1774921001945-33dab489-b247-4ce7-b81e-b0d34ac7aeb8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-deploy-docker-container/1774921001945_33dab489_b247_4ce7_b81e_b0d34ac7aeb8.png)
 
 ## Testing
 

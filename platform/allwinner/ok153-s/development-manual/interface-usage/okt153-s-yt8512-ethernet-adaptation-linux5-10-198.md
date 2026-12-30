@@ -26,9 +26,9 @@ This document describes replacing the Ethernet PHY on OKT153-S with the 100 Mbps
 
 ## 1. Hardware Environment
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1778549618474-2b4b06ac-4f0d-4a34-ae8e-860d3c91c921.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-yt8512-ethernet-adaptation-linux5-10-198/1778549618474_2b4b06ac_4f0d_4a34_ae8e_860d3c91c921.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1778549630887-20115bbe-14d8-437c-b137-9bb94ca21516.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-yt8512-ethernet-adaptation-linux5-10-198/1778549630887_20115bbe_14d8_437c_b137_9bb94ca21516.png)
 
 ## 2. Modification Procedure
 

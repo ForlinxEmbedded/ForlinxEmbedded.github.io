@@ -36,7 +36,7 @@ Device Drivers --->
 				[ * ]  RNDIS
 ```
 
-​![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1727236461178-1cc0a416-62c9-4579-b5d5-6e8e875aa4a7.png)
+​![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-usb-virtual-ethernet/1727236461178_1cc0a416_62c9_4579_b5d5_6e8e875aa4a7.png)
 
 ```text
 Device Drivers ---> 
@@ -47,7 +47,7 @@ Device Drivers --->
 						[ * ] RNDIS support
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1727236483246-aece66a0-1ce9-4d7d-b162-9fc9f9a361e8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-usb-virtual-ethernet/1727236483246_aece66a0_1ce9_4d7d_b162_9fc9f9a361e8.png)
 
 After modification, run `./build.sh saveconfig` to save the changes.
 
@@ -134,8 +134,8 @@ After making the changes above, perform a full build to generate the image.
 
 Load the corresponding driver on the board with `insmod /lib/modules/5.10.149/g_ether.ko`; you can then see the corresponding USB NIC with `ifconfig`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1727243162050-e80a3117-301b-4bf6-90de-a1679c343563.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-usb-virtual-ethernet/1727243162050_e80a3117_301b_4bf6_90de_a1679c343563.png)
 
 At the same time, Windows recognizes it as a network module.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1727243194168-6d72ef9a-9ffe-4735-80b5-77ad2df0d8ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-usb-virtual-ethernet/1727243194168_6d72ef9a_9ffe_4735_80b5_77ad2df0d8ae.png)

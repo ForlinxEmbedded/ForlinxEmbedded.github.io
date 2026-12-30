@@ -28,11 +28,11 @@ This document mainly applies to Forlinx T153 platforms running linux5.10.198. Ot
 
 Open the device tree `device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`. Under the `&pio` node you can see the `spi3` pin configuration; by default PB0, PB1, PB2, and PB3 are used, corresponding to `SPI3-CS0`, `SPI3-CLK`, `SPI3-MOSI`, and `SPI3-MISO` respectively. The first two functions are for `spi3`, and the last entry is the pin state when `spi3` is disabled.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786929266508-c30be14f-a15a-4587-b5db-09b92ac29f60.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-spi-adaptation-linux5-10-198/1786929266508_c30be14f_a15a_4587_b5db_09b92ac29f60.png)
 
 To determine which pins `spi3` uses, see the *FET153-S Core Board Pin Function and Multiplexing Reference Table* in the hardware documentation. Searching for `spi3` lists all pins with the `spi3` function. The default selection is PB0–3; other options include PB11–14 and PF2–5, plus two chip-select pins PB4 and PB5 for CS1 and CS2. Confirm which pin group is used according to the hardware design.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786931854182-18647fac-0e3e-45bd-bc51-3ccaaebafb0e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-spi-adaptation-linux5-10-198/1786931854182_18647fac_0e3e_45bd_bc51_3ccaaebafb0e.png)
 
 If you do not want to use PB0–3 and prefer other pins, first check the original functions of those pins. For example, PF2–5 is used by `sdc0`, which affects flashing and is generally unavailable. PB11–14 is originally used by `twi5`, `irrx2`, and Bluetooth; to use them for `spi3`, disable those functions first so that pin functions do not conflict.
 
@@ -42,7 +42,7 @@ Note: only chip-select pins supported in the table can be used. To use a regular
 
 The `spi3` enable configuration is shown in the figure. The corresponding `spidev3.0` node is created under `/dev` on the board. To enable another SPI interface, change `disabled` to `okay` under the desired node, but note that some SPI devices are already registered by default. For example, `spi0` is registered for NAND on the core board; changing it will make the NAND core board unusable.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1786932323449-a62bf546-226e-485f-ad17-ef9ba3b08405.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-spi-adaptation-linux5-10-198/1786932323449_a62bf546_226e_485f_ad17_ef9ba3b08405.png)
 
 ## 3. Test Method
 

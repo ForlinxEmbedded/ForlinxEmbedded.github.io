@@ -33,7 +33,7 @@ OKT507-linux-sdk/device/config/chips/t507/boot-resource/boot-resource/bootlogo.b
 
 If the logo is smaller than the screen, the remaining area is filled with a black background. To avoid image scaling distortion or black borders, choose a logo image with the same dimensions as the screen, or modify the device tree to set the background fill color.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969878019-41003cc5-09ed-4cc6-b810-cd548c53c4ee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-change-default-desktop-forlinx-desktop/1719969878019_41003cc5_09ed_4cc6_b810_cd548c53c4ee.png)
 
 After replacing the boot logo, rebuild the kernel and flash `t507_linux_okt507_uart0.img`.
 
@@ -43,11 +43,11 @@ Note: The logo dimensions must not exceed the `fbX_width` and `fbX_height` prope
 
 1. Create a folder named `boot-resource` under `/root`, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969878407-e0463de0-245d-440e-9926-380355e1eb61.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-change-default-desktop-forlinx-desktop/1719969878407_e0463de0_245d_440e_9926_380355e1eb61.png)
 
 2. `mmcblk0p1` is the boot resource partition where the boot logo is stored, so mount this partition, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969878633-3f6fefa8-0a28-4587-bcd4-e5abf376b5e8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-change-default-desktop-forlinx-desktop/1719969878633_3f6fefa8_0a28_4587_bcd4_e5abf376b5e8.png)
 
 The figure above shows the location of the logo after mounting the partition. Replace this BMP image, run `sync`, and reboot the development board.
 

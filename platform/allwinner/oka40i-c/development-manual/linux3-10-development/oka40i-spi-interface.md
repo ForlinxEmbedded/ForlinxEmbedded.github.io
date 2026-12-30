@@ -55,7 +55,7 @@ uart2_used       = 0
 ;uart2_cts        = port:PI17<7><1><default><default>
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456878117-c9c0552e-a928-41ab-9abf-0c5a9969c881.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456878117_c9c0552e_a928_41ab_9abf_0c5a9969c881.png)
 
 Enable the SPI1 configuration and modify the content as shown below, at the location shown in the figure.
 
@@ -71,7 +71,7 @@ spi1_mosi       = port:PI18<2><default><default><default>
 spi1_miso       = port:PI19<2><default><default><default>
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456878462-193ee75d-bd8b-435f-a77a-59076a01f04d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456878462_193ee75d_bd8b_435f_a77a_59076a01f04d.png)
 
 Modify the device tree `lichee/linux-3.10/arch/arm/boot/dts/sun8iw11p1-OKA40i_C.dts` to add the SPI interface registration:
 
@@ -90,7 +90,7 @@ mode=<0>;
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456878845-f4833c03-3838-40f8-b48a-bd5180f2b566.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456878845_f4833c03_3838_40f8_b48a_bd5180f2b566.png)
 
 This completes the addition of SPI1.
 
@@ -112,7 +112,7 @@ Add a `clocks` registration to define a clock for the MCP2515, as shown in the c
 	};
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456879055-eb4cd66b-82ab-45a7-bc86-5303b4c3105a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456879055_eb4cd66b_82ab_45a7_bc86_5303b4c3105a.png)
 
 Modify the SPI1 registration to replace the SPI1 CS device registration with a CAN device, as shown in the code below at the location in the figure.
 
@@ -134,7 +134,7 @@ interrupts = <8 0>;
 };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456879295-ed45a40a-eab3-4162-8352-522c606a6cde.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456879295_ed45a40a_eab3_4162_8352_522c606a6cde.png)
 
 The MCP2515 chip needs an interrupt pin; here PH08 is registered as the interrupt pin for the MCP2515. Comment out other multiplexed uses of this pin.
 
@@ -144,17 +144,17 @@ In `lichee/tools/pack/chips/sun8iw11p1/configs/OKA40i_C/sys_config1024x600.fex`,
 ;gpio_pin_3      = port:PH08<1><3><default><1>
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456879523-e23ed070-f337-4f7e-ae86-df9f1edeae35.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456879523_e23ed070_f337_4f7e_ae86_df9f1edeae35.png)
 
 The first parameter can be selected from the EINT column of the pin multiplexing table as a suitable interrupt pin; EINT0 is number 0,
 
 EINT1 is number 1, and so on.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456879895-dc13052a-0966-465a-b091-35d92891956e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456879895_dc13052a_0966_465a_b091_35d92891956e.png)
 
 The second parameter is defined in the following file and can modify the interrupt trigger state:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456880101-94fa5bb6-1ab8-4bbb-931f-283f4af108a2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456880101_94fa5bb6_1ab8_4bbb_931f_283f4af108a2.png)
 
 2.2. Add the driver file `mcp251x.c` to `lichee/linux-3.10/drivers/net/can/mcp251x.c`.
 
@@ -190,7 +190,7 @@ CONFIG_CAN_MCP251X=y
 CONFIG_CAN_DEBUG_DEVICES=y
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456880423-1b750828-f249-4ab5-bb36-15b5709bee1a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456880423_1b750828_f249_4ab5_bb36_15b5709bee1a.png)
 
 Copy `.config` to `lichee/linux-3.10/arch/arm/configs/` and rename it to `sun8iw11p1smp_oka40i_c_defconfig`.
 
@@ -204,11 +204,11 @@ If you generate the file system yourself, perform Section 2.3 to build the CAN t
 
 Configure according to the options shown in the figure.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719469859300-9aeb2fe3-4415-42bf-bb0f-fb2d389a07a1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719469859300_9aeb2fe3_4415_42bf_bb0f_fb2d389a07a1.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719469958582-e530ca4c-ecfd-4792-aa2c-96b86f0c725f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719469958582_e530ca4c_ecfd_4792_aa2c_96b86f0c725f.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456881174-e850f151-af4a-480f-ace7-af27921b2813.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1719456881174_e850f151_af4a_480f_ace7_af27921b2813.png)
 
 2.4. Full source build and image packaging
 
@@ -286,7 +286,7 @@ spi2: spi@01c17000 {
 
 In `lichee/linux-3.10/drivers/spi/spi-sunxi.c`, comment out the content in the box to enable delayed sampling.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1727228665825-7c34d713-ff33-414c-ad07-f792f1eeb242.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1727228665825_7c34d713_ff33_414c_ad07_f792f1eeb242.png)
 
 3.2. Clock check
 
@@ -325,6 +325,6 @@ F0 0D
 
 Use an oscilloscope to verify that the clock frequency meets the requirement; here the CLK pin waveform is checked.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1723276698214-2d029976-c08d-4db2-81a5-d9d32dd342ff.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-spi-interface/1723276698214_2d029976_c08d_4db2_81a5_d9d32dd342ff.png)
 
 The result shows a frequency of approximately 30 MHz. The actual waveform is affected by PIO toggle rate, hardware design, and other factors.

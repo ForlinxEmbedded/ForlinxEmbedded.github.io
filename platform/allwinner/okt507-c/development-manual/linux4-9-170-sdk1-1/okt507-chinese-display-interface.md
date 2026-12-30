@@ -28,19 +28,19 @@ This document introduces Chinese character display on the OKT507-C development b
 
 ## Open the Kernel Configuration File `.config` in the Source Tree
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439183240-a372c2c2-c4b5-492a-b36e-41dabe723824.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439183240_a372c2c2_c4b5_492a_b36e_41dabe723824.png)
 
 ## Add the Options Highlighted in the Red Box Below
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439183591-a835f1ca-e6e1-4675-9751-18cd004adce9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439183591_a835f1ca_e6e1_4675_9751_18cd004adce9.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439183941-cbeda73f-7447-49c0-a76e-ed97a3d1899f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439183941_cbeda73f_7447_49c0_a76e_ed97a3d1899f.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439184280-7b72a410-6ed6-4205-b4c7-3a75acd7f501.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439184280_7b72a410_6ed6_4205_b4c7_3a75acd7f501.png)
 
 After saving the configuration, run `saveconfig` as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439184593-6f9c1307-817f-4d03-8246-bd5127b08a8d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439184593_6f9c1307_817f_4d03_8246_bd5127b08a8d.png)
 
 The `saveconfig` parameter saves the modified configuration into the environment so it is not overwritten during compilation.
 
@@ -74,7 +74,7 @@ vim profile
 
 export LANG=zh_CN.utf8
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439184941-d967286e-1c14-476d-8ae0-91ecfff0b509.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439184941_d967286e_1c14_476d_8ae0_91ecfff0b509.png)
 
 Then rebuild following the compilation manual and flash the image to the board for testing.
 
@@ -82,17 +82,17 @@ Then rebuild following the compilation manual and flash the image to the board f
 
 Create a Chinese-named `.txt` file on the board and open it with `vi` to enter some Chinese text for testing.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439185244-f43773e2-3cde-4408-9806-528ef8956443.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439185244_f43773e2_3cde_4408_9806_528ef8956443.png)
 
 The device now supports Chinese display. Next, copy the file to a PC via USB flash drive to check whether it displays normally.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439185498-83c6c10a-3dde-4c82-a694-7ff412b6eea7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439185498_83c6c10a_3dde_4c82_a694_7ff412b6eea7.png)
 
 The file name and text content both display correctly in Chinese on the PC.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439185743-dc07e399-9577-44e6-8f32-f76b385ea6c7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439185743_dc07e399_9577_44e6_8f32_f76b385ea6c7.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728439185944-09b8b73f-324c-4e3a-ab6f-0573d41205d6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-chinese-display-interface/1728439185944_09b8b73f_324c_4e3a_ab6f_0573d41205d6.png)
 
 Note that the Chinese text is UTF-8 encoded, so it must also be viewed in UTF-8 format on Windows.
 

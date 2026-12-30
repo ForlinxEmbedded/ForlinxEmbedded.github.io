@@ -32,19 +32,19 @@ The pin used in this test is PD1, which can be used as a GPIO after disabling th
 
 vi okt536-c/linux-5.10-origin/OKT536-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2025/png/28753519/1753320264377-6974c594-6b2a-4f4c-be6f-86676fd9b6bb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpio/1753320264377_6974c594_6b2a_4f4c_be6f_86676fd9b6bb.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/28753519/1755590920989-626c2e3e-04f9-44c6-893c-53c725348125.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpio/1755590920989_626c2e3e_04f9_44c6_893c_53c725348125.png)
 
 ### 2. Modifying the Driver
 
 Run `./build.sh menuconfig` in `okt536-linux-sdk` to open the graphical configuration interface, set `CONFIG_DRM` to `N`, then rebuild and package.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/28753519/1755591302142-a38a0dfe-f97b-4fa2-9e48-87038ab840f2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpio/1755591302142_a38a0dfe_f97b_4fa2_9e48_87038ab840f2.png)
 
 Once the display function is disabled, the pins bound to it are released for use as regular GPIOs. The pins occupied by this interface can be found in `okt536-c/linux-5.10-origin/OKT536-C-Common.dtsi`; all of them can be used for regular GPIO testing.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/28753519/1753320954379-572f6bf1-7340-4ec0-9f1b-fab00156dcff.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-gpio/1753320954379_572f6bf1_7340_4ec0_9f1b_fab00156dcff.png)
 
 ## II. Test Method
 

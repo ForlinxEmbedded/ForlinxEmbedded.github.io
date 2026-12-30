@@ -44,7 +44,7 @@ PG15 and PG16 default to I2C4 (i.e. `twi4`) pins; disable their default function
 
 vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719391070037-2eb6f67e-061b-4532-b73d-7d1ada5899c6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070037_2eb6f67e_061b_4532_b73d_7d1ada5899c6.png)
 
 1. Set the UART function.
 
@@ -52,7 +52,7 @@ Open/add the node configuration for the function to be multiplexed (here UART2) 
 
 vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719391070219-856eb356-ae18-442f-ae62-e7309d97c6be.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070219_856eb356_ae18_442f_ae62_e7309d97c6be.png)
 
 1. Configure the UART pins.
 
@@ -60,7 +60,7 @@ In the figure above, `pinctrl-0 = <&uart2_pins_a>;` and `pinctrl-1 = <&uart2_pin
 
 vi OKT507-android-source/longan/kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719391070434-57fb56c4-180a-4bb7-92e4-3c616fd33631.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070434_57fb56c4_180a_4bb7_92e4_3c616fd33631.png)
 
 ## II. Android Layer
 
@@ -70,7 +70,7 @@ vi android/device/softwinner/mercury-common/ueventd.sun50iw9p1.rc
 
 Refer to the `/dev/ttyS5` configuration in the configuration file and add the `/dev/ttyS2` configuration.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719391070674-e861d7e7-d9bf-426a-b738-2bb3f1f99755.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-uart-interface-android/1719391070674_e861d7e7_d9bf_426a_b738_2bb3f1f99755.png)
 
 1. Rebuild.
 

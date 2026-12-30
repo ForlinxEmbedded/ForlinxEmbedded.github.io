@@ -42,11 +42,11 @@ lichee/tools/pack/chips/sun8iw11p1/configs/a40-OKA40i_C/sys_config1024x600.fex
 
 Add the PWM2 and PWM3 enables.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475194415-ec404be5-e0bd-47d4-9dc2-ac5de26c6424.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-pwm/1719475194415_ec404be5_e0bd_47d4_9dc2_ac5de26c6424.png)
 
 Disable the conflicting pin `uart7`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475194707-392ac806-7c16-4000-b4bf-036a2ef48035.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-pwm/1719475194707_392ac806_7c16_4000_b4bf_036a2ef48035.png)
 
 3. Modifying the Device Tree
 
@@ -54,11 +54,11 @@ linux-3.10/arch/arm/boot/dts/sun8iw11p1.dtsi
 
 Add under `aliases`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475194941-e39a5ad6-f275-4e9d-893e-7172dee92933.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-pwm/1719475194941_e39a5ad6_f275_4e9d_893e_7172dee92933.png)
 
 Find `pwm: pwm@01c23400`, change the PWM count (write however many PWMs there are), and add PWM2 and PWM3.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475195126-e6e60f97-0044-494d-ad47-19ed68d1c5bd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-pwm/1719475195126_e6e60f97_0044_494d_ad47_19ed68d1c5bd.png)
 
 Add `pwm2: pwm2@01c23400` and `pwm3: pwm3@01c23400` after `pwm1: pwm1@01c23400`.
 
@@ -247,7 +247,7 @@ reg_active_width = <0x10>;
 
 Modify `linux-3.10/arch/arm/boot/dts/sun8iw11p1-pinctrl.dtsi`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475195354-33c1561c-7972-42dc-9632-0669da2e64f8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-pwm/1719475195354_33c1561c_7972_42dc_9632_0669da2e64f8.png)
 
 After modification, compile the source code, package the image, and flash it according to the manual.
 

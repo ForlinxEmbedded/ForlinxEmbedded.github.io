@@ -129,7 +129,7 @@ Sometimes we need a boot auto-start script to run certain processes. Let's first
 
 In the file system, the first entry is `/etc/inittab`, which launches several child processes; generally we do not modify `inittab`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1782099794679-36d43576-5220-422d-8946-2d6a1b9b4385.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-boot-service-linux5-10-198/1782099794679_36d43576_5220_422d_8946_2d6a1b9b4385.png)
 
 Here `::sysinit:/etc/init.d/rcS` is the commonly used boot script. We can also add other scripts to run. Let's open `rcS` at `buildroot/buildroot-202205/package/initscripts/init.d/rcS`:
 

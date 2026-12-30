@@ -38,7 +38,7 @@ For both panel types, the parameters to modify are in `[disp]` and `[lcd0]` of t
 
 The difference between LCD and LVDS is that on line 32 of the file, LVDS uses one pin to control backlight enable, while LCD does not.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795465785-61b381c5-d5d4-46f7-98e9-b9c3122b3e19.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795465785_61b381c5_d5d4_46f7_98e9_b9c3122b3e19.png)
 
 The display parameter modifications are described below.
 
@@ -86,7 +86,7 @@ The panel driver failed to load. The PWM channel is not enabled, the backlight v
 
 A possible cause is insufficient drive strength on the clock pin or other data signal pins. Try modifying the clock frequency `lcd_dclk_freq`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795511054-b2985606-91a6-4257-b437-e87cf732710b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795511054_b2985606_91a6_4257_b437_e87cf732710b.png)
 
 ## II. Screen Rotation
 
@@ -100,11 +100,11 @@ Open `qt5.9.sh` in `lichee/out/sun8iw11p1/linux/common/buildroot/target`.
 
 Uncomment `export QT_QPA_EGLFS_ROTATION=90`. The result is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795548374-9766efc8-51dc-4b07-b9fe-eb818b67a8f2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795548374_9766efc8_51dc_4b07_b9fe_eb818b67a8f2.png)
 
 Package the file system: run the script to package the root file system with `./build.sh -m pack_rootfs`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795585843-8c780fda-599b-42fe-aaf0-d610f038621d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795585843_8c780fda_599b_42fe_aaf0_d610f038621d.png)
 
 Package the image: run the script to package the image with `./build.sh pack`.
 
@@ -149,28 +149,28 @@ tools/pack/chips/sun8iw11p1/configs/OKA40i_C/sys_config1080p.fex
 
 Compared with the first four lines of code in other resolution configuration files, `output_mode` is the HDMI resolution.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795629990-2e1e5cdb-c8c1-47a7-a033-1da8dc2905fd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795629990_2e1e5cdb_c8c1_47a7_a033_1da8dc2905fd.png)
 
 ## 3. Origin of Panel Parameters
 
 Where do the panel parameters above come from? In `linux-3.10/include/video/sunxi_display2.h`, all configured resolutions are enumerated; 1080p60 is used as an example:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795645330-f69a448f-0873-4b26-97b9-bcdbeaa17e71.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795645330_f69a448f_0873_4b26_97b9_bcdbeaa17e71.png)
 
 In `linux-3.10/drivers/video/sunxi/disp2/hdmi/drv_hdmi.c` you can see the corresponding names of the panel parameter definitions.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795738376-36b9e948-0205-4f67-a74f-4d68666b31cc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795738376_36b9e948_0205_4f67_a74f_4d68666b31cc.png)
 
 The panel parameter definitions are declared in `linux-3.10/drivers/video/sunxi/disp2/hdmi/hdmi_core.h`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795708993-57ae76e5-6b91-4da4-88a2-aa1ce1beb00c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795708993_57ae76e5_6b91_4da4_88a2_aa1ce1beb00c.png)
 
 The specific parameters are in `linux-3.10/drivers/video/sunxi/disp2/hdmi/hdmi_core.c`,
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795754304-177aa9bb-0d90-4d46-9532-f816ac6d276c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795754304_177aa9bb_0d90_4d46_9532_f816ac6d276c.png)
 
 and `linux-3.10/drivers/video/sunxi/disp2/disp/de/disp_display.c` defines the width and height.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719795768586-852cdacf-cca1-4c03-9263-aaadf45070ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-display-interface/1719795768586_852cdacf_cca1_4c03_9263_aaadf45070ae.png)
 
 From these you can find the panel parameters and corresponding indices for all supported HDMI resolutions. Convert the hexadecimal number in `linux-3.10/include/video/sunxi_display2.h` to decimal to obtain the panel parameter to select in the configuration file.

@@ -48,25 +48,25 @@ First build the application once following section 4.3 of the compilation manual
 
 In Qt Creator, select Tools -> Options. In the configuration window, select Kits, find the added 153 kits, change "Device type:" from Desktop to Generic Linux Device, and click Apply to save.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1772759195706-779b2a05-00f6-41f0-a74d-4c449ebf58ee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-remote-debugging-linux5-10-198/1772759195706_779b2a05_00f6_41f0_a74d_4c449ebf58ee.png)
 
 In Options, select Devices, click Add on the right, choose Generic Linux Device, and click Start Wizard.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1772759272362-ff656040-3eb7-4170-8bf8-4c0a3ad8ebf2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-remote-debugging-linux5-10-198/1772759272362_ff656040_3eb7_4170_8bf8_4c0a3ad8ebf2.png)
 
 Enter the board IP address and the SSH login user name, then click Next.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1772759353945-40d0c3eb-8ef6-419a-8c48-49f322c7cbe3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-remote-debugging-linux5-10-198/1772759353945_40d0c3eb_8ef6_419a_8c48_49f322c7cbe3.png)
 
 Click Browse and select the compiled executable of the Qt project, then click Next.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1772759408914-2103a76c-16c9-4a78-8920-a3e8dacf7dd8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-remote-debugging-linux5-10-198/1772759408914_2103a76c_16c9_4a78_8920_a3e8dacf7dd8.png)
 
 Click Finish. A test runs automatically; the message "Device test finished successfully." indicates that the connection succeeded. Click Apply or OK to save the configuration.
 
 Return to the project view, select the Projects tab, and choose Run under Build & Run on the left. On the right under Run, add a new run configuration for the project (here the project is `hello`, so select the `hello` configuration). Then modify Working directory, which is the execution directory on the board; the application run command is executed in this path in combination with the Executable on device path. (For example, if the application must run from a specific directory, set it here. In this case, Executable on device is an absolute path and the application has no path requirement, so any path can be used.)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1772759987598-8b30e713-f5cc-4bae-a149-1ed420f6ea22.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-qt-remote-debugging-linux5-10-198/1772759987598_8b30e713_f5cc_4bae_a149_1ed420f6ea22.png)
 
 ## 3. Verification Method
 

@@ -158,7 +158,7 @@ The modified content is as follows:
 
 Note: check the modified configuration; incorrect parameters will prevent the system from booting and require reflashing the system.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323664410-bed8c73c-659a-4b54-9012-686dab421834.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-autostart-and-desktop/1718323664410_bed8c73c_659a_4b54_9012_686dab421834.png)
 
 Because `autorun.sh` runs very early, the application may fail to start before the user logs in, so this script is not used for application auto-start here. `/etc/profile` is executed when a user logs in: the system reads `/etc/profile` and executes its commands and settings. Its contents apply to all users, including administrators and regular users, so applications that must start automatically can be added to this script.
 
@@ -194,7 +194,7 @@ The modified content is as follows:
 
 Note: check the modified configuration; incorrect parameters will prevent the system from booting and require reflashing the system.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323664643-eccfb105-c8b3-4e89-b935-4bab8555a7df.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-autostart-and-desktop/1718323664643_eccfb105_c8b3_4e89_b935_4bab8555a7df.png)
 
 `/etc/profile` is executed when a user logs in. Add the path of the application you want to start automatically at the end of the file.
 
@@ -210,10 +210,10 @@ Note: delete the existing cache file before modifying or adding Qt programs.
 
 Use `cd` to enter `/usr/share/matrix-gui-2.0/apps/`; all Qt-related desktop icons are displayed from this directory.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323673416-03be280e-f853-48d2-b007-7cb0cd34a608.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-autostart-and-desktop/1718323673416_03be280e_f853_48d2_b007_7cb0cd34a608.png)
 
 Create the `qt5_xx` directory and create `qt5_xx.desktop` inside it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323673645-da3f33cb-8a96-4033-9bb3-0112e5d1159b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-autostart-and-desktop/1718323673645_da3f33cb_8a96_4033_9bb3_0112e5d1159b.png)
 
 If this guide was helpful, please give it a like.

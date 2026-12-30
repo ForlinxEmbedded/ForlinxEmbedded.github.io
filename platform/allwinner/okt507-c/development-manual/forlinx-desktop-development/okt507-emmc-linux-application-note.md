@@ -29,17 +29,17 @@ This document introduces how to configure eMMC on the OKT507-C development board
 
 ## 1. First Locate the Partition Configuration File `sys_partition.fex` at the Following Path:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825319050-2963c74c-9ef2-4f94-a935-045304f46611.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319050_2963c74c_9ef2_4f94_a935_045304f46611.png)
 
 ## 2. Partition Correspondence
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825319301-05460a06-cde9-4cf1-9e91-1651a5282cab.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319301_05460a06_cde9_4cf1_9e91_1651a5282cab.png)
 
 Each `partition` in the `.fex` file corresponds to a system partition, and `UDISK` is the remaining user partition. Adjusting partitions means adjusting the `size` of a partition.
 
 ## 3. Modifying the Root Partition Size
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825319587-be7904eb-515c-4e57-b857-ceb3200f19e6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319587_be7904eb_515c_4e57_b857_ceb3200f19e6.png)
 
 1) Parameter description:
 
@@ -57,18 +57,18 @@ File system partition size: 6144 + 512 = 6656 MB
 
 size : 6656 * 1024 * 1024 / 512 = 13631488
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825319830-2f8a4c46-784a-41df-935f-b29a626721bc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825319830_2f8a4c46_784a_41df_935f_b29a626721bc.png)
 
 The calculation formula is: Y = X * 1024 * 1024 / 512, where X is the desired partition size in MB and Y is the sector count.
 
 ## 4. Compiling and Packaging
 
-After modification, compile the source code, package it to generate the image, and flash it to the board using the tool ![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825320024-d1398878-fe5e-46e8-9366-9848420ac590.png).
+After modification, compile the source code, package it to generate the image, and flash it to the board using the tool ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825320024_d1398878_fe5e_46e8_9366_9848420ac590.png).
 
 ## 5. Final Result
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825320309-083b67ac-50d8-40af-8777-0326d121dbea.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825320309_083b67ac_50d8_40af_8777_0326d121dbea.png)
 
 Run `fdisk -l` to view the disk partition layout.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719825320557-7c0fffa9-9597-498d-a92c-18934aabe851.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-emmc-linux-application-note/1719825320557_7c0fffa9_9597_498d_a92c_18934aabe851.png)

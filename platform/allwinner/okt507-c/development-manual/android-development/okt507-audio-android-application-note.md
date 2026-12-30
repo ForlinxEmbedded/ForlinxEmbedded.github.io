@@ -30,7 +30,7 @@ The LINEOUT interface of the built-in codec on T507 produces pop noise during au
 
 The hardware wiring is shown below. PE13 is the amplifier control pin (PE15 in the software modification method refers to this PE13 because a jumper wire was used on PE15 during testing). The specific pin can be modified in the device tree.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22851183/1728457077981-671c41cc-be81-49d2-b1d2-90b3cb0858c8.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457077981_671c41cc_be81_49d2_b1d2_90b3cb0858c8.jpeg)
 
 Methods for both Linux and Android are provided, based on the following user documentation version; see the related patches and source files in the archive for details:
 
@@ -48,7 +48,7 @@ Find the codec device tree node and add a line so the driver can reference the G
 
 codec-gpio = <&pio PE 15 1 2 2 0>;
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728457078244-78775acc-3cc6-4936-a592-d3fe098ebb62.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457078244_78775acc_3cc6_4936_a592_d3fe098ebb62.png)
 
 #### 1.2 Modifying the Driver
 
@@ -63,7 +63,7 @@ static struct gpio_config config;
 static struct gpio_config *io_config = &config;
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728457078466-c7bc084c-db0f-40cb-801a-3aa6dce2a04e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457078466_c7bc084c_db0f_40cb_801a_3aa6dce2a04e.png)
 
 ```text
 if (io_config->mul_sel)	
@@ -81,7 +81,7 @@ if (io_config->mul_sel)
 }
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728457078716-37a12d5f-06f9-4263-a4cc-5ae1a3c21b7b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457078716_37a12d5f_06f9_4263_a4cc_5ae1a3c21b7b.png)
 
 ```text
 of_get_named_gpio_flags(np, "codec-gpio", 0, (enum of_gpio_flags *)&config);
@@ -96,7 +96,7 @@ gpio_direction_output(io_config->gpio, io_config->data);
 }
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728457078992-09317fbe-69b7-4aa0-b261-2ad72e4efffb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-audio-android-application-note/1728457078992_09317fbe_69b7_4aa0_b261_2ad72e4efffb.png)
 
 ## 2. Test Method
 

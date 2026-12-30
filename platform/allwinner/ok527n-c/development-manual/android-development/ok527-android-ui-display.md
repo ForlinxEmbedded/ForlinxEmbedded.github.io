@@ -38,11 +38,11 @@ If your image displays abnormally, try recreating it with another tool.
 
 The Android boot animation is a ZIP archive. Create frame-by-frame `.png` images using a tool and package them into a ZIP file, then locate the ZIP in the source tree. Extract `device/softwinner/saturn/okt527/media/bootanimation/bootanimation.zip` on Windows to obtain `part0`, `part1`, and `desc.txt`. Animation images are stored in `part0` in named order as `1_000xx.png`, with a default resolution of 720x480, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1756347300818-b606829d-7226-4a61-a80f-9cc21d03c5e4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/android-development/ok527-android-ui-display/1756347300818_b606829d_7226_4a61_a80f_9cc21d03c5e4.png)
 
 If using images of another resolution, modify the parameters in `desc.txt`; the last frame can be placed in `part1`. Package `part0`, `part1`, and `desc.txt` using the Store compression method into a ZIP file named `bootanimation.zip`. Put the archive back into the source tree to replace the original file and build the image.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1756348055069-53059d0e-69ac-4f92-8e20-12ba4bafc7cd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/android-development/ok527-android-ui-display/1756348055069_53059d0e_69ac_4f92_8e20_12ba4bafc7cd.png)
 
 Flash the image and check that the boot animation has changed.
 

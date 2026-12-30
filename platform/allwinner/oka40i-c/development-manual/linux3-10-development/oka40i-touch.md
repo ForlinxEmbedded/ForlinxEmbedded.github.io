@@ -33,7 +33,7 @@ Inspect `tools/pack/chips/sun8iw11p1/configs/OKA40i_C/sys_config1024x600.fex` in
 
 Find the touch parameter section `[ctp]`; besides the driver, I2C configuration, and resolution configuration, there are three parameters used for touch flipping.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456892382-595be67a-997b-448f-ae16-53a207e8845c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-touch/1719456892382_595be67a_997b_448f_ae16_53a207e8845c.png)
 
 ```text
 ctp_revert_x_flag   = 1			# xwhether the axis is rotated，1no rotation，0rotate
@@ -64,7 +64,7 @@ Then a horizontal swipe on the panel produces a vertical movement on the display
 
 As shown in the figure, the blue box indicates the actual touch area, the dashed box indicates the displayed coordinate range, and the red and yellow lines indicate the axes. Touching along an axis: swiping horizontally along the red line appears as vertical movement along the red line, and swiping vertically along the yellow line appears as horizontal movement along the yellow line.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719471265240-7fa82bcf-d538-43e7-ba35-4a77bbe32043.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-touch/1719471265240_7fa82bcf_d538_43e7_ba35_4a77bbe32043.png)
 
 Thus you can adjust touch according to your panel needs, for example if the panel is mounted upside down or used in portrait orientation. Alternatively, use the calibration program to force the touch back to normal.
 
@@ -74,12 +74,12 @@ HID devices are human-interface devices used to control aspects of computer oper
 
 Run `make menuconfig ARCH=arm` in `linux-3.10` to open the configuration interface, search for `CONFIG_HID_MULTITOUCH`, and build it into the kernel.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1728540561873-69f71425-e65a-4f46-a7c1-1057ddba5eeb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-touch/1728540561873_69f71425_e65a_4f46_a7c1_1057ddba5eeb.png)
 
 Then search for `CONFIG_TOUCHSCREEN_USB_COMPOSITE` and build it into the kernel. Once selected, specific panel configuration options appear; configure according to your actual needs.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1728540641814-6c2d7cb0-3aab-4a5e-b974-6e000c578e00.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-touch/1728540641814_6c2d7cb0_3aab_4a5e_b974_6e000c578e00.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1728540656393-14655069-47d1-46e3-a92b-21e0ecd19e89.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-touch/1728540656393_14655069_47d1_46e3_a92b_21e0ecd19e89.png)
 
 After editing, save the config file and build and test the system. When a USB touchpad is connected, the system recognizes it and generates the corresponding input node.

@@ -40,7 +40,7 @@ This file uses `BR2_PACKAGE_**` as a switch to tell Buildroot whether the packag
 
 For example, `package/Config.in` contains `source "package/mosquitto/Config.in"`, and `package/mosquitto/Config.in` defines the `BR2_PACKAGE_MOSQUITTO` symbol.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1758530474935-b45f1f6d-744a-492d-a4e4-f9f0960906c3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/file-system/ok527-buildroot-modification/1758530474935_b45f1f6d_744a_492d_a4e4_f9f0960906c3.png)
 
 **demo.m****k****：**
 
@@ -48,7 +48,7 @@ This file declares package information such as the package version, source downl
 
 For example, `mosquitto.mk` starts with the package version and download URL. Visiting that URL in a browser lets you find the corresponding package version. If the file is missing from the source tree during compilation, it is downloaded automatically.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1758530785716-6d7f9d1f-7818-4ec7-bc7a-1f5622b5b952.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/file-system/ok527-buildroot-modification/1758530785716_6d7f9d1f_7818_4ec7_bc7a_1f5622b5b952.png)
 
 **demo.hash****：**
 
@@ -82,9 +82,9 @@ First check that all the files above are ready. Then, in the `OKT527-linux-sdk1.
 
 Enter the graphical configuration interface (make sure the shell window is full screen; if it is too small the interface may fail to open. If an error occurs, first install the required command: **`sudo apt-get update` and `sudo apt-get install ncurses`**). Press `/` to search for the feature to configure. As shown, `mosquitto` is in state `n`; press `1` as prompted to enter the target option, press **Space** to set the state to `*`, then save and exit the graphical interface (see the descriptions in the blue area at the top of the interface).
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1758531403559-1aea8ea0-577a-4acf-a03a-120ef05e9b09.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/file-system/ok527-buildroot-modification/1758531403559_1aea8ea0_577a_4acf_a03a_120ef05e9b09.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1758531415605-74c0177f-d98d-45ef-8708-7653284128ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/file-system/ok527-buildroot-modification/1758531415605_74c0177f_d98d_45ef_8708_7653284128ae.png)
 
 After configuration, the information is saved in `.config`; save it to the default configuration file. Run `./build.sh` to build, then check whether the corresponding file exists in the file system.
 

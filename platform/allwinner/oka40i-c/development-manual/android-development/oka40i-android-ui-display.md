@@ -32,18 +32,18 @@ The logo consists of two parts: the static logo and the Android boot animation. 
 
 Use a format conversion tool to create a `.bmp` of the appropriate size and resolution and replace `bootlogo.bmp` under `lichee/tools/pack/chips/sun8iw11p1/configs/a40-OKA40i_C/` in the source directory. Make sure it is named `bootlogo.bmp`. The default logo is an 800x480 24-bit image.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475204537-aae4809c-109f-43be-b270-583e3d7c72f2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-ui-display/1719475204537_aae4809c_109f_43be_b270_583e3d7c72f2.png)
 
 2. Replacing the Boot Animation
 
 Use a tool to convert the desired animation into frame-by-frame `.png` images and package them into a ZIP. Locate the ZIP in the source code. On Windows, extract `bootanimation.zip` from `android/device/softwinner/a40-OKA40i_C/media/` to obtain `part0`, `part1`, `audio_conf.txt`, and `desc.txt`. Animation images are stored in `part0` in numbered order, named `Animation_000xx.png`, as shown in the figure:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475204782-79d73412-5bd7-47c5-b79e-5fc837fc714c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-ui-display/1719475204782_79d73412_5bd7_47c5_b79e_5fc837fc714c.png)
 
 The images are 400x400 24-bit by default; to use other resolutions, modify the parameters in `desc.txt`. The last frame can be placed in `part1`.
 
 Package `part0`, `part1`, `audio_conf.txt`, and `desc.txt` into a ZIP using Store (no compression) and name it `bootanimation.zip`. Put it back into the source code to replace the original file, then generate the image.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475205039-fdf52d7c-b921-4110-bd80-4d66d93710af.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-ui-display/1719475205039_fdf52d7c_b921_4110_bd80_4d66d93710af.png)
 
 After rebuilding and flashing, both the boot logo and animation are changed.

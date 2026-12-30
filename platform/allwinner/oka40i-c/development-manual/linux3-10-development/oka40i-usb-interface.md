@@ -59,15 +59,15 @@ CH341 and CH340 are two serial chips that share the same driver, so the CH341 dr
 
 1. Check whether the source code includes the CH341 driver: `vi linux-3.10/drivers/usb/serial`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456887880-e02d277c-a985-47d8-98ca-54e7f3691583.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-usb-interface/1719456887880_e02d277c_a985_47d8_98ca_54e7f3691583.png)
 
 1. Use `vi linux-3.10/drivers/usb/serial/Makefile` to check the name corresponding to `ch340.o`: `USB_SERIAL_CH341`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456888181-b9598539-2913-4d4a-8709-d076ad00492b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-usb-interface/1719456888181_b9598539_2913_4d4a_8709_d076ad00492b.png)
 
 1. Use `vi linux-3.10/drivers/usb/serial/Kconfig` to find the graphical display name corresponding to `USB_SERIAL_CH341`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456888390-efa0bff9-c9c6-4a86-b817-07f22ddb5e19.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-usb-interface/1719456888390_efa0bff9_c9c6_4a86_b817_07f22ddb5e19.png)
 
 1. Run `make menuconfig` in `lichee/linux-3.10` and configure as shown in the figure.
 
@@ -79,7 +79,7 @@ USB Serial Converter support --->
 
 [ * ]USB Winchiphead CH341 Single Port Serial Driver
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456888657-da0975e6-b78b-41ae-8dcb-bf93bfaacd05.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-usb-interface/1719456888657_da0975e6_b78b_41ae_8dcb_bf93bfaacd05.png)
 
 1. Compile and package the image.
 
@@ -110,7 +110,7 @@ The steps are as follows:
 
 2. Fixing repeated disconnection/reconnection of some external 4G USB modules
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456888929-ca77cf7a-cb41-406d-8005-49bb786e86c5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-usb-interface/1719456888929_ca77cf7a_cb41_406d_8005_49bb786e86c5.png)
 
 With wakeup enabled, the module disconnects and reconnects.
 

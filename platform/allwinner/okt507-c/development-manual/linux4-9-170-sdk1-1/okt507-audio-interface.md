@@ -28,7 +28,7 @@ This document introduces the audio interface on the OKT507-C development board; 
 
 ## I. Switching the External Audio Codec to I2S
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437649550-a6cd91a0-4a13-4fbf-93f6-da439d8b0ef5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437649550_a6cd91a0_4a13_4fbf_93f6_da439d8b0ef5.png)
 
 Refer to the vendor document *T507_Android_Q Audio Module User Guide.pdf*.
 
@@ -62,25 +62,25 @@ The selected pins are used for `gmac` by default on the board (see *FETT507-C Pi
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` and change `okay` to `disabled`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437649787-5a0019f7-1bda-48a9-94d3-1ad779f7f805.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437649787_5a0019f7_1bda_48a9_94d3_1ad779f7f805.png)
 
 #### 1.3 Enabling `ahub_daudio0` and Disabling `ahub_daudio3`
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` to enable the `ahub_daudio0` node and disable `ahub_daudio3`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437649990-2ba37fcb-1e74-4c02-8f08-ad2ebd9e2ecb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437649990_2ba37fcb_1e74_4c02_8f08_ad2ebd9e2ecb.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437650302-29d378a1-417f-4012-9684-8ad841f8ec3c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437650302_29d378a1_417f_4012_9684_8ad841f8ec3c.png)
 
 #### 1.4 Configuring Pins
 
 Open `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi` and check the pinctrl references of `ahub_daudio0`: `ahub_daudio0_pins_c` and `ahub_daudio0_pins_d`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437650508-5188c794-66f0-4385-9f5f-ce29d187329e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437650508_5188c794_66f0_4385_9f5f_ce29d187329e.png)
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi` to add the selected pins to `ahub_daudio0_pins_c` and `ahub_daudio0_pins_d`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437650769-f015e2a9-f1dd-452c-b66d-4f3097e2a286.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437650769_f015e2a9_f1dd_452c_b66d_4f3097e2a286.png)
 
 Build following the user compilation manual to generate the image, then test audio.
 
@@ -138,29 +138,29 @@ PG14：WIFI_HOST_WAKE_B
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` and change `okay` to `disabled`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437651060-3ceefdfb-2c86-4f40-a993-0d33464192bf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437651060_3ceefdfb_2c86_4f40_a993_0d33464192bf.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437651387-6b2bd241-dacb-49a3-85f1-4dd0b9f244d2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437651387_6b2bd241_dacb_49a3_85f1_4dd0b9f244d2.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437651653-d07f2ef1-7250-46ac-a551-a365eb6fb81d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437651653_d07f2ef1_7250_46ac_a551_a365eb6fb81d.png)
 
 #### 1.3 Enabling `ahub_daudio2` and Disabling `ahub_daudio3`
 
 Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi` to enable `ahub_daudio2` and disable `ahub_daudio3`, and modify `snddaudio2` and `snddaudio3`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437651905-08d1c1f1-c6f7-4ba0-9796-920ed45b0904.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437651905_08d1c1f1_c6f7_4ba0_9796_920ed45b0904.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437652112-5839a81d-37aa-4fe0-91b8-1eb3b97ec202.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437652112_5839a81d_37aa_4fe0_91b8_1eb3b97ec202.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437652300-e81e4212-0a82-4b81-96e9-2da3fb79b218.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437652300_e81e4212_0a82_4b81_96e9_2da3fb79b218.png)
 
 #### 1.4 Configuring Pins
 
 Open `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1.dtsi` and check the pinctrl references of `ahub_daudio2`: `ahub_daudio2_pins_a` and `ahub_daudio2_pins_b`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437652529-c6b86080-6540-4ccd-9d98-9b997d8698b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437652529_c6b86080_6540_4ccd_9d98_9b997d8698b9.png)
 
-Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi` to add the selected pins to `ahub_daudio2_pins_a` and `ahub_daudio2_pins_b` ![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437652735-bed4e369-f66f-42d3-a496-a073200fc828.png)
+Modify `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-pinctrl.dtsi` to add the selected pins to `ahub_daudio2_pins_a` and `ahub_daudio2_pins_b` ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437652735_bed4e369_f66f_42d3_a496_a073200fc828.png)
 
 Build following the user compilation manual to generate the image, then test audio.
 
@@ -168,7 +168,7 @@ Build following the user compilation manual to generate the image, then test aud
 
 After flashing the new image to the board, log in and check the current audio device nodes:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437653022-1b636dd2-138b-4158-b455-ad8073c72616.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437653022_1b636dd2_138b_4158_b455_ad8073c72616.png)
 
 Sound card 1 is used to configure AudioHub; run `tinymix -D 1` to inspect its configuration.
 
@@ -192,9 +192,9 @@ After configuring the audio channels, run `alsactl store` to sync the configurat
 
 The audio interface on the Forlinx OKT507-C board has a power enable pin, which is on the IO expander chip, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437653287-15404974-d036-4bb8-af47-3bcdfe4ffa95.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437653287_15404974_d036_4bb8_af47_3bcdfe4ffa95.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437653581-a614e73a-9e46-4a98-9f9a-04762ef7cbfc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437653581_a614e73a_9e46_4a98_9f9a_04762ef7cbfc.png)
 
 1) If your hardware design uses the same solution as the development board, just follow the method above;
 
@@ -208,7 +208,7 @@ a. First disable the default function of PG0; this is not described in detail he
 
 b. Modify the device tree `kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437653830-683f076e-42cc-4638-b41e-9708b53f40b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437653830_683f076e_42cc_4638_b41e_9708b53f40b3.png)
 
 ### 2. MCLK Has a Waveform but BCLK Does Not
 
@@ -260,13 +260,13 @@ Note: all modifications below are performed under the `OKT507-linux-sdk/` folder
 #define SOUND_DEVICE    0
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437654078-7387d79f-e508-445c-818a-639bacbb3074.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437654078_7387d79f_e508_445c_818a_639bacbb3074.png)
 
 ```text
 SoundCtrl* sound = SoundDeviceCreate(SOUND_AHUB_CARD, SOUND_AHUB_DEVICE, SOUND_CARD, SOUND_DEVICE);
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437654435-35eba01d-5fdf-4583-99f5-e751fe1d211e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437654435_35eba01d_5fdf_4583_99f5_e751fe1d211e.png)
 
 2. File: `platform/framework/auto/sdk_lib/include/soundControl_tinyalsa.h`
 
@@ -274,7 +274,7 @@ SoundCtrl* sound = SoundDeviceCreate(SOUND_AHUB_CARD, SOUND_AHUB_DEVICE, SOUND_C
 SoundCtrl* SoundDeviceCreate(int aHubCard, int aHubDevice, int card, int device);
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437654687-beba11a9-13b5-4e19-a628-88ee4e7c7986.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437654687_beba11a9_13b5_4e19_a628_88ee4e7c7986.png)
 
 3. Replace the library file
 
@@ -290,7 +290,7 @@ The LINEOUT interface of the built-in codec on T507 produces pop noise during au
 
 The hardware wiring is shown below. PE13 is the amplifier control pin (PE15 in the software modification method refers to this PE13 because a jumper wire was used on PE15 during testing). The specific pin can be modified in the device tree.
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/22851183/1728437654952-ebc98a0b-135c-4867-821e-9aabc0c02048.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437654952_ebc98a0b_135c_4867_821e_9aabc0c02048.jpeg)
 
 Methods for both Linux and Android are provided, based on the following user documentation version; see the related patches and source files in the archive for details:
 
@@ -310,7 +310,7 @@ Find the codec device tree node and add a line so the driver can reference the G
 codec-gpio = <&pio PE 15 1 2 2 0>;
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437655186-0424541f-22e9-4220-917e-716220d9d3fb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437655186_0424541f_22e9_4220_917e_716220d9d3fb.png)
 
 #### Modifying the Driver
 
@@ -325,7 +325,7 @@ static struct gpio_config config;
 static struct gpio_config *io_config = &config;
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437655411-e4ebaf05-8fc4-46f5-90bc-0e485a7da3ef.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437655411_e4ebaf05_8fc4_46f5_90bc_0e485a7da3ef.png)
 
 ```text
 if (io_config->mul_sel)	
@@ -343,7 +343,7 @@ if (io_config->mul_sel)
 }
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437655639-47619606-bed0-424d-a12b-f0d70a933047.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437655639_47619606_bed0_424d_a12b_f0d70a933047.png)
 
 ```text
 of_get_named_gpio_flags(np, "codec-gpio", 0, (enum of_gpio_flags *)&config);
@@ -358,7 +358,7 @@ gpio_direction_output(io_config->gpio, io_config->data);
 }
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437655882-6b6a69b0-fb19-47ba-8020-610be0500f0f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-audio-interface/1728437655882_6b6a69b0_fb19_47ba_8020_610be0500f0f.png)
 
 ## 2. Test Method
 

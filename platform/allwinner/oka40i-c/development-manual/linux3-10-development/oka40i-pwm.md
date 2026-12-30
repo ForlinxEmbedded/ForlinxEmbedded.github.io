@@ -37,11 +37,11 @@ The configuration of PWM2 and PWM3 differs slightly from other PWMs and is descr
 
 Add `pwm2 = &pwm2` and `pwm3 = &pwm3` under `aliases`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371074336-0591836f-aa46-42b3-9a1a-26ac14ce8509.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371074336_0591836f_aa46_42b3_9a1a_26ac14ce8509.png)
 
 Find `pwm: pwm@01c23400`, change the PWM count (write however many PWMs there are), and add PWM2 and PWM3.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371074568-a0b3adb0-0493-4bd5-9965-d8982aaa7ebd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371074568_a0b3adb0_0493_4bd5_9965_d8982aaa7ebd.png)
 
 Add `pwm2: pwm2@01c23400` and `pwm3: pwm3@01c23400` after `pwm1: pwm1@01c23400`.
 
@@ -191,33 +191,33 @@ reg_active_width = <0x10>;
 
 Open `arch/arm/boot/dts/sun8iw11p1_pinctrl.dtsi` and add the following content.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371074837-b6e5fc74-ca17-4316-9494-593a12155eae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371074837_b6e5fc74_ca17_4316_9494_593a12155eae.png)
 
 Fex file modification: taking `sys_config1024x600.fex` as an example, make the following changes.
 
 Add the PWM2 and PWM3 enables.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371075098-b604c13f-1d97-4e2c-8465-b9f7d7d6e9ca.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371075098_b604c13f_1d97_4e2c_8465_b9f7d7d6e9ca.png)
 
 Disable the conflicting pin `uart7`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371075288-6891196e-e513-46e0-a029-a1be30ffe4b5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371075288_6891196e_e513_46e0_a029_a1be30ffe4b5.png)
 
 ## 2. Adding Other PWMs
 
 Adding one PWM channel is illustrated using PWM4 as an example; other channels are similar and this is for reference only.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371075502-74543af1-df67-497d-8833-3dea39e37626.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371075502_74543af1_df67_497d_8833_3dea39e37626.png)
 
 Enter the source path and open `arch/arm/boot/dts/sun8iw11p1_pwm1.dtsi`.
 
 Add `pwm4 = &pwm4;` under `aliases`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371075758-9421ec81-803c-4a8c-99c1-d0b3d413b5dd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371075758_9421ec81_803c_4a8c_99c1_d0b3d413b5dd.png)
 
 Find `pwm: pwm@01c23400`, change the PWM count, and add PWM4 as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371075980-d7c8d2e7-0f27-46bb-a5f3-c1dde82d10d4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371075980_d7c8d2e7_0f27_46bb_a5f3_c1dde82d10d4.png)
 
 Add `pwm4: pwm4@01c23400` after `pwm1: pwm1@01c23400`; it is present by default, as shown below. Follow the same pattern when adding other PWMs:
 
@@ -296,17 +296,17 @@ Modify the corresponding registers according to the PWM section of the manual.
 
 Open the configuration file to modify pin configuration, e.g. `sys_config1024x600.fex`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371076182-218928ff-a302-4bc6-8ac6-99e61a033b4a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371076182_218928ff_a302_4bc6_8ac6_99e61a033b4a.png)
 
 We select the I2C2 pins for PWM4: disable `twi2` and add the PWM4 pin.
 
 Set `twi2_used=0` in `sys_config*.fex` to disable `twi2`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371076440-1486b193-3b43-4617-aa64-37a4f72e7f7f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371076440_1486b193_3b43_4617_aa64_37a4f72e7f7f.png)
 
 And add PWM4:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719371076640-66fa62e0-2d0c-4427-a9b4-df8037d934b7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-pwm/1719371076640_66fa62e0_2d0c_4427_a9b4_df8037d934b7.png)
 
 After modification, compile the image and flash it.
 

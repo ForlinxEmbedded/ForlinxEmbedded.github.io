@@ -32,7 +32,7 @@ For a temporary change, press Space during the U-Boot countdown when the develop
 => printenv bootdelay
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781748693039-d531ea55-3f32-4d29-9e96-a8d170826625.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/uboot/okt153-s-modify-bootdelay-linux5-10-198/1781748693039_d531ea55_3f32_4d29_9e96_a8d170826625.png)
 
 You can see that `bootdelay` is 1 second.
 
@@ -44,13 +44,13 @@ For example, to change it to 3 seconds, run the following command:
 => printenv bootdelay
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781748961452-3140f415-77fe-452b-80f5-e1f3c69103fe.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/uboot/okt153-s-modify-bootdelay-linux5-10-198/1781748961452_3140f415_77fe_452b_80f5_e1f3c69103fe.png)
 
 You can see that `bootdelay` has been changed to 3 seconds.
 
 Reboot.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781749649360-b23d747c-5b30-42b0-9b8d-4cdbba4751e1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/uboot/okt153-s-modify-bootdelay-linux5-10-198/1781749649360_b23d747c_5b30_42b0_9b8d_4cdbba4751e1.png)
 
 - Note: this modification is temporary only! Reflashing the image will restore the bootdelay value baked into the image!!!
 
@@ -62,14 +62,14 @@ Enter the following file:
 vi OK153-linux-sdk/device/config/chips/t153/configs/okt153_emmc/buildroot/env.cfg
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781750135648-62444eb8-c49c-41c1-8193-610618571b21.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/uboot/okt153-s-modify-bootdelay-linux5-10-198/1781750135648_62444eb8_c49c_41c1_8193_610618571b21.png)
 
 The image currently defaults to 1 second; change it to 3 seconds.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781750253725-679cf4b3-63e9-42e0-a276-6a55ed29a01e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/uboot/okt153-s-modify-bootdelay-linux5-10-198/1781750253725_679cf4b3_63e9_42e0_a276_6a55ed29a01e.png)
 
 Return to the SDK directory and run `./build.sh` to rebuild, then `./build.sh pack` to package, and flash the image.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781751136843-9fb7e853-7b6c-46e1-b332-f4cf1233aac3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/uboot/okt153-s-modify-bootdelay-linux5-10-198/1781751136843_9fb7e853_7b6c_46e1_b332_f4cf1233aac3.png)
 
 You can see that `bootdelay` is now 3 seconds.

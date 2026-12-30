@@ -59,13 +59,13 @@ Example:
 
 Building `i2c-tools` individually
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721751706-ea342760-e839-468c-b4fe-71dd851bdde0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721751706_ea342760_e839_468c_b4fe_71dd851bdde0.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721751973-938bcf54-8705-4caf-bc15-02ea33eafb2f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721751973_938bcf54_8705_4caf_bc15_02ea33eafb2f.png)
 
 1. After compilation, the generated files appear in the target path, i.e. the newly created empty `target` directory.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721752174-ff7055d9-293a-49bb-81d0-0d650320a2ee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721752174_ff7055d9_293a_49bb_81d0_0d650320a2ee.png)
 
 ## II. Adapting NTFS and exFAT USB Drives
 
@@ -73,19 +73,19 @@ The kernel needs exFAT source support: extract `exfat.zip` from the attachment t
 
 Modify `linux-3.10/fs/Kconfig` by adding `source "fs/exfat/Kconfig"` under `source "fs/fat/Kconfig"`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721752407-908c30c7-1d26-4d83-8c2f-f77b0aa44516.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721752407_908c30c7_1d26_4d83_8c2f_f77b0aa44516.png)
 
 Modify `linux-3.10/fs/Makefile` by adding `obj-$(CONFIG_EXFAT_FS) += exfat/`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721752618-c2dba94c-cd6d-4125-9a77-00c96832f63c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721752618_c2dba94c_cd6d_4125_9a77_00c96832f63c.png)
 
 In menuconfig, select the option at the following path:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721752889-370883b9-17ab-4940-b8f0-9690a60d6622.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721752889_370883b9_17ab_4940_b8f0_9690a60d6622.png)
 
 Place `mount.sh` from the attachment into `buildroot-201611/target/user_rootfs_extra/etc/udev/` and modify `buildroot-201611/target/user_rootfs_extra/etc/udev/rules.d/90_storage.rules`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721753124-a34a63d7-4adb-4daa-9dce-7a3e4ebece52.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-file-system/1728721753124_a34a63d7_4adb_4daa_9dce_7a3e4ebece52.png)
 
 After modification, compile and package, flash the image, and insert an NTFS or exFAT USB drive; it mounts normally.
 

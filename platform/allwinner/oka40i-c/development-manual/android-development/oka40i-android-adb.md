@@ -30,7 +30,7 @@ ADB is a debugging tool on Android that makes it convenient to debug application
 
 After the board starts, connect the board's OTG port to a PC USB port with a data cable. Device Manager shows an Android device recognized; the actual display varies by OS, and Windows 10 is shown here.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475185081-f464c04f-6c84-4054-affb-be898221884e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-adb/1719475185081_f464c04f_6c84_4054_affb_be898221884e.png)
 
 **Windows operations:**
 
@@ -51,7 +51,7 @@ List of devices attached
 20080411        device
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475185394-74c35830-93b2-4a2e-aa67-4c779c91b511.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-adb/1719475185394_74c35830_93b2_4a2e_aa67_4c779c91b511.png)
 
 - Log in to the board shell with ADB
 
@@ -74,7 +74,7 @@ C:\Users\Administrator>
 
 You can see `hello.txt` under `C:\Users\Administrator` on the PC, containing the text `hello`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475185616-807b06f3-a0f8-44ad-b67e-63fb30644791.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-adb/1719475185616_807b06f3_a0f8_44ad_b67e_63fb30644791.png)
 
 - Upload a file from the PC to the board
 
@@ -103,10 +103,10 @@ If the ADB service starts but `adb devices` does not recognize the device, try t
 
 Open Device Manager and view the properties of the Android device.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719543212534-19d56b21-30c6-4187-b03d-435d99270961.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-adb/1719543212534_19d56b21_30c6_4187_b03d_435d99270961.png)
 
 In the Details tab, view the Hardware IDs property to get the VID; in the figure, `0x1f3a` is the device ID.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475186217-79915e75-176e-4103-b87f-54265b2c0ce7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-adb/1719475186217_79915e75_176e_4103_b87f_54265b2c0ce7.png)
 
 In `C:\Users\Administrator\.android` on the PC you can see the `adb_usb.ini` file; create one if it does not exist. Write `0x1f3a` into the file, and the device will be recognized.

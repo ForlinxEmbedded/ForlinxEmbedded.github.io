@@ -28,7 +28,7 @@ This document introduces how to use unused storage space on the OKT507-C develop
 
 A customer previously purchased 2+8 GB core boards and developed products based on that batch, with some finished units already sold. Later they purchased 2+32 GB core boards. Because development was originally based on 2+8 GB, flashing the previously built image onto the new boards leaves a large amount of space unused. The customer wants to use that space for their application.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721265856831-241e495f-867a-423d-b9fe-9c2635b9e545.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721265856831_241e495f_867a_423d_b9fe_9c2635b9e545.png)
 
 ## 2. Background
 
@@ -50,31 +50,31 @@ A two-step approach:
 
 Option 1: for products not yet sold
 
-Modify the partition: allocate the unused 26.7 GB to the file system. The original partition is 2 GB and the unused space is 26.7 GB, totaling 28.7 GB ![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721285704936-fb060547-31ae-44e3-b875-5c1ed980b48d.png)
+Modify the partition: allocate the unused 26.7 GB to the file system. The original partition is 2 GB and the unused space is 26.7 GB, totaling 28.7 GB ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721285704936_fb060547_31ae_44e3_b875_5c1ed980b48d.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721271648510-25eeefe6-6dfc-4068-be26-66a7daa8584a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721271648510_25eeefe6_6dfc_4068_be26_66a7daa8584a.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721271660457-1aa16ede-2c15-485f-b3a5-343cb9df693f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721271660457_1aa16ede_2c15_485f_b3a5_343cb9df693f.png)
 
 Because the sector count cannot be fractional, the trailing 0.8 MB was trimmed.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721286101179-556901a5-1397-4172-838c-b7e6bc8d69a3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721286101179_556901a5_1397_4172_838c_b7e6bc8d69a3.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721286170346-6c805685-5635-4bfd-b08d-0ae9088f2ba5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721286170346_6c805685_5635_4bfd_b08d_0ae9088f2ba5.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721286290610-d34f7e68-68b0-4921-8e3b-e6bc0528b2e2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721286290610_d34f7e68_68b0_4921_8e3b_e6bc0528b2e2.png)
 
 Symptom:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721271697199-71be85a2-98c4-4e6d-977f-4d5236a999aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721271697199_71be85a2_98c4_4e6d_977f_4d5236a999aa.png)
 
 The image built after modifying the partition size runs, but the debug serial console outputs an `EXT4-fs error` and the file system becomes read-only.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721271723590-c46bd6e2-fcf9-4902-a7ba-66e344686e06.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721271723590_c46bd6e2_fcf9_4902_a7ba_66e344686e06.png)
 
 Known constraint: the sector count cannot be fractional, and the partition size should preferably be an integer multiple of 16 MB.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721287031188-00730997-d2e7-4172-a732-b4d20fcac119.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721287031188_00730997_d2e7_4172_a732_b4d20fcac119.png)
 
 Finally, 28.5 GB of disk space was allocated to the file system.
 
@@ -88,7 +88,7 @@ Adjusting to 28.6 GB = 29286.4 MB does not satisfy the 16 MB multiple requiremen
 
 - 28.5 GB = 29184 MB, sector count = 59768832
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721288482635-963d941a-5f8a-4ce6-bdd2-433db858a18e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721288482635_963d941a_5f8a_4ce6_bdd2_433db858a18e.png)
 
 Conclusion: the sector count cannot be fractional; the partition size should be an integer multiple of 16 MB, and the file system partition must be accurate to one decimal place in GB.
 
@@ -96,7 +96,7 @@ Conclusion: the sector count cannot be fractional; the partition size should be 
 
 Option 2: for products already sold
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45414972/1721288937515-cc570e91-820e-4af5-bf2c-8bdc3f0c9d59.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/t507-linux-emmc-partition-issues/1721288937515_cc570e91_820e_4af5_bf2c_8bdc3f0c9d59.png)
 
 ```text
 #!/bin/bash

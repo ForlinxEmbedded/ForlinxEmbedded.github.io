@@ -89,7 +89,7 @@ vTaskDelete(NULL);
 
 This can be disabled directly in `menuconfig`.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1744862081086-05b24cb3-7189-411f-ab51-95f909db95b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744862081086_05b24cb3_7189_411f_ab51_95f909db95b9.png)
 
 ## Verification
 
@@ -115,23 +115,23 @@ For the complete set of changes, refer to the patch at the end of this section.
 
 From the driver, 3 Mbaud requires a 50 MHz clock source. According to the chip manual, `s_uart` and `uart` use different clock sources: `s_uart` uses the `apbs1` clock. Checking the source tree shows that `APBS1` has a 200 MHz source, which can be divided by 4 to obtain exactly 50 MHz, so this configuration is selected.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1744875344992-c5085ed3-2e66-4c60-8b24-f264cf995a47.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875344992_c5085ed3_2e66_4c60_8b24_f264cf995a47.png)
 
 File to modify: `bsp/drivers/clk/sunxi-ng/ccu-sun55iw6-r.c`
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1744875278119-ea017ac0-b066-4122-955c-fb676dcbb9e5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875278119_ea017ac0_b066_4122_955c_fb676dcbb9e5.png)
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1744875553567-8cbeef82-da22-4141-8a98-e9ee259c10f4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875553567_8cbeef82_da22_4141_8a98_e9ee259c10f4.png)
 
 File to modify: `bsp/configs/linux-5.10-origin/sun55iw6p1.dtsi`
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1744875203249-94b8a3ed-06d5-4440-8533-582322be9642.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875203249_94b8a3ed_06d5_4440_8533_582322be9642.png)
 
 ### Modifying the RTOS Test Application
 
 File to modify: `rtos/lichee/rtos-hal/hal/source/uart/hal_uart.c`
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1744875743357-bbad42e2-ef18-40fb-a87f-50dee4b8dfb6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1744875743357_bbad42e2_ef18_40fb_a87f_50dee4b8dfb6.png)
 
 ## Testing
 
@@ -165,7 +165,7 @@ After modifying, flash to the board and start the RISC-V core; the device sends 
 
 UART3 (`ttyAS3`) is used for this test, with PH4 and PH5 selected as pins. Connect through the P6 header during testing.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45415483/1748065546657-601c3779-761d-4109-91fd-18079b5a1d95.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok536-c/development-manual/ok536x-c-uart/1748065546657_601c3779_761d_4109_91fd_18079b5a1d95.png)
 
 ### Software Design
 

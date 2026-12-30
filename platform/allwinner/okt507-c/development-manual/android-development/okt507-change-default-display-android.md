@@ -29,7 +29,7 @@ This document introduces how to change the default desktop display on the OKT507
 
 The default screen-off timeout in Android can be modified in the source code as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553929114-f249a67d-6997-4073-bb5b-7b519e5c60a0.png) Open the configuration file `OKT507-android-source/android/frameworks/base/packages/SettingsProvider/res/values/defaults.xml` and change `60000` in the line `<integer name="def_screen_off_timeout">60000</integer>` to the desired screen-off time in milliseconds. Modify it according to your actual needs.
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-change-default-display-android/1719553929114_f249a67d_6997_4073_bb5b_7b519e5c60a0.png) Open the configuration file `OKT507-android-source/android/frameworks/base/packages/SettingsProvider/res/values/defaults.xml` and change `60000` in the line `<integer name="def_screen_off_timeout">60000</integer>` to the desired screen-off time in milliseconds. Modify it according to your actual needs.
 
 ## II. Removing the Navigation Bar and Status Bar
 
@@ -39,7 +39,7 @@ Open the configuration file `OKT507-android-source/android/frameworks/base/core/
 
 1. Remove the status bar: set the status bar height to 0.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45415483/1730444044913-5105827a-3b4e-427b-8a23-617fb648751e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-change-default-display-android/1730444044913_5105827a_3b4e_427b_8a23_617fb648751e.png)
 
 Modify the highlighted content in the figure and set `status_bar_height` to `0dp`.
 
@@ -47,10 +47,10 @@ After modification, the status bar cannot be pulled down with a gesture.
 
 2. Remove the navigation bar: set the navigation bar height to 0.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553929705-4a157505-4b3f-4e49-b1e2-68c292e26c7e.png) Set `navigation_bar_height` and `navigation_bar_height_landscape` in the XML to `0dp`.
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-change-default-display-android/1719553929705_4a157505_4b3f_4e49_b1e2_68c292e26c7e.png) Set `navigation_bar_height` and `navigation_bar_height_landscape` in the XML to `0dp`.
 
 ## III. Disabling the Default Mouse Right-Click Function
 
 In OKT507-Android, the default function of the right mouse button is Back. To disable it, refer to the method below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553930000-2eb4db0a-d4f0-4a33-a9c1-1fa8a791b8a1.png) Open `OKT507-android-source/android/frameworks/native/services/inputflinger/InputReader.cpp` in the OKT507 Android source code and comment out `result |= AMOTION_EVENT_BUTTON_BACK`.
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-change-default-display-android/1719553930000_2eb4db0a_d4f0_4a33_a9c1_1fa8a791b8a1.png) Open `OKT507-android-source/android/frameworks/native/services/inputflinger/InputReader.cpp` in the OKT507 Android source code and comment out `result |= AMOTION_EVENT_BUTTON_BACK`.

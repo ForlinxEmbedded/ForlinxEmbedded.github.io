@@ -32,7 +32,7 @@ Taking the eMMC version as an example, check `device/config/chips/t153/configs/o
 
 Find the touch chip registration information. You will see three touch chips registered under `twi3`, including driver calls, pin configuration, and touch range/resolution settings, for example:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1782201690390-0fd9ab6c-950d-4a82-ad51-78bf34cd38f9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-touch-interface-linux5-10-198/1782201690390_0fd9ab6c_950d_4a82_ad51_78bf34cd38f9.png)
 
 Three of these parameters are used for touch flipping:
 
@@ -52,7 +52,7 @@ If sliding horizontally changes the reported Y coordinate, or sliding vertically
 
 For example, in the figure below, the blue box shows the actual touch area, the dashed box shows the reported coordinate area, and the red and yellow lines are the central axes. If you touch along the central axis, sliding horizontally along the red line is reported as vertical motion along the red line, and sliding vertically along the yellow line is reported as horizontal motion along the yellow line, indicating that the X and Y axes are swapped.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1782201930675-09f9c491-4a24-4cbc-aec4-3c9bafed860b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-touch-interface-linux5-10-198/1782201930675_09f9c491_4a24_4cbc_aec4_3c9bafed860b.png)
 
 **Note:** touch coordinates can be read with the `evtest` tool. Run `evtest`, select the event number corresponding to the touch device, and read the touch coordinates. A Qt demo for viewing the touch trajectory is also provided to help observe the difference between the actual touch point and the reported position.
 
@@ -62,7 +62,7 @@ When debugging touch on your own display, you may encounter an incorrect touch r
 
 We modified touch rotation in the previous chapter. The device tree also contains touch range parameters: `touchscreen-size-x` and `touchscreen-size-y`, which set the X/Y resolution of the touch area. These parameters specify the touch panel dimensions, not the display resolution. For example, we have two 7-inch LCD panels, one 1024x600 and one 800x480; their display resolutions differ, but the panel size is the same, so both have a touch range resolution of 800x480.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45417194/1782207585047-18771b7c-e55e-4b90-a1be-2f9a0d497c3a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-touch-interface-linux5-10-198/1782207585047_18771b7c_e55e_4b90_a1be_2f9a0d497c3a.png)
 
 You can touch the screen and observe where touch takes effect to judge whether the touch range is correct. For example, use the `touch` program from the previous attachment to view the touch trajectory while sliding your finger from left to right and check how the offset changes. If the offset grows increasingly to the left, the configured value is too large; conversely, if it grows increasingly to the right, the configured value is too small.
 

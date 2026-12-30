@@ -43,7 +43,7 @@ OKT507-linux-sdk/kernel/linux-4.9/drivers/media/platform/sunxi-vin/modules/senso
 
 Open the device tree file `OKT507-C-Linux.dts` under `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/boot/dts/sunxi`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728436597946-f1fc984a-6708-4871-ac55-d3fc71ca01b1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-camera/1728436597946_f1fc984a_6708_4871_ac55_d3fc71ca01b1.png)
 
 Uncomment this line.
 
@@ -53,7 +53,7 @@ Open the `Makefile` in this path:
 
 OKT507-linux-sdk/kernel/linux-4.9/drivers/media/platform/sunxi-vin/modules/sensor
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728436598277-1c9d3c0a-0ab0-4ecf-9089-4c8829d11214.png) Uncomment this line.
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-camera/1728436598277_1c9d3c0a_0ab0_4ecf_9089_4c8829d11214.png) Uncomment this line.
 
 ## 2. Replacing the Test Application
 

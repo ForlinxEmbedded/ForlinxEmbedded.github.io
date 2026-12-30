@@ -28,7 +28,7 @@ Based on the OKT153-S R1 documentation, this document describes LVDS, LCD, and M
 
 U-Boot in the T153 SDK is not open source. When debugging a brand-new display, change the U-Boot panel selection to `none` mode.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1784104685077-05d54394-9c67-4157-a517-57c03457d046.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1784104685077_05d54394_9c67_4157_a517_57c03457d046.png)
 
 You can also modify the environment variables in `env.cfg` in the source tree.
 
@@ -38,7 +38,7 @@ eMMC version: `device/config/chips/t153/configs/okt153_emmc/buildroot/env.cfg`
 
 Modification:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1784105165151-10ad777e-3ae9-4998-a25e-a5195de6748d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1784105165151_10ad777e_3ae9_4998_a25e_a5195de6748d.png)
 
 Only after making these changes can you debug panel timings normally in the kernel. Once debugging is finished, if you want to
 
@@ -52,25 +52,25 @@ Enable `route_rgb0`:
 
 Device tree path: `bsp/configs/linux-5.10-origin/sun8iw22p1.dtsi`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785223043726-ec24b006-97aa-45e8-ac22-45de86ec34ef.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785223043726_ec24b006_97aa_45e8_ac22_45de86ec34ef.png)
 
 Enable `rgb0`:
 
 Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785223496091-bc200086-9482-41f4-abba-d4ced516c6f6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785223496091_bc200086_9482_41f4_abba_d4ced516c6f6.png)
 
 Enable `rgb_panel`:
 
 Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785223285418-167ac24b-515c-4198-b35e-f7baca409b4d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785223285418_167ac24b_515c_4198_b35e_f7baca409b4d.png)
 
 ## 2.2 Tuning Panel Timings
 
 Check the panel vendor's datasheet for the timing section; a screenshot is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1784105718638-8a59682e-b6f9-4994-93d2-67661aa4a1d0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1784105718638_8a59682e_b6f9_4994_93d2_67661aa4a1d0.png)
 
 Refer to the panel datasheet and write the following parameters in the **`rgb_timing0`** node of the device tree:
 
@@ -102,19 +102,19 @@ Enable `route_lvds0`:
 
 Device tree path: `bsp/configs/linux-5.10-origin/sun8iw22p1.dtsi`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785226207458-9f4022f5-da44-4f9e-b3c1-46f3e727a7f0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785226207458_9f4022f5_da44_4f9e_b3c1_46f3e727a7f0.png)
 
 Enable `lvds0`:
 
 Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785226453329-9ef3cafb-802c-4a26-abdc-ffc760d0d26d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785226453329_9ef3cafb_802c_4a26_abdc_ffc760d0d26d.png)
 
 Enable the `lvds_panel` node:
 
 Path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785226416270-7dcffc9a-b2fe-4fd2-99e5-51f54e1f92e2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785226416270_7dcffc9a_b2fe_4fd2_99e5_51f54e1f92e2.png)
 
 ## 3.2 LVDS Interface Mode Description
 
@@ -142,7 +142,7 @@ Search for these parameters in the panel datasheet; selecting the wrong one will
 
 Check the panel vendor's datasheet for the timing section; a screenshot is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785229034381-ccb60c33-2136-4f69-a663-ca9074424cb7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785229034381_ccb60c33_2136_4f69_a663_ca9074424cb7.png)
 
 Refer to the panel datasheet and write the following parameters in **`lvds_timing0`**:
 
@@ -170,25 +170,25 @@ Enable the **`route_dsi0`** node:
 
 Device tree path: `bsp/configs/linux-5.10-origin/sun8iw22p1.dtsi`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785232208796-9eef9353-bccf-465f-837c-d3e0d058f4b8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785232208796_9eef9353_bccf_465f_837c_d3e0d058f4b8.png)
 
 Enable the **`dsi0`** node:
 
 Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785232256703-8f62cb44-5d5f-447a-b799-c25a144dff46.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785232256703_8f62cb44_5d5f_447a_b799_c25a144dff46.png)
 
 Enable the **`panel_0@0`** node:
 
 Device tree path: `device/product/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts`
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785232373914-20685fb9-a7d3-418d-9c53-6d42afa5e174.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785232373914_20685fb9_a7d3_418d_9c53_6d42afa5e174.png)
 
 ## 4.2 Tuning Panel Timings
 
 Check the panel vendor's datasheet for the timing section; a screenshot is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785304990661-7af11231-1f65-433d-9586-40cc0c13b8bc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785304990661_7af11231_1f65_433d_9586_40cc0c13b8bc.png)
 
 Refer to the panel datasheet and write the following parameters in **`timing0`**:
 
@@ -279,7 +279,7 @@ panel-init-sequence = [
 ];
 ```
 
-As shown below: ![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1785374989431-dffef040-d62d-4c48-bd64-83ba4a66f795.png)
+As shown below: ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-display-adaptation-linux5-10-198/1785374989431_dffef040_d62d_4c48_bd64_83ba4a66f795.png)
 
 Of course, some panels do not need many initialization commands; simply send the following parameters in the initialization sequence:
 

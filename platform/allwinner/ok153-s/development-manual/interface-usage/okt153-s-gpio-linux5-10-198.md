@@ -32,11 +32,11 @@ First select a pin. This example uses PB0. Locate the device tree first:
 
 device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-Linux.dts
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1784188594002-f7189967-25b0-4eee-a404-e040e397be3e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-gpio-linux5-10-198/1784188594002_f7189967_25b0_4eee_a404_e040e397be3e.png)
 
 PB0 is occupied by `spi3`; disable `spi`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1784188918942-a731a99d-5c9a-414a-b18b-94fb787b4623.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-gpio-linux5-10-198/1784188918942_a731a99d_5c9a_414a_b18b_94fb787b4623.png)
 
 After making the change, perform a full build and package the image.
 

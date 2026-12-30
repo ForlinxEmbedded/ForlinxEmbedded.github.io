@@ -56,21 +56,21 @@ The compilation manual describes how to use the graphical configuration interfac
 
 **Note:** running `./build.sh menuconfig` directly on a freshly extracted source tree (or one whose build output has been cleaned) may produce an error. Build the kernel source once before modifying the configuration.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1740643376224-3d8c231b-ce59-4c84-b9fa-43b3227ad290.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/interface-usage/ok527-kernel-modification/1740643376224_3d8c231b_ce59_4c84_b9fa_43b3227ad290.png)
 
 The graphical configuration interface is shown above. The blue area at the top displays kernel information and the current menu hierarchy, the upper part of the white area describes control commands for navigating the interface, and the lower part lists the kernel configuration options to modify.
 
 Taking the Ethernet driver as an example, users unfamiliar with the kernel source tree can search directly for the corresponding option. As described at the top, press `/` to enter the search interface and type the keyword `gmac` (partial keywords also work and the search is case-insensitive, but symbols must be exact), then press Enter.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1740643463145-c4485749-a027-44b1-8dab-fc092358e759.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/interface-usage/ok527-kernel-modification/1740643463145_c4485749_a027_44b1_8dab_fc092358e759.png)
 
 The search results list all options containing the keyword. Use Page Up / Page Down to scroll pages, or the Up / Down arrow keys to scroll the screen.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1740643646101-2ee7e944-e87d-42ac-9efe-78df048615f1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/interface-usage/ok527-kernel-modification/1740643646101_2ee7e944_e87d_42ac_9efe_78df048615f1.png)
 
 As shown above, the `AW_GMAC` option is found in the search results and is built into the kernel by default. Press `1` to select its index and jump to the option.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45417194/1740644190714-5297a0d5-7dce-4241-9260-3503a5081694.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok527n-c/development-manual/interface-usage/ok527-kernel-modification/1740644190714_5297a0d5_7dce_4241_9260_3503a5081694.png)
 
 Press **Space** to change the option state. As described above, `<*>` means built into the kernel, `<M>` means built as a module, and `< >` means not built. Here you can enable or trim drivers. After modifying, use the Left / Right arrow keys to select `< Save >` at the bottom to save, then select `< Exit >`.
 

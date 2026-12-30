@@ -28,7 +28,7 @@ This document describes how to add NTFS and exFAT support for USB flash drives o
 
 1.1 In the `~OK62xx-linux-sdk` directory
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323688822-56091ecd-5c4e-40df-942f-0b977351ea3f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-ntfs-exfat-usb-support/1718323688822_56091ecd_5c4e_40df_942f_0b977351ea3f.png)
 
 ```text
 forlinx@ubuntu:~/62xx/OK62xx-linux-sdk$ . build.sh 
@@ -40,21 +40,21 @@ After entering the graphical configuration interface:
 
 File systems --->
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323689068-5361a478-0f3c-4080-b4ea-3546e6054383.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-ntfs-exfat-usb-support/1718323689068_5361a478_0f3c_4080_b4ea_3546e6054383.png)
 
 DOS/FAT/EXFAT/NT Filesystems --->
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323689369-b50aed1d-eb6e-485f-8d84-278550a05f38.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-ntfs-exfat-usb-support/1718323689369_b50aed1d_eb6e_485f_8d84_278550a05f38.png)
 
 Enable exFAT and NTFS format support.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323689673-94738ae2-6fb9-4917-8f97-49e6479f1500.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-ntfs-exfat-usb-support/1718323689673_94738ae2_6fb9_4917_8f97_49e6479f1500.png)
 
 Save and exit.
 
 Return to the parent directory and run `sudo ./build.sh kernel`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323689863-c6697577-c3fa-4396-b4d6-ba6f24dc1acf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/file-system/ok62xx-c-ntfs-exfat-usb-support/1718323689863_c6697577_c3fa_4396_b4d6_ba6f24dc1acf.png)
 
 Select `N`.
 

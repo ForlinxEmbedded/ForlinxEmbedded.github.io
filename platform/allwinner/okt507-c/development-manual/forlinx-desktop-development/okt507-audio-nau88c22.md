@@ -174,4 +174,4 @@ After modification, rebuild and package a new image file.
 
 ## II. Testing
 
-![](https://cdn.nlark.com/yuque/0/2026/png/28753519/1793785000305-375c7728-91ce-4615-814c-4c4072155274.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-audio-nau88c22/1793785000305_375c7728_91ce_4615_814c_4c4072155274.png)

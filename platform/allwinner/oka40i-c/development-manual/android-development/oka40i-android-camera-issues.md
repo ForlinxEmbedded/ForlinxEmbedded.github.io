@@ -36,7 +36,7 @@ The application source is in the attachment and can be built with Android Studio
 
 Extract the source to your PC, open Android Studio and select Open an Existing Project, then choose the extracted project folder. After opening, click File -- Setting to enter Settings, select Appearance & Behavior -- System Settings -- Android SDK on the left, choose Android 7.1.1 (Nougat) on the right, and click OK.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475214860-61eb9459-db09-4b6a-9bd2-7a8839cd43ec.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-camera-issues/1719475214860_61eb9459_db09_4b6a_9bd2_7a8839cd43ec.png)
 
 Then create and add the signature file according to the Build Manual.
 
@@ -48,9 +48,9 @@ Copy the APK to a USB drive and install it on the development board: go to Setti
 
 The preview and settings screens are shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475215106-29d4e48e-e879-4e64-bcd5-2ce65236250e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-camera-issues/1719475215106_29d4e48e_e879_4e64_bcd5_2ce65236250e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475215376-5bdd4340-a706-40f0-8fec-36bd68a366b1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-camera-issues/1719475215376_5bdd4340_a706_40f0_8fec_36bd68a366b1.png)
 
 In Settings you can choose which camera, resolution, and format to use for photos and video respectively, then take a photo or record video.
 

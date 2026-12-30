@@ -38,7 +38,7 @@ chip->phy_interface != PHY_INTERFACE_MODE_RMII &&
 chip->phy_interface != PHY_INTERFACE_MODE_MII) {
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472571056-e2595cd0-72e2-4a18-9920-59c4a2eb18a6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472571056_e2595cd0_72e2_4a18_9920_59c4a2eb18a6.png)
 
 ## Adding the Driver
 
@@ -46,7 +46,7 @@ Run `./build.sh menuconfig` in `OKA40i-linux-sdk/`.
 
 Allwinner BSP->Device Drivers->Gmac Drivers
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472571276-38eb384c-64ea-4aab-b70f-926a4f9beca9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472571276_38eb384c_64ea_4aab_b70f_926a4f9beca9.png)
 
 ## Pin Configuration
 
@@ -76,7 +76,7 @@ emac_pins_a: emac@0 {
         };
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472571593-eb7eba49-a4b6-4ad0-9647-1ed0759d91ef.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472571593_eb7eba49_a4b6_4ad0_9647_1ed0759d91ef.png)
 
 EMAC uses pins assigned to other functions, so **the original functions of those pins must be handled accordingly:**
 
@@ -84,7 +84,7 @@ Disable `&uart2`, `&twi3`, `&twi4`, `&btlpm`, `&sdc3`, `&usbc0`, and `&csi0`.
 
 Comment out the `led5` configuration section.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719473409198-00bd1d34-2a21-4f9c-a2d9-95ed5ce33f03.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719473409198_00bd1d34_2a21_4f9c_a2d9_95ed5ce33f03.png)
 
 2. Points to note for GMAC modification
 
@@ -149,13 +149,13 @@ cd OKA40i-linux-sdk/device/config/chips/a40i_h/configs/OKA40i-C
 
 Check with `ls -al board.dts`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472572100-a39525aa-d0cd-48a0-8cc2-cf4ceadd54f8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472572100_a39525aa_d0cd_48a0_8cc2_cf4ceadd54f8.png)
 
 If it does not point to the modified device tree, run `ln -snf linux-5.10/board-lcd1024x600.dts board.dts` to change the link.
 
 1. The node exists, but `No such device` is reported when bringing it up.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719472572355-9a937d25-6b6f-40a1-a476-17bcbe8e783e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux5-10-development/oka40i-linux5-10-ethernet-interface/1719472572355_9a937d25_6b6f_40a1_a476_17bcbe8e783e.png)
 
 Check the hardware soldering; if hardware can be ruled out, check for pin conflicts. Because EMAC has been moved to a different pin group, the original functions of those pins must be handled accordingly.
 

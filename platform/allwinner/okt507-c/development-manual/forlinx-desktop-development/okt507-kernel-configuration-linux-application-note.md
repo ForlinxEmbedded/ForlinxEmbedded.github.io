@@ -34,32 +34,32 @@ To use menuconfig for graphical configuration, follow these steps:
 
 1. First refer to the Build Manual to install the build environment and source code, and perform a full build of the factory source code;
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969318239-e0f53737-3dfd-439e-95e2-7e6397b0902e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969318239_e0f53737_3dfd_439e_95e2_7e6397b0902e.png)
 
 1. After the full build succeeds, a hidden `.config` file is generated in `OKT507-linux-sdk/kernel/linux-4.9`; view it with `# ls -a`. (At this point `.config` is generated during compilation by loading the factory kernel configuration file `sun50iw9p1smp_longan_defconfig` from `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/`.)
 
 2. Next, use menuconfig for graphical configuration.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969318522-1de5185d-e356-479c-83ce-811b4809180f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969318522_1de5185d_e356_479c_83ce_811b4809180f.png)
 
 1. Configuring USB Modem (CDC ACM) support is used as an example:
 
 Select Device Drivers
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969318784-ed7ea6ac-d756-43e3-b200-3bdb7647fac0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969318784_ed7ea6ac_d756_43e3_b200_3bdb7647fac0.png)
 
 Press Enter to enter the next directory level.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969319135-2a9ddeb6-4798-44ce-8d9f-7e9e91db4424.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969319135_2a9ddeb6_4798_44ce_8d9f_7e9e91db4424.png)
 
 Press the spacebar to change the icon in the brackets. Select USB support and press the spacebar to enter the next directory level.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969319486-b42bcbca-0145-46a6-ad98-a7a69728977a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969319486_b42bcbca_0145_46a6_ad98_a7a69728977a.png)
 
 Find USB Modem (CDC ACM) support and set the icon in its brackets to `[*]`.
 
 1. Select save to save the file as `.config`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719969319820-1aceccbf-7ccb-4e4e-bde1-83a7b948d084.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-kernel-configuration-linux-application-note/1719969319820_1aceccbf_7ccb_4e4e_bde1_83a7b948d084.png)
 
 1. Back up `.config` as `sun50iw9p1smp_longan_defconfig`, copy it to `OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/` to replace the original file of the same name. The `sun50iw9p1smp_longan_defconfig` is now your custom configuration file.

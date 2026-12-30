@@ -36,15 +36,15 @@ Path: `/OKT507-android-source/longan/kernel/linux-4.9/drivers/net/ethernet/allwi
 
 · Add header files.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553943247-bd34d6e6-a932-4d34-ac2b-3670a04c2bc9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553943247_bd34d6e6_a932_4d34_ac2b_3670a04c2bc9.png)
 
 · Modify the random MAC generation section: copy the `geth_check_addr` function, rename the two functions to `geth_check_addr0` and `geth_check_addr1`, and modify them as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553943475-dfab0065-6f7b-4a88-a0f6-dfde4ccb93fb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553943475_dfab0065_6f7b_4a88_a0f6_dfde4ccb93fb.png)
 
 · Add 0 and 1 here respectively.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553943752-f2538f35-6975-4e46-b4f9-2cff35d1e21f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553943752_f2538f35_6975_4e46_b4f9_2cff35d1e21f.png)
 
 ## 2. Modifying `etherdevice.h`
 
@@ -52,7 +52,7 @@ Path: `/OKT507-android-source/longan/kernel/linux-4.9/include/linux/etherdevice.
 
 · Add header files.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553944006-0b42797b-770a-4ca3-897e-b316685087dc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553944006_0b42797b_770a_4ca3_897e_b316685087dc.png)
 
 · The path at the arrow is an absolute path and must be adjusted to your actual situation.
 
@@ -112,20 +112,20 @@ Path: `OKT507-android-source/android/frameworks/base/telephony/java/android/tele
 
 · Add the following configuration:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553944220-ab4c13ff-7035-4bc8-939a-daad1afe64f0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553944220_ab4c13ff_7035_4bc8_939a_daad1afe64f0.png)
 
 Save, then compile according to the Build Manual and flash the development board.
 
 ## 2. How to View
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553944758-f7134e09-67c7-4c8d-b0ec-6faca7eaa572.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553944758_f7134e09_67c7_4c8d_b0ec_6faca7eaa572.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553945185-25f23b87-2186-4f47-a79f-922f005e30cb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553945185_25f23b87_2186_4f47_a79f_922f005e30cb.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553945635-52c1c6c8-f30c-425f-a288-fdf4fba6425e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553945635_52c1c6c8_f30c_425f_a288_fdf4fba6425e.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553946090-2dccdd91-7571-4da9-b22a-478438d38efc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553946090_2dccdd91_7571_4da9_b22a_478438d38efc.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553946449-ab8aa333-e238-42f1-a7a4-87ba5d9f3645.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553946449_ab8aa333_e238_42f1_a7a4_87ba5d9f3645.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719553946885-8b09db67-eea0-40e3-b7b9-051d0634950b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-ethernet-android-application-note/1719553946885_8b09db67_eea0_40e3_b7b9_051d0634950b.png)

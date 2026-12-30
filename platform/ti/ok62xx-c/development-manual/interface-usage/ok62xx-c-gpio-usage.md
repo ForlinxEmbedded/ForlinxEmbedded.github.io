@@ -28,7 +28,7 @@ Refer to the CPU manual `SPRSP58_AM62x_DS_AI_2_16_2022`,
 
 section **6.3.10 GPIO**, which states the following:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323649128-0996141c-6275-4821-af99-f255c1001f3f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323649128_0996141c_6275_4821_af99_f255c1001f3f.png)
 
 The GPIO signals of 6254 are divided into two main groups:
 
@@ -36,13 +36,13 @@ MAIN Domain and MCU Domain.
 
 The MAIN Domain contains the A-core GPIOs, with two groups: GPIO0 (92 pins) and GPIO1 (52 pins).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323649325-2797483e-3acf-4b82-ba1c-c1c3d8a0b4c0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323649325_2797483e_3acf_4b82_ba1c_c1c3d8a0b4c0.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323649524-e1df9779-0dfc-432c-a2bd-2a4b73297be1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323649524_e1df9779_0dfc_432c_a2bd_2a4b73297be1.png)
 
 The MCU Domain contains the M-core GPIOs, with one group: GPIO0 (24 pins).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323649799-2bb202f2-9d94-464c-b35a-063f969b6bae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323649799_2bb202f2_9d94_464c_b35a_063f969b6bae.png)
 
 **6.2 Pin Attributes**
 
@@ -50,7 +50,7 @@ Describes the PADCONFIG register name and address that control each pin, as well
 
 For example, pin B13 is named `SPI0_D0`, its register is `PADCONFIG112` at address `0x000F41C0`, and its multiplexed functions are listed below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323650007-081e7093-1c29-41ec-9a89-374ddbda0159.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323650007_081e7093_1c29_41ec_9a89_374ddbda0159.png)
 
 Use `devmem2` to check the PAD register value.
 
@@ -65,17 +65,17 @@ For detailed information about PAD registers, refer to the CPU manual AM62x,
 
 **5.1.2.3 Pad Configuration Register Functional Description**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323650222-fdcf29ac-ad70-43b7-a801-82023f8d6728.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323650222_fdcf29ac_ad70_43b7_a801_82023f8d6728.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323650545-2e6a9330-376c-4abf-853d-07ad32718ab5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323650545_2e6a9330_376c_4abf_853d_07ad32718ab5.png)
 
 ### 1.2 Device Tree Configuration
 
 arch/arm64/boot/dts/ti/OK62xx.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323650810-83892583-bf03-4e9f-a6b8-e80c2fc48395.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323650810_83892583_bf03_4e9f_a6b8_e80c2fc48395.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323651027-e190d6be-3413-43fe-8680-24cf2c8bb703.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323651027_e190d6be_3413_43fe_8680_24cf2c8bb703.png)
 
 Check GPIO usage in Linux:
 
@@ -101,7 +101,7 @@ gpio-138 (                    |fixed-regulator-rgb ) out lo
 
 Check the base addresses of the GPIO groups in `arch/arm64/boot/dts/ti/k3-am62-main.dtsi`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323651211-a3e3e749-e74a-4a09-bac3-497da31c1b46.png) The base address of the A-core GPIO0 group is `600000`.
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323651211_a3e3e749_e74a_4a09_bac3_497da31c1b46.png) The base address of the A-core GPIO0 group is `600000`.
 
 As shown above, the sequence is arranged as follows: `gpiochip0` corresponds to M-core GPIO, `gpiochip1` corresponds to A-core GPIO group 0,
 
@@ -147,9 +147,9 @@ Use `/sys/class/gpio`. Note that with this method you do not need to configure a
 
 The following configures the `gpmc_ad15` pin as a GPIO:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323651402-383112d1-6b79-4952-99de-ae00fa3c6a58.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323651402_383112d1_6b79_4952_99de_ae00fa3c6a58.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323651596-d50431ee-1bcf-42c6-b2e4-f0405a9e756f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpio-usage/1718323651596_d50431ee_1bcf_42c6_b2e4_f0405a9e756f.png)
 
 After rebuilding the kernel, replace the corresponding device trees (54, 31, 32).
 

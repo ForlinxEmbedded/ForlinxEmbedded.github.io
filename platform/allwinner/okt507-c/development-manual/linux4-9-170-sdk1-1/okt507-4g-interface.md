@@ -34,7 +34,7 @@ This document introduces the 4G interface on the OKT507-C development board; use
 vi OKT507-linux-sdk/kernel/linux-4.9/drivers/usb/serial/option.c
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725419408883-dd182550-b201-45ed-b7f6-8d4113e1b055.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-4g-interface/1725419408883_dd182550_b201_45ed_b7f6_8d4113e1b055.png)
 
 ### 2) Adding RNDIS Support
 
@@ -42,13 +42,13 @@ vi OKT507-linux-sdk/kernel/linux-4.9/drivers/usb/serial/option.c
 vi OKT507-linux-sdk/kernel/linux-4.9/drivers/usb/serial/option.c
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725419409248-d1df0f1c-f3ed-42ec-9012-f1ad173f6cdc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-4g-interface/1725419409248_d1df0f1c_f3ed_42ec_9012_f1ad173f6cdc.png)
 
 ```text
 vi OKT507-linux-sdk/kernel/linux-4.9/arch/arm64/configs/sun50iw9p1smp_longan_defconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725419409487-809d4788-d2fe-4de4-bce6-a48cd7512fbd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-4g-interface/1725419409487_809d4788_d2fe_4de4_bce6_a48cd7512fbd.png)
 
 ## 2. Modifying the Dial-Up Program
 
@@ -60,7 +60,7 @@ Modify the dial-up script:
 vi OKT507-linux-sdk/platform/framework/auto/rootfs/usr/bin/ec20.sh
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725419409724-afb2c32f-637c-4622-b589-63fba39f784a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-4g-interface/1725419409724_afb2c32f_637c_4622_b589_63fba39f784a.png)
 
 Test following the EC20 test steps in section 4.20.2 of the User Manual.
 

@@ -34,11 +34,11 @@ Changing the UART baud rate to 1000000 is used as an example below.
 
 Allwinner lists the mapping between clock and UART baud rate in the UART driver; to use a specific baud rate, a corresponding clock is required. The driver is `lichee/linux-3.10/drivers/tty/serial/sunxi-uart.c`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719622333045-a591012d-223d-4066-9db0-9fe024736aaf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-uart-interface/1719622333045_a591012d_223d_4066_9db0_9fe024736aaf.png)
 
 According to the driver, you can modify the APB2 clock to control the supported UART baud rates. The following table lists values confirmed to work by testing only the APB2 clock modification (380400 could not be tested due to the test tool).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719622555798-0a1a585d-0eaa-4a3c-b049-745dbeebcaa9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-uart-interface/1719622555798_0a1a585d_0eaa_4a3c_b049_745dbeebcaa9.png)
 
 To use a 1 Mbaud rate, set the APB2 clock to `31578947` or `46153846`.
 
@@ -48,13 +48,13 @@ Open the clock device tree file: `lichee/linux-3.10/arch/arm/boot/dts/sun8iw11p1
 
 Change the parent clock of APB2 to `clk_pll_periph0x2` and set the clock frequency to `46153846`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719622333248-7570379e-8698-4954-99db-a0a2240888c8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-uart-interface/1719622333248_7570379e_8698_4954_99db_a0a2240888c8.png)
 
 Rebuild and flash the image, then test the UART with the baud rate set to 1000000.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719622333484-2d395882-ed9c-43a1-be5d-dab0f0965d08.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-uart-interface/1719622333484_2d395882_ed9c_43a1_be5d_dab0f0965d08.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719622333709-a09e1d34-d879-4c52-886f-9cf078859324.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-uart-interface/1719622333709_a09e1d34_d879_4c52_886f_9cf078859324.png)
 
 Notes:
 
@@ -62,4 +62,4 @@ APB2 also supplies the clock for I2C; after modification, verify whether it affe
 
 For higher baud rates, the parent clock of APB2 may not be able to supply the required APB2 frequency, so you need to select a different parent clock, as shown in the figure below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719622333927-d7c67d61-4467-4a9d-af9c-482dd9ca2758.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-uart-interface/1719622333927_d7c67d61_4467_4a9d_af9c_482dd9ca2758.png)

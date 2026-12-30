@@ -35,11 +35,11 @@ First locate the directory containing the file system in the `OKT507-desktop-rel
 
 OKT507-desktop-release/ubuntu
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722675391-02b57c36-33c8-46fe-b829-29ff4ec02e82.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722675391_02b57c36_33c8_46fe_b829_29ff4ec02e82.png)
 
 After extraction, you can see the file system directory `OKT507-linux-ubuntu`; entering it shows the following folders:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722675642-5b213b94-fc42-41d9-bd2a-8f46d4e64d9f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722675642_5b213b94_fc42_41d9_bd2a_8f46d4e64d9f.png)
 
 ## 2. Installing QEMU
 
@@ -67,7 +67,7 @@ sudo apt-get install qemu-user-static
 sudo cp /usr/bin/qemu-arm-static usr/bin/
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722675844-df03eeed-52ea-4622-a7d5-c02b117af380.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722675844_df03eeed_52ea_4622_a7d5_c02b117af380.png)
 
 2) Copy the PC host's DNS configuration, since the network will be needed when installing programs:
 
@@ -75,7 +75,7 @@ sudo cp /usr/bin/qemu-arm-static usr/bin/
 sudo cp -b /etc/resolv.conf  etc/resolv.conf
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722676065-1bf9c6d1-4a15-44a8-9d17-b2261724a729.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722676065_1bf9c6d1_4a15_44a8_9d17_b2261724a729.png)
 
 3) Modify the download sources.
 
@@ -90,7 +90,7 @@ deb http://ports.ubuntu.com/ubuntu-ports/ xenial main universe
 deb-src http://ports.ubuntu.com/ubuntu-ports/ xenial main universe
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722676330-f7712601-036e-43be-93ab-1caf1a99ee02.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722676330_f7712601_036e_43be_93ab_1caf1a99ee02.png)
 
 ## 4. Mounting the File System
 
@@ -112,7 +112,7 @@ Run the `ch-mount.sh` script with the `-m` parameter; a successful mount is show
 sudo ./ch-mount.sh -m ./
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722676614-8c449f8a-75a2-4546-a6d0-97db572936f9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722676614_8c449f8a_75a2_4546_a6d0_97db572936f9.png)
 
 ## 5. Installing Software
 
@@ -136,13 +136,13 @@ chmod 777 /tmp
 
 At this point you can install the required software with `apt-get` as needed. Here we install the `minicom` serial test tool, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722676859-67e3c800-7095-40a8-9964-d7ce1d4f85a0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722676859_67e3c800_7095_40a8_9964_d7ce1d4f85a0.png)
 
 3) After installation, enter `exit` to leave QEMU.
 
 4) Run `ch-mount.sh` with the `-u` parameter to unmount the file system; a successful unmount prints the following:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722677088-28083c99-e238-4fd5-9202-106f5748898b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722677088_28083c99_e238_4fd5_9202_106f5748898b.png)
 
 **Note: Exiting with `exit` only leaves the QEMU emulator; it does not unmount the file system. Be sure to run the script to unmount it.**
 
@@ -160,25 +160,25 @@ sudo tar -cvzf OKT507-linux-ubuntu.tar.gz ./*
 sudo chmod a+w OKT507-linux-ubuntu.tar.gz
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722677325-48868a31-e627-4263-8e76-862537675162.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722677325_48868a31_e627_4263_8e76_862537675162.png)
 
 3) Replace the old file system archive in the parent directory with the newly created archive.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722677531-72960903-7cbd-4b16-9866-7c886c98e2aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722677531_72960903_7cbd_4b16_9866_7c886c98e2aa.png)
 
 4) Rebuild and package to generate a new image and flash it to the development board.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722677853-68b39b43-366e-43fc-8f3d-373b5b7ca33d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722677853_68b39b43_366e_43fc_8f3d_373b5b7ca33d.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722678205-6aa28c8e-ff38-434f-8a67-6968d492e9b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722678205_6aa28c8e_ff38_434f_8a67_6968d492e9b4.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722678574-030b15d6-41c1-4473-9592-1a3e2d7cc5bf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722678574_030b15d6_41c1_4473_9592_1a3e2d7cc5bf.png)
 
 ## 7. Test Method
 
 After flashing to the board, start `minicom` in the terminal to verify that it was installed, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722678845-8e0c25dd-4c02-4594-bad2-91df717542f4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722678845_8e0c25dd_4c02_4594_bad2_91df717542f4.png)
 
 As shown in the red box above, `minicom` was launched from the terminal, confirming that it was installed successfully in QEMU. This completes Ubuntu file system customization. With this method you can customize a file system to your needs, install required software, or uninstall factory software you do not need in the same way, reducing workload and facilitating mass production.
 
@@ -190,19 +190,19 @@ Trimming the file system means uninstalling pre-installed software to free up st
 
 1.1 Enter `dpkg --list` and press Enter; the terminal outputs the list of all software installed on your system.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722679145-dd38a7fc-e968-4cf5-8253-619626293e4d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722679145_dd38a7fc_e968_4cf5_8253_619626293e4d.png)
 
 1.2 Find the name of the software to uninstall in the terminal; the list is sorted alphabetically.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722679462-6d345d1d-0da1-40dd-95a2-1ad2b2c8fb24.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722679462_6d345d1d_0da1_40dd_95a2_1ad2b2c8fb24.png)
 
 1.3 Use `apt-get remove` to uninstall unneeded software as required. Firefox, Git, and QtCreate are used as examples below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722679792-07bd375b-cb5e-4511-a458-e7296da4e681.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722679792_07bd375b_cb5e_4511_a458_e7296da4e681.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722680045-6b67f3bc-15a1-41c2-91e7-3065b8689922.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722680045_6b67f3bc_15a1_41c2_91e7_3065b8689922.png)
 
-​![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722680265-ca850da5-77fc-4ede-b44b-c90a57b3a1dd.png)
+​![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722680265_ca850da5_77fc_4ede_b44b_c90a57b3a1dd.png)
 
 Users may uninstall software according to their needs; the example only demonstrates removing unneeded software and tools. The test audio files and test programs included in the file system can also be deleted to free up storage space.
 
@@ -212,6 +212,6 @@ Users may uninstall software according to their needs; the example only demonstr
 
 After flashing the compiled image to the development board, run `df -h` to check file system disk usage; you will see that the trimmed file system has freed up storage space, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728722680518-1da078e0-634b-4057-95a6-7214a723a123.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-file-system-interface-forlinx-desktop/1728722680518_1da078e0_634b_4057_95a6_7214a723a123.png)
 
 ## Attachments

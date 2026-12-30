@@ -38,7 +38,7 @@ kernel/linux-4.9/arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi
 
 Display parameter adjustment mainly consists of two parts; one is `disp: disp@01000000`, as shown in the figure:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815253387-3a25bd2e-ec75-426b-bdca-cd0592d8de61.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815253387_3a25bd2e_ec75_426b_bdca_cd0592d8de61.png)
 
 This part defines the display mode, screen type, and resolution.
 
@@ -52,7 +52,7 @@ Their definitions and comments are as follows:
 
 kernel/linux-4.9/include/video/sunxi_display2.h
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815253637-411e8629-cde1-4fcb-899f-0ef57673f3a2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815253637_411e8629_cde1_4fcb_899f_0ef57673f3a2.png)
 
 Our default setting is 3 (dual-screen different display), with LCD 1024x600 and HDMI 1920x1080p showing different content. Customers can choose according to their needs.
 
@@ -73,19 +73,19 @@ Different values correspond to different panels; LCD and LVDS use the same value
 
 kernel/linux-4.9/drivers/video/fbdev/sunxi/disp2/disp/dev_disp.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815253848-cbae022c-7831-42bf-ac6d-41dacde0bd59.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815253848_cbae022c_7831_42bf_ac6d_41dacde0bd59.png)
 
 kernel/linux-4.9/include/video/sunxi_display2.h
 
 The enumeration is defined as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815254053-f51a840b-2517-41cf-81d3-ae6e46a2fd59.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815254053_f51a840b_2517_41cf_81d3_ae6e46a2fd59.png)
 
 - **`output_mode`: Output Mode**
 
 For HDMI 1080p60, select 10, i.e. `0xa` below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815254231-ff4ef097-f503-4e11-981f-70eb9ace197b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815254231_ff4ef097_f503_4e11_981f_70eb9ace197b.png)
 
 You can select the corresponding value based on your display panel.
 
@@ -104,7 +104,7 @@ screenx_output_aspect_ratio
 
 These parameters are specific to HDMI; their functions can be understood directly from the comments above `disp`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815254424-fc9ec8df-fc8a-4c81-8afd-96abb7c3cbaa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815254424_fc9ec8df_fc8a_4c81_8afd_96abb7c3cbaa.png)
 
 Controlled by screen0 or screen1 to determine which display they apply to; by default they apply to screen1.
 
@@ -118,7 +118,7 @@ Controlled by screen0 or screen1 to determine which display they apply to; by de
 
 Its enumeration is defined in `kernel/linux-4.9/include/video/sunxi_display2.h`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815254699-ff696a00-a45b-4397-bfa3-c93596dc771a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815254699_ff696a00_a45b_4397_bfa3_c93596dc771a.png)
 
 ```text
 fb0_width		width of the screen0 resolution
@@ -132,7 +132,7 @@ The above parameters are processed in the driver, for example:
 
 kernel/linux-4.9/drivers/video/fbdev/sunxi/disp2/disp/dev_fb.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815254915-08270f0c-c67b-4abf-89d2-b7172fadf4b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815254915_08270f0c_c67b_4abf_89d2_b7172fadf4b9.png)
 
 In addition to `disp: disp@01000000`, display parameters can be adjusted under `lcd0: lcd0@01c0c000`.
 
@@ -384,7 +384,7 @@ export QT_QPA_EGLFS_ROTATION=90
 
 Note: `QT_QPA_EGLFS_ROTATION=90` rotates the desktop 90 degrees clockwise; set the angle according to your actual needs. Available angles are: 90°, 180°, 270°, 360° clockwise, and -90°, -180°, -270°, -360° counterclockwise.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815255306-021bf20e-edc2-4e1d-aa40-f7e7735c78b2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815255306_021bf20e_edc2_4e1d_aa40_f7e7735c78b2.png)
 
 ## 4. Touch Rotation
 
@@ -397,7 +397,7 @@ vim platform/framework/auto/rootfs/etc/profile.d/env.sh
 export QT_QPA_EVDEV_TOUCHSCREEN_PARAMETERS=/dev/input/event1:rotate=90
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719815255711-bf46d4e6-78be-4084-9048-c3fbb6174273.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-display-interface/1719815255711_bf46d4e6_78be_4084_9048_c3fbb6174273.png)
 
 Note: This touch rotation method applies only to capacitive panels. In `QT_QPA_EVDEV_TOUCHSCREEN_PARAMETERS=/dev/input/event1:rotate=90`, `/dev/input/event1` is the device node of your touch panel; each panel has a different node, which can be checked after the board boots by running `ls` in `/dev/input/`. `rotate=90` rotates the whole touch surface by 90 degrees; set the angle according to your actual needs. Available angles are: 90°, 180°, 270°, 360° clockwise, and -90°, -180°, -270°, -360° counterclockwise. Additional parameters are described below:
 

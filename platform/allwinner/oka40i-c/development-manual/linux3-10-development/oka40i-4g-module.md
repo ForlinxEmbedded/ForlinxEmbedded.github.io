@@ -29,7 +29,7 @@ This document introduces the 4G interface on the OKA40i-C development board; use
 
 First obtain the module's VID and PID, either from the module datasheet or by plugging it into the board and running `lsusb`. With the VID and PID, add the following code at line 1274 of `lichee/linux-3.10/drivers/usb/serial/option.c`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728713177870-4a2f3517-b54b-49da-aebc-94cae723e7dd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-4g-module/1728713177870_4a2f3517_b54b_49da_aebc_94cae723e7dd.png)
 
 Compile and package, then extract the provided `quectel-CM.zip` onto the board to establish a dial-up connection.
 

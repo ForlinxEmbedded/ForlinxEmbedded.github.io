@@ -28,11 +28,11 @@ This document introduces camera troubleshooting on the OKA40i-C development boar
 
 Some OV5640 cameras show abnormal preview image colors. The driver needs to be modified; the color difference before and after modification is shown in the figure below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721090194-80a23f90-676d-4e78-8985-c384eec78db0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-camera-issues/1728721090194_80a23f90_676d_4e78_8985_c384eec78db0.png)
 
 ## Modifying the Kernel Driver
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728721090538-0a1c7a42-2c3e-496a-a8ce-f6f387aeb855.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-camera-issues/1728721090538_0a1c7a42_2c3e_496a_a8ce_f6f387aeb855.png)
 
 After modifying according to the figure, run `./build.sh -m kernel` in the `lichee` directory to compile the kernel, and `./build.sh pack` to repackage the image.
 

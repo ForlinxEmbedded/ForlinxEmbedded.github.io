@@ -32,7 +32,7 @@ This section uses a touch chip as an example to describe how to adapt the I2C in
 
 An OKT153-S development board is used with a Forlinx 10.1-inch LVDS display and a GT928 touch chip.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1786672214167-3c71081f-c607-4793-a4b4-c7dc91b1243f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-i2c-adaptation-linux5-10-198/1786672214167_3c71081f_c607_4793_a4b4_c7dc91b1243f.png)
 
 As shown above, `twi3` is used, corresponding to pins PE7 and PE6. The GT928 address is `0x14`; including the read/write bit gives `0x5d`, but Linux addresses generally exclude the read/write bit.
 
@@ -48,7 +48,7 @@ Command:
 $ ./build.sh menuconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1786672590212-10ff2627-c486-4bef-a86c-7062cef28845.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-i2c-adaptation-linux5-10-198/1786672590212_10ff2627_c486_4bef_a86c_7062cef28845.png)
 
 ## TWI Device Tree Configuration
 
@@ -56,7 +56,7 @@ Path: `device/config/chips/t153/configs/okt153_emmc/linux-5.10-origin/OKT153-S-L
 
 First check the pin configuration:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1786673094318-b0e21004-e3bc-4838-81b1-3738a3ca338c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-i2c-adaptation-linux5-10-198/1786673094318_b0e21004_e3bc_4838_81b1_3738a3ca338c.png)
 
 The configuration here is correct. If you use other pins that can be multiplexed to `twi3`, change them to your own pins.
 
@@ -87,7 +87,7 @@ Command:
 ./build.sh menuconfig
 ```
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45533488/1786673622576-3b773223-0b7b-452e-9b39-ce4c5896bee3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/interface-usage/okt153-s-i2c-adaptation-linux5-10-198/1786673622576_3b773223_0b7b_452e_9b39_ce4c5896bee3.png)
 
 Also select `*` (built-in), then save and exit.
 

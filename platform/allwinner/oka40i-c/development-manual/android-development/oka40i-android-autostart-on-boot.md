@@ -30,7 +30,7 @@ Some customers want their own app to run at boot without showing the launcher; f
 
 Enter `packages/apps/Launcher3` in the Android source code and open `AndroidManifest.xml`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719475208977-3b6b08d8-ff94-4c87-8edd-c0c6a2527567.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/android-development/oka40i-android-autostart-on-boot/1719475208977_3b6b08d8_ff94_4c87_8edd_c0c6a2527567.png)
 
 Delete the line `<category android:name="android.intent.category.HOME" />` to disable Launcher3 as the home screen.
 

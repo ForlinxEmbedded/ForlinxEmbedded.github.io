@@ -48,7 +48,7 @@ Note: the logo resolution must not exceed the LVDS panel resolution, and a black
 
 In this example, a 1280x800 image was created with Windows Paint. PNG format is recommended; if the image is in another format, convert it to PNG before performing the following steps (`mylogo.png`).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323698655-5aa65322-eb2e-462c-aac5-1c3d147227b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-display-usage/1718323698655_5aa65322_eb2e_462c_aac5_1c3d147227b9.png)
 
 Place the image anywhere in the virtual machine and convert it to the required format using the following command:
 
@@ -70,7 +70,7 @@ Then convert the PPM image into a `.c` file using the `pnmtologo` tool in that d
 
 1. Modify the `fb_show_logo_line` function in `drivers/video/fbdev/core/fbmem.c` in the source tree.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323698931-e3d20201-66c8-4367-affb-aedd1ab50aa3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-display-usage/1718323698931_e3d20201_66c8_4367_affb_aedd1ab50aa3.png)
 
 ```text
 //image.dx=0;
@@ -89,7 +89,7 @@ The `image.dx` and `image.dy` variables set the upper-left position of the image
 
 2. Modify the `fbcon_prepare_logo()` function in `drivers/video/fbdev/core/fbcon.c` in the source tree.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323699152-7d01cea4-35dc-4967-b9d0-01bee20e8c5e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-display-usage/1718323699152_7d01cea4_35dc_4967_b9d0_01bee20e8c5e.png)
 
 Add the following line after `logo_height = fb_prepare_logo(info, ops->rotate);`:
 
@@ -240,6 +240,6 @@ pixelclk-active = <0>;
 
 Place the compiled `OK6254-C-rgb800_480.dtbo` in the `/boot` directory, save, and reboot the board. In U-Boot, select the display as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323708528-42c89583-5162-41a1-86a1-2f7653920996.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-display-usage/1718323708528_42c89583_5162_41a1_86a1_2f7653920996.png)
 
 Then boot the system.

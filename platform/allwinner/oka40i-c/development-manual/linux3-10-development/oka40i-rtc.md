@@ -33,25 +33,25 @@ Method: `date -R` parses `/etc/localtime`, which points to `/usr/share/zoneinfo/
 
 1. View the `/etc/localtime` file.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719468242250-9653dd2b-8f7a-45e6-855a-86b15d6bcb39.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719468242250_9653dd2b_8f7a_45e6_855a_86b15d6bcb39.png)
 
 2. Delete the `localtime` file and create a symbolic link pointing to the Shanghai time zone file.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719468425211-31c1fbe7-dd59-4d2e-8540-0ba89fc5586a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719468425211_31c1fbe7_dd59_4d2e_8540_0ba89fc5586a.png)
 
 3. Check the time with `date -R`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456868371-b52e986a-7778-4e80-9412-0d05dce4585f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719456868371_b52e986a_7778_4e80_9412_0d05dce4585f.png)
 
 4. To save the time, run `hwclock -uw` to synchronize software time to hardware time; a coin cell battery is required to retain hardware time because it powers the RTC chip.
 
 (`-uw` saves Universal Time; when read, the time zone offset is added to obtain the current local time.)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719468616123-ab26614e-e043-46e3-ab47-534d9c78ad03.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719468616123_ab26614e_e043_46e3_ab47_534d9c78ad03.png)
 
 5. Reboot and check.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456868779-d4722bf6-1ae1-4ce8-a6b8-5f85faf6fe8a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719456868779_d4722bf6_1ae1_4ce8_a6b8_5f85faf6fe8a.png)
 
 ## Adapting the PCF8563 Chip
 
@@ -85,7 +85,7 @@ static int pcf8563_read_block_data(struct i2c_client *client, unsigned char reg,
 }
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456869016-6c172ce9-daf6-477f-8bf5-fd931acea0ae.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719456869016_6c172ce9_daf6_477f_8bf5_fd931acea0ae.png)
 
 Find `static int pcf8563_probe` and add the following around line 274:
 
@@ -94,7 +94,7 @@ int err;
 unsigned char buf[1];
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719468986453-902a7790-6c56-455d-b2a9-a18c519df4fb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719468986453_902a7790_6c56_455d_b2a9_a18c519df4fb.png)
 
 Add the following around line 290:
 
@@ -107,7 +107,7 @@ if (err<0){
 }
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719469050642-7e66b67c-d4f4-4b76-a029-afbe9df99d64.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719469050642_7e66b67c_d4f4_4b76_a029_afbe9df99d64.png)
 
 2. Configure the driver.
 
@@ -121,11 +121,11 @@ Device Drivers --->
 
 Alternatively, press `/` to open the search interface and search for `PCF8563`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456869821-97b2d0b2-cccc-44bb-9ee9-134997c7c619.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719456869821_97b2d0b2_cccc_44bb_9ee9_134997c7c619.png)
 
 Then press 1 to enter the PCF8563 configuration option and modify it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456870167-5acff229-4282-4da5-a529-df4a9ae6bc9b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719456870167_5acff229_4282_4da5_a529_df4a9ae6bc9b.png)
 
 Use the spacebar to change the state: empty means not built, M means built as a module, and `*` means built into the kernel.
 
@@ -139,6 +139,6 @@ compatible        = "nxp,pcf8563"
 reg               = 0x51
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719456870463-02e05b0f-1125-4dfa-ac77-3c97fd6cce64.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-rtc/1719456870463_02e05b0f_1125_4dfa_ac77_3c97fd6cce64.png)
 
 4. Compile, package, and flash, then test whether it works according to the manual.

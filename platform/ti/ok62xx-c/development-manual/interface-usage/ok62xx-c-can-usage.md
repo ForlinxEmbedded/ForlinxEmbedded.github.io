@@ -34,11 +34,11 @@ For compilation and flashing procedures, refer to the compilation manual in the 
 
 After flashing the image, check whether three CAN nodes have been created:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1733886524887-71c27825-104d-4dad-9468-c74b1237e434.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-can-usage/1733886524887_71c27825_104d_4dad_9468_c74b1237e434.png)
 
 The CAN nodes correspond to the registration order as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1733886543227-ef65bb33-071e-4f20-9dd8-aec1ec2c34d3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-can-usage/1733886543227_ef65bb33_071e_4f20_9dd8_aec1ec2c34d3.png)
 
 - `20701000.mcan` corresponds to `main_can`, node `can0`
 
@@ -70,12 +70,12 @@ The procedure for bringing out the third CAN channel is as follows:
 
 Locate the pin positions using the pin multiplexing table: RU3 and RU5.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533338/1747702826589-7aca2218-1b60-4ed4-ade6-1b3fc6194f54.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-can-usage/1747702826589_7aca2218_1b60_4ed4_ade6_1b3fc6194f54.png)
 
 Find the pin locations in the development board schematic:
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533338/1747703604195-a16eb5dd-1d05-4603-b90f-a50709a2e16a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-can-usage/1747703604195_a16eb5dd_1d05_4603_b90f_a50709a2e16a.png)
 
 RU5 is left floating on the base board, so wire CAN_TX directly from the connector. RU3 has peripheral circuitry; remove R260, DT25, and C201, then wire CAN_RX from it.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/45533338/1747789736716-16a6cfe6-9192-4578-95c5-730f37e6f556.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-can-usage/1747789736716_16a6cfe6_9192_4578_95c5_730f37e6f556.png)

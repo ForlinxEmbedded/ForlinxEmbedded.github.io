@@ -41,7 +41,7 @@ $ cd /work/OKT507-android-source/longan
 $ ./build.sh config
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458626345-1c808d2a-a41e-4c34-a623-6725700e2391.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458626345_1c808d2a_a41e_4c34_a623_6725700e2391.png)
 
 Enter 0 in the terminal to select Android.
 
@@ -61,7 +61,7 @@ Note: The logo dimensions must not exceed the `fbX_width` and `fbX_height` prope
 
 In the following interface, set the `fbX_width` and `fbX_height` property values:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458626715-02b545d8-072b-4afd-9f00-b40192ff67af.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458626715_02b545d8_072b_4afd_9f00_b40192ff67af.png)
 
 2. Replacing the OKT507 Boot Animation Logo
 
@@ -75,13 +75,13 @@ The specific steps are as follows:
 
 2. Add the following content to `desc.txt`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458626964-3db0ed44-0e60-45e5-b51b-3d702ee1343b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458626964_3db0ed44_0e60_45e5_b51b_3d702ee1343b.png)
 
 800 and 480 are the width and height of the PNG images, respectively.
 
 1. Use compression software to add `part0` and `desc.txt` to an archive named `bootanimation.zip`, choosing ZIP format and compression level "0 - Store only":
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458627184-0688ce21-c3e8-4c09-a94a-3f0abd6082db.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458627184_0688ce21_c3e8_4c09_a94a_3f0abd6082db.png)
 
 1. Simply replace `device/softwinner/mercury-common/bootanimation.zip` with this file, then rebuild the kernel and flash it.
 
@@ -89,7 +89,7 @@ The specific steps are as follows:
 
 To set a **Forlinx LVDS panel** as the default boot display, open `OKT507-android-source/longan/device/config/chips/t507/configs/default/env.cfg` in the Android source code and modify it as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728459668180-006e329f-3dc1-4acc-a832-4e2b2390623f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728459668180_006e329f_3dc1_4acc_a832_4e2b2390623f.png)
 
 Note: This method applies only to the Forlinx 10.1-inch single 8-lane LVDS panel.
 
@@ -99,7 +99,7 @@ To set HDMI standalone display as the default in Android, open `OKT507-android-s
 
 Example: 1080P parameter settings are as follows
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458627682-62c2a1e4-e40b-4529-9fb4-0a3dfa05bbd9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458627682_62c2a1e4_e40b_4529_9fb4_0a3dfa05bbd9.png)
 
 Note: The figure above sets 1920*1080P resolution. Only supported resolutions can be added; other HDMI-supported resolutions are 1280*720P, 3840*2160P, and 4096*2160P.
 
@@ -111,11 +111,11 @@ Add the system property `persist.sys.hwrotation` and rotate the touch direction 
 
 Modify the upper layer of the Android input event: `framework/native/services/inputflinger/InputReader.cpp`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458628006-6dbe94b7-5fc7-4d1e-9e44-9f3b702d9796.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458628006_6dbe94b7_5fc7_4d1e_9e44_9f3b702d9796.png)
 
 Add the code shown in the red box below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728458628335-2c61aceb-5cca-4320-9224-95d66676a285.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/android-development/okt507-display-android-application-note/1728458628335_2c61aceb_5cca_4320_9224_95d66676a285.png)
 
 ```text
 		char buffer_orientation[PROP_VALUE_MAX];

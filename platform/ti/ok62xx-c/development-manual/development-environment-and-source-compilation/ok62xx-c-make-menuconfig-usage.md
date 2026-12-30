@@ -40,7 +40,7 @@ Cause analysis:
 
 `defconfig` is the initial configuration file for 62xx.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323678541-c053a253-a820-4fc6-978e-9e95f75f3ea7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/development-environment-and-source-compilation/ok62xx-c-make-menuconfig-usage/1718323678541_c053a253_a820_4fc6_978e_9e95f75f3ea7.png)
 
 When you run `make menuconfig`, the changes made to `.config` are overwritten during the build by the initial `.config` generated from `defconfig`, so the `make menuconfig` changes do not take effect.
 
@@ -52,7 +52,7 @@ run `sudo ./build.sh kernel`.
 
 The following prompt will appear:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323678750-7ab67230-a066-4ed2-9da1-0ed106305e5f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/development-environment-and-source-compilation/ok62xx-c-make-menuconfig-usage/1718323678750_7ab67230_a066_4ed2_9da1_0ed106305e5f.png)
 
 If you select `Y`, flow 2 is executed and the modifications are lost.
 
@@ -62,6 +62,6 @@ Issue 2:
 
 When configuring with `make menuconfig ARCH=arm64`, the following error may occur.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45205328/1718323678974-85d15092-7344-4458-b732-a738025559df.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/development-environment-and-source-compilation/ok62xx-c-make-menuconfig-usage/1718323678974_85d15092_7344_4458_b732_a738025559df.png)
 
 Solution: `. /opt/arago-2023.04/environment-setup-aarch64-oe-linux`

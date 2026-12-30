@@ -32,7 +32,7 @@ Note: the FPGA must NOT be powered from the OK62xx base board P34 connector!
 
 The connection is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693803015-7718d7f1-15fe-4230-99c6-a0d297967ecd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693803015_7718d7f1_15fe_4230_99c6_a0d297967ecd.png)
 
 ### 1.2 Software Modifications
 
@@ -40,7 +40,7 @@ Manually apply `0001-OK62xx-gpmc-fpga.patch` from the attachment, regenerate the
 
 According to the FPGA schematic, determine the I/O pins connected to the GPMC signal lines and modify the pin constraint file, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693838079-cdefeb19-4f64-4626-994d-45e9bac57474.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693838079_cdefeb19_4f64_4626_994d_45e9bac57474.png)
 
 In addition, modify the PLL IP and BRAM IP in the HDL file according to the FPGA board actually used. Refer to the `fpga_ram` test source code.
 
@@ -52,7 +52,7 @@ After generating the bitstream file and programming it into the FPGA, you can pr
 
 From the modified device tree file,
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693868349-54f10778-2ffc-4fcc-888b-9c15e6d83d26.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693868349_54f10778_2ffc_4fcc_888b_9c15e6d83d26.png)
 
 we know that the address space controlled by GPMC CS0 starts at `0x02000000` with a base address of `0x50000000`. In the FPGA HDL code,
 
@@ -64,13 +64,13 @@ user space to read and write the FPGA BRAM data.
 
 Use the `devmem2` tool on OK62xx to read from and write to the FPGA BRAM. The usage of `devmem2` is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693885857-2d877813-26fb-42da-8f0f-144b0975dd39.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693885857_2d877813_26fb_42da_8f0f_144b0975dd39.png)
 
 To read the data at FPGA BRAM addresses 8–15, run the following command:
 
 root@OK62xx:/# devmem2 0x50000008 l
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693902289-de44a651-feb9-4aca-817f-4abf8eddb50f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693902289_de44a651_feb9_4aca_817f_4abf8eddb50f.png)
 
 The contents of BRAM addresses 8–15 are all 0.
 
@@ -78,10 +78,10 @@ Write `0xa` to the 8-byte space at addresses 8–15 as follows:
 
 root@OK62xx:/# devmem2 0x50000008 l 0xaaaaaaaaaaaaaaaa
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693913897-53101ee5-9fe1-4b5c-ba1b-8eed6717f4a4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693913897_53101ee5_9fe1_4b5c_ba1b_8eed6717f4a4.png)
 
 Read the data at FPGA BRAM addresses 8–15 again, as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45441153/1732693921574-6f771fe3-70da-47b0-ba21-551df320b247.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/ti/ok62xx-c/development-manual/interface-usage/ok62xx-c-gpmc-usage/1732693921574_6f771fe3_70da_47b0_ba21_551df320b247.png)
 
 The data in FPGA BRAM addresses 8–15 are now all `0xa`.

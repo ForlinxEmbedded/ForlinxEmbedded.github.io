@@ -37,11 +37,11 @@ The purpose of this document is to help customers accelerate product development
 
 2. Adjusting the MAC-side delay
 
-The corresponding register address is: ![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437075045-12d75a82-3b5a-4214-978a-19178704320e.png)
+The corresponding register address is: ![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-ethernet-interface/1728437075045_12d75a82_3b5a_4214_978a_19178704320e.png)
 
 Enter the system and check register `0x3000030`: bits 12–10 are `TX_DELAY` and bits 9–5 are `RX_DELAY`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437075280-cd95861c-1b6b-48be-8f53-b57890ed5445.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-ethernet-interface/1728437075280_cd95861c_1b6b_48be_8f53_b57890ed5445.png)
 
 The specific commands are as follows:
 
@@ -58,7 +58,7 @@ root@forlinx:/sys/class/sunxi_dump# cat dump
 
 Modify accordingly in the device tree `arch/arm64/boot/dts/sunxi/OKT507-C-Common.dtsi`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437075482-485d3fdf-b05d-4adf-9eec-4e68edebfa41.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-ethernet-interface/1728437075482_485d3fdf_b05d_4adf_9eec_4e68edebfa41.png)
 
 3. Adjusting the PHY-side delay
 
@@ -70,7 +70,7 @@ Taking RTL8211F as an example.
 
 The `Rxdelay` modification is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1728437075840-057e89ed-8596-449d-9013-a18e5420f625.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-ethernet-interface/1728437075840_057e89ed_8596_449d_9013_a18e5420f625.png)
 
 Copy `testphy` to `/` via USB flash drive.
 

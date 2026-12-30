@@ -60,7 +60,7 @@ WantedBy=multi-user.target
 sudo vim /etc/rc.local
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968494995-f98aa960-3fff-4b65-81ac-0945861147ec.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968494995_f98aa960_3fff_4b65_81ac_0945861147ec.png)
 
 1. Add execute permission to `rc.local`:
 
@@ -76,7 +76,7 @@ sudo systemctl enable rc-local
 
 1. Check the test result; the auto-start script successfully writes a log.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968495249-3ce38976-ccd2-4e28-a2f5-34b92f2c1219.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968495249_3ce38976_ccd2_4e28_a2f5_34b92f2c1219.png)
 
 ## II. Display and Touch Rotation
 
@@ -84,7 +84,7 @@ sudo systemctl enable rc-local
 
 (1) Add the `xorg.conf` file at the following path:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968495478-717f1b8e-bf63-489c-85d0-4c67a6bfc166.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968495478_717f1b8e_bf63_489c_85d0_4c67a6bfc166.png)
 
 (2) Edit the file content:
 
@@ -104,7 +104,7 @@ Option "OffTime"  "0"
 EndSection
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968495688-bfff764e-46c1-4f4c-95dd-6ccefe538c73.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968495688_bfff764e_46c1_4f4c_95dd_6ccefe538c73.png)
 
 Rotation direction:
 
@@ -118,7 +118,7 @@ UD (rotate 180 degrees)
 
 Touch is managed by libinput; the configuration file is `/usr/share/X11/xorg.conf.d/40-libinput.conf`. Open the file, find the `libinput touchscreen catchall` section, and add the following content:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1719968495896-e87d7dab-0ce6-4233-ada6-0c241a04d005.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/forlinx-desktop-development/okt507-boot-startup-settings/1719968495896_e87d7dab_0ce6_4233_ada6_0c241a04d005.png)
 
 · Run `evtest` on the board; whichever `eventN` is reported for the touch node is the number to fill in the configuration file.
 

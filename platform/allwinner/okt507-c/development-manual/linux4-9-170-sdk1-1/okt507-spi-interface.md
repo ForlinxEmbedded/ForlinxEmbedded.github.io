@@ -75,19 +75,19 @@ kernel/linux-4.9/arch/arm64/boot/dts/sunxi/sun50iw9p1-clk.dtsi
 
 According to the FETT507-C Pin Multiplexing Table (in the hardware documentation), the default functions of the selected pin group are as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420041555-b6032083-682e-4764-a48c-1c895663a52f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420041555_b6032083_682e_4764_a48c_1c895663a52f.png)
 
 Search for PH5 in `sun50iw9p1-pinctrl.dtsi`: `ahub_daudio3_pins_a` and `ahub_daudio3_pins_b` are used for audio. Using `grep "ahub_daudio3_pins_a" ./ -nr` in the device tree path shows that they are referenced in `sun50iw9p1.dtsi`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420041831-fb1850b6-ea8f-4371-963b-dbc50f22ec9f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420041831_fb1850b6_ea8f_4371_963b_dbc50f22ec9f.png)
 
 Open `sun50iw9p1.dtsi`: the `ahub_daudio3` node references them, with `status` set to `disabled` (disabled by default).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420042063-c21e2553-be35-4711-857c-eb910857cccd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042063_c21e2553_be35_4711_857c_eb910857cccd.png)
 
 Since this device tree sets `disabled`, continue to its parent device tree `OKT507-C-Common.dtsi`. `OKT507-C-Common.dtsi` enables it; disable `ahub_daudio3` with `status = "disabled"`. This releases PH5, PH6, PH7, PH8, and PH9.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420042285-8f1c8e28-f382-4699-ab8c-37309c02523e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042285_8f1c8e28_f382_4699_ab8c_37309c02523e.png)
 
 ### Configuring `spi1`
 
@@ -117,7 +117,7 @@ spi1: spi@05011000 {
 
 Open the `sun50iw9p1.dtsi` device tree file and change `status` to `okay`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420042510-4a21d000-8e3c-4093-8506-48fd1eea3676.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042510_4a21d000_8e3c_4093_8506_48fd1eea3676.png)
 
 #### 4.3 Clock and Pin Configuration for `spi1`
 
@@ -125,7 +125,7 @@ Open the `sun50iw9p1.dtsi` device tree file and change `status` to `okay`.
 
 **Pins**: By inspecting `sun50iw9p1-pinctrl.dtsi` you can see the contents of `spi1_pins_a`, `spi1_pins_b`, and `spi1_pins_c`. The pins used are PH5, PH6, PH7, and PH8.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420042722-96d754ef-c8d7-48b0-b8c1-a41451436ab6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420042722_96d754ef_c8d7_48b0_b8c1_a41451436ab6.png)
 
 ### SPI Test
 
@@ -135,15 +135,15 @@ Flash the built image to the development board (see the OKT507 User Manual) and 
 
 Log in to the development board and check whether a `spidev1.0` device node exists under `/dev`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420914429-ab65eedf-dd54-4283-8608-e38e4f0fb046.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420914429_ab65eedf_dd54_4283_8608_e38e4f0fb046.png)
 
 To test SPI, short the MOSI and MISO pins. Check the pin multiplexing table and the hardware schematic.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420043347-91ec3e05-3658-48bc-9e19-f8b3fcd02060.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420043347_91ec3e05_3658_48bc_9e19_f8b3fcd02060.png)
 
 Consult the WM8960 chip datasheet to locate these two pins on the chip, then short them together.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420043661-b2021e55-e2e4-4881-8cf4-87e7a8ba6c50.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420043661_b2021e55_e2e4_4881_8cf4_87e7a8ba6c50.png)
 
 Refer to the following test commands:
 
@@ -282,13 +282,13 @@ To use an SPI-to-CAN module on the T507 development board, first remove componen
 | B11 PH-I2S3-DOUT0 | SPI1_MISO | 14: B11 PH-I2S3-DOUT0 | 10 SPIMISO_3V3 |
 | C11 PH-I2S3-DIN0 | PH_EINT9 | 16: C11 PH-I2S3-DIN0 | 2 INT_3V3 |
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420044105-667b0a73-7477-44ef-860e-b6bdaca5dfd9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420044105_667b0a73_7477_44ef_860e_b6bdaca5dfd9.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420044303-4e118c0f-0fed-49a4-81ae-97e6ae264405.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420044303_4e118c0f_0fed_49a4_81ae_97e6ae264405.png)
 
 The 5 V main power supply for the SPI-to-CAN module can be obtained from R194 and R199 directly below the audio chip, as shown in the figure below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/22851183/1725420044603-6de85d1a-ac85-4a87-bb39-52bac25f0477.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/okt507-c/development-manual/linux4-9-170-sdk1-1/okt507-spi-interface/1725420044603_6de85d1a_ac85_4a87_bb39_52bac25f0477.png)
 
 ## Attachments
 

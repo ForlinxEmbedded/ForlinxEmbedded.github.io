@@ -54,7 +54,7 @@ Take the root directory as an example; here is the code block for the root parti
 
 - user_type="system partition"
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781745691384-afc9fc67-6a22-4711-bed2-cfe5f7273fdb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-resize-emmc-partition-linux5-10-198/1781745691384_afc9fc67_6a22_4711_bed2_cfe5f7273fdb.png)
 
 The current root partition size is 1 GB, calculated as follows:
 
@@ -76,7 +76,7 @@ To change the root partition to 2 GB, use 2 × 2097152 = 4194304.
 
 After modifying, go to the SDK directory and run `./build.sh` to build, `./build.sh pack` to package, and flash the image.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/59458788/1781746576616-5be3deca-1c28-43af-b9e6-62b3fdb6a76d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/ok153-s/development-manual/file-system/okt153-s-resize-emmc-partition-linux5-10-198/1781746576616_5be3deca_1c28_43af_b9e6_62b3fdb6a76d.png)
 
 You can see that the root partition is now 2 GB.
 

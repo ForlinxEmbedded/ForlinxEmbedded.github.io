@@ -42,7 +42,7 @@ First, operating GPIO through sysfs: with this method no pin configuration is ap
 
 Take PI21 as an example. First determine where PI21 is configured; searching the `.fex` file shows that `uart7` uses PI21. Remove the `uart7` configuration so that PI21 is left unconfigured, as shown by disabling `uart7`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719538843987-90f51cab-74d0-4546-99b7-ea1ce949fc55.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-gpio-interface/1719538843987_90f51cab_74d0_4546_99b7_ea1ce949fc55.png)
 
 At this point PI21 has no configuration; you can package the image directly from the compiled source to test, exporting and controlling this GPIO in the system.
 
@@ -71,11 +71,11 @@ Using the GPIO driver to control PI21: still taking PI21 as an example, remove i
 
 As shown in the figure, increment `gpio_num` by one and add `gpioPI21`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719538898022-394b23de-e71b-49fd-b06c-da24f92138a6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-gpio-interface/1719538898022_394b23de_e71b_49fd_b06c_da24f92138a6.png)
 
 The pin parameter definitions are as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719538887037-fa46da68-c3cd-4ac8-a982-8d00a86d261a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-gpio-interface/1719538887037_fa46da68_c3cd_4ac8_a982_8d00a86d261a.png)
 
 Port PI, index 21 within the bank; the function assignment specifies input or output, the internal resistor state specifies pull-up/pull-down, drive strength is the pin drive capability, and the output level state is the level when the pin acts as an output.
 
@@ -121,9 +121,9 @@ To add a GPIO key, register the key in the device tree and add/modify the key dr
 
 Open `linux-3.10/arch/arm/configs/sun8iw11p1smp_oka40i_c_defconfig` and find the driver configuration at line 1538; replace `# CONFIG_KEYBOARD_GPIO is not set` with `CONFIG_KEYBOARD_GPIO=y`. You can also run `make menuconfig ARCH=arm` in `linux-3.10`, press `/` to search for `KEYBOARD_GPIO`, then press 1 to enter the option and select GPIO Buttons to build it.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719538923063-3c407a98-9117-4a63-a295-7e44a3a1a762.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-gpio-interface/1719538923063_3c407a98_9117_4a63_a295_7e44a3a1a762.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/45383109/1719538932758-11919fbf-44e2-4dd7-bb87-65a514c5a53d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/allwinner/oka40i-c/development-manual/linux3-10-development/oka40i-gpio-interface/1719538932758_11919fbf_44e2_4dd7_bb87_65a514c5a53d.png)
 
 2. Modify the driver configuration: a forced type conversion is required for the driver to recognize the GPIO in the device tree.
 
