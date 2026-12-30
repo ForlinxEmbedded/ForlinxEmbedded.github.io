@@ -26,18 +26,18 @@ This document mainly applies to the LS1043 and LS1046 platforms running Ubuntu 1
 OK1046A-C2 has a software network configuration `1133_5a59` that supports two SFP ports (`fm1-mac9`, `fm1-mac10`), two RGMII ports (`fm1-mac3`, `fm1-mac4`), and three SGMII ports (`fm1-mac2`, `fm1-mac5`, `fm1-mac6`), for a total of seven Ethernet ports.
 The port mapping is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721379376631-c35d5d3b-1a1b-40d3-aa84-99c1b56c8552.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_482%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-5g/1721379376631_c35d5d3b_1a1b_40d3_aa84_99c1b56c8552.webp)
 
 OK1043A-C3 has a software network configuration `1455` that supports one SFP port (`fm1-mac9`), two RGMII ports (`fm1-mac3`, `fm1-mac4`), and four QSGMII ports (`fm1-mac1`, `fm1-mac2`, `fm1-mac5`, `fm1-mac6`), for a total of seven Ethernet ports.
 
 The port mapping is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721379384866-7bfe7478-fdbb-4f13-9923-06c1cc5f9b47.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_482%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-5g/1721379384866_7bfe7478_fdbb_4f13_9923_06c1cc5f9b47.webp)
 
 OK1046A-C3 has a software network configuration `1040_5506` that supports one SFP port (`fm1-mac9`), two RGMII ports (`fm1-mac3`, `fm1-mac4`), and four QSGMII ports (`fm1-mac1`, `fm1-mac5`, `fm1-mac6`, `fm1-mac10`), for a total of seven Ethernet ports.
 The port mapping is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721379397900-d22c9433-6a1c-44a2-81a4-bd7c543555d0.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_485%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-5g/1721379397900_d22c9433_6a1c_44a2_81a4_bd7c543555d0.webp)
 
 This section uses the OK1046A-C2 development board as an example. OK1046A-C2 currently supports two 5G modules: Quectel RM500Q-GL and Quectel RM500U-CN. Here the Quectel RM500Q-GL 5G module sharing its connection with wired Ethernet is used as an example. After verifying that the 5G module can access the Internet as described in the user manual, configure traffic forwarding as shown below.
 
@@ -109,7 +109,7 @@ sleep 10     //prevent this service from starting before services it depends on
 
 Possible reasons for dial-up failure:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1733363421366-6da01e56-8620-47bc-afce-38618cdbf276.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-5g/1733363421366_6da01e56_8620_47bc_afce_38618cdbf276.png)
 
 SIM card inserted upside down, or insufficient SIM card balance
 
@@ -136,9 +136,9 @@ Modify `/etc/udhcpd.conf` to customize the IP pool, gateway, DNS, interface, and
 
 Here the assigned IP range is 192.168.3.20 – 192.168.3.254 and the interface is `br0`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1733363396705-800340c0-010d-4c91-ad51-7cf17e98acdf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-5g/1733363396705_800340c0_010d_4c91_ad51_7cf17e98acdf.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1733363448550-8b98a2a0-05f6-4f86-b07e-9b02552a634d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-5g/1733363448550_8b98a2a0_05f6_4f86_b07e_9b02552a634d.png)
 
 3. Modify `/etc/default/udhcpd` to enable the DHCP service (`yes`).
 

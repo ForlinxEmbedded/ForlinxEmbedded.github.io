@@ -129,13 +129,13 @@ eth6addr=e6:02:7f:60:d1:57
 
 Save and exit, then reboot
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721980463897-6d92aca5-ff44-4553-b429-2a8e4f8c39ea.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-auto-start-at-boot/1721980463897_6d92aca5_ff44_4553_b429_2a8e4f8c39ea.png)
 
 During boot you can see the log message `Importing environment from uEnv.txt ...`
 
 After entering the system, check the NIC MAC address; the environment variable you added has taken effect. In mass production, you can place `uEnv.txt` in the `boot` directory of the flashing USB drive, and it will be automatically flashed into eMMC during flashing.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721980489010-cae20d1a-1e5f-4f1a-a9bd-db5c4035bec4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-auto-start-at-boot/1721980489010_cae20d1a_1e5f_4f1a_a9bd_db5c4035bec4.png)
 
 ## 4. Auto Dial-Up at Boot
 

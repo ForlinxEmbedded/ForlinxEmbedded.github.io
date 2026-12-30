@@ -32,13 +32,13 @@ In this case, both the PFE driver and the `pfe` device node in the device tree m
 
 Device tree path: `OK10xx-linux-fs/flexbuild/packages/linux/linux/arch/arm64/boot/dts/freescale/fsl-ls1012a-rdb.dts`. Starting with the R5 package, the device tree was renamed to `fsl-ok1012a-3508-c.dts`; modify the corresponding device tree according to your package version.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721984307172-af4cb1e9-8ae7-44e4-ab89-16c0cb66196d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-retaining-single-ethernet-port/1721984307172_af4cb1e9_8ae7_44e4_ab89_16c0cb66196d.png)
 
 2. Modify the PFE driver as shown in the red box to remove the conditional check.
 
 vim packages/linux/linux/drivers/staging/fsl_ppfe/pfe_eth.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721984423996-9f9de2fb-ed29-4269-9a86-8b0879631697.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-retaining-single-ethernet-port/1721984423996_9f9de2fb_ed29_4269_9a86_8b0879631697.png)
 
 3. After the modifications, rebuild the full source code and replace the factory image for flashing.
 
@@ -46,12 +46,12 @@ vim packages/linux/linux/drivers/staging/fsl_ppfe/pfe_eth.c
 
 1. Modify the device tree: in `ethernet@1`, change `<0X0>` of `fsl,pfe-phy-if-flags` to `<0x1>` to disable PFE for this port
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721984472653-e11410d6-9e6d-4706-8b68-60c70fe22c62.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-retaining-single-ethernet-port/1721984472653_e11410d6_9e6d_4706_8b68_60c70fe22c62.png)
 
 2. Modify the PFE driver as shown in the red box to remove the conditional check.
 
 vim packages/linux/linux/drivers/staging/fsl_ppfe/pfe_eth.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721984491574-204dd9eb-d733-4c19-9bf8-9e03771d86a1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-retaining-single-ethernet-port/1721984491574_204dd9eb_d733_4c19_9bf8_9e03771d86a1.png)
 
 3. After the modifications, rebuild the full source code and replace the factory image for flashing and testing.

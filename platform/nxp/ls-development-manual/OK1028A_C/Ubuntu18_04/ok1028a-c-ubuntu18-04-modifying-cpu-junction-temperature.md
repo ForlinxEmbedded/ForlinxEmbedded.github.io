@@ -26,7 +26,7 @@ Command: `dtc -I dtb -O dts -f devicetree_file_name.dtb -o devicetree_file_name.
 
 Convert `OK1028A-C.dtb` to `OK1028A-C.dts`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722052125461-68c9a4ae-e5b5-4d83-8fc3-55b21f632d9b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-modifying-cpu-junction-temperature/1722052125461_68c9a4ae_e5b5_4d83_8fc3_55b21f632d9b.png)
 
 Note: The values in the device tree file edited by this method are hexadecimal. For example, `0x19258` in the figure corresponds to 103 °C; to change it to 90 °C, use the hexadecimal value `0x15F90`.
 
@@ -34,6 +34,6 @@ Command: `dtc -I dts -O dtb -f devicetree_file_name.dts -o devicetree_file_name.
 
 Convert `OK1028A-C.dts` back to `OK1028A-C.dtb`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722052143977-b6663928-b52d-4d83-9655-00ce8e05333e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-modifying-cpu-junction-temperature/1722052143977_b6663928_b52d_4d83_9655_00ce8e05333e.png)
 
 After completing the procedure, the `OK1028A-C.dts` file will remain; simply delete it, then reboot the board to apply the modified device tree.

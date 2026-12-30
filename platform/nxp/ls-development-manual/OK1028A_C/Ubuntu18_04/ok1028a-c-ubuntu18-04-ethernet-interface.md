@@ -56,7 +56,7 @@ Here, `L` denotes the left-side connector of the SoM.
 
 The RGMII interface connects to an external Gigabit PHY; taking YT8521S as an example, the reference schematic is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062051782-16c35404-a67c-4695-9d2e-5fd86007fa47.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062051782_16c35404_a67c_4695_9d2e_5fd86007fa47.png)
 
 Note: On the LS1028 platform, when using an RGMII Ethernet port, the SoM CLK125 pin must be connected to the PHY CLK_OUT pin; otherwise the network will not work.
 
@@ -202,17 +202,17 @@ The LS1028 development board uses the Reset Configuration Word (RCW) configurati
 
 The SerDes Module specific to the LS1028 platform is also configured through the RCW to assign different functions to different SerDes channels. LS1028 has one SerDes block.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062361105-96ae28d0-1eaa-4870-9cd3-f6857908663e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062361105_96ae28d0_1eaa_4870_9cd3_f6857908663e.png)
 
 ## **2.1 Project Requirement**
 
 The current SerDes mode of LS1028 is `8 5 B E`: one SGMII, four QSGMII, one PCIe, and one SATA.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062384051-5985c9de-542c-42a2-ace3-810c5949adea.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062384051_5985c9de_542c_42a2_ace3_810c5949adea.png)
 
 A project requires two SGMII lanes. According to the CPU manual, mode `99BB` meets this requirement.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062405568-7ac62567-7544-422b-8e61-a4bde66aea43.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062405568_7ac62567_7544_422b_8e61_a4bde66aea43.png)
 
 ## **2.2 Software Modification**
 
@@ -381,7 +381,7 @@ After the modifications, perform a full build as described in the user compilati
 
 (Note: after completing the software changes, verify that a PHY chip at the address defined in the device tree actually exists on your custom board; otherwise the MDIO bus will not detect the address and neither `swp` nor `eno` interfaces will appear in `ifconfig -a`.)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1723596500499-dacc579b-cb7f-4d39-84c6-bf749085e2b4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1723596500499_dacc579b_cb7f_4d39_84c6_bf749085e2b4.png)
 
 ## 3. Automatically Changing the MAC Address at Boot
 
@@ -440,11 +440,11 @@ Created symlink /etc/systemd/system/multi-user.target.wants/mac.service → /etc
 
 The new auto-start service is now active. After rebooting the development board, the program runs automatically; run `ifconfig -a` to check `swp0` and you will see that the MAC address has changed:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062775138-d685a3b0-dde5-4bae-80bc-2081ecc982e8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062775138_d685a3b0_dde5_4bae_80bc_2081ecc982e8.png)
 
 Interface information before modification:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062792814-c7a51de7-05a7-43ad-8104-44d9ae26df93.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062792814_c7a51de7_05a7_43ad_8104_44d9ae26df93.png)
 
 ## 4. Setting Up a Network Bridge
 
@@ -485,7 +485,7 @@ root@forlinx:~# touch /etc/systemd/network/swp3.network
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722062921508-0ea5f984-66cc-43d6-98e8-dc71c54030fc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722062921508_0ea5f984_66cc_43d6_98e8_dc71c54030fc.png)
 
 The contents of each file are similar to the `swp0.network` content below, except that the `[Name=swp0]` property differs and must match the file name.
 
@@ -546,7 +546,7 @@ root@forlinx:~# reboot
 
 After reboot, check the interfaces with `ifconfig` as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722063017989-5fb3e814-65db-4b52-8230-9670caea63db.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722063017989_5fb3e814_65db_4b52_8230_9670caea63db.png)
 
 ## 5. Changing Ethernet Interface Names
 
@@ -556,17 +556,17 @@ This section uses renaming `swp0` to `eth1` on the development board as an examp
 
 `/etc/udev/rules.d/73-fsl-enetc-networking.rules` — modify it as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722063095971-58bb0538-a082-4d91-abff-875aadf8c5c3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722063095971_58bb0538_a082_4d91_abff_875aadf8c5c3.png)
 
 ## 5.2 Saving, Exiting, and Verifying
 
 After reboot, check the interface names; the change should be effective:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722063119362-d37627e0-496b-421f-9c77-23bbd97e3d27.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722063119362_d37627e0_496b_421f_9c77_23bbd97e3d27.png)
 
 Interface names before modification:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722063141358-b3873130-6c4d-4e0a-95e6-d09db893ab52.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722063141358_b3873130_6c4d_4e0a_95e6_d09db893ab52.png)
 
 ## 6. Configuring swp Interfaces on the Same Subnet
 
@@ -726,7 +726,7 @@ Note: by default, the route tables have no configuration file, so they must be r
 
 `eno0` acts as the WAN port, while `swp0`, `swp1`, `swp2`, and `swp3` act as LAN ports. The WAN port obtains an IP dynamically from the upstream router, and the LAN ports dynamically assign IPs to connected devices.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722050701955-3e62787b-0bee-4d20-a991-12ecf3a00ace.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722050701955_3e62787b_0bee_4d20_a991_12ecf3a00ace.png)
 
 ## 7.2 Modification Procedure
 
@@ -874,9 +874,9 @@ TimeoutStartSec=5min
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722050950020-17b3d04c-e364-431c-923d-e3cd7ee660ad.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722050950020_17b3d04c_e364_431c_923d_e3cd7ee660ad.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722050967444-b98f5382-dd7e-4d82-b296-5fc10f6db8f2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722050967444_b98f5382_dd7e_4d82_b296_5fc10f6db8f2.png)
 
 ### 7.2.3 Configuring the DHCP Service
 
@@ -899,23 +899,23 @@ Check whether the installation succeeded:
 
 dpkg -l | grep udhcpd
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051010893-c9425488-a4bd-4965-b903-e5f38609a14f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722051010893_c9425488_a4bd_4965_b903_e5f38609a14f.png)
 
 Modify `/etc/udhcpd.conf` to customize the IP pool, gateway, DNS, interface, and so on.
 
 Here the assigned IP range is 192.168.2.20 – 192.168.2.254 and the interface is `br0`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051038610-60ab2168-4011-4f55-857c-5018b6fd1292.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722051038610_60ab2168_4011_4f55_857c_5018b6fd1292.png)
 
 Modify the DNS and gateway; the bridge here uses the 192.168.2.x subnet.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051063260-7d34c596-4be4-4d8a-a42e-e3d8659c2e88.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722051063260_7d34c596_4be4_4d8a_a42e_e3d8659c2e88.png)
 
 Modify `/etc/default/udhcpd` to enable the DHCP service (`yes`). (This step is important.)
 
 DHCPD_ENABLE="yes"
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051091102-14c1d78b-a035-4891-984d-a01a6ecae683.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722051091102_14c1d78b_a035_4891_984d_a01a6ecae683.png)
 
 After configuration, enable the service at boot: `systemctl enable udhcpd.service`
 
@@ -959,7 +959,7 @@ run-parts: executing /usr/share/netfilter-persistent/plugins.d/25-ip6tables star
 
 Devices connected to the LAN ports can obtain a dynamic IP (range: 192.168.2.20 – 192.168.2.254)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051181119-b2b2e9e2-80b9-4867-970c-920aaeb9b05e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722051181119_b2b2e9e2_80b9_4867_970c_920aaeb9b05e.png)
 
 At this point, the router function is implemented on OK1028.
 
@@ -975,4 +975,4 @@ Start the `udhcpd` process again
 
 #udhcpd /etc/udhcpd.conf &
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051214150-10cc44a9-fc13-473f-a9f8-533ae78bb226.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-ethernet-interface/1722051214150_10cc44a9_fc13_473f_a9f8_533ae78bb226.png)

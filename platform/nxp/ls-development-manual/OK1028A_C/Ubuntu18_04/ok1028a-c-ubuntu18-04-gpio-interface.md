@@ -25,17 +25,17 @@ This document mainly applies to the Forlinx OK1028A-C Ubuntu 18.04 platform. Oth
 
 LS1028 GPIO multiplexing is implemented through the RCW (Reset Configuration Word). The following uses multiplexing SPI as GPIO as an example.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045194863-2ccdb028-6411-418e-9d5c-02bbc08e76c9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045194863_2ccdb028_6411_418e_9d5c_02bbc08e76c9.png)
 
 ## 1.1 Checking Vendor Documentation for Multiplexing Relationships
 
 In `LS1028A.pdf`, you can find that on the 1028 base board, SPI_SIN can be multiplexed as GPIO_DAT13, SPI3_SCK as GPIO3_DAT14, and SPI3_SOUT as GPIO3_DAT16.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045252709-bc728fb8-fe69-4dae-966d-8b33c6936242.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045252709_bc728fb8_fe69_4dae_966d_8b33c6936242.png)
 
 In `LS1028ARM.pdf`, the corresponding RCW field is `SPI3_PMUX`. When this field is `01` (binary `0b01`), the pin function is GPIO. Convert the value to decimal for the RCW file: `SPI3_PMUX=1`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045276484-fa1360b8-9356-4edb-9d01-58c5b899e1d4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045276484_fa1360b8_9356_4edb_9d01_58c5b899e1d4.png)
 
 As shown in the figure, when `SPI3_PMUX=1`, the pins are configured as GPIO3_DAT[16:13]. After modifying the RCW, rebuild, replace, and reflash the firmware.
 
@@ -47,7 +47,7 @@ OK1028-linux-fs/packages/firmware/rcw/ls1028ardb/R_SQPP_0x85bb/rcw_1500_gpu600.r
 
 Modify as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045303701-70d2a864-c2b5-4378-b9ad-7e24f3bd4e5b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045303701_70d2a864_c2b5_4378_b9ad_7e24f3bd4e5b.png)
 
 ## 1.3 Verification on the Development Board
 
@@ -91,11 +91,11 @@ LS1028 has no reference example for GPIO keys. The purpose of this section is to
 
 This section uses GPIO3_13 and GPIO3_16 as examples; by default, the development board uses them as SPI_SIN and SPI_SOUT. The SPI schematic is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045448873-15e058eb-2a9b-4dc6-a540-62b1cb5c5a38.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045448873_15e058eb_2a9b_4dc6_a540_62b1cb5c5a38.png)
 
 According to the CPU manual, the multiplexing of SPI_SIN and SPI_SOUT is controlled by the `SPI3_PMUX` field; when `SPI3_PMUX` is 1, they are used as GPIO.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045491501-3a4f0977-c7c0-4d93-9c72-85c3e17eef0b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045491501_3a4f0977_c7c0_4d93_9c72_85c3e17eef0b.png)
 
 ## **2.1 Modifying the RCW**
 
@@ -181,17 +181,17 @@ packages/firmware/OK1028-linux-uboot/board/freescale/ls1028a/ls1028a.c
 
 Define a constant
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045650511-8c517ae9-932c-4cdd-b432-0ee316c106a3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045650511_8c517ae9_932c_4cdd_b432_0ee316c106a3.png)
 
 Assign it in the `board_gpio_init()` initialization function: configure GPIO3_DAT14 as an output with value 1 (high level).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045668019-ad66a094-0b0f-4d11-ba76-ffeedc21546c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045668019_ad66a094_0b0f_4d11_ba76_ffeedc21546c.png)
 
 Verification:
 
 Compile the firmware separately and flash it. Measure the pin with a multimeter right after power-on; the pin should be at a high level (1.8 V).
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045698263-9d054e20-1a71-497d-9d03-bdca23dabd75.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045698263_9d054e20_1a71_497d_9d03_bdca23dabd75.png)
 
 ## 4. GPIO Multiplexing Precautions
 
@@ -199,6 +199,6 @@ Compile the firmware separately and flash it. Measure the pin with a multimeter 
 
 After the XSPI pins are multiplexed, the development board cannot boot from QSPI flash; subsequent system flashing can only be performed from a TF card. During multiplexing, after modifying the RCW control word, you must also pull the `QSPI_DISABLE` pin low in hardware, as shown below.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722045796340-da69c40a-6025-4e70-9f94-7d9d89b72f53.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-gpio-interface/1722045796340_da69c40a_6025_4e70_9f94_7d9d89b72f53.png)
 
 Also note that the `XSPI_CS0_B` pin must not be multiplexed as GPIO. Doing so will cause the OK1028 development board to boot abnormally and affect subsequent testing and use.

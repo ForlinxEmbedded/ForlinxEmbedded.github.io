@@ -94,6 +94,6 @@ ubuntu.img  ubuntu_ok.img  ubuntu_raw.img
 
 5. Copy `ubuntu_ok.img` to the flashing image directory and flash it to check the result.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721983986312-e03313c2-a968-434f-a03e-b8cb4c715db9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-packaging-file-system-for-bulk-images/1721983986312_e03313c2_a968_434f_a03e_b8cb4c715db9.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721984013310-c0c77ea4-6fc1-458f-9846-70c9cc8fb7f3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-packaging-file-system-for-bulk-images/1721984013310_c0c77ea4_6fc1_458f_9846_70c9cc8fb7f3.png)

@@ -118,7 +118,7 @@ After confirming the service is running normally, reboot the development board. 
 
 With the `crontab` command, you can execute specified system commands or shell scripts at fixed intervals. Interval units can be minutes, hours, days, months, and days of the week.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722043910534-87a2e2a4-cc5a-4375-a560-ebdf1b4275f3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-5g-reconnection/1722043910534_87a2e2a4_cc5a_4375_a560_ebdf1b4275f3.png)
 
 minute: minutes, any integer from 0 to 59.
 

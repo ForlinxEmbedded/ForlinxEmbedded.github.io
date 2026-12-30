@@ -112,11 +112,11 @@ When you first receive a panel, first check whether the hardware itself is funct
 
 The clock frequency range of this panel is 50 MHz–80 MHz; resolution is 1024x768.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051445415-a3146a9d-376c-436f-94a6-0a4367825ed7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051445415_a3146a9d_376c_436f_94a6_0a4367825ed7.png)
 
 This panel supports both single-channel 6-bit and single-channel 8-bit modes: when `SEL68` is low, it is in single 6-bit mode; when `SEL68` is high, single 8-bit mode. The LVDS data format is VESA.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051472329-3fa4410e-9da9-4372-87a2-49bbac8eac81.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051472329_3fa4410e_9da9_4372_87a2_49bbac8eac81.png)
 
 ## **3.2 Software Modifications**
 
@@ -126,11 +126,11 @@ Path of the timing parameter file:
 
 OK1028-linux-fs/packages/linux/OK1028-linux-kernel/drivers/gpu/drm/bridge/cadence/cdns-dp-core.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051492016-5b2f6a18-8c9e-44c8-998f-982220281ac1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051492016_5b2f6a18_8c9e_44c8_998f_982220281ac1.png)
 
 For the meaning of parameter values, refer to the `DRM_MODE` macro definitions in the header file `include/drm/drm_modes.h`:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051507968-63a92130-52fb-4a54-b938-a6aca0006b3e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051507968_63a92130_52fb_4a54_b938_a6aca0006b3e.png)
 
 Meaning of each parameter:
 
@@ -152,11 +152,11 @@ Meaning of each parameter:
 
 Horizontal and vertical timings are defined according to the diagram below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051538822-c001ca91-b49b-42a6-a628-c82f4083d46a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051538822_c001ca91_b49b_42a6_a628_c82f4083d46a.png)
 
 Refer to the panel manual to obtain the corresponding timing parameters, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051552946-8efdd359-42bd-41f2-b9e5-cd8d6cc84329.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051552946_8efdd359_42bd_41f2_b9e5_cd8d6cc84329.png)
 
 ```text
 
@@ -180,7 +180,7 @@ Hsync_total * Vsync_total * vrefresh = 1344 x 806 x 60 = 64995 kHz
 
 Enter the above information into the driver and comment out the original panel timings
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051581363-cd71fc18-23d8-4ff2-b6c3-58733279a81a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051581363_cd71fc18_23d8_4ff2_b6c3_58733279a81a.png)
 
 ### 3.2.2 Modifying the Kernel Device Tree
 
@@ -190,13 +190,13 @@ Device tree path:
 
 OK1028-linux-fs/packages/linux/OK1028-linux-kernel/arch/arm64/boot/dts/freescale/OK1028A-C.dts
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051606763-94569686-265e-4842-b2d4-4b56eed64f61.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051606763_94569686_265e_4842_b2d4_4b56eed64f61.png)
 
 ### 3.2.3 Modifying the DP Clock in the DTSI
 
 DP clock calculation:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051624665-35b281f9-de8f-4b01-8475-1df885382b31.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051624665_35b281f9_de8f_4b01_8475_1df885382b31.png)
 
 fpll_phi = fpll_VCO / PLLDV[RFDHI]
 
@@ -208,23 +208,23 @@ For example, Forlinx's default panel clock is 71100 kHz; here `vco-frequency=106
 
 Device tree path: `OK1028-linux-fs/packages/linux/OK1028-linux-kernel/arch/arm64/boot/dts/freescale/fsl-ls1028a.dtsi`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051644024-710fdbe9-f91e-41b1-bf78-dd2e9522893f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051644024_710fdbe9_f91e_41b1_bf78_dd2e9522893f.png)
 
 For a 1024x768 LVDS panel: pixel clock `fpll_phi = 64995` kHz, `PLLDV[RFDHI] = 15`, `fpll_VCO = fpll_phi * PLLDV[RFDHI] = 64995 * 15 = 974925000` Hz.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051660117-20a5b1e3-693d-405a-9447-f429238b1ea7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051660117_20a5b1e3_693d_405a_9447_f429238b1ea7.png)
 
 ### 3.2.4 Modifying Boot Parameters
 
 File path: `OK1028-linux-fs/configs/board/ls1028ardb/manifest`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051679060-f30f8e48-3ec5-4e33-b701-1c517cf6cccb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051679060_f30f8e48_3ec5_4e33_b701_1c517cf6cccb.png)
 
 ### 3.2.5 Display Result
 
 Perform a full build, flash the image, and verify; the result is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051702687-eb65137f-87c7-483b-a2b0-a706ca27e4df.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051702687_eb65137f_87c7_483b_a2b0_a706ca27e4df.png)
 
 ## 4. Adapting a Dual-LVDS Panel
 
@@ -236,7 +236,7 @@ To use dual LVDS in VESA format, both hardware and software timings and clocks m
 
 Change the LT7211 GPIO2 setting to a 1 kΩ pull-down.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051826616-900e90de-e37c-4b91-9786-31a6785dd720.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051826616_900e90de_e37c_4b91_9786_31a6785dd720.png)
 
 ## **4.2 Software Modification**
 
@@ -244,7 +244,7 @@ Add the 1920x1080 timings according to the panel manual
 
 Panel manual:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051848830-d7f92496-3abc-48f5-b0bb-2da90b955ee5.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051848830_d7f92496_3abc_48f5_b0bb_2da90b955ee5.png)
 
 The manual provides single-channel timings; obtain the required timings:
 
@@ -273,7 +273,7 @@ Path of the timing parameter file:
 
 OK1028-linux-fs/packages/linux/OK1028-linux-kernel/drivers/gpu/drm/bridge/cadence/cdns-dp-core.c
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051881912-6e6ea9bb-9c86-4405-9f7b-b08142884a46.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051881912_6e6ea9bb_9c86_4405_9f7b_b08142884a46.png)
 
 Modify the `Mode` in the DTS
 
@@ -281,7 +281,7 @@ Kernel device tree path:
 
 OK1028-linux-fs/packages/linux/OK1028-linux-kernel/arch/arm64/boot/dts/freescale/OK1028A-C.dts
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051920320-e50f9d85-91c0-42e1-824d-db2b942c5804.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051920320_e50f9d85_91c0_42e1_824d_db2b942c5804.png)
 
 Modify the DP clock in the DTSI
 
@@ -289,11 +289,11 @@ Device tree path:
 
 OK1028-linux-fs/packages/linux/OK1028-linux-kernel/arch/arm64/boot/dts/freescale/fsl-ls1028a.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051946458-af42c21f-2cd1-4136-a5a2-c2361258f5cd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051946458_af42c21f_2cd1_4136_a5a2_c2361258f5cd.png)
 
 The DP clock calculation here is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051960296-7a03e017-ffe7-4342-b857-c80dd4a1e6bc.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051960296_7a03e017_ffe7_4342_b857_c80dd4a1e6bc.png)
 
 DP pixel clock = fpll_phi = fpll_VCO / PLLDV[RFDHI]
 
@@ -313,4 +313,4 @@ Modify the environment variables in the manifest
 
 vim configs/board/ls1028ardb/manifest
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722051995336-592bf025-ef3c-466b-ad23-0f9244ba5f3c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-lvds-interface/1722051995336_592bf025_ef3c_466b_ad23_0f9244ba5f3c.png)

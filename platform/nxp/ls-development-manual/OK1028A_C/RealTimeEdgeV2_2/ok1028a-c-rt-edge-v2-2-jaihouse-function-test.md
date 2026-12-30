@@ -225,7 +225,7 @@ Releasing CPU 0
 
 UART console output:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722042633661-553a7e57-62a8-48b7-a4c8-4c907e7b60b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/RealTimeEdgeV2_2/ok1028a-c-rt-edge-v2-2-jaihouse-function-test/1722042633661_553a7e57_62a8_48b7_a4c8_4c907e7b60b9.png)
 
 Test the UART demo:
 
@@ -269,4 +269,4 @@ Releasing CPU 0
 
 Test result:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722042674570-6bea1366-5195-48e1-bf80-56f8008c06da.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/RealTimeEdgeV2_2/ok1028a-c-rt-edge-v2-2-jaihouse-function-test/1722042674570_6bea1366_5195_48e1_bf80_56f8008c06da.png)

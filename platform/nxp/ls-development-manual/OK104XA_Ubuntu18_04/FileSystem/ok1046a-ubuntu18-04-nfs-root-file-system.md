@@ -48,13 +48,13 @@ Modifications on the Ubuntu virtual machine:
 
 ## 2.3 Placing the File System in /home/nfs
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721982134537-beef1833-bcd3-40c4-bc91-102b0074f229.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok1046a-ubuntu18-04-nfs-root-file-system/1721982134537_beef1833_bcd3_40c4_bc91_102b0074f229.png)
 
 ## 2.4 Modifying the ls1046ardb_boot.scr File
 
 When you enter the `boot` command to start the kernel, the device additionally executes a boot script: `/boot/ls1046ardb_boot.scr`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721982156388-576933f1-11d4-4c70-8fca-6877127adeb0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok1046a-ubuntu18-04-nfs-root-file-system/1721982156388_576933f1_11d4_4c70_8fca_6877127adeb0.png)
 
 This script resides in the `/boot` directory of `/dev/mmcblk0p2` on the development board. During execution, it rewrites the `bootargs` environment variable, overwriting any `bootargs` previously set by the user, so the system cannot mount the root file system from the user-defined location.
 
@@ -83,12 +83,12 @@ Remove `setenv bootargs` from the statement above, rebuild the `.scr` program, a
 
 After reboot, the root file system can be mounted via NFS
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721982427544-e3dd377e-049e-474e-9458-87835b68ebc2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok1046a-ubuntu18-04-nfs-root-file-system/1721982427544_e3dd377e_049e_474e_9458_87835b68ebc2.png)
 
 Create a folder named `aaa` in `/home/nfs`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721982446049-429def8a-38ff-4762-85af-dcad7c45c11d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok1046a-ubuntu18-04-nfs-root-file-system/1721982446049_429def8a_38ff_4762_85af_dcad7c45c11d.png)
 
 You can see the `aaa` folder appear in the development board's root directory, confirming that NFS mounting succeeded
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721982459108-83c2364a-9182-452d-b039-3923a8afd3aa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok1046a-ubuntu18-04-nfs-root-file-system/1721982459108_83c2364a_9182_452d_b039_3923a8afd3aa.png)

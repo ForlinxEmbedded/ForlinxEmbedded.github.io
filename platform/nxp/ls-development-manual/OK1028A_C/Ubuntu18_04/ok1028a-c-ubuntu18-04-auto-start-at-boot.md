@@ -72,25 +72,25 @@ The OK1028A-C platform supports a boot logo in 8-bit indexed BMP format. The fol
 
 First, open an ordinary image in Photoshop.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722049744555-7047da04-af2c-44b5-a8d5-d5f61036ae50.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-auto-start-at-boot/1722049744555_7047da04_af2c_44b5_a8d5_d5f61036ae50.png)
 
 ## 2.2 Changing the Color Mode
 
 Click Image > Mode and change RGB color to Indexed Color.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722049762879-e35fc84a-197b-4909-ba40-004d0bc3899a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-auto-start-at-boot/1722049762879_e35fc84a_197b_4909_ba40_004d0bc3899a.png)
 
 ## 2.3 Confirming the Dialog Box
 
 Click OK directly in the "Indexed Color" dialog box that appears.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722049834305-2afd2b24-4b6f-48f6-8b6b-d6603973beab.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-auto-start-at-boot/1722049834305_2afd2b24_4b6f_48f6_8b6b_d6603973beab.png)
 
 ## 2.4 Finishing and Saving
 
 When finished, select Save As from the File menu and save it as `logo.bmp`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722049848966-725a637c-786c-43fb-83c2-5d6e4c1eb150.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-auto-start-at-boot/1722049848966_725a637c_786c_43fb_83c2_5d6e4c1eb150.png)
 
 ## 3. Auto-Starting a Qt Application at Boot
 
@@ -155,4 +155,4 @@ touch /usr/share/matrix-gui-2.0/css/*
 
 Save and exit, then reboot; the Qt application will start automatically at boot, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722049987571-1b1d1d80-4fe8-4f07-8c11-11da48a90a58.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-auto-start-at-boot/1722049987571_1b1d1d80_4fe8_4f07_8c11_11da48a90a58.png)

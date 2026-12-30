@@ -33,34 +33,34 @@ root@forlinx:~# qtcreator
 
 Click "New Project" to create a new project:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046059944-7917bf2b-90e2-44b1-96c9-b238391b498e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046059944_7917bf2b_90e2_44b1_96c9_b238391b498e.png)
 
 Click "Qt Widgets Application":
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046076285-df9e2ce0-b7f1-4635-8e3e-6b0dba14080f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046076285_df9e2ce0_b7f1_4635_8e3e_6b0dba14080f.png)
 
 Enter the project name, using "hello" as an example:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046100463-d03bbe97-6298-47a9-b725-c4c1463cc5d9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046100463_d03bbe97_6298_47a9_b725_c4c1463cc5d9.png)
 
 Click "Next":
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046120058-0453421e-a3a8-46a9-9abc-78870dacd865.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046120058_0453421e_a3a8_46a9_9abc_78870dacd865.png)
 
 Click "Next":
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046143095-032807e9-93db-43ea-915a-f737e2b6eb0b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046143095_032807e9_93db_43ea_915a_f737e2b6eb0b.png)
 
 Click "Finish":
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046175940-8c3b8583-e0dd-46ab-8a03-3f2fed383bb4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046175940_8c3b8583_e0dd_46ab_8a03_3f2fed383bb4.png)
 
 Click the Run button in the lower-left corner:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046317980-880af851-54d9-4cad-a2eb-27a050c37285.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046317980_880af851_54d9_4cad_a2eb_27a050c37285.png)
 
 It will compile and run automatically.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046377759-e3f0712a-a909-49d7-921b-c3917c1edd46.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-qt-creator-installation/1722046377759_e3f0712a_a909_49d7_921b_c3917c1edd46.png)
 
 **Note:** To save disk space, the file system provided by Forlinx includes only essential core modules such as `qtbase` and `qtwayland`. For other modules, install them using `apt-get`.

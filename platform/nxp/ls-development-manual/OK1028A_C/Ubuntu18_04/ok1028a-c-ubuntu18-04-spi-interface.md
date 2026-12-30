@@ -24,7 +24,7 @@ This document mainly applies to the Forlinx **OK1028A-C** platform. Other platfo
 
 LS1028 natively provides three SPI controllers: SPI2 is used on the SoM, while the base board uses two — SPI3 and SPI1. SPI1 is used for the TF card pins for system flashing. Note that if this pin group is multiplexed as SPI1, the TF card can no longer be used for flashing; use this with caution.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722046651506-c35480fe-d2b5-416d-8f71-126b2d727153.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-spi-interface/1722046651506_c35480fe_d2b5_416d_8f71_126b2d727153.png)
 
 ## **1.1 Modifying the RCW**
 

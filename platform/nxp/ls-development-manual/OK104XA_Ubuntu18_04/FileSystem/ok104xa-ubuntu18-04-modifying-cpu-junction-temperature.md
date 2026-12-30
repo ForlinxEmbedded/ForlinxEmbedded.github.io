@@ -28,7 +28,7 @@ The CPU junction temperature of OK1046A-C3 is set to 105 °C by default, which m
 
 **OK10xx-linux-fs/flexbuild/packages/linux/linux/arch/arm64/boot/dts/freescale/fsl-ls1046a.dtsi**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721981862335-519777f9-de39-4c31-bbfa-cee92981068b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-modifying-cpu-junction-temperature/1721981862335_519777f9_de39_4c31_bbfa_cee92981068b.png)
 
 ## 2. Modifying the CPU Junction Temperature on OK1043A
 
@@ -38,4 +38,4 @@ The CPU junction temperature is defined in the kernel device tree. Device tree p
 
 OK10xx-linux-fs/flexbuild/packages/linux/linux/arch/arm64/boot/dts/freescale/fsl-ls1043a.dtsi
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721981808775-ad4ec161-58fd-4081-bfb4-4e37057887eb.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-modifying-cpu-junction-temperature/1721981808775_ad4ec161_58fd_4081_bfb4_4e37057887eb.png)

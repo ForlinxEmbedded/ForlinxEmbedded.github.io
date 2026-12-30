@@ -28,9 +28,9 @@ Since the LS104x series development boards use the Reset Configuration Word (RCW
 
 The SerDes Module specific to the LS104x platform is also configured through the RCW to assign different functions to different SerDes channels. Taking the LS1046A as an example, the two configurable SerDes blocks are:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721975449529-ed2ec306-a89e-414f-885b-54f6e3cb0f00.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/OK1046A_Ubuntu18.04_Ethernet/1721975449529_ed2ec306_a89e_414f_885b_54f6e3cb0f00.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721975410147-9f322c8f-c0b7-4e01-91e5-933c00d44fbd.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/OK1046A_Ubuntu18.04_Ethernet/1721975410147_9f322c8f_c0b7_4e01_91e5_933c00d44fbd.png)
 
 However, many customers are still not familiar with the RCW configuration method, so this document takes an actual LS1046A requirement as an example to explain the modification procedure in detail for future customization reference.
 
@@ -38,25 +38,25 @@ Forlinx's OK1046A-C development board provides two SerDes configuration schemes:
 
 1040_5559:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721975533908-74841a28-9af7-46cd-b37b-dccc04a84f5d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/OK1046A_Ubuntu18.04_Ethernet/1721975533908_74841a28_9af7_46cd_b37b_dccc04a84f5d.png)
 
 You can see one XFI for MAC9, one QSGMII for MAC6, MAC5, MAC10, and MAC1, plus three PCIe x1 interfaces.
 
 1133_5559:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721975596632-96a31e09-0af0-44d5-9f17-314d686f4c7c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/OK1046A_Ubuntu18.04_Ethernet/1721975596632_96a31e09_0af0_44d5_9f17_314d686f4c7c.png)
 
 You can see one XFI for MAC9, one XFI for MAC10, one SGMII for MAC5, one SGMII for MAC6, plus three PCIe x1 interfaces.
 
 Now suppose a project requires five Ethernet ports: one RGMII port built into the SoM and four SGMII ports routed through SerDes. Neither of the two SerDes configurations provided by Forlinx meets this requirement. After consulting the SerDes configuration table, we find that `1333_5a59` meets the requirement:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721975646431-b9af15a9-e581-4ab5-972f-92414ae3c442.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/OK1046A_Ubuntu18.04_Ethernet/1721975646431_b9af15a9_e581_4ab5_972f_92414ae3c442.png)
 
 Next, we will use this as an example for configuration changes.
 
 First, let us summarize the PHY-to-MAC mapping in our project:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721975678982-0734fd2f-9f91-420a-b1b1-29faa41b2a61.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/OK1046A_Ubuntu18.04_Ethernet/1721975678982_0734fd2f_9f91_420a_b1b1_29faa41b2a61.png)
 
 First, note the locations of the two RCW files for Forlinx OK1046A-C in the source tree:
 

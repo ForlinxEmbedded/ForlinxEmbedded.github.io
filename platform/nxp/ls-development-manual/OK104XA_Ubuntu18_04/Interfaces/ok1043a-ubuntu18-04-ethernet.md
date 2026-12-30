@@ -38,7 +38,7 @@ Now suppose a project requires changing the 10G XFI port to a 1G SGMII port. Acc
 
 We will use this as an example for the configuration changes. First, summarize the PHY-to-MAC mapping in the project:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721380038283-4c2be65e-647c-4c8a-816c-ace6c24e24a6.png?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_556%2Climit_0)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-ethernet/1721380038283_4c2be65e_647c_4c8a_816c_ace6c24e24a6.webp)
 
 Overall approach: modify the RCW configuration, U-Boot, and the device tree in order, then build and flash.
 
@@ -307,12 +307,12 @@ At this point, all networking code changes are complete. You can then perform a 
 This section uses renaming `fm1-mac1` to `eth1` on the development board as an example.
 Configuration file path: `/etc/udev/rules.d/72-fsl-dpaa-persistent-networking.rules`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721965699943-7faa8929-09d4-45d5-a663-032be4328e21.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-ethernet/1721965699943_7faa8929_09d4_45d5_a663_032be4328e21.png)
 
 Save the changes, exit, and reboot; check the interface names to confirm the change took effect:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721965655744-1f973c42-61d1-4bda-b4bf-aac5cb18fcfa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-ethernet/1721965655744_1f973c42_61d1_4bda_b4bf_aac5cb18fcfa.png)
 
 Interface names before modification:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721965732111-ea7b11de-5a15-48b0-be4b-faa9d540c8a0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-ethernet/1721965732111_ea7b11de_5a15_48b0_be4b_faa9d540c8a0.png)

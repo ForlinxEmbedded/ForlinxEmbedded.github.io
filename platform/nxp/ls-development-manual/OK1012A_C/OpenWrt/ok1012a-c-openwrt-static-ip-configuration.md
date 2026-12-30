@@ -28,14 +28,14 @@ A customer asked about a 1012 development board with a custom base board running
 
 1. After logging in to OpenWrt, edit the configuration file at the following path: `vi /etc/config/network`
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/43856062/1727574270279-a46f9c16-aec7-499a-89fb-442ce9ca2370.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/OpenWrt/ok1012a-c-openwrt-static-ip-configuration/1727574270279_a46f9c16_aec7_499a_89fb_442ce9ca2370.png)
 
 2. Modify the configuration of the eth1 interface as follows (users may set a specific IP address according to their own requirements)
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/43856062/1727574308896-89f3bfd0-27d8-47d7-8461-5b39d60a3cfa.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/OpenWrt/ok1012a-c-openwrt-static-ip-configuration/1727574308896_89f3bfd0_27d8_47d7_8461_5b39d60a3cfa.png)
 
 3. Save and exit, then reboot the development board for verification
 
-![](https://cdn.nlark.com/yuque/0/2024/jpeg/43856062/1727574343282-516184f8-4c92-4039-9d5a-3a1190a0919b.jpeg)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/OpenWrt/ok1012a-c-openwrt-static-ip-configuration/1727574343282_516184f8_4c92_4039_9d5a_3a1190a0919b.png)
 
 At this point, the development board can successfully ping devices on the same subnet; you can also use the `iperf3` tool to test the effective bandwidth.

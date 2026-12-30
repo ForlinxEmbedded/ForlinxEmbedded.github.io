@@ -32,9 +32,9 @@ Change the `console` environment variable to the following.
 
 Source path: `flexbuild/packages/firmware/u-boot/include/configs/ls1046a_common.h`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721961346410-adab6954-62f6-4cd0-acf6-fdbe9a0e4d27.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-uart/1721961346410_adab6954_62f6_4cd0_acf6_fdbe9a0e4d27.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721961397836-2cde97bd-d989-4c5c-8f93-2ed896ac7630.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-uart/1721961397836_2cde97bd_d989_4c5c_8f93_2ed896ac7630.png)
 
 ## **1.2 Modifying Boot Parameters**
 
@@ -42,16 +42,16 @@ Change the boot parameters to the following.
 
 Source path: `flexbuild/configs/board/ls1046ardb/manifest`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721961489172-463c2c29-ebe4-48d7-9128-7dffd29cb9e9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-uart/1721961489172_463c2c29_ebe4_48d7_9128_7dffd29cb9e9.png)
 
 ## **1.3 Building**
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721961524447-649c6375-e1e0-4d76-a65c-bdd6b7243c2a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-uart/1721961524447_649c6375_e1e0_4d76_a65c_bdd6b7243c2a.png)
 
 ## **1.4 Flashing**
 
 As shown, UART2 is now connected and the debug serial port works normally.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721961552638-fbbab277-2f1d-4bb2-86c3-8db2a463f25d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-uart/1721961552638_fbbab277_2f1d_4bb2_86c3_8db2a463f25d.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721961570723-08a79493-b40e-4063-846a-e2ac2bc4e5d4.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-uart/1721961570723_08a79493_b40e_4063_846a_e2ac2bc4e5d4.png)

@@ -26,4 +26,4 @@ The CPU junction temperature is defined in the kernel device tree. Device tree p
 
 OK10xx-linux-fs/flexbuild/packages/linux/linux/arch/arm64/boot/dts/freescale/fsl-ls1012a.dtsi;
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721984132791-18aacf5b-f5a2-4e97-9d30-92beddfa47d9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-modifying-cpu-junction-temperature/1721984132791_18aacf5b_f5a2_4e97_9d30_92beddfa47d9.png)

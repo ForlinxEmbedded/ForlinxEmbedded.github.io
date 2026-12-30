@@ -186,7 +186,7 @@ Note: `[*]` built into the kernel; `[M]` module
 
 After saving and exiting, the printed information is as follows:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721981457279-b7f46d2f-011e-4af3-aacb-e0821d0ffe5c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/DevelopmentEnvironment/ok1043a-ubuntu18-04-compiling-driver-with-menuconfig/1721981457279_b7f46d2f_011e_4af3_aacb_e0821d0ffe5c.png)
 
 The generated configuration file is `build/linux/linux/arm64/output/.config`. You can overwrite `packages/linux/linux/arch/arm64/configs/ls1043_defconfig` with the modified file.
 

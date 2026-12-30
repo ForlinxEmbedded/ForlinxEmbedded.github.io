@@ -28,7 +28,7 @@ OK10xx-linux-fs/flexbuild/packages/firmware/rcw/ls1043ardb/RR_FQPP_1455/rcw_1600
 
 Suppose we want to change the voltage of the EVDD IO domain of LS1043A. According to *QorIQ LS1043A Reference Manual*, page 268 contains the following:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721972524243-7d533d51-577b-4bc9-90de-c1fddcb23995.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721972524243_7d533d51_577b_4bc9_90de_c1fddcb23995.png)
 
 We need to modify bits 439–440 of the RCW; the field is named `EVDD_VSEL` and configures the voltage of the EVDD IO domain.
 
@@ -78,7 +78,7 @@ First confirm which RCW bit corresponds to the first bit of the data above: 54 *
 
 Then the correspondence of the data above is:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721972818784-9ffb724d-cc35-4c93-8ab5-5f96de20ce69.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721972818784_9ffb724d_cc35_4c93_8ab5_5f96de20ce69.png)
 
 As can be seen, bits 439–440 are `00`, matching the setting in the code.
 
@@ -106,7 +106,7 @@ Model: OK1043-C
 
 Read bits 439–440 again using the method above:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721972944625-39ccc475-f107-4526-9256-baf7cbe986fa.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721972944625_39ccc475_f107_4526_9256_baf7cbe986fa.png)
 
 As can be seen, bits 439–440 are `10`, matching the code setting; the EVDD IO domain voltage has been changed to 3.3 V.
 
@@ -227,7 +227,7 @@ Modify the LS1043 RCW file; refer to section 3.4 Signal multiplexing details of 
 
 Taking multiplexing of UART, GPIO, FTM, and LPUART signals as GPIO1[16] and GPIO1[18:22] as an example:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721973494363-bce45753-829d-47bd-b32d-767b1e2ad508.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721973494363_bce45753_829d_47bd_b32d_767b1e2ad508.png)
 
 As shown in the figure, when `UART_EXT` is 0 and `UART_BASE` is `3h`, the pins are configured as the above GPIOs.
 
@@ -235,7 +235,7 @@ In the RCW file, `UART_BASE` is originally `UART_BASE=7`; the value after "=" is
 
 Modify as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721973573089-cc89ca7e-82f9-4b89-ac5d-60d8b9af1432.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721973573089_cc89ca7e_82f9_4b89_ac5d_60d8b9af1432.png)
 
 After the modification, compile the firmware separately and reflash.
 
@@ -243,11 +243,11 @@ After the modification, compile the firmware separately and reflash.
 
 When using IRQ as GPIO, note that in section 3.4.5 of the CPU manual, the IRQ pin functions are controlled by `IRQ_BASE` and `IRQ_EXT`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721973605631-e861fe34-1c32-4da6-ad66-5fa4c6871bb2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721973605631_e861fe34_1c32_4da6_ad66_5fa4c6871bb2.png)
 
 First, let us look at the description of `IRQ_BASE` in the CPU manual
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721973629631-0e730792-a9c7-4161-bbf2-92b5b590efaf.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1043a-ubuntu18-04-gpio/1721973629631_0e730792_a9c7_4161_bbf2_92b5b590efaf.png)
 
 As shown above, each pin is configured independently in `IRQ_BASE`: set the corresponding bit to 1 for the pin you want to configure. IRQ3–IRQ11 can be used as GPIO; to configure all of them as GPIO, set every bit to 1 (`111111111` for 3–11) and convert to decimal 511, i.e., `IRQ_BASE=511`. To configure only some IRQ pins as GPIO, set only the corresponding bits to 1; for example, to configure IRQ11 as GPIO1[31], the value is `000000001` in binary = 1 in decimal, so `IRQ_BASE=1`, and remember to set `IRQ_EXT=0` in the RCW.
 

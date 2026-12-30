@@ -72,7 +72,7 @@ This section uses multiplexing the TDO and TCK pins of JTAG as GPIO as an exampl
 
 The base board schematic is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721983153301-75f19ea4-71f7-4da8-b827-22b1ceedd70b.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-gpio-multiplexing/1721983153301_75f19ea4_71f7_4da8_b827_22b1ceedd70b.png)
 
 ### 1.2.1 RCW Configuration
 
@@ -82,13 +82,13 @@ OK10xx-linux-fs/flexbuild/packages/firmware/rcw/ls1012ardb/R_SPNH_3508/rcw_1000_
 
 Search for the RCW fields corresponding to TDO and TCK in the CPU reference manual, *QorIQ LS1012A Reference Manual*, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721983200796-002f53fa-a8da-4614-991b-6365e2f922b9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-gpio-multiplexing/1721983200796_002f53fa_a8da_4614_991b_6365e2f922b9.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721983216206-4b2c2cc9-5d7d-4a99-9320-426704714a3e.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-gpio-multiplexing/1721983216206_4b2c2cc9_5d7d_4a99_9320_426704714a3e.png)
 
 Below the table there is a note stating that if the JTAG enable pin is high, this pin cannot be used as GPIO; you need to pull this pin low in hardware, as shown below:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721983260920-c3074af1-d180-4d5f-b342-76bb29d2e222.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1012A_C/Ubuntu18_04/ok1012a-c-ubuntu18-04-gpio-multiplexing/1721983260920_c3074af1_d180_4d5f_b342_76bb29d2e222.png)
 
 According to the CPU manual, when the RCW field `UART2_BASE_DATA` is 0, the TDO and TCK signals are multiplexed as GPIO1[8] and GPIO1[6].
 

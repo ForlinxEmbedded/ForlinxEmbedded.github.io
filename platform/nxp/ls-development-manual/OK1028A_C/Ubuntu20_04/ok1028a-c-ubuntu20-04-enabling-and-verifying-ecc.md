@@ -45,13 +45,13 @@ In section 11.4.8 DDR SDRAM control configuration (DDR_SDRAM_CFG), both bit 2 an
 
 Modify `.sdram_cfg[0]` of the `ddr_cfg_regs static_1600` structure in `components/firmware/atf/plat/nxp/soc-ls1028a/ls1028ardb/ddr_init.c` to `0x650C0004`.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759695224-fd72d7fa-7664-48a6-8bb1-5fd434c44b67.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759695224_fd72d7fa_7664_48a6_8bb1_5fd434c44b67.png)
 
 ### 3.2 Verifying ECC Functionality
 
 You can determine whether DDR ECC is enabled from the boot log; as shown in the figure, ECC is enabled.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759695468-e0d74514-270a-4b34-b515-b58c10bcf5e2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759695468_e0d74514_270a_4b34_b515_b58c10bcf5e2.png)
 
 Refer to the LS1028 TRM, section 11.4 DDR register descriptions, for the following important registers:
 
@@ -69,33 +69,33 @@ Refer to the LS1028 TRM, section 11.4 DDR register descriptions, for the followi
 
 Setting the two registers 11.4.65 DATA_ERR_INJECT_HI and 11.4.66 DATA_ERR_INJECT_LO injects a 1-bit error into memory. Before injecting the error, enable bit 23 of 11.4.67 ECC_ERR_INJECT.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759695720-2839a0a8-1502-4cfb-8e57-823915e553b3.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759695720_2839a0a8_1502_4cfb_8e57_823915e553b3.png)
 
 You can then read 11.4.71 ERR_DETECT to check whether the 1-bit error was detected.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759696061-bc2542e7-adf1-48c2-aa0a-bb10dd031c47.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759696061_bc2542e7_adf1_48c2_aa0a_bb10dd031c47.png)
 
 As shown in the figure, bit 0 of Memory error detect (ERR_DETECT) is 1, indicating that a memory error was detected.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759696325-4691df8a-3bda-47c4-94ae-78f9d7b92d66.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759696325_4691df8a_3bda_47c4_94ae_78f9d7b92d66.png)
 
 You can also notice that bit 29 is 1 as well
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759696586-d5438628-ab23-468f-a46d-488d97b683ca.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759696586_d5438628_ab23_468f_a46d_488d97b683ca.png)
 
 which means the threshold configured in ERR_SBE has been exceeded.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759696839-804cb524-0002-4dab-8962-ccbff6416bd9.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759696839_804cb524_0002_4dab_8962_ccbff6416bd9.png)
 
 The threshold can be set in bits 8–15 of 11.4.77 Single-Bit ECC memory error management (ERR_SBE); bits 24–31 show how many single-bit errors have been recorded in total.
 
 Once DATA_ERR_INJECT_HI and DATA_ERR_INJECT_LO inject 1-bit errors into memory, the kernel continuously reads and writes DDR, so the SBEC counter in bits 24–31 of ERR_SBE keeps updating.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759697114-467dbd57-e186-4af6-a2b7-cb3b84da78d8.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759697114_467dbd57_e186_4af6_a2b7_cb3b84da78d8.png)
 
 You can write specific data to a specific DDR address and read it back to check whether it matches, thereby determining whether that data bit was corrected.
 
-![](https://cdn.nlark.com/yuque/0/2025/png/43856062/1753759697367-d7fd3605-cf80-4b54-b39e-453d8cfc9c7a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu20_04/ok1028a-c-ubuntu20-04-enabling-and-verifying-ecc/1753759697367_d7fd3605_cf80_4b54_b39e_453d8cfc9c7a.png)
 
 Conclusion: The above operations prove that DDR ECC is enabled and can correct memory bit errors.
 

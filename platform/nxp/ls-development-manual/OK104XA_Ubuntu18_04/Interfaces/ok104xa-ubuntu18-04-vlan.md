@@ -92,27 +92,27 @@ root@localhost:~# systemctl restart systemd-networkd
 
 VLAN configuration information of development board 1
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770008917419-82cfd039-580d-423f-8af7-e1541d96974a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770008917419_82cfd039_580d_423f_8af7_e1541d96974a.png)
 
 VLAN configuration information of development board 2
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770009098993-dcd24327-5d56-4c59-b111-270a7e238599.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770009098993_dcd24327_5d56_4c59_b111_270a7e238599.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770009349842-3ca57b8f-c968-43a7-a624-df496bc61e67.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770009349842_3ca57b8f_c968_43a7_a624_df496bc61e67.png)
 
 ## Testing with the Same VLAN ID
 
 Now connect the two interfaces `192.168.0.78` and `192.168.0.70`, both with VLAN ID 100, directly with a network cable and test with `ping`:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770009725448-e20015aa-6581-4841-ae72-e0dc990028c7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770009725448_e20015aa_6581_4841_ae72_e0dc990028c7.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770009739446-c246ea25-7623-4ce8-92c4-8697286e1b29.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770009739446_c246ea25_7623_4ce8_92c4_8697286e1b29.png)
 
 ## Testing with Different VLAN IDs
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770010043015-ca712cc0-51e4-4a15-9dc1-64d7eec41503.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770010043015_ca712cc0_51e4_4a15_9dc1_64d7eec41503.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770010054251-8cc46d89-4e50-49e7-8bad-234df2e52678.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770010054251_8cc46d89_4e50_49e7_8bad_234df2e52678.png)
 
 As can be seen, even with IP addresses in the same subnet, a different VLAN ID prevents a response.
 
@@ -122,7 +122,7 @@ In summary, to test the VLAN function you need to create a virtual VLAN interfac
 
 When two interfaces with the same VLAN ID respond to each other, you can also capture packets with `tcpdump` to see frames carrying a VLAN tag, as shown below
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770013364118-7aa98fb6-c6f1-47df-8e46-7b3d5fc1f31c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770013364118_7aa98fb6_c6f1_47df_8e46_7b3d5fc1f31c.png)
 
 ## VLAN Identifier
 
@@ -136,8 +136,8 @@ The prominent `vlan 100` on each line clearly indicates that the packet belongs 
 
 You can also set a VLAN ID on a Windows PC to test against the development board.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770014958068-07bbd75e-b945-4670-a800-bfe821190079.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770014958068_07bbd75e_b945_4670_a800_bfe821190079.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770014986189-9a69d03d-53ad-4992-84a1-12e6a70bf612.png)![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770015047913-23e8c520-f3ee-49aa-bcd2-ae47b8ade74c.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770014986189_9a69d03d_53ad_4992_84a1_12e6a70bf612.png)![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770015047913_23e8c520_f3ee_49aa_bcd2_ae47b8ade74c.png)
 
-![](https://cdn.nlark.com/yuque/0/2026/png/43856062/1770015123682-2c07049e-58c3-4d47-8850-a23b697f94c7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok104xa-ubuntu18-04-vlan/1770015123682_2c07049e_58c3_4d47_8850_a23b697f94c7.png)

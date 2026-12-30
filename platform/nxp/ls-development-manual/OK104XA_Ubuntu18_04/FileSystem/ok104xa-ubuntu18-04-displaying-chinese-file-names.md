@@ -70,16 +70,16 @@ Replace the contents of the `boot` folder in `OK10xx-linux-fs/flexbuild/build/im
 
 Create a text file with a Chinese name on a USB flash drive:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721979878471-9d485b90-2430-442b-a68f-00f6a316bbce.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-displaying-chinese-file-names/1721979878471_9d485b90_2430_442b_a68f_00f6a316bbce.png)
 
 Insert the USB drive into the development board to check the result:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721979894456-b922da88-aa1f-45ed-840f-ac9b30c66d1f.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-displaying-chinese-file-names/1721979894456_b922da88_aa1f_45ed_840f_ac9b30c66d1f.png)
 
 Create a Chinese-named text file on the development board:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721979914581-3e96ab11-ebe6-482a-a7e3-b767b0c2b324.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-displaying-chinese-file-names/1721979914581_3e96ab11_ebe6_482a_a7e3_b767b0c2b324.png)
 
 Verify on the PC:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721979931353-611c086e-3cd8-4819-9591-dc61a058539a.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/FileSystem/ok104xa-ubuntu18-04-displaying-chinese-file-names/1721979931353_611c086e_3cd8_4819_9591_dc61a058539a.png)

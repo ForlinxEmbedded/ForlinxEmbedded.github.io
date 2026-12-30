@@ -34,11 +34,11 @@ root@ubuntu:~/work/OK10xx-linux-fs/flexbuild$ flex-builder -c linux:custom -m ls
 
 ```
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721974679480-6cec35dc-5e0d-4d94-9ec9-ab887b263206.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1046a-ubuntu18-04-usb/1721974679480_6cec35dc_5e0d_4d94_9ec9_ab887b263206.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721974697087-97cc3503-bfa5-4bea-b9b2-170ce7705c86.png)![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721974716068-f2f28e6b-f4aa-4f74-bc7d-7e86a7121927.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1046a-ubuntu18-04-usb/1721974697087_97cc3503_bfa5_4bea_b9b2_170ce7705c86.png)![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1046a-ubuntu18-04-usb/1721974716068_f2f28e6b_f4aa_4f74_bc7d_7e86a7121927.png)
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721974736255-beaa8175-b66a-4edd-9a53-6e8f706022f0.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1046a-ubuntu18-04-usb/1721974736255_beaa8175_b66a_4edd_9a53_6e8f706022f0.png)
 
 Save and exit. The generated configuration file is **build/linux/linux/arm64/output/*/.config**; overwrite `packages/linux/linux/arch/arm64/configs/ls1046_defconfig` with the modified file.
 
@@ -46,7 +46,7 @@ Save and exit. The generated configuration file is **build/linux/linux/arm64/out
 
 Path: `OK10xx-linux-fs/flexbuild/packages/linux/linux/arch/arm64/boot/dts/freescale/fsl-ls1046a.dtsi`
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1721974790014-4794f62c-9ee2-4b2c-92a3-a78ed87f327d.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK104XA_Ubuntu18_04/Interfaces/ok1046a-ubuntu18-04-usb/1721974790014_4794f62c_9ee2_4b2c_92a3_a78ed87f327d.png)
 
 After the modification, perform a full build, flash the generated image, and verify.
 

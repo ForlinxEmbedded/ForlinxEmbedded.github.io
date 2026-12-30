@@ -54,7 +54,7 @@ Baud rate -> 500k bps
 
 Leave all other settings at their defaults.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722044513942-adaa540d-2348-460f-b49d-7b54f41895f1.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-can-interface/1722044513942_adaa540d_2348_460f_b49d_7b54f41895f1.png)
 
 ## **1.2 Testing Transmission of a CAN Remote Frame**
 
@@ -68,7 +68,7 @@ root@forlinx:~# cansend can0 123#R
 
 CAN box:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722044555314-ba8fdcf8-50e2-4f02-a815-5a4dc6b88328.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-can-interface/1722044555314_ba8fdcf8_50e2_4f02_a815_5a4dc6b88328.png)
 
 When the CAN ID sent by the 1028 is `0x0123`, the CAN analyzer receives a remote frame in standard frame format.
 
@@ -84,7 +84,7 @@ root@forlinx:~# cansend can0 00000123#
 
 CAN box:
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722044603839-dc228136-5b70-494b-9b51-094cb1f29cee.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-can-interface/1722044603839_dc228136_5b70_494b_9b51_094cb1f29cee.png)
 
 As shown above, when the CAN ID of the 1028 is `00000123`, it is a remote extended frame.
 
@@ -108,7 +108,7 @@ Data -> 01 02 03 04 05 06
 
 After configuration, click Send; you will see a remote request message with frame ID `002` on the 1028 `can0` interface.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722044669599-9d0b9d21-c16d-483b-b7bb-b69f4be16832.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-can-interface/1722044669599_9d0b9d21_c16d_483b_b7bb_b69f4be16832.png)
 
 ### **1.4.1 Testing a Remote Extended Frame**
 
@@ -130,7 +130,7 @@ Data -> 01 02 03 04 05 06
 
 After configuration, click Send; you will see a remote request message with frame ID `0000 0002` on the 1028 `can0` interface.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722044726474-327078a8-ccca-4594-ad6b-6e51cfe3ecf7.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-can-interface/1722044726474_327078a8_ccca_4594_ad6b_6e51cfe3ecf7.png)
 
 ### **1.4.2 Testing a Normal Extended Frame**
 
@@ -152,7 +152,7 @@ Data -> 01 02 03 04 05 06
 
 After configuration, click Send; you will see data with frame ID `0000 0002` on the 1028 `can0` interface, containing six bytes: `01 02 03 04 05 06`.
 
-![](https://cdn.nlark.com/yuque/0/2024/png/43856062/1722044810394-a0c81ff9-b351-45c1-86fc-0e0a62891c09.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/nxp/ls-development-manual/OK1028A_C/Ubuntu18_04/ok1028a-c-ubuntu18-04-can-interface/1722044810394_a0c81ff9_b351_45c1_86fc_0e0a62891c09.png)
 
 ### **1.4.3 Testing a Normal Standard Frame**
 
