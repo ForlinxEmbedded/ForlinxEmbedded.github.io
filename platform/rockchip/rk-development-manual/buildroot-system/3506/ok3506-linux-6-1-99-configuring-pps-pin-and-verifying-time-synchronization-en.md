@@ -30,7 +30,7 @@ Use `GPIO1_B1` as CLK and `GPIO1_B3` as `pps_gpio` to implement PPS-pin time syn
 
 Two OK3506-S development boards are used for the test. The wiring is shown below:
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45201767/1798442963979-52e50afc-455b-4532-83f5-a7aacbbd3974.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/3506/ok3506-linux-6-1-99-configuring-pps-pin-and-verifying-time-synchronization-en/1798442963979_52e50afc_455b_4532_83f5_a7aacbbd3974.png)
 
 The Ethernet ports of both boards must also be connected and configured with IP addresses in the same subnet. Later verification shows that time synchronization also works with only the Ethernet cable connected.
 
@@ -330,7 +330,7 @@ GND -> GND
 
 The Ethernet ports of boards A and B must also be connected with a cable, with IP addresses in the same subnet and mutual ping connectivity.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45201767/1798443543503-6685973c-681e-496d-aedf-c50daa4912f2.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/buildroot-system/3506/ok3506-linux-6-1-99-configuring-pps-pin-and-verifying-time-synchronization-en/1798443543503_6685973c_681e_496d_aedf_c50daa4912f2.png)
 
 #### Board A Configuration
 

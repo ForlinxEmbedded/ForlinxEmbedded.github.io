@@ -28,7 +28,7 @@ Target file: `kernel/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi`
 
 Modify the device tree configuration for this hardware design.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1798161211123-f771af2c-ce36-48f2-ac65-fb439a5a0bc6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/pcie/ok3588-splitting-pcie-3x4-into-1-pcie-3x2-and-2-pcie-3x1-en/1798161211123_f771af2c_ce36_48f2_ac65_fb439a5a0bc6.png)
 
 ## 2. Modification Method
 
@@ -70,7 +70,7 @@ First, split the PCIe 3x4 PHY.
 
 The mode shown in the figure above is **PHY_MODE_PCIE_NABINB**. Pay attention to the comments: P1 means port 1, with P1 listed first and P0 second. If you overlook this, you may mistakenly select `PHY_MODE_PCIE_NANBBI`.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1798161306567-859b6ca1-e04d-4e3e-a5d1-9b21757bb977.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/pcie/ok3588-splitting-pcie-3x4-into-1-pcie-3x2-and-2-pcie-3x1-en/1798161306567_859b6ca1_e04d_4e3e_a5d1_9b21757bb977.png)
 
 For the other two 1-lane PHYs, enable two additional PCIe controllers: `pcie3x2` and `pcie2x1l1`.
 
@@ -78,7 +78,7 @@ For `pcie3x4` and `pcie3x2`, add the corresponding lane count declaration: `num-
 
 The `pcie2x1l1` controller originally points to `comphy2_psu` in the device tree; it must now be reassigned to the `pcie3x4` PHY.
 
-![](https://cdn.nlark.com/yuque/0/2026/png/45535139/1798161912578-5d16d2dd-2113-4e99-bf33-aa851eb226e6.png)
+![](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/peripheral-interface-adaptation/bsp/pcie/ok3588-splitting-pcie-3x4-into-1-pcie-3x2-and-2-pcie-3x1-en/1798161912578_5d16d2dd_2113_4e99_bf33_aa851eb226e6.png)
 
 Most importantly, the **`reset-gpios`** field must be updated to the corresponding pin, and pin conflicts must be checked carefully.
 
