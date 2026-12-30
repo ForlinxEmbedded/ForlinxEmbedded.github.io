@@ -15,7 +15,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 | :---: | :---: | --- |
 | 21/08/2024 | V1.0 | Initial release |
 
-# Building the Driver into the Kernel:
+## Building the Driver into the Kernel
 Create a hello folder in the kernel driver source, add hello.c and Makefile, modify the parent directory /kernel/drivers/Makefile, and perform a full build.
 
 The modifications are as follows:
@@ -34,8 +34,8 @@ obj-y += hello/
 
 Once added, run ./build.sh kernel in the SDK directory to compile the corresponding driver into the kernel.
 
-# Building the Driver as a Module:
-## Method 1:
+## Building the Driver as a Module
+### Method 1:
 Create a hello folder under kernel source /drivers, add hello.c and Makefile, modify the parent directory /kernel/drivers/Makefile, and perform a full build.
 
 The modifications are as follows:
@@ -54,7 +54,7 @@ obj-y += hello/
 
 Then run the ./build.sh kernel script to build the kernel; the ko module will be generated in the /drivers/hello directory.
 
-## Method 2:
+### Method 2:
 Create a hello folder in the kernel driver source, add hello.c and Makefile, modify /kernel/drivers/Makefile, edit /kernel/Makefile to add the architecture and cross-compiler, and run make modules.
 
 The modifications are as follows:
@@ -89,7 +89,7 @@ Possible issues:
 
 Solution: specify the architecture and cross-compiler in the top-level kernel Makefile.
 
-## Method 3:
+### Method 3:
 Create a hello folder at any path, add hello.c and Makefile, add the architecture and cross-compiler to /hello/Makefile, and run make in the directory containing hello.c.
 
 Write the following code in /hello/Makefile.
@@ -121,7 +121,7 @@ Possible issues:
 
 Solution: specify the architecture and cross-compiler in the top-level kernel Makefile.
 
-# Appendix: hello.c Driver Test Program
+## Appendix: hello.c Driver Test Program
 ```c
 #include <linux/init.h>
 #include <linux/module.h>
