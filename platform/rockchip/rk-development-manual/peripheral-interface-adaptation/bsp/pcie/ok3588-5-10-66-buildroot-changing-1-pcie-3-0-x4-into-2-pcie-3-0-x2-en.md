@@ -19,17 +19,19 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Target Platform: OK3588 Linux5.10.66 Target file: kernel/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi The OK3588-C-common.dtsi is configured with a PCIe3x4 interface by default. This document is primarily intended for test scenarios where the PCIe3x4 interface needs to be divided into two PCIe3x2 interfaces, or where the PCIe3.0 interface is designed with only one clock.
 
-1. Introduction
+## 1. Introduction
+
 :::info
 For user-made baseboards, change the PCIe3x4 interface to a configuration with two PCIe3x2 interfaces.
 
 :::
 
-1.1 Objectives
+### 1.1 Objectives
+
 In the hardware design, two PCIe 3x2 interfaces need to be designed, or in the clock input design of the PCIe 3.0 interface, only one PCIe input clock is designed. In the absence of another input, the kernel crashes at startup.
 
 
-# 2. Modification Method
+## 2. Modification Method
 Edit the kernel/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi file
 
 ```javascript
@@ -57,8 +59,8 @@ As can be seen, the PCIe30PHY first needs to be enabled in 2x2 split mode, i.e.,
 
 For two-lane PHYs, an additional PCIe controller, PCIe 3x2, needs to be enabled.
 
-# 3. Verification Method
-Compile, then burn
+## 3. Verification Method
+Compile, then burn.
 
 ```bash
 forlinx@ubuntu20:~/3588/OK3588-linux-fs$ sudo ./build.sh

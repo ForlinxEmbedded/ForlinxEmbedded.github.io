@@ -19,7 +19,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 Target Hardware Platform: OK3588 Development Board Target Kernel: Linux 6.1.118 (Only this version and higher kernel versions are supported; hot-swapping is not supported on lower versions) Target file: kernel/arch/arm64/boot/dts/rockchip/OK3588-C-common.dtsi This article aims to implement the PCIe hot-swap function for the OK3588 development board.
 
-# Adaptation Process
+## Adaptation Process
 Hardware requirements
 1. The PRSNTN_1 of the PCIe slot needs to be connected to any GPIO of the host controller as a detection pin.
 
@@ -143,7 +143,7 @@ Hot-UnPlug Event               ← PRSNT edge, logic value 0
 Power Status = 1               ← 0.0 The device is still present; uninstall it first
 rk_pcie_slot_disable           ← Disable LTSSM, PERST# pull low, power off
 
-  
+
 **/proc/interrupts The pcie_gpio_hp_irq_0 count goes from 1 → 3, indicating that both edges have entered the interrupt, which is completely normal.**
 
 ****

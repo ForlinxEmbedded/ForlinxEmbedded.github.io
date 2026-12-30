@@ -47,12 +47,13 @@ EP end Modify the clock generator circuit, remove R148, R157, R184, R185, and co
 
 ![Image](https://assets.forlinx.net/docs_assets/images/platform/rockchip/rk-development-manual/interfaces/bsp/pcie/ok3568-5-10-160-buildroot-pcie-ep-mode-testing-en/1765522358182_abdb0419_ab0a_4a01_a978_a003407cb5bf.png)
 
-# Software Modification Method
+## Software Modification Method
 Download the PCIe EP standard card package from the related materials, place it in the compilation environment, and unzip it;
 
 For PCIe EP-related configuration instructions, refer to the PDF document in the PCIe standard card package --> docs directory.
 
-## PCIe EP standard package added
+## PCIe EP Standard Package Added
+
 1 Replace the source files in the pcie ep standard card package --> patch-kernel5.10 --> linux_base --> source code directory --> kernel with the kernel directory of the SDK source code;
 
 ```diff
@@ -206,7 +207,7 @@ index e7418f38f..74577e046 100644
  CONFIG_DEBUG_DEVRES=y
 ```
 
-# Speed Test
+## Speed Test
 The pcie_speed_test tool can be found in the pcie ep standard package --> examples folder;
 
 According to the instructions in the PCIe EP standard package --> examples --> README.txt, download the test application dynamic library and place it in the examples directory;
