@@ -107,63 +107,45 @@ The download page redirects to the Broadcom Support portal. Sign in with a Broad
 
 ## 2. Preconfigured Ubuntu Development Environment
 
-> **Recommendation:** Beginners should use the preconfigured virtual machine provided by Forlinx. It includes the cross-compilation toolchain and Qt environment. After loading the environment, proceed directly to [Android and Kernel Compilation](#4-android-and-kernel-compilation).
+**Note:**
 
-The default user account in the preconfigured environment is:
+- **Beginners are recommended to use the virtual machine environment preconfigured by Forlinx. The cross-compiler and Qt development environment are already installed. After reviewing this section, users can proceed directly to the *Building* section.**
+- **The default username and password for the development environment are both `forlinx`.**
+- **Documentation and Software Downloads: Users can obtain software packages, hardware documentation, source code, and the development environment through the cloud storage links provided by Forlinx. Download access must be obtained through the Forlinx sales team before users can download these resources independently.**
 
-- Username: `forlinx`
-- Password: `forlinx`
+There are two ways to use a virtual machine in VMware: loading an existing virtual machine environment or creating a new one. This section first describes how to load an existing virtual machine environment.
 
-Development resources are available from [Forlinx technical support](http://bbs.witech.com.cn/). Software, hardware documentation, source code, and development environments may also be provided through the Forlinx sales channel. Download authorization must be obtained before accessing restricted resources.
+First, download the development environment provided by Forlinx. An MD5 checksum file is included in the downloaded package. After downloading the package, verify its MD5 checksum before proceeding.
 
-VMware supports two environment setup methods:
+An online MD5 verification tool or a dedicated MD5 checksum utility can be used for this purpose. Choose either method according to your preference.
 
-- Loading an existing virtual machine
-- Creating a new virtual machine
+Compare the calculated checksum with the value provided in the MD5 checksum file:
 
-This chapter describes how to load an existing environment.
+- If the two values match, the downloaded file is intact.
+- If the values do not match, the downloaded file may be corrupted. Download the package again and repeat the verification.
 
-### 2.1 Development Environment Package Verification
+![img](image.png)
 
-1. Download the Forlinx development environment package.
-2. Verify the package checksum using an MD5 utility or an MD5 checksum tool.
-3. Compare the calculated checksum with the checksum recorded in the supplied MD5 file.
+Select all the compressed files, then right-click to extract them to the current folder or a directory of your choice:
 
-If the values match, the download is complete and intact. If they differ, redownload the package because the file may be damaged.
+![img](image-1.png)
 
-![MD5 verification](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-010.png)
+After extraction, you will obtain the development environment "OK3576-VM15.1.0-Ubuntu22.04," in which "OK3576-VM15.1.0-Ubuntu22.04.vmx" is the virtual machine file.
 
-### 2.2 Development Environment Extraction
+![Extracted development environment](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-012.png)
 
-1. Select all package archive parts.
-2. Right-click and extract them to the current directory or another target directory.
+Open the installed virtual machine, select the `OK3576-VM15.1.0-Ubuntu22.04.vmx` file (generated during the extraction process), and double-click it to launch the virtual machine.
 
-   ![Extract the environment package](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-011.png)
+![Load the virtual machine](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-013.png)
 
-3. After extraction, locate `OK3576-VM15.1.0-Ubuntu22.04`. The `OK3576-VM15.1.0-Ubuntu22.04.vmx` file is the VMware virtual machine configuration.
-
-   ![Extracted development environment](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-012.png)
-
-### 2.3 Virtual Machine Startup
-
-1. Open VMware Workstation.
-2. Open `OK3576-VM15.1.0-Ubuntu22.04.vmx`.
-3. Double-click the virtual machine file to load it.
-
-   ![Load the virtual machine](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/figure-013.png)
-
-4. Click **Power On This Virtual Machine**.
-
-The virtual machine includes the following accounts:
-
-| Account | Username | Password |
-| --- | --- | --- |
-| Standard user | `forlinx` | `forlinx` |
-| Root user | `root` | `root` |
+Once loading is complete, click to start the virtual machine to launch it and access the system interface.
+The development environment includes a "forlinx" user and a "root" user:
+● Username: forlinx, Password: forlinx
+● Username: root, Password: root
 
 ## 3. Ubuntu Development Environment Creation
 
-> **Note:** Beginners are not recommended to build the environment manually. Use the preconfigured VMware environment when possible. Skip this chapter if no custom Ubuntu installation is required.
+**Note: Beginners are not recommended to build the environment manually. Use the preconfigured VMware environment when possible. Skip this chapter if no custom Ubuntu installation is required.**
 
 ### 3.1 Ubuntu Virtual Machine Creation
 
