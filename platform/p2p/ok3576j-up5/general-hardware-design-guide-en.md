@@ -35,7 +35,7 @@ Drivers and utilities are subject to the copyrights and license terms of their r
 
 - Connect a TVS protection device in parallel with the reset signal, and reserve a footprint for a filter capacitor.
 
-  ![](1795505381760_66e4bc24_fc94_4ed3_9a60_fb995ea5ed94.png)
+  ![](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/general-hardware-design-guide-en/1795505381760_66e4bc24_fc94_4ed3_9a60_fb995ea5ed94.png)
 
 - Route the reset signal away from switching power supply inductors and high-speed clock signals to prevent interference-induced false resets.
 
