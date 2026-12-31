@@ -124,11 +124,11 @@ Compare the calculated checksum with the value provided in the MD5 checksum file
 - If the two values match, the downloaded file is intact.
 - If the values do not match, the downloaded file may be corrupted. Download the package again and repeat the verification.
 
-![img](image.png)
+![img](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/image.png)
 
 Select all the compressed files, then right-click to extract them to the current folder or a directory of your choice:
 
-![img](image-1.png)
+![img](https://assets.forlinx.net/docs_assets/images/platform/p2p/ok3576j-up5/ok3576-up5-android14-user-compilation-manual-en/image_1.png)
 
 After extraction, you will obtain the development environment "OK3576-VM15.1.0-Ubuntu22.04," in which "OK3576-VM15.1.0-Ubuntu22.04.vmx" is the virtual machine file.
 
