@@ -262,7 +262,7 @@ Download the Ubuntu 22.04.4 desktop AMD64 image from the [Tsinghua University Op
 
 Some platforms require more memory during compilation. If memory allocated to the virtual machine is 8 GB or less, compilation may fail. In this case, configure a swap file to use disk space as virtual memory.
 
-> **Warning:** Disk access is significantly slower than memory access. A swap file may reduce compilation performance; physical memory should be used whenever possible.
+**Note: Disk access is significantly slower than memory access. A swap file may reduce compilation performance; physical memory should be used whenever possible.**
 
 To resize the `/swapfile` to 32 GB:
 
